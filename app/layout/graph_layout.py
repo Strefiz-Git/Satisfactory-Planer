@@ -75,7 +75,7 @@ class Graph:
         return (v, u, dv, du) if self.downwards else (u, v, du, dv)
 
 
-def _card_for_node(node, column, slot) -> Card:
+def _card_for_node(data, node, column, slot) -> Card:
     junction = node.kind in ("splitter", "merger")
     du, dv = JUNCTION if junction else CARD
     if junction:
@@ -85,10 +85,12 @@ def _card_for_node(node, column, slot) -> Card:
     else:
         icon = node.building or node.item
         if node.building:
-            title, subtitle = node.label, node.item
+            title = data.building_name(node.building)
+            subtitle = (data.recipes[node.recipe].name if node.recipe
+                        else data.item_name(node.item))
         else:
             title = {"output": "Armazém", "surplus": "Excedente"}.get(node.kind, "Entrada")
-            subtitle = node.item
+            subtitle = data.item_name(node.item)
         clock = f"[{formatting.percent(node.clock)}]" if node.clock != 1 else ""
         state = ("output" if node.kind in ("output", "surplus")
                  else "partial" if node.clock != 1 else "full")
@@ -112,7 +114,7 @@ def _nearest_machine(net, start: int, direction: str, junctions: set) -> int:
         edges = net.incoming(key) if direction == "back" else net.outgoing(key)
         for edge in edges:
             other = edge.src if direction == "back" else edge.dst
-            if other not in seen and net.nodes[other].kind in junctions:
+            if other not in seen:
                 seen.add(other)
                 queue.append(other)
     return None
@@ -186,7 +188,7 @@ def _realistic_cards(data, plan) -> tuple:
                         offset = 0 if counts[base] == 1 else (-0.11, 0.11)[n % 2]
                         assigned[k] = base + offset
                 for k in part:
-                    cards[k] = _card_for_node(net.nodes[k], col, assigned[k])
+                    cards[k] = _card_for_node(data, net.nodes[k], col, assigned[k])
     links = [Link(e.src, e.dst, e.item, e.rate,
                   formatting.rate(e.rate, data.is_fluid(e.item)), e.loop)
              for e in net.edges if e.src in cards and e.dst in cards]

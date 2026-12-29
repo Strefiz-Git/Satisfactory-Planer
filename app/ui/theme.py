@@ -1,8 +1,20 @@
 """Cores e folha de estilos do tema escuro."""
+import zlib
+
 BG, PANEL, CARD, BORDER = "#262626", "#303030", "#3a3a3a", "#4c4c4c"
 TEXT, MUTED = "#e8e8e8", "#a0a0a0"
 BELT, PIPE, LOOP = "#3b82d6", "#38b6a8", "#e0913a"
 FULL, PARTIAL, OUTPUT, ACCENT = "#2fbf46", "#d9b21f", "#e8823a", "#e7944a"
+
+# Uma cor estável por item, para distinguir belts e pipes no grafo.
+ITEM_COLORS = (
+    "#4da3ff", "#44c7a8", "#f2b84b", "#e07a5f", "#b48ead", "#8ac926",
+    "#5bc8d8", "#f78c6b", "#9b9df2", "#d9a05b", "#6fcf97", "#e27396",
+)
+
+
+def item_colour(item: str) -> str:
+    return ITEM_COLORS[zlib.crc32(item.encode("utf-8")) % len(ITEM_COLORS)]
 
 STYLE = f"""
 QWidget {{ background: {PANEL}; color: {TEXT}; font-size: 13px; }}
