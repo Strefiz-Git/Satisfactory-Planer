@@ -9,8 +9,8 @@ from math import ceil
 
 TRACK = 11            # distância entre faixas verticais de um corredor
 CLEAR = 5             # folga entre uma faixa e a borda do corredor
-LABEL_H = 14
-LABEL_CHAR = 5.6
+LABEL_H = 15
+LABEL_CHAR = 6.2
 
 
 def rect_of(card) -> tuple:
@@ -145,7 +145,7 @@ def _candidates(link, w: float, h: float):
                       reverse=True)
     for (x1, y1), (x2, y2) in segments:
         horizontal = abs(y2 - y1) < 1e-6
-        for t in (0.2, 0.5, 0.8):
+        for t in (0.2, 0.5, 0.8, 0.35, 0.65, 0.05, 0.95):
             x, y = x1 + (x2 - x1) * t, y1 + (y2 - y1) * t
             for gap in (4, 12, 20):
                 if horizontal:
@@ -154,6 +154,13 @@ def _candidates(link, w: float, h: float):
                 else:
                     yield x + gap, y - h / 2
                     yield x - w - gap, y - h / 2
+
+
+def _distance(point, path) -> float:
+    """Distância (retilínea) de um ponto ao troço mais próximo de uma belt."""
+    x, y = point
+    return min(max(min(x1, x2) - x, 0, x - max(x1, x2)) + max(min(y1, y2) - y, 0, y - max(y1, y2))
+               for (x1, y1), (x2, y2) in zip(path, path[1:]))
 
 
 def _spots(cards: dict, step: float, v_base: float, w: float, h: float,
@@ -172,7 +179,8 @@ def _spots(cards: dict, step: float, v_base: float, w: float, h: float,
             for k in range(int(low), int(high) + 1)}
 
 
-def _labels(cards: dict, links: list, step: float, v_base: float) -> None:
+def _labels(cards: dict, links: list, step: float, v_base: float,
+            downwards: bool) -> None:
     """Coloca as etiquetas /min sem tapar cartões nem outras etiquetas."""
     taken = [rect_of(c) for c in cards.values()]
     segments = []
@@ -187,23 +195,21 @@ def _labels(cards: dict, links: list, step: float, v_base: float) -> None:
 
     columns = sorted({c.column for c in cards.values()})
     gutters = max(1, len(columns) - 1)
-    spots = _spots(cards, step, v_base, 50, LABEL_H, ceil(len(links) / gutters) + 2)
-    rows = sorted(spots)
+    spot = (LABEL_H, 50) if downwards else (50, LABEL_H)  # (du, dv)
+    spots = _spots(cards, step, v_base, *spot, ceil(len(links) / gutters) + 2)
+    points = [p for row in spots.values() for p in row]
     park = max(c.v + c.dv / 2 for c in cards.values()) + step
 
     for link in links:
         w, h = len(link.caption) * LABEL_CHAR + 6, LABEL_H
-        near = islice(_candidates(link, w, h), 90 if len(links) < 400 else 24)
+        if downwards:  # o texto fica horizontal: a largura vai no eixo v
+            w, h = h, w
+        near = islice(_candidates(link, w, h), 400 if len(links) < 400 else 60)
         found = next(((x, y) for x, y in near if clean((x, y, w, h), link.item)), None)
-        if found is None:
-            cy = sum(p[1] for p in link.points) / len(link.points)
-            row = round((cy - v_base) / step - 0.5)
-            order = sorted(rows, key=lambda k: abs(k - row))
-            for k in order:
-                found = next(((x, y) for x, y in spots[k]
-                              if not any(_overlaps((x, y, w, h), r) for r in taken)), None)
-                if found is not None:
-                    break
+        if found is None:  # ponto livre mais próximo da própria belt
+            free = (p for p in points if not any(_overlaps((*p, w, h), r) for r in taken))
+            found = min(free, key=lambda p: _distance((p[0] + w / 2, p[1] + h / 2), link.points),
+                        default=None)
         if found is None:  # último recurso: abaixo de todos os cartões
             found = (min(c.u for c in cards.values()) - w / 2, park + 16 * len(taken))
         link.label = (*found, w, h)
@@ -211,11 +217,11 @@ def _labels(cards: dict, links: list, step: float, v_base: float) -> None:
 
 
 def finish(cards: dict, links: list, boundaries: dict, step: float,
-           v_base: float = 0) -> tuple:
+           v_base: float = 0, downwards: bool = False) -> tuple:
     """Calcula portas, rotas e etiquetas; devolve (max_u, max_v)."""
     _ports(cards, links)
     _route(cards, links, boundaries, step, v_base)
-    _labels(cards, links, step, v_base)
+    _labels(cards, links, step, v_base, downwards)
     max_u = max(c.u + c.du / 2 for c in cards.values())
     max_v = max(c.v + c.dv / 2 for c in cards.values())
     for link in links:

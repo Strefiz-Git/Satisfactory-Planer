@@ -1,6 +1,6 @@
 """Primitivas de desenho partilhadas pelo grafo e pela planta."""
 from PySide6.QtCore import QRectF, Qt
-from PySide6.QtGui import QBrush, QColor, QFont, QPainterPath, QPen
+from PySide6.QtGui import QBrush, QColor, QFont, QFontMetricsF, QPainterPath, QPen
 
 from . import theme
 
@@ -9,6 +9,23 @@ def box(scene, x, y, w, h, border, fill=theme.CARD, radius=5, width=2):
     path = QPainterPath()
     path.addRoundedRect(QRectF(x, y, w, h), radius, radius)
     return scene.addPath(path, QPen(QColor(border), width), QBrush(QColor(fill)))
+
+
+def wrap(content, width, size, max_lines=2) -> list:
+    """Reparte o texto por linhas medidas em píxeis; o que sobrar leva "…"."""
+    font = QFont()
+    font.setPixelSize(size)
+    metrics = QFontMetricsF(font)
+    lines = []
+    for word in content.split():
+        joined = f"{lines[-1]} {word}" if lines else word
+        if lines and metrics.horizontalAdvance(joined) <= width:
+            lines[-1] = joined
+        else:
+            lines.append(word)
+    if len(lines) > max_lines:
+        lines[max_lines - 1:] = [" ".join(lines[max_lines - 1:])]
+    return [metrics.elidedText(line, Qt.ElideRight, width) for line in lines]
 
 
 def text(scene, content, cx, cy, size=10, colour=theme.TEXT, bold=False, background=None):

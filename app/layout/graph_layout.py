@@ -13,11 +13,11 @@ from .. import formatting
 from . import graph_routing as routing
 from .stages import COLLECT, DISTRIBUTE, MACHINE, recipe_stages, rows
 
-CARD = (118, 80)
+CARD = (130, 92)          # (largura, altura) no ecrã, iguais nas duas direções
 JUNCTION = (46, 28)
-GROUP_CARD = (150, 74)
-STEP = 130
-GROUP_STEP = 112
+GROUP_CARD = (150, 92)
+STEP, STEP_DOWN = 130, 150                # entre linhas / entre colunas do ecrã
+GROUP_STEP, GROUP_STEP_DOWN = 118, 190
 GUTTER = 90
 V0 = 80
 
@@ -120,7 +120,9 @@ def _nearest_machine(net, start: int, direction: str, junctions: set) -> int:
     return None
 
 
-def _realistic_cards(data, plan) -> tuple:
+def _realistic_cards(data, plan, downwards) -> tuple:
+    step = STEP_DOWN if downwards else STEP
+    nudge = (JUNCTION[0 if downwards else 1] + 2) / (2 * step)  # par à mesma altura
     net, where = plan.network, rows(data, plan)
     junctions = {"splitter", "merger"}
     bundle_of, targets = {}, {}
@@ -163,39 +165,42 @@ def _realistic_cards(data, plan) -> tuple:
             if not keys:
                 continue
             du, dv = (CARD if line == MACHINE else JUNCTION)
-            cap = len(slots) or tallest.get(b[0], 1)
-            n_cols = (1 if line == MACHINE else ceil(len(keys) / (2 * cap)))
-            for part in ([keys] if line == MACHINE else
-                         [keys[p::n_cols] for p in range(n_cols)]):
+            if line == MACHINE:
                 col = len(columns)
                 columns.append((col, du))
-                if line == MACHINE:
-                    assigned = {k: slots[k] for k in part}
+                for k in keys:
+                    cards[k] = _card_for_node(data, net.nodes[k], col, slots[k])
+                continue
+            cap = len(slots) or tallest.get(b[0], 1)
+            bases = {k: float(slots.get(targets[k], i % cap)) if slots
+                     else float(i % cap) for i, k in enumerate(keys)}
+            # uma coluna por bloco, com no máximo 2 junções à mesma altura
+            parts, used = [], []
+            for k in keys:
+                for p, counts in enumerate(used):
+                    if counts.get(bases[k], 0) < 2:
+                        parts.append((p, k))
+                        counts[bases[k]] = counts.get(bases[k], 0) + 1
+                        break
                 else:
-                    def base_of(i, k):
-                        if slots:
-                            return float(slots.get(targets[k], i % cap))
-                        return float(i % cap)
-                    counts = {}
-                    for i, k in enumerate(part):
-                        base = base_of(i, k)
-                        counts[base] = counts.get(base, 0) + 1
-                    seen, assigned = {}, {}
-                    for i, k in enumerate(part):
-                        base = base_of(i, k)
-                        n = seen.get(base, 0)
-                        seen[base] = n + 1
-                        offset = 0 if counts[base] == 1 else (-0.11, 0.11)[n % 2]
-                        assigned[k] = base + offset
-                for k in part:
-                    cards[k] = _card_for_node(data, net.nodes[k], col, assigned[k])
+                    used.append({bases[k]: 1})
+                    parts.append((len(used) - 1, k))
+            base_col = len(columns)
+            columns.extend((base_col + p, du) for p in range(len(used)))
+            seen = {}
+            for p, k in parts:
+                base = bases[k]
+                n = seen.get((p, base), 0)
+                seen[(p, base)] = n + 1
+                offset = 0 if used[p][base] == 1 else (-nudge, nudge)[n % 2]
+                cards[k] = _card_for_node(data, net.nodes[k], base_col + p, base + offset)
     links = [Link(e.src, e.dst, e.item, e.rate,
                   formatting.rate(e.rate, data.is_fluid(e.item)), e.loop)
              for e in net.edges if e.src in cards and e.dst in cards]
-    return cards, links, columns, STEP
+    return cards, links, columns, step
 
 
-def _simple_cards(data, plan) -> tuple:
+def _simple_cards(data, plan, downwards) -> tuple:
     groups, production = plan.groups, plan.production
     stages = recipe_stages(data, groups)
     last = max(stages.values(), default=0) + 1
@@ -252,12 +257,13 @@ def _simple_cards(data, plan) -> tuple:
                 dsts.pop(0)
             else:
                 dsts[0] = (dst, need - amount)
-    return cards, links, columns, GROUP_STEP
+    return cards, links, columns, GROUP_STEP_DOWN if downwards else GROUP_STEP
 
 
 def _position(cards: dict, columns: list, step: float) -> dict:
     u, boundaries = 0.0, {}
     for col, du in columns:
+        du = max((c.du for c in cards.values() if c.column == col), default=du)
         u += du / 2
         for card in cards.values():
             if card.column == col:
@@ -270,7 +276,11 @@ def _position(cards: dict, columns: list, step: float) -> dict:
 def layout(data, plan, downwards=False, simple=False) -> Graph:
     """Devolve o grafo pronto a desenhar, com rotas e etiquetas calculadas."""
     cards, links, columns, step = (
-        _simple_cards(data, plan) if simple else _realistic_cards(data, plan))
+        _simple_cards(data, plan, downwards) if simple
+        else _realistic_cards(data, plan, downwards))
+    if downwards:  # trocam-se os eixos, mas os cartões ficam deitados no ecrã
+        for card in cards.values():
+            card.du, card.dv = card.dv, card.du
     boundaries = _position(cards, columns, step)
-    width, height = routing.finish(cards, links, boundaries, step, V0)
+    width, height = routing.finish(cards, links, boundaries, step, V0, downwards)
     return Graph(cards, links, width + 60, height + 60, downwards, simple)

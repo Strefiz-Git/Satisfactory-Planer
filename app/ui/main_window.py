@@ -70,20 +70,24 @@ class MainWindow(FileActions, QMainWindow):
         direction = QComboBox()
         direction.addItems(["Para a direita", "Para baixo"])
         direction.currentIndexChanged.connect(self._direction)
+        self.view = QComboBox()
+        self.view.addItems(["Realista", "Simples"])
+        self.view.currentIndexChanged.connect(self._view_mode)
         self.floors = QComboBox()
         self.floors.currentIndexChanged.connect(self._floor)
         self.results = QTabWidget()
         self.results.addTab(self.summary, "Resumo")
-        self.results.addTab(self._with_bar(self.graph, direction), "Grafo")
-        self.results.addTab(self._with_bar(self.plant, self.floors), "Planta")
+        self.results.addTab(self._with_bar(self.graph, [direction, self.view]), "Grafo")
+        self.results.addTab(self._with_bar(self.plant, [self.floors]), "Planta")
         self.results.addTab(self.steps, "Checklist")
         return self.results
 
-    def _with_bar(self, view, control):
+    def _with_bar(self, view, controls):
         page, bar = QWidget(), QHBoxLayout()
         fit = QPushButton("Ajustar à janela")
         fit.clicked.connect(view.fit)
-        bar.addWidget(control)
+        for control in controls:
+            bar.addWidget(control)
         bar.addWidget(fit)
         bar.addStretch()
         layout = QVBoxLayout(page)
@@ -93,6 +97,11 @@ class MainWindow(FileActions, QMainWindow):
 
     def _direction(self, index):
         self.graph.downwards = bool(index)
+        if self.plan:
+            self.graph.show_plan(self.plan)
+
+    def _view_mode(self, index):
+        self.graph.simple = bool(index)
         if self.plan:
             self.graph.show_plan(self.plan)
 
