@@ -1,0 +1,66 @@
+"""Em que etapa e corredor fica cada peça da rede."""
+from collections import deque
+
+DISTRIBUTE, MACHINE, COLLECT = 0, 1, 2
+
+
+def recipe_stages(data, groups) -> dict:
+    """Etapa de cada receita: 1 quando só usa recursos, depois sempre a seguir."""
+    made = {}
+    for group in groups:
+        for item in group.outputs:
+            made.setdefault(item, []).append(group)
+    stages = {}
+
+    def stage(group, seen):
+        if group.recipe not in stages:
+            before = [stage(p, seen | {group.recipe}) for i in group.inputs
+                      for p in made.get(i, []) if p.recipe not in seen | {group.recipe}]
+            stages[group.recipe] = 1 + max(before, default=0)
+        return stages[group.recipe]
+
+    for group in groups:
+        stage(group, set())
+    return stages
+
+
+def _spread(start: dict, neighbours: dict) -> dict:
+    found = dict(start)
+    queue = deque(start)
+    while queue:
+        key = queue.popleft()
+        for other in neighbours.get(key, []):
+            if other not in found:
+                found[other] = found[key]
+                queue.append(other)
+    return found
+
+
+def rows(data, plan) -> dict:
+    """nó -> (etapa, linha dentro da etapa)."""
+    net, stages = plan.network, recipe_stages(data, plan.groups)
+    last = max(stages.values(), default=0) + 1
+    fixed = {}
+    for key, node in net.nodes.items():
+        if node.kind == "machine":
+            fixed[key] = stages[node.recipe]
+        elif node.kind == "source":
+            fixed[key] = 0
+        elif node.kind in ("output", "surplus"):
+            fixed[key] = last
+    before, after = {}, {}
+    for edge in net.edges:
+        if not edge.loop:
+            before.setdefault(edge.dst, []).append(edge.src)
+            after.setdefault(edge.src, []).append(edge.dst)
+    feeds = _spread(fixed, before)    # splitters: etapa que alimentam
+    drains = _spread(fixed, after)    # mergers: etapa de onde recolhem
+    result = {}
+    for key, node in net.nodes.items():
+        if key in fixed:
+            result[key] = (fixed[key], MACHINE)
+        elif node.kind == "merger" and drains.get(key) is not None:
+            result[key] = (drains[key], COLLECT)
+        else:
+            result[key] = (feeds.get(key, drains.get(key, last)), DISTRIBUTE)
+    return result

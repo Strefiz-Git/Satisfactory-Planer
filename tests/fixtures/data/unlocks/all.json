@@ -1,0 +1,247 @@
+{
+ "Schematic_7-1-1_C": {
+  "name": "Bauxite Refinement 2",
+  "description": "",
+  "type": "EST_Custom",
+  "tier": 7,
+  "cost": [],
+  "unlocked_recipes": [
+   "Recipe_UnpackageAlumina_C",
+   "Recipe_QuartzCrystal_C",
+   "Recipe_CrystalOscillator_C",
+   "Recipe_Silica_C"
+  ],
+  "unlocked_buildings": [],
+  "unlocked_items": []
+ },
+ "Schematic_StartingRecipes_C": {
+  "name": "Starting Blueprints",
+  "description": "",
+  "type": "EST_Custom",
+  "tier": 0,
+  "cost": [],
+  "unlocked_recipes": [
+   "Recipe_IngotIron_C",
+   "Recipe_IronPlate_C",
+   "Recipe_IronRod_C",
+   "Recipe_TradingPost_C",
+   "Recipe_XenoZapper_C",
+   "Recipe_WorkBench_C"
+  ],
+  "unlocked_buildings": [],
+  "unlocked_items": []
+ },
+ "Research_Quartz_1_1_C": {
+  "name": "Quartz Crystals",
+  "description": "",
+  "type": "EST_MAM",
+  "tier": 3,
+  "cost": [
+   {
+    "item": "Desc_RawQuartz_C",
+    "amount": 20
+   }
+  ],
+  "unlocked_recipes": [
+   "Recipe_QuartzCrystal_C"
+  ],
+  "unlocked_buildings": [],
+  "unlocked_items": []
+ },
+ "Research_Quartz_1_2_C": {
+  "name": "Silica",
+  "description": "",
+  "type": "EST_MAM",
+  "tier": 3,
+  "cost": [
+   {
+    "item": "Desc_RawQuartz_C",
+    "amount": 20
+   }
+  ],
+  "unlocked_recipes": [
+   "Recipe_Silica_C"
+  ],
+  "unlocked_buildings": [],
+  "unlocked_items": []
+ },
+ "Schematic_1-1_C": {
+  "name": "Base Building",
+  "description": "",
+  "type": "EST_Milestone",
+  "tier": 1,
+  "cost": [
+   {
+    "item": "Desc_Cement_C",
+    "amount": 200
+   },
+   {
+    "item": "Desc_IronPlate_C",
+    "amount": 100
+   },
+   {
+    "item": "Desc_IronRod_C",
+    "amount": 100
+   }
+  ],
+  "unlocked_recipes": [
+   "Recipe_LookoutTower_C",
+   "Recipe_Foundation_8x1_01_C",
+   "Recipe_Foundation_8x2_01_C",
+   "Recipe_Foundation_8x4_01_C",
+   "Recipe_Ramp_8x1_01_C",
+   "Recipe_Ramp_8x2_01_C",
+   "Recipe_Ramp_8x4_01_C",
+   "Recipe_Wall_8x4_01_C",
+   "Recipe_Wall_Orange_8x1_C"
+  ],
+  "unlocked_buildings": [],
+  "unlocked_items": []
+ },
+ "Schematic_1-2_C": {
+  "name": "Logistics",
+  "description": "",
+  "type": "EST_Milestone",
+  "tier": 1,
+  "cost": [
+   {
+    "item": "Desc_IronPlate_C",
+    "amount": 150
+   },
+   {
+    "item": "Desc_IronRod_C",
+    "amount": 150
+   },
+   {
+    "item": "Desc_Wire_C",
+    "amount": 300
+   }
+  ],
+  "unlocked_recipes": [
+   "Recipe_ConveyorAttachmentSplitter_C",
+   "Recipe_ConveyorAttachmentMerger_C",
+   "Recipe_ConveyorLiftMk1_C"
+  ],
+  "unlocked_buildings": [],
+  "unlocked_items": []
+ },
+ "Schematic_2-1_C": {
+  "name": "Part Assembly",
+  "description": "",
+  "type": "EST_Milestone",
+  "tier": 2,
+  "cost": [
+   {
+    "item": "Desc_Cable_C",
+    "amount": 200
+   },
+   {
+    "item": "Desc_IronRod_C",
+    "amount": 200
+   },
+   {
+    "item": "Desc_IronScrew_C",
+    "amount": 500
+   },
+   {
+    "item": "Desc_IronPlate_C",
+    "amount": 300
+   }
+  ],
+  "unlocked_recipes": [
+   "Recipe_AssemblerMk1_C",
+   "Recipe_CopperSheet_C",
+   "Recipe_Rotor_C",
+   "Recipe_ModularFrame_C",
+   "Recipe_SpaceElevatorPart_1_C"
+  ],
+  "unlocked_buildings": [],
+  "unlocked_items": []
+ },
+ "Schematic_3-2_C": {
+  "name": "Logistics Mk.2",
+  "description": "",
+  "type": "EST_Milestone",
+  "tier": 2,
+  "cost": [
+   {
+    "item": "Desc_IronPlateReinforced_C",
+    "amount": 50
+   },
+   {
+    "item": "Desc_Cement_C",
+    "amount": 200
+   },
+   {
+    "item": "Desc_IronRod_C",
+    "amount": 300
+   },
+   {
+    "item": "Desc_IronPlate_C",
+    "amount": 300
+   }
+  ],
+  "unlocked_recipes": [
+   "Recipe_ConveyorBeltMk2_C",
+   "Recipe_ConveyorPoleStackable_C",
+   "Recipe_ConveyorLiftMk2_C"
+  ],
+  "unlocked_buildings": [],
+  "unlocked_items": []
+ },
+ "Schematic_Tutorial2_C": {
+  "name": "HUB Upgrade 3",
+  "description": "",
+  "type": "EST_Tutorial",
+  "tier": 0,
+  "cost": [
+   {
+    "item": "Desc_IronPlate_C",
+    "amount": 20
+   },
+   {
+    "item": "Desc_IronRod_C",
+    "amount": 20
+   },
+   {
+    "item": "Desc_Wire_C",
+    "amount": 20
+   }
+  ],
+  "unlocked_recipes": [
+   "Recipe_ConstructorMk1_C",
+   "Recipe_PowerPoleMk1_C",
+   "Recipe_Concrete_C",
+   "Recipe_Screw_C",
+   "Recipe_IronPlateReinforced_C"
+  ],
+  "unlocked_buildings": [],
+  "unlocked_items": []
+ },
+ "Schematic_Tutorial3_C": {
+  "name": "HUB Upgrade 4",
+  "description": "",
+  "type": "EST_Tutorial",
+  "tier": 0,
+  "cost": [
+   {
+    "item": "Desc_IronPlate_C",
+    "amount": 75
+   },
+   {
+    "item": "Desc_Cable_C",
+    "amount": 20
+   },
+   {
+    "item": "Desc_Cement_C",
+    "amount": 10
+   }
+  ],
+  "unlocked_recipes": [
+   "Recipe_ConveyorPole_C",
+   "Recipe_ConveyorBeltMk1_C"
+  ],
+  "unlocked_buildings": [],
+  "unlocked_items": []
+ }
+}

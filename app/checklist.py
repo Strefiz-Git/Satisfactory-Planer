@@ -1,0 +1,74 @@
+"""Lista de construção: passos com id estável, materiais, energia, clocks e avisos."""
+import hashlib
+from collections import Counter
+from dataclasses import dataclass, field
+from math import ceil
+
+from . import formatting, rules
+from .layout.plant import build_plant
+
+
+@dataclass
+class Checklist:
+    steps: list = field(default_factory=list)      # (id, secção, texto)
+    materials: Counter = field(default_factory=Counter)
+    shards: int = 0
+    sloops: int = 0
+    plant: object = None
+
+    def add(self, section: str, text: str) -> None:
+        seen = sum(1 for _, s, t in self.steps if (s, t) == (section, text))
+        key = hashlib.sha1(f"{section}|{text}|{seen}".encode()).hexdigest()[:12]
+        self.steps.append((key, section, text))
+
+
+def _cost(data, result, building: str, times: int) -> None:
+    for item, amount in data.build_cost(building):
+        result.materials[item] += amount * times
+
+
+def build(data, plan, options) -> Checklist:
+    result = Checklist(plant=build_plant(data, plan, options.max_depth))
+    net, plant = plan.network, result.plant
+    number = {key: i + 1 for i, key in enumerate(sorted(plant.pieces, key=lambda k: (
+        plant.pieces[k].floor, plant.pieces[k].y, plant.pieces[k].x)))}
+
+    def name(key):
+        node = net.nodes[key]
+        return f"{node.label} #{number[key]}"
+
+    for floor, (wide, deep) in enumerate(plant.floors):
+        result.add("Foundations", f"Andar {floor + 1}: {wide} x {deep} foundations "
+                                  f"({wide * deep} no total)")
+        _cost(data, result, "Build_Foundation_8x1_01_C", wide * deep)
+    for key in sorted(number, key=number.get):
+        node, piece = net.nodes[key], plant.pieces[key]
+        at = f"andar {piece.floor + 1}, x {piece.x:.0f} m, y {piece.y:.0f} m"
+        if node.building:
+            what = data.recipes[node.recipe].name if node.recipe else data.item_name(node.item)
+            section = "Máquinas" if node.kind == "machine" else "Extratores"
+            result.add(section, f"{name(key)}: {what}, clock {formatting.percent(node.clock)} ({at})")
+            _cost(data, result, node.building, 1)
+        elif node.kind in ("splitter", "merger"):
+            suffix = "Smart" if node.smart else ""
+            result.add("Splitters e mergers", f"{name(key)} {suffix} ({at})")
+            _cost(data, result, f"Build_ConveyorAttachment{node.kind.title()}"
+                                f"{'Smart' if node.smart else ''}_C", 1)
+    for belt in plant.belts:
+        edge = net.edges[belt.edge]
+        fluid = data.is_fluid(edge.item)
+        mk = options.pipe if fluid else options.belt
+        kind = "Pipe" if fluid else "Belt"
+        lift = f", lift de {abs(belt.lift)} andar(es)" if belt.lift else ""
+        result.add("Belts e pipes", f"{kind} Mk{mk} {name(edge.src)} para {name(edge.dst)}: "
+                   f"{data.item_name(edge.item)} {formatting.rate(edge.rate, fluid)}, "
+                   f"cerca de {belt.length:.0f} m{lift}")
+        segments = ceil(belt.length / (rules.PIPE_SEGMENT_M if fluid else rules.BELT_SEGMENT_M))
+        building = (f"Build_Pipeline{'MK2' if mk == 2 else ''}_C" if fluid
+                    else f"Build_ConveyorBeltMk{mk}_C")
+        _cost(data, result, building, segments)
+    order = ["Foundations", "Extratores", "Máquinas", "Splitters e mergers", "Belts e pipes"]
+    result.steps.sort(key=lambda step: order.index(step[1]))
+    result.shards = sum(g.shards for g in plan.groups)
+    result.sloops = sum(g.sloops * g.count for g in plan.groups)
+    return result

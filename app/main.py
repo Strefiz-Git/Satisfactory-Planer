@@ -1,0 +1,31 @@
+"""Ponto de entrada da aplicação."""
+import sys
+from pathlib import Path
+
+from PySide6.QtWidgets import QApplication, QMessageBox
+
+if __package__ in (None, ""):  # permite "python app/main.py" e o PyInstaller
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from app.data_loader import GameData  # noqa: E402
+from app.ui.main_window import MainWindow  # noqa: E402
+from app.ui.theme import STYLE  # noqa: E402
+
+
+def main() -> int:
+    application = QApplication(sys.argv)
+    application.setStyle("Fusion")
+    application.setStyleSheet(STYLE)
+    try:
+        data = GameData()
+    except (OSError, ValueError, KeyError) as error:
+        QMessageBox.critical(None, "Dados em falta",
+                             f"Não consegui ler a pasta data/ ao lado da aplicação.\n{error}")
+        return 1
+    window = MainWindow(data)
+    window.show()
+    return application.exec()
+
+
+if __name__ == "__main__":
+    sys.exit(main())

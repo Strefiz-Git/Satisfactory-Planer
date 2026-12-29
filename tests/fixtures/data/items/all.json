@@ -1,0 +1,87 @@
+{
+ "Desc_Cable_C": {
+  "name": "Cable",
+  "form": "RF_SOLID",
+  "native_class": "FGItemDescriptor"
+ },
+ "Desc_Cement_C": {
+  "name": "Concrete",
+  "form": "RF_SOLID",
+  "native_class": "FGItemDescriptor"
+ },
+ "Desc_IronIngot_C": {
+  "name": "Iron Ingot",
+  "form": "RF_SOLID",
+  "native_class": "FGItemDescriptor"
+ },
+ "Desc_IronPlateReinforced_C": {
+  "name": "Reinforced Iron Plate",
+  "form": "RF_SOLID",
+  "native_class": "FGItemDescriptor"
+ },
+ "Desc_IronPlate_C": {
+  "name": "Iron Plate",
+  "form": "RF_SOLID",
+  "native_class": "FGItemDescriptor"
+ },
+ "Desc_IronRod_C": {
+  "name": "Iron Rod",
+  "form": "RF_SOLID",
+  "native_class": "FGItemDescriptor"
+ },
+ "Desc_IronScrew_C": {
+  "name": "Screws",
+  "form": "RF_SOLID",
+  "native_class": "FGItemDescriptor"
+ },
+ "Desc_ModularFrame_C": {
+  "name": "Modular Frame",
+  "form": "RF_SOLID",
+  "native_class": "FGItemDescriptor"
+ },
+ "Desc_OreIron_C": {
+  "name": "Iron Ore",
+  "form": "RF_SOLID",
+  "native_class": "FGResourceDescriptor"
+ },
+ "Desc_QuartzCrystal_C": {
+  "name": "Quartz Crystal",
+  "form": "RF_SOLID",
+  "native_class": "FGItemDescriptor"
+ },
+ "Desc_RawQuartz_C": {
+  "name": "Raw Quartz",
+  "form": "RF_SOLID",
+  "native_class": "FGResourceDescriptor"
+ },
+ "Desc_Silica_C": {
+  "name": "Silica",
+  "form": "RF_SOLID",
+  "native_class": "FGItemDescriptor"
+ },
+ "Desc_ConveyorAttachmentMerger_C": {
+  "name": "",
+  "form": "RF_INVALID",
+  "native_class": "FGBuildingDescriptor"
+ },
+ "Desc_ConveyorAttachmentSplitter_C": {
+  "name": "",
+  "form": "RF_INVALID",
+  "native_class": "FGBuildingDescriptor"
+ },
+ "Desc_ConveyorBeltMk1_C": {
+  "name": "",
+  "form": "RF_INVALID",
+  "native_class": "FGBuildingDescriptor"
+ },
+ "Desc_ConveyorBeltMk2_C": {
+  "name": "",
+  "form": "RF_INVALID",
+  "native_class": "FGBuildingDescriptor"
+ },
+ "Desc_Foundation_8x1_01_C": {
+  "name": "",
+  "form": "RF_INVALID",
+  "native_class": "FGBuildingDescriptor"
+ }
+}

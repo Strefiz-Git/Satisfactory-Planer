@@ -1,0 +1,78 @@
+"""Junta tudo: projeto -> produção, máquinas, rede, energia e avisos."""
+from dataclasses import dataclass, replace
+
+from . import rules, simulator
+from .core import integer, production
+from .core.machines import build_groups
+from .core.production import solve, supply_limits
+from .network.builder import build, capacity_of
+from .settings import Project, to_fraction
+
+
+SIMULATION_LIMIT = 2500
+
+
+@dataclass
+class Plan:
+    production: object
+    groups: list
+    network: object
+    warnings: list
+    power: float
+
+
+def _unlock_warnings(options, nodes) -> list:
+    found = []
+    if rules.BELT_TIER[options.belt] > options.tier:
+        found.append(f"O belt Mk{options.belt} só desbloqueia no tier {rules.BELT_TIER[options.belt]}.")
+    for miner in sorted({n.miner for n in nodes}):
+        if rules.MINER_TIER[miner] > options.tier:
+            found.append(f"O miner Mk{miner} só desbloqueia no tier {rules.MINER_TIER[miner]}.")
+    if options.tier < 1:
+        found.append("Splitters e mergers só desbloqueiam no tier 1.")
+    return found
+
+
+def _assemble(data, project: Project, result, options) -> Plan:
+    capacity = capacity_of(data, options)
+    groups = build_groups(data, result, options, capacity)
+    net, warnings = build(data, result, groups, options, project.nodes)
+    if len(net.nodes) <= SIMULATION_LIMIT:
+        warnings += simulator.check(net, capacity)[:5]
+    else:
+        warnings.append(f"Rede com {len(net.nodes)} peças: demasiado grande para simular; "
+                        "os caudais não foram verificados.")
+    power = sum(g.power for g in groups)
+    for node in net.nodes.values():
+        if node.kind == "source" and node.building:
+            base = data.buildings.get(node.building, {}).get("power_consumption_mw") or 0
+            power += (base * float(node.clock) ** rules.POWER_EXPONENT
+                      * float(to_fraction(options.energy_multiplier)))
+    if options.cost_multiplier != "1":
+        warnings.append("Multiplicador de custo: o arredondamento do jogo não está confirmado.")
+    return Plan(result, groups, net, _unlock_warnings(options, project.nodes) + warnings, power)
+
+
+def plan(data, project: Project) -> Plan:
+    options = replace(project.options)
+    if options.no_overclock:
+        options.shards = 0
+    targets = {t.item: to_fraction(t.rate) for t in project.targets}
+    if project.inverse:
+        if not supply_limits(data, project.nodes):
+            raise ValueError("O modo inverso precisa de pelo menos um node.")
+        if options.integer_outputs:
+            found = integer.solve(data, list(targets), options, project.nodes)
+            if found:
+                return _assemble(data, project, found, options)
+
+    def calculate(goal):
+        chosen = replace(options, optimise=goal)
+        result = solve(data, targets, chosen, project.nodes, project.inverse)
+        return _assemble(data, project, result, chosen)
+
+    if options.optimise != "splitters":
+        return calculate(options.optimise)
+    plans = [calculate(goal) for goal in ("resources", "machines", "energy")]
+    return min(plans, key=lambda p: (p.network.count("splitter") + p.network.count("merger"),
+                                     sum(p.production.raw.values())))

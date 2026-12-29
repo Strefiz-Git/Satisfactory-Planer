@@ -1,0 +1,62 @@
+"""Separador Inputs: nodes de recursos, um a um."""
+from PySide6.QtWidgets import QGridLayout, QLineEdit, QPushButton, QVBoxLayout, QWidget
+
+from .. import rules
+from ..settings import Node
+from .icons import pixmap
+from .widgets import append, card, clear, combo, label, scroll
+
+
+class InputsTab(QWidget):
+    def __init__(self, data):
+        super().__init__()
+        self.data, self.nodes = data, []
+        area, self.cards = scroll()
+        add = QPushButton("Adicionar node")
+        add.clicked.connect(self._add)
+        layout = QVBoxLayout(self)
+        layout.addWidget(label("Sem nodes, o plano usa entradas genéricas de recursos.", "muted"))
+        layout.addWidget(area)
+        layout.addWidget(add)
+
+    def _add(self):
+        last = self.nodes[-1] if self.nodes else Node("Desc_OreIron_C")
+        self.nodes.append(Node(**vars(last)))
+        self.refresh()
+
+    def _remove(self, index):
+        del self.nodes[index]
+        self.refresh()
+
+    def set_nodes(self, nodes):
+        self.nodes = nodes
+        self.refresh()
+
+    def refresh(self):
+        clear(self.cards)
+        resources = [(self.data.item_name(r), r) for r in self.data.resources()]
+        for index, node in enumerate(self.nodes):
+            box = card()
+            grid = QGridLayout(box)
+            image = label("")
+            image.setPixmap(pixmap(self.data, node.resource, 40))
+            grid.addWidget(image, 0, 0, 2, 1)
+            resource = combo(resources, node.resource)
+            purity = combo([(v, k) for k, v in rules.PURITY_LABEL.items()], node.purity)
+            miner = combo([(f"Miner Mk{m}", m) for m in (1, 2, 3)], node.miner)
+            clock = QLineEdit(node.clock)
+            clock.setToolTip("Clock do extrator, em percentagem")
+            for box_widget, field in ((resource, "resource"), (purity, "purity"), (miner, "miner")):
+                box_widget.currentIndexChanged.connect(
+                    lambda _, w=box_widget, n=node, f=field: setattr(n, f, w.currentData()))
+            resource.currentIndexChanged.connect(lambda _: self.refresh())
+            clock.textChanged.connect(lambda text, n=node: setattr(n, "clock", text))
+            remove = QPushButton("Remover")
+            remove.clicked.connect(lambda _=False, i=index: self._remove(i))
+            miner.setVisible(node.resource not in rules.FLUID_EXTRACTORS)
+            grid.addWidget(resource, 0, 1, 1, 2)
+            grid.addWidget(remove, 0, 3)
+            grid.addWidget(purity, 1, 1)
+            grid.addWidget(miner, 1, 2)
+            grid.addWidget(clock, 1, 3)
+            append(self.cards, box)

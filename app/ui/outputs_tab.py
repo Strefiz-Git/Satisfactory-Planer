@@ -1,0 +1,60 @@
+"""Separador Outputs: produtos alvo, um cartão por produto."""
+from PySide6.QtWidgets import QCheckBox, QHBoxLayout, QLineEdit, QPushButton, QVBoxLayout, QWidget
+
+from ..settings import Target
+from .icons import pixmap
+from .item_picker import ItemPicker
+from .widgets import append, card, clear, label, scroll
+
+
+class OutputsTab(QWidget):
+    def __init__(self, data):
+        super().__init__()
+        self.data, self.targets = data, []
+        self.inverse = QCheckBox("Modo inverso (produzir o máximo com os nodes)")
+        add = QPushButton("Adicionar produto")
+        add.clicked.connect(self._add)
+        area, self.cards = scroll()
+        self.hint = label("", "muted")
+        layout = QVBoxLayout(self)
+        for widget in (self.inverse, self.hint, area, add):
+            layout.addWidget(widget)
+        self.inverse.toggled.connect(self._update_hint)
+        self._update_hint()
+
+    def _update_hint(self):
+        self.hint.setText("Os valores são proporções entre produtos." if self.inverse.isChecked()
+                          else "Quantidade pretendida de cada produto, por minuto.")
+
+    def _add(self):
+        picker = ItemPicker(self.data, self.data.producible_items(), self)
+        if picker.exec() and picker.selected:
+            self.targets.append(Target(picker.selected))
+            self.refresh()
+
+    def _remove(self, target):
+        self.targets.remove(target)
+        self.refresh()
+
+    def set_targets(self, targets, inverse):
+        self.targets = targets
+        self.inverse.setChecked(inverse)
+        self.refresh()
+
+    def refresh(self):
+        clear(self.cards)
+        for target in self.targets:
+            box = card()
+            row = QHBoxLayout(box)
+            image = label("")
+            image.setPixmap(pixmap(self.data, target.item, 48))
+            rate = QLineEdit(target.rate)
+            rate.setMaximumWidth(80)
+            rate.textChanged.connect(lambda text, t=target: setattr(t, "rate", text))
+            remove = QPushButton("Remover")
+            remove.clicked.connect(lambda _=False, t=target: self._remove(t))
+            row.addWidget(image)
+            row.addWidget(label(self.data.item_name(target.item)), 1)
+            for widget in (rate, label("/min"), remove):
+                row.addWidget(widget)
+            append(self.cards, box)

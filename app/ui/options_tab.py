@@ -1,0 +1,96 @@
+"""Separador Options: desbloqueios, overclock, otimização e receitas alternativas."""
+from PySide6.QtCore import Qt
+from PySide6.QtWidgets import (QCheckBox, QFormLayout, QLineEdit, QListWidget, QListWidgetItem,
+                               QPushButton, QSpinBox, QVBoxLayout, QWidget)
+
+from .. import rules
+from ..settings import Options
+from .widgets import combo, label
+
+SPINS = {"tier": ("Tier desbloqueado", 0, 9), "shards": ("Power shards por máquina", 0, 3),
+         "sloops": ("Somersloops por máquina", 0, 4),
+         "max_depth": ("Profundidade por andar (foundations)", 4, 60)}
+CHECKS = {"mam": "Pesquisas MAM concluídas", "smart_splitter": "Smart Splitter desbloqueado",
+          "no_overclock": "Sem overclock", "integer_outputs": "Preferir outputs inteiros"}
+COMBOS = {
+    "belt": ("Belt máximo", [(f"Mk{k} ({v}/min)", k) for k, v in rules.BELT_CAPACITY.items()]),
+    "pipe": ("Pipe máximo", [(f"Mk{k} ({v} m³/min)", k) for k, v in rules.PIPE_CAPACITY.items()]),
+    "optimise": ("Otimizar por", [("Recursos", "resources"), ("Máquinas", "machines"),
+                                  ("Energia", "energy"), ("Menos splitters", "splitters")]),
+    "layout": ("Distribuição", [("Manifold", "manifold"), ("Balancer exato", "balancer")]),
+}
+TEXTS = {"cost_multiplier": "Multiplicador de custo", "energy_multiplier": "Multiplicador de energia"}
+
+
+class OptionsTab(QWidget):
+    def __init__(self, data):
+        super().__init__()
+        self.data, self.widgets = data, {}
+        layout = QVBoxLayout(self)
+        form = QFormLayout()
+        defaults = Options()
+        for name, (title, low, high) in SPINS.items():
+            self.widgets[name] = QSpinBox(minimum=low, maximum=high)
+            form.addRow(title, self.widgets[name])
+        for name, (title, choices) in COMBOS.items():
+            self.widgets[name] = combo(choices, getattr(defaults, name))
+            form.addRow(title, self.widgets[name])
+        for name, title in TEXTS.items():
+            self.widgets[name] = QLineEdit()
+            form.addRow(title, self.widgets[name])
+        for name, title in CHECKS.items():
+            self.widgets[name] = QCheckBox(title)
+            form.addRow(self.widgets[name])
+        layout.addLayout(form)
+        layout.addWidget(label("Receitas alternativas desbloqueadas", "heading"))
+        self.search = QLineEdit(placeholderText="Procurar receita")
+        self.alternates = QListWidget()
+        for recipe in data.alternates():
+            entry = QListWidgetItem(recipe.name)
+            entry.setData(Qt.UserRole, recipe.key)
+            entry.setFlags(entry.flags() | Qt.ItemIsUserCheckable)
+            entry.setCheckState(Qt.Unchecked)
+            self.alternates.addItem(entry)
+        self.search.textChanged.connect(self._filter)
+        self.import_button = QPushButton("Importar en-US.json do jogo")
+        for widget in (self.search, self.alternates, self.import_button):
+            layout.addWidget(widget)
+        self.set_options(defaults)
+
+    def _filter(self, text):
+        for row in range(self.alternates.count()):
+            entry = self.alternates.item(row)
+            entry.setHidden(text.lower() not in entry.text().lower())
+
+    def _rows(self):
+        return [self.alternates.item(i) for i in range(self.alternates.count())]
+
+    def set_options(self, options: Options):
+        for name, widget in self.widgets.items():
+            value = getattr(options, name)
+            if name in SPINS:
+                widget.setValue(value)
+            elif name in COMBOS:
+                widget.setCurrentIndex(max(0, widget.findData(value)))
+            elif name in TEXTS:
+                widget.setText(value)
+            else:
+                widget.setChecked(value)
+        for entry in self._rows():
+            checked = entry.data(Qt.UserRole) in options.alternates
+            entry.setCheckState(Qt.Checked if checked else Qt.Unchecked)
+
+    def options(self) -> Options:
+        result = Options()
+        for name, widget in self.widgets.items():
+            if name in SPINS:
+                value = widget.value()
+            elif name in COMBOS:
+                value = widget.currentData()
+            elif name in TEXTS:
+                value = widget.text() or "1"
+            else:
+                value = widget.isChecked()
+            setattr(result, name, value)
+        result.alternates = [e.data(Qt.UserRole) for e in self._rows() if e.checkState() == Qt.Checked]
+        return result

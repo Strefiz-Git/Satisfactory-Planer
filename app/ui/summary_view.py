@@ -1,0 +1,65 @@
+"""Painéis de resumo: energia, recursos, máquinas, materiais e avisos."""
+from PySide6.QtWidgets import QGridLayout, QHBoxLayout, QVBoxLayout, QWidget
+
+from .. import formatting
+from .icons import pixmap
+from .widgets import append, card, clear, label, scroll
+
+
+class SummaryView(QWidget):
+    def __init__(self, data):
+        super().__init__()
+        self.data = data
+        area, self.body = scroll()
+        layout = QVBoxLayout(self)
+        layout.addWidget(area)
+        append(self.body, label("Adiciona um produto e carrega em Calcular.", "muted"))
+
+    def _panel(self, title: str, rows: list):
+        """rows: [(classe para a imagem ou None, texto, valor)]."""
+        box = card()
+        grid = QGridLayout(box)
+        grid.addWidget(label(title, "heading"), 0, 0, 1, 3)
+        grid.setColumnStretch(1, 1)
+        for row, (image, text, value) in enumerate(rows, 1):
+            if image:
+                picture = label("")
+                picture.setPixmap(pixmap(self.data, image, 32))
+                grid.addWidget(picture, row, 0)
+            grid.addWidget(label(text), row, 1)
+            grid.addWidget(label(value), row, 2)
+        append(self.body, box)
+
+    def _items(self, values: dict) -> list:
+        return [(i, self.data.item_name(i), formatting.rate(v, self.data.is_fluid(i)))
+                for i, v in values.items()]
+
+    def show_plan(self, plan, checklist):
+        clear(self.body)
+        data, net = self.data, plan.network
+        top = QWidget()
+        row = QHBoxLayout(top)
+        for title, value in (("Energia", f"{formatting.number(plan.power, 1)} MW"),
+                             ("Máquinas", str(net.count("machine"))),
+                             ("Splitters", str(net.count("splitter"))),
+                             ("Mergers", str(net.count("merger"))),
+                             ("Power shards", str(checklist.shards)),
+                             ("Somersloops", str(checklist.sloops))):
+            box = card()
+            inner = QVBoxLayout(box)
+            inner.addWidget(label(title, "muted"))
+            inner.addWidget(label(value, "heading"))
+            row.addWidget(box)
+        append(self.body, top)
+        if plan.warnings:
+            self._panel("Avisos", [(None, w, "") for w in plan.warnings])
+        self._panel("Produção", self._items(plan.production.targets))
+        self._panel("Recursos", self._items(plan.production.raw))
+        if plan.production.surplus:
+            self._panel("Excedentes", self._items(plan.production.surplus))
+        self._panel("Máquinas", [(g.building, f"{g.count} x {data.building_name(g.building)} "
+                                  f"({data.recipes[g.recipe].name})",
+                                  " / ".join(sorted({formatting.percent(c) for c in g.clocks})))
+                                 for g in plan.groups])
+        self._panel("Materiais de construção (aproximados)",
+                    [(i, data.item_name(i), str(a)) for i, a in checklist.materials.items()])

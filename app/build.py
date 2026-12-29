@@ -1,0 +1,32 @@
+"""Gera o .exe e põe data/, images/, scripts/, config.json e projects/ ao lado.
+
+Uso, na raiz do projeto:  python app/build.py
+"""
+import json
+import shutil
+from pathlib import Path
+
+import PyInstaller.__main__
+
+ROOT = Path(__file__).resolve().parent.parent
+DIST = ROOT / "dist" / "SatisfactoryPlaner"
+
+
+def main():
+    PyInstaller.__main__.run([
+        str(ROOT / "app" / "main.py"), "--name", "SatisfactoryPlaner", "--noconfirm",
+        "--windowed", "--paths", str(ROOT), "--distpath", str(ROOT / "dist"),
+        "--workpath", str(ROOT / "build"), "--specpath", str(ROOT / "build")])
+    ignore = shutil.ignore_patterns(".cache", "__pycache__", "*.pyc")
+    for folder in ("data", "images", "scripts"):
+        if (ROOT / folder).is_dir():
+            shutil.copytree(ROOT / folder, DIST / folder, dirs_exist_ok=True, ignore=ignore)
+        else:
+            (DIST / folder).mkdir(exist_ok=True)
+    (DIST / "projects").mkdir(exist_ok=True)
+    config = {"data_dir": "data", "images_dir": "images", "projects_dir": "projects"}
+    (DIST / "config.json").write_text(json.dumps(config, indent=2), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

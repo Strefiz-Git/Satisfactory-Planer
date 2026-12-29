@@ -1,0 +1,40 @@
+"""Primitivas de desenho partilhadas pelo grafo e pela planta."""
+from PySide6.QtCore import QRectF, Qt
+from PySide6.QtGui import QBrush, QColor, QFont, QPainterPath, QPen
+
+from . import theme
+
+
+def box(scene, x, y, w, h, border, fill=theme.CARD, radius=5, width=2):
+    path = QPainterPath()
+    path.addRoundedRect(QRectF(x, y, w, h), radius, radius)
+    return scene.addPath(path, QPen(QColor(border), width), QBrush(QColor(fill)))
+
+
+def text(scene, content, cx, cy, size=10, colour=theme.TEXT, bold=False, background=None):
+    font = QFont()
+    font.setPixelSize(size)
+    font.setBold(bold)
+    item = scene.addSimpleText(content, font)
+    item.setBrush(QColor(colour))
+    bounds = item.boundingRect()
+    item.setPos(cx - bounds.width() / 2, cy - bounds.height() / 2)
+    item.setZValue(3)
+    if background:
+        back = scene.addRect(item.sceneBoundingRect().adjusted(-3, -1, 3, 1),
+                             QPen(Qt.NoPen), QBrush(QColor(background)))
+        back.setZValue(2)
+    return item
+
+
+def polyline(scene, points, colour, dashed=False, width=2):
+    path = QPainterPath()
+    path.moveTo(*points[0])
+    for point in points[1:]:
+        path.lineTo(*point)
+    pen = QPen(QColor(colour), width)
+    if dashed:
+        pen.setStyle(Qt.DashLine)
+    item = scene.addPath(path, pen)
+    item.setZValue(-1)
+    return item
