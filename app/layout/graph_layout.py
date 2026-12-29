@@ -208,7 +208,7 @@ def _realistic_cards(data, plan, downwards) -> tuple:
                 offset = 0 if used[p][base] == 1 else (-nudge, nudge)[n % 2]
                 cards[k] = _card_for_node(data, net.nodes[k], base_col + p, base + offset)
     links = [Link(e.src, e.dst, e.item, e.rate,
-                  formatting.rate(e.rate, data.is_fluid(e.item)), e.loop)
+                  f"{data.item_name(e.item)}\n{formatting.rate(e.rate, data.is_fluid(e.item))}", e.loop)
              for e in net.edges if e.src in cards and e.dst in cards]
     return cards, links, columns, step
 
@@ -262,7 +262,7 @@ def _simple_cards(data, plan, downwards) -> tuple:
             dst, need = dsts[0]
             amount = min(have, need)
             if amount > 0:
-                links.append(Link(src, dst, item, amount, formatting.rate(amount, fluid)))
+                links.append(Link(src, dst, item, amount, f"{data.item_name(item)}\n{formatting.rate(amount, fluid)}"))
             if have <= need:
                 srcs.pop(0)
             else:

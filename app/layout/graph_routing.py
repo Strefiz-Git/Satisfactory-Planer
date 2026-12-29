@@ -10,9 +10,9 @@ from math import ceil
 TRACK = 11            # distância entre faixas verticais de um corredor
 CLEAR = 5             # folga entre uma faixa e a borda do corredor
 LABEL_H = 28
-LABEL_ICON = 16
+LABEL_ICON = 20
 PORT = 3.5            # raio da bola de porta
-LABEL_CHAR = 6.2
+LABEL_CHAR = 5.2
 
 
 def rect_of(card) -> tuple:
