@@ -1,6 +1,8 @@
 """Em que etapa e corredor fica cada peça da rede."""
 from collections import deque
 
+from ..network.model import PIPE_JUNCTION
+
 DISTRIBUTE, MACHINE, COLLECT = 0, 1, 2
 
 
@@ -59,7 +61,8 @@ def rows(data, plan) -> dict:
     for key, node in net.nodes.items():
         if key in fixed:
             result[key] = (fixed[key], MACHINE)
-        elif node.kind == "merger" and drains.get(key) is not None:
+        elif drains.get(key) is not None and (node.kind == "merger" or (
+                node.kind == PIPE_JUNCTION and len(before.get(key, [])) > 1)):
             result[key] = (drains[key], COLLECT)
         else:
             result[key] = (feeds.get(key, drains.get(key, last)), DISTRIBUTE)

@@ -1,20 +1,26 @@
 """Cores e folha de estilos do tema escuro."""
-import zlib
-
 BG, PANEL, CARD, BORDER = "#262626", "#303030", "#3a3a3a", "#4c4c4c"
 TEXT, MUTED = "#e8e8e8", "#a0a0a0"
 BELT, PIPE, LOOP = "#3b82d6", "#38b6a8", "#e0913a"
 FULL, PARTIAL, OUTPUT, ACCENT = "#2fbf46", "#d9b21f", "#e8823a", "#e7944a"
 
-# Uma cor estável por item, para distinguir belts e pipes no grafo.
+# Uma cor por material, da mais distinta para a menos (contraste sobre o fundo escuro).
 ITEM_COLORS = (
-    "#4da3ff", "#44c7a8", "#f2b84b", "#e07a5f", "#b48ead", "#8ac926",
-    "#5bc8d8", "#f78c6b", "#9b9df2", "#d9a05b", "#6fcf97", "#e27396",
+    "#59a7ff", "#0dff0d", "#ff2d0d", "#ff0dff", "#ffeda6", "#ff80aa",
+    "#0dffff", "#08a647", "#ffff0d", "#ff9e0d", "#bf73e6", "#85a1a6",
+    "#cc6b47", "#91a608", "#ff0dae", "#f1ccff", "#a6ffb8", "#ff335c",
+    "#b2ff59", "#0dff7e", "#08a686", "#0dcfff", "#a6893a", "#ccfff1",
+    "#ffb8a6", "#597aff", "#ffde59", "#87a66c", "#a685a6", "#ff7733",
+    "#a67b6c", "#b259ff", "#3ecc0a", "#c7e673", "#0dffcf", "#b095e6",
+    "#ff80dd", "#ccc1a3", "#cce4ff", "#7ae673", "#ffa759", "#ff59e9",
+    "#66cccc", "#ff0d7e", "#52a608", "#0891a6", "#669ccc", "#ff8080",
 )
 
 
-def item_colour(item: str) -> str:
-    return ITEM_COLORS[zlib.crc32(item.encode("utf-8")) % len(ITEM_COLORS)]
+def item_colours(items) -> dict:
+    """item -> cor, sem repetições até 48 itens; igual para o mesmo conjunto."""
+    return {item: ITEM_COLORS[i % len(ITEM_COLORS)] for i, item in enumerate(sorted(set(items)))}
+
 
 STYLE = f"""
 QWidget {{ background: {PANEL}; color: {TEXT}; font-size: 13px; }}

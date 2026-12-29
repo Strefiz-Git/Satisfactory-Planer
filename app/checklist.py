@@ -6,6 +6,7 @@ from math import ceil
 
 from . import formatting, rules
 from .layout.plant import build_plant
+from .network.model import PIPE_JUNCTION
 
 
 @dataclass
@@ -49,6 +50,9 @@ def build(data, plan, options) -> Checklist:
             section = "Máquinas" if node.kind == "machine" else "Extratores"
             result.add(section, f"{name(key)}: {what}, clock {formatting.percent(node.clock)} ({at})")
             _cost(data, result, node.building, 1)
+        elif node.kind == PIPE_JUNCTION:  # o manifold só usa 3 ligações: junção em T
+            result.add("Pipeline Junctions", f"{name(key)} ({at})")
+            _cost(data, result, "Build_PipelineJunction_T_C", 1)
         elif node.kind in ("splitter", "merger"):
             suffix = "Smart" if node.smart else ""
             result.add("Splitters e mergers", f"{name(key)} {suffix} ({at})")
@@ -67,7 +71,8 @@ def build(data, plan, options) -> Checklist:
         building = (f"Build_Pipeline{'MK2' if mk == 2 else ''}_C" if fluid
                     else f"Build_ConveyorBeltMk{mk}_C")
         _cost(data, result, building, segments)
-    order = ["Foundations", "Extratores", "Máquinas", "Splitters e mergers", "Belts e pipes"]
+    order = ["Foundations", "Extratores", "Máquinas", "Splitters e mergers", "Pipeline Junctions",
+             "Belts e pipes"]
     result.steps.sort(key=lambda step: order.index(step[1]))
     result.shards = sum(g.shards for g in plan.groups)
     result.sloops = sum(g.sloops * g.count for g in plan.groups)

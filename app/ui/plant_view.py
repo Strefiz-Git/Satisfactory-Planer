@@ -1,7 +1,9 @@
 """Planta 2D: um andar de cada vez, à escala, sobre a grelha de foundations."""
 from .. import formatting, rules
+from ..layout import arrows
 from . import draw, theme
 from .canvas import Canvas
+from .icons import pixmap
 
 SCALE = 9   # píxeis por metro
 
@@ -21,17 +23,25 @@ class PlantView(Canvas):
             for row in range(deep):
                 draw.box(scene, column * side, row * side, side, side, theme.BORDER,
                          theme.PANEL, 0, 1).setZValue(-2)
-        for belt in plant.belts:
-            if belt.floor != floor:
-                continue
+        colours = theme.item_colours(e.item for e in net.edges)
+        belts = [belt for belt in plant.belts if belt.floor == floor]
+        paths = [[(x * SCALE, y * SCALE) for x, y in belt.points] for belt in belts]
+        obstacles = [(p.x * SCALE, p.y * SCALE, p.w * SCALE, p.h * SCALE)
+                     for p in plant.pieces.values() if p.floor == floor]
+        for belt, path, head in zip(belts, paths, arrows.place(paths, obstacles)):
             edge = net.edges[belt.edge]
             fluid = self.data.is_fluid(edge.item)
-            colour = theme.LOOP if belt.lift else theme.PIPE if fluid else theme.BELT
-            line = draw.polyline(scene, [(x * SCALE, y * SCALE) for x, y in belt.points], colour,
-                                 bool(belt.lift))
+            colour = colours[edge.item]
             note = f" (lift para o andar {floor + belt.lift + 1})" if belt.lift else ""
-            line.setToolTip(f"{self.data.item_name(edge.item)} "
-                            f"{formatting.rate(edge.rate, fluid)}{note}")
+            tip = f"{self.data.item_name(edge.item)} {formatting.rate(edge.rate, fluid)}{note}"
+            if fluid:
+                lines = draw.pipe(scene, path, colour, bool(belt.lift))
+            else:
+                lines = [draw.polyline(scene, path, colour, bool(belt.lift))]
+            for line in lines:
+                line.setToolTip(tip)
+            if head:
+                draw.arrow(scene, head, colour)
         for key, piece in plant.pieces.items():
             if piece.floor == floor:
                 self._piece(net.nodes[key], piece)
@@ -49,7 +59,12 @@ class PlantView(Canvas):
         if node.recipe:
             name = f"{name}: {self.data.recipes[node.recipe].name}"
         shape.setToolTip(name)
-        if node.building:
+        if node.kind == "pipe_junction":
+            shape.setToolTip(node.label)
+            image = self.scene().addPixmap(pixmap(self.data, "Build_PipelineJunction_Cross_C", 24))
+            image.setPos(x + w / 2 - 12, y + h / 2 - 12)
+            image.setZValue(2)
+        elif node.building:
             draw.text(self.scene(), self.data.building_name(node.building), x + w / 2,
                       y + h / 2 - 8, 11, bold=True)
             draw.text(self.scene(), formatting.percent(node.clock), x + w / 2, y + h / 2 + 8, 10)

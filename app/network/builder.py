@@ -4,7 +4,7 @@ from math import ceil
 
 from .. import rules
 from ..core.production import node_rate
-from . import balancer, manifold
+from . import balancer, manifold, pipes
 from .model import Network
 
 
@@ -90,13 +90,17 @@ def _connect(net, data, item, sources, sinks, cap, options, warnings) -> None:
     if not sinks:
         return
     name = data.item_name(item)
-    if options.layout == "balancer" and not data.is_fluid(item):
+    if data.is_fluid(item):  # nunca splitters nem mergers em pipes
+        if options.layout == "balancer":
+            warnings.append(f"{name}: os fluidos não têm balancer; foi usado um coletor de pipes.")
+        if pipes.connect(net, item, sources, sinks, cap):
+            warnings.append(f"{name}: uma fonte teve de ser repartida entre pipes; confirma no jogo.")
+        return
+    if options.layout == "balancer":
         try:
             balancer.connect(net, item, sources, sinks, cap)
             return
         except balancer.TooLarge as error:
             warnings.append(f"{name}: {error} Foi usado um manifold.")
-    elif options.layout == "balancer":
-        warnings.append(f"{name}: os fluidos não têm balancer; foi usado um manifold de pipes.")
     if manifold.connect(net, item, sources, sinks, cap, options.smart_splitter):
         warnings.append(f"{name}: uma divisão entre belts não pôde ser exata; confirma no jogo.")

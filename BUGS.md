@@ -22,7 +22,10 @@
   desequilibrar a divisão. Não confirmado em jogo, tal como os loopbacks.
 - Shards e somersloops definem-se por máquina; não há limite ao total disponível.
 - O Programmable Splitter não é usado; o Smart Splitter só no excedente.
-- Fluidos usam sempre manifold; não há bombas nem altura de pipes.
+- Fluidos usam um coletor de pipes só com Pipeline Junctions; não há bombas nem altura.
+- O simulador trata a junção como divisor/juntor de partes iguais; não simula pressão.
+  Quando um fluido precisa de mais de um pipe, pode não confirmar os caudais (aviso no plano).
+  Confirmar em jogo.
 - Itens que só se apanham à mão (madeira, restos de criaturas) e resíduos de centrais
   nucleares não têm cadeia automática.
 - Modo inverso sem clock parcial: só para produtos feitos diretamente de recursos.

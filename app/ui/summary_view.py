@@ -43,6 +43,7 @@ class SummaryView(QWidget):
                              ("Máquinas", str(net.count("machine"))),
                              ("Splitters", str(net.count("splitter"))),
                              ("Mergers", str(net.count("merger"))),
+                             ("Pipeline Junctions", str(net.count("pipe_junction"))),
                              ("Power shards", str(checklist.shards)),
                              ("Somersloops", str(checklist.sloops))):
             box = card()

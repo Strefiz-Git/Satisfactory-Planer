@@ -2,11 +2,14 @@
 from dataclasses import dataclass, field
 from fractions import Fraction
 
+PIPE_JUNCTION = "pipe_junction"                  # só para fluidos e gases
+JUNCTIONS = ("splitter", "merger", PIPE_JUNCTION)
+
 
 @dataclass
 class Node:
     id: int
-    kind: str            # machine | source | output | surplus | splitter | merger
+    kind: str            # machine | source | output | surplus | splitter | merger | pipe_junction
     label: str
     item: str = ""
     building: str = ""

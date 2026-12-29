@@ -10,11 +10,14 @@ from fractions import Fraction
 from math import ceil
 
 from .. import formatting
+from ..network.model import JUNCTIONS, PIPE_JUNCTION
 from . import graph_routing as routing
 from .stages import COLLECT, DISTRIBUTE, MACHINE, recipe_stages, rows
 
 CARD = (130, 92)          # (largura, altura) no ecrã, iguais nas duas direções
 JUNCTION = (46, 28)
+PIPE_CARD = (60, 48)      # ícone e "Pipeline Junction"
+PIPE_ICON = "Build_PipelineJunction_Cross_C"
 GROUP_CARD = (150, 92)
 STEP, STEP_DOWN = 130, 150                # entre linhas / entre colunas do ecrã
 GROUP_STEP, GROUP_STEP_DOWN = 118, 190
@@ -75,10 +78,18 @@ class Graph:
         return (v, u, dv, du) if self.downwards else (u, v, du, dv)
 
 
+def _size_of(kind: str) -> tuple:
+    if kind == PIPE_JUNCTION:
+        return PIPE_CARD
+    return JUNCTION if kind in JUNCTIONS else CARD
+
+
 def _card_for_node(data, node, column, slot) -> Card:
-    junction = node.kind in ("splitter", "merger")
-    du, dv = JUNCTION if junction else CARD
-    if junction:
+    junction = node.kind in JUNCTIONS
+    du, dv = _size_of(node.kind)
+    if node.kind == PIPE_JUNCTION:
+        title, subtitle, clock, icon, state = node.label, "", "", PIPE_ICON, ""
+    elif junction:
         title = "Smart" if node.smart else node.label
         subtitle = clock = icon = ""
         state = ""
@@ -122,9 +133,9 @@ def _nearest_machine(net, start: int, direction: str, junctions: set) -> int:
 
 def _realistic_cards(data, plan, downwards) -> tuple:
     step = STEP_DOWN if downwards else STEP
-    nudge = (JUNCTION[0 if downwards else 1] + 2) / (2 * step)  # par à mesma altura
+    across = 0 if downwards else 1                # medida transversal ao fluxo
     net, where = plan.network, rows(data, plan)
-    junctions = {"splitter", "merger"}
+    junctions = set(JUNCTIONS)
     bundle_of, targets = {}, {}
     for key, (stage, line) in where.items():
         node = net.nodes[key]
@@ -164,7 +175,9 @@ def _realistic_cards(data, plan, downwards) -> tuple:
             keys = [k for l, k in member[b] if l == line]
             if not keys:
                 continue
-            du, dv = (CARD if line == MACHINE else JUNCTION)
+            sizes = [_size_of(net.nodes[k].kind) for k in keys]
+            du = max(size[0] for size in sizes)
+            nudge = (max(size[across] for size in sizes) + 2) / (2 * step)  # par à mesma altura
             if line == MACHINE:
                 col = len(columns)
                 columns.append((col, du))

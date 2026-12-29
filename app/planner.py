@@ -6,6 +6,7 @@ from .core import integer, production
 from .core.machines import build_groups
 from .core.production import solve, supply_limits
 from .network.builder import build, capacity_of
+from .network.model import JUNCTIONS
 from .settings import Project, to_fraction
 
 
@@ -38,7 +39,7 @@ def _assemble(data, project: Project, result, options) -> Plan:
     groups = build_groups(data, result, options, capacity)
     net, warnings = build(data, result, groups, options, project.nodes)
     if len(net.nodes) <= SIMULATION_LIMIT:
-        warnings += simulator.check(net, capacity)[:5]
+        warnings += simulator.check(net, capacity, name=data.item_name)[:5]
     else:
         warnings.append(f"Rede com {len(net.nodes)} peças: demasiado grande para simular; "
                         "os caudais não foram verificados.")
@@ -74,5 +75,5 @@ def plan(data, project: Project) -> Plan:
     if options.optimise != "splitters":
         return calculate(options.optimise)
     plans = [calculate(goal) for goal in ("resources", "machines", "energy")]
-    return min(plans, key=lambda p: (p.network.count("splitter") + p.network.count("merger"),
+    return min(plans, key=lambda p: (sum(p.network.count(k) for k in JUNCTIONS),
                                      sum(p.production.raw.values())))

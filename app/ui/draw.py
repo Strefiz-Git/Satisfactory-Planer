@@ -1,6 +1,7 @@
 """Primitivas de desenho partilhadas pelo grafo e pela planta."""
-from PySide6.QtCore import QRectF, Qt
-from PySide6.QtGui import QBrush, QColor, QFont, QFontMetricsF, QPainterPath, QPen
+from PySide6.QtCore import QPointF, QRectF, Qt
+from PySide6.QtGui import (QBrush, QColor, QFont, QFontMetricsF, QPainterPath, QPen,
+                           QPolygonF)
 
 from . import theme
 
@@ -57,4 +58,20 @@ def polyline(scene, points, colour, dashed=False, width=2):
         pen.setStyle(Qt.DashLine)
     item = scene.addPath(path, pen)
     item.setZValue(-1)
+    return item
+
+
+def pipe(scene, points, colour, dashed=False):
+    """Pipe: traço largo com o interior escuro, para se distinguir do belt."""
+    item = polyline(scene, points, colour, dashed, 5)
+    core = polyline(scene, points, theme.BG, False, 1.5)
+    core.setZValue(-0.9)
+    core.setToolTip(item.toolTip())
+    return item, core
+
+
+def arrow(scene, shape, colour):
+    item = scene.addPolygon(QPolygonF([QPointF(*p) for p in shape]), QPen(Qt.NoPen),
+                            QBrush(QColor(colour)))
+    item.setZValue(-0.5)
     return item
