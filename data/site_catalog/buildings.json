@@ -1,0 +1,1582 @@
+{
+  "Build_AlienPowerBuilding_C": {
+    "class_id": "Build_AlienPowerBuilding_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_AlienPowerAugmenter_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_AlienPowerBuilding_C/name/Alien+Power+Augmenter",
+    "name": "Alien Power Augmenter",
+    "size": {
+      "width_m": 28,
+      "length_m": 28,
+      "height_m": 28
+    },
+    "ports": {
+      "inputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_WAT1_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Motor_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_Computer_C",
+        "amount": 10
+      }
+    ]
+  },
+  "Build_AssemblerMk1_C": {
+    "class_id": "Build_AssemblerMk1_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_AssemblerMk1_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_AssemblerMk1_C/name/Assembler",
+    "name": "Assembler",
+    "power_used_mw": 15,
+    "size": {
+      "width_m": 10,
+      "length_m": 15,
+      "height_m": 8
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 8
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 4
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 10
+      }
+    ]
+  },
+  "Build_Blender_C": {
+    "class_id": "Build_Blender_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Blender_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_Blender_C/name/Blender",
+    "name": "Blender",
+    "power_used_mw": 75,
+    "size": {
+      "width_m": 19,
+      "length_m": 16,
+      "height_m": 16
+    },
+    "ports": {
+      "inputs": 4,
+      "outputs": 2
+    },
+    "ingredients": [
+      {
+        "item": "Desc_Computer_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Motor_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_AluminumCasing_C",
+        "amount": 50
+      }
+    ]
+  },
+  "Build_BlueprintDesigner_C": {
+    "class_id": "Build_BlueprintDesigner_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_BlueprintDesigner_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_BlueprintDesigner_C/name/Blueprint+Designer+Mk.1",
+    "name": "Blueprint Designer Mk.1",
+    "size": {
+      "width_m": 42,
+      "length_m": 42,
+      "height_m": 42
+    },
+    "ingredients": [
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 100
+      }
+    ]
+  },
+  "Build_BlueprintDesigner_MK2_C": {
+    "class_id": "Build_BlueprintDesigner_MK2_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_BlueprintDesignerMK2_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_BlueprintDesigner_MK2_C/name/Blueprint+Designer+Mk.2",
+    "name": "Blueprint Designer Mk.2",
+    "size": {
+      "width_m": 50,
+      "length_m": 50,
+      "height_m": 50
+    },
+    "ingredients": [
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Computer_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 100
+      }
+    ]
+  },
+  "Build_BlueprintDesigner_Mk3_C": {
+    "class_id": "Build_BlueprintDesigner_Mk3_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_BlueprintDesignerMK3_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_BlueprintDesigner_Mk3_C/name/Blueprint+Designer+Mk.3",
+    "name": "Blueprint Designer Mk.3",
+    "size": {
+      "width_m": 58,
+      "length_m": 58,
+      "height_m": 58
+    },
+    "ingredients": [
+      {
+        "item": "Desc_TemporalProcessor_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ModularFrameFused_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_TimeCrystal_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_FicsiteMesh_C",
+        "amount": 100
+      }
+    ]
+  },
+  "Build_CentralStorage_C": {
+    "class_id": "Build_CentralStorage_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_CentralStorage_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_CentralStorage_C/name/Dimensional+Depot+Uploader",
+    "name": "Dimensional Depot Uploader",
+    "size": {
+      "width_m": 5,
+      "length_m": 10,
+      "height_m": 8
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 2
+    },
+    "ingredients": [
+      {
+        "item": "Desc_WAT2_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 100
+      }
+    ]
+  },
+  "Build_ConstructorMk1_C": {
+    "class_id": "Build_ConstructorMk1_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ConstructorMk1_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_ConstructorMk1_C/name/Constructor",
+    "name": "Constructor",
+    "power_used_mw": 4,
+    "size": {
+      "width_m": 8,
+      "length_m": 10,
+      "height_m": 8
+    },
+    "ports": {
+      "inputs": 1,
+      "outputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 2
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 8
+      }
+    ]
+  },
+  "Build_Converter_C": {
+    "class_id": "Build_Converter_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Converter_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_Converter_C/name/Converter",
+    "name": "Converter",
+    "size": {
+      "width_m": 16,
+      "length_m": 16,
+      "height_m": 16
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 2
+    },
+    "ingredients": [
+      {
+        "item": "Desc_ModularFrameFused_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_CoolingSystem_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_ModularFrameLightweight_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 100
+      }
+    ]
+  },
+  "Build_DroneStation_C": {
+    "class_id": "Build_DroneStation_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_DronePort_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_DroneStation_C/name/Drone+Port",
+    "name": "Drone Port",
+    "power_used_mw": 100,
+    "size": {
+      "width_m": 24,
+      "length_m": 24,
+      "height_m": 16
+    },
+    "ports": {
+      "inputs": 1,
+      "outputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_HighSpeedConnector_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_AluminumPlate_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_AluminumCasing_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_ModularFrameLightweight_C",
+        "amount": 10
+      }
+    ]
+  },
+  "Build_FluidTruckStation_C": {
+    "class_id": "Build_FluidTruckStation_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_TruckStation_Fluid_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_FluidTruckStation_C/name/Fluid+Truck+Station",
+    "name": "Fluid Truck Station",
+    "power_used_mw": 20,
+    "size": {
+      "width_m": 18,
+      "length_m": 15,
+      "height_m": 12
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_Stator_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 50
+      }
+    ]
+  },
+  "Build_FoundryMk1_C": {
+    "class_id": "Build_FoundryMk1_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Foundry_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_FoundryMk1_C/name/Foundry",
+    "name": "Foundry",
+    "power_used_mw": 16,
+    "size": {
+      "width_m": 8,
+      "length_m": 9,
+      "height_m": 9
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 20
+      }
+    ]
+  },
+  "Build_FrackingExtractor_C": {
+    "class_id": "Build_FrackingExtractor_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Extractor_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_FrackingExtractor_C/name/Resource+Well+Extractor",
+    "name": "Resource Well Extractor",
+    "size": {
+      "width_m": 5,
+      "length_m": 5,
+      "height_m": 5
+    },
+    "ports": {
+      "outputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_AluminumCasing_C",
+        "amount": 10
+      }
+    ]
+  },
+  "Build_FrackingSmasher_C": {
+    "class_id": "Build_FrackingSmasher_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Smasher_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_FrackingSmasher_C/name/Resource+Well+Pressurizer",
+    "name": "Resource Well Pressurizer",
+    "power_used_mw": 150,
+    "size": {
+      "width_m": 20,
+      "length_m": 20,
+      "height_m": 26
+    },
+    "ports": {
+      "outputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_ModularFrameLightweight_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_Motor_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_AluminumPlate_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 100
+      }
+    ]
+  },
+  "Build_GeneratorBiomass_Automated_C": {
+    "class_id": "Build_GeneratorBiomass_Automated_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_BiomassGenerator_256.png?v=1725286543",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_GeneratorBiomass_Automated_C/name/Biomass+Burner",
+    "name": "Biomass Burner",
+    "size": {
+      "width_m": 8,
+      "length_m": 8,
+      "height_m": 10
+    },
+    "ports": {
+      "inputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 25
+      }
+    ]
+  },
+  "Build_GeneratorCoal_C": {
+    "class_id": "Build_GeneratorCoal_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_CoalGenerator_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_GeneratorCoal_C/name/Coal-Powered+Generator",
+    "name": "Coal-Powered Generator",
+    "size": {
+      "width_m": 10,
+      "length_m": 26,
+      "height_m": 32
+    },
+    "ports": {
+      "inputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 30
+      }
+    ]
+  },
+  "Build_GeneratorFuel_C": {
+    "class_id": "Build_GeneratorFuel_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/FuelGenerator_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_GeneratorFuel_C/name/Fuel-Powered+Generator",
+    "name": "Fuel-Powered Generator",
+    "size": {
+      "width_m": 20,
+      "length_m": 20,
+      "height_m": 27
+    },
+    "ports": {
+      "inputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 30
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 50
+      }
+    ]
+  },
+  "Build_GeneratorGeoThermal_C": {
+    "class_id": "Build_GeneratorGeoThermal_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/GeoThermalPowerGenerator_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_GeneratorGeoThermal_C/name/Geothermal+Generator",
+    "name": "Geothermal Generator",
+    "size": {
+      "width_m": 19,
+      "length_m": 20,
+      "height_m": 34
+    },
+    "ingredients": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_HighSpeedConnector_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 250
+      }
+    ]
+  },
+  "Build_GeneratorNuclear_C": {
+    "class_id": "Build_GeneratorNuclear_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/NuclearPowerplant_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_GeneratorNuclear_C/name/Nuclear+Power+Plant",
+    "name": "Nuclear Power Plant",
+    "size": {
+      "width_m": 38,
+      "length_m": 43,
+      "height_m": 49
+    },
+    "ports": {
+      "inputs": 1,
+      "outputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_ComputerSuper_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_AluminumPlate_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 250
+      }
+    ]
+  },
+  "Build_HadronCollider_C": {
+    "class_id": "Build_HadronCollider_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_HadronCollider_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_HadronCollider_C/name/Particle+Accelerator",
+    "name": "Particle Accelerator",
+    "size": {
+      "width_m": 38,
+      "length_m": 24,
+      "height_m": 38
+    },
+    "ports": {
+      "inputs": 3,
+      "outputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_MotorLightweight_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ComputerSuper_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ModularFrameFused_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_CoolingSystem_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 500
+      }
+    ]
+  },
+  "Build_IndustrialTank_C": {
+    "class_id": "Build_IndustrialTank_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/FluidStorageIndustrial_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_IndustrialTank_C/name/Industrial+Fluid+Buffer",
+    "name": "Industrial Fluid Buffer",
+    "size": {
+      "width_m": 15,
+      "length_m": 15,
+      "height_m": 12
+    },
+    "ports": {
+      "inputs": 1,
+      "outputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 25
+      }
+    ]
+  },
+  "Build_LookoutTower_C": {
+    "class_id": "Build_LookoutTower_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/LookOutTower_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_LookoutTower_C/name/Lookout+Tower",
+    "name": "Lookout Tower",
+    "size": {
+      "width_m": 9,
+      "length_m": 9,
+      "height_m": 24
+    },
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 5
+      }
+    ]
+  },
+  "Build_Mam_C": {
+    "class_id": "Build_Mam_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/MAM_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_Mam_C/name/MAM",
+    "name": "MAM",
+    "size": {
+      "width_m": 5,
+      "length_m": 10,
+      "height_m": 6
+    },
+    "ingredients": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 45
+      }
+    ]
+  },
+  "Build_ManufacturerMk1_C": {
+    "class_id": "Build_ManufacturerMk1_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Manufacturer_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_ManufacturerMk1_C/name/Manufacturer",
+    "name": "Manufacturer",
+    "power_used_mw": 55,
+    "size": {
+      "width_m": 20,
+      "length_m": 22,
+      "height_m": 12
+    },
+    "ports": {
+      "inputs": 4,
+      "outputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 50
+      }
+    ]
+  },
+  "Build_MinerMk1_C": {
+    "class_id": "Build_MinerMk1_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_MinerMk1_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_MinerMk1_C/name/Miner+Mk.1",
+    "name": "Miner Mk.1",
+    "power_used_mw": 5,
+    "size": {
+      "width_m": 8,
+      "length_m": 14,
+      "height_m": 18
+    },
+    "ports": {
+      "outputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "BP_ItemDescriptorPortableMiner_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 10
+      }
+    ]
+  },
+  "Build_MinerMk2_C": {
+    "class_id": "Build_MinerMk2_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_MinerMk2_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_MinerMk2_C/name/Miner+Mk.2",
+    "name": "Miner Mk.2",
+    "power_used_mw": 15,
+    "size": {
+      "width_m": 8,
+      "length_m": 14,
+      "height_m": 18
+    },
+    "ports": {
+      "outputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "BP_ItemDescriptorPortableMiner_C",
+        "amount": 2
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 10
+      }
+    ]
+  },
+  "Build_MinerMk3_C": {
+    "class_id": "Build_MinerMk3_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_MinerMk3_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_MinerMk3_C/name/Miner+Mk.3",
+    "name": "Miner Mk.3",
+    "power_used_mw": 45,
+    "size": {
+      "width_m": 8,
+      "length_m": 14,
+      "height_m": 18
+    },
+    "ports": {
+      "outputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "BP_ItemDescriptorPortableMiner_C",
+        "amount": 3
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_ComputerSuper_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_ModularFrameFused_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_MotorLightweight_C",
+        "amount": 3
+      }
+    ]
+  },
+  "Build_OilPump_C": {
+    "class_id": "Build_OilPump_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/OilPump_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_OilPump_C/name/Oil+Extractor",
+    "name": "Oil Extractor",
+    "power_used_mw": 40,
+    "size": {
+      "width_m": 8,
+      "length_m": 14,
+      "height_m": 20
+    },
+    "ports": {
+      "outputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 60
+      }
+    ]
+  },
+  "Build_OilRefinery_C": {
+    "class_id": "Build_OilRefinery_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_OilRefinery_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_OilRefinery_C/name/Refinery",
+    "name": "Refinery",
+    "power_used_mw": 30,
+    "size": {
+      "width_m": 10,
+      "length_m": 20,
+      "height_m": 31
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 2
+    },
+    "ingredients": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 30
+      },
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 20
+      }
+    ]
+  },
+  "Build_Packager_C": {
+    "class_id": "Build_Packager_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Packager_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_Packager_C/name/Packager",
+    "name": "Packager",
+    "power_used_mw": 10,
+    "size": {
+      "width_m": 8,
+      "length_m": 8,
+      "height_m": 12
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 2
+    },
+    "ingredients": [
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 10
+      }
+    ]
+  },
+  "Build_PipeStorageTank_C": {
+    "class_id": "Build_PipeStorageTank_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/FluidStorage_256.png?v=1725286549",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_PipeStorageTank_C/name/Fluid+Buffer",
+    "name": "Fluid Buffer",
+    "size": {
+      "width_m": 4,
+      "length_m": 4,
+      "height_m": 8
+    },
+    "ports": {
+      "inputs": 1,
+      "outputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 5
+      }
+    ]
+  },
+  "Build_PortalPotty_C": {
+    "class_id": "Build_PortalPotty_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PortableToilet_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_PortalPotty_C/name/SPWN",
+    "name": "SPWN",
+    "size": {
+      "width_m": 2,
+      "length_m": 2,
+      "height_m": 3
+    },
+    "ingredients": [
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_GenericBiomass_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_SAMIngot_C",
+        "amount": 20
+      }
+    ]
+  },
+  "Build_PowerStorageMk1_C": {
+    "class_id": "Build_PowerStorageMk1_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PowerStorage_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_PowerStorageMk1_C/name/Power+Storage",
+    "name": "Power Storage",
+    "size": {
+      "width_m": 6,
+      "length_m": 6,
+      "height_m": 12
+    },
+    "ingredients": [
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 100
+      }
+    ]
+  },
+  "Build_QuantumEncoder_C": {
+    "class_id": "Build_QuantumEncoder_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_QuantumEncoder_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_QuantumEncoder_C/name/Quantum+Encoder",
+    "name": "Quantum Encoder",
+    "size": {
+      "width_m": 22,
+      "length_m": 48,
+      "height_m": 8
+    },
+    "ports": {
+      "inputs": 4,
+      "outputs": 2
+    },
+    "ingredients": [
+      {
+        "item": "Desc_MotorLightweight_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_ComputerSuper_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_CoolingSystem_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_TimeCrystal_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_FicsiteMesh_C",
+        "amount": 100
+      }
+    ]
+  },
+  "Build_RadarTower_C": {
+    "class_id": "Build_RadarTower_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/RadarTower_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_RadarTower_C/name/Radar+Tower",
+    "name": "Radar Tower",
+    "power_used_mw": 30,
+    "size": {
+      "width_m": 10,
+      "length_m": 10,
+      "height_m": 118
+    },
+    "ingredients": [
+      {
+        "item": "Desc_Computer_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_CrystalOscillator_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 100
+      }
+    ]
+  },
+  "Build_ResourceSinkShop_C": {
+    "class_id": "Build_ResourceSinkShop_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/ResourceSinkShop_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_ResourceSinkShop_C/name/AWESOME+Shop",
+    "name": "AWESOME Shop",
+    "size": {
+      "width_m": 4,
+      "length_m": 6,
+      "height_m": 4
+    },
+    "ingredients": [
+      {
+        "item": "Desc_IronScrew_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 10
+      }
+    ]
+  },
+  "Build_ResourceSink_C": {
+    "class_id": "Build_ResourceSink_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/ResourceSink_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_ResourceSink_C/name/AWESOME+Sink",
+    "name": "AWESOME Sink",
+    "power_used_mw": 30,
+    "size": {
+      "width_m": 16,
+      "length_m": 13,
+      "height_m": 24
+    },
+    "ports": {
+      "inputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 30
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 45
+      }
+    ]
+  },
+  "Build_SmelterMk1_C": {
+    "class_id": "Build_SmelterMk1_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SmelterMk1_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_SmelterMk1_C/name/Smelter",
+    "name": "Smelter",
+    "power_used_mw": 4,
+    "size": {
+      "width_m": 6,
+      "length_m": 9,
+      "height_m": 10
+    },
+    "ports": {
+      "inputs": 1,
+      "outputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 8
+      }
+    ]
+  },
+  "Build_SpaceElevator_C": {
+    "class_id": "Build_SpaceElevator_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/SpaceElevator_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_SpaceElevator_C/name/Space+Elevator",
+    "name": "Space Elevator",
+    "size": {
+      "width_m": 54,
+      "length_m": 54,
+      "height_m": 118
+    },
+    "ports": {
+      "inputs": 6
+    },
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 500
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 250
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 400
+      }
+    ]
+  },
+  "Build_StackableShelf_C": {
+    "class_id": "Build_StackableShelf_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_StackableShelf_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_StackableShelf_C/name/Basic+Shelf+Unit",
+    "name": "Basic Shelf Unit",
+    "size": {
+      "width_m": 4,
+      "length_m": 2,
+      "height_m": 2
+    },
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 1
+      }
+    ]
+  },
+  "Build_StorageContainerMk1_C": {
+    "class_id": "Build_StorageContainerMk1_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_StorageContainer_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_StorageContainerMk1_C/name/Storage+Container",
+    "name": "Storage Container",
+    "size": {
+      "width_m": 5,
+      "length_m": 10,
+      "height_m": 4
+    },
+    "ports": {
+      "inputs": 1,
+      "outputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 10
+      }
+    ]
+  },
+  "Build_StorageContainerMk2_C": {
+    "class_id": "Build_StorageContainerMk2_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_StorageContainerMk2_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_StorageContainerMk2_C/name/Industrial+Storage+Container",
+    "name": "Industrial Storage Container",
+    "size": {
+      "width_m": 5,
+      "length_m": 10,
+      "height_m": 8
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 2
+    },
+    "ingredients": [
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 20
+      }
+    ]
+  },
+  "Build_StorageHazard_C": {
+    "class_id": "Build_StorageHazard_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_StorageHazard_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_StorageHazard_C/name/Hazard+Storage+Box",
+    "name": "Hazard Storage Box",
+    "size": {
+      "width_m": 1,
+      "length_m": 2,
+      "height_m": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 6
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 6
+      }
+    ]
+  },
+  "Build_StorageMedkit_C": {
+    "class_id": "Build_StorageMedkit_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_StorageMedkit_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_StorageMedkit_C/name/Medical+Storage+Box",
+    "name": "Medical Storage Box",
+    "size": {
+      "width_m": 1,
+      "length_m": 2,
+      "height_m": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 6
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 6
+      }
+    ]
+  },
+  "Build_StoragePlayer_C": {
+    "class_id": "Build_StoragePlayer_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/PlayerStorage_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_StoragePlayer_C/name/Personal+Storage+Box",
+    "name": "Personal Storage Box",
+    "size": {
+      "width_m": 1,
+      "length_m": 2,
+      "height_m": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 6
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 6
+      }
+    ]
+  },
+  "Build_TradingPost_C": {
+    "class_id": "Build_TradingPost_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/Hub_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_TradingPost_C/name/The+HUB",
+    "name": "The HUB",
+    "size": {
+      "width_m": 14,
+      "length_m": 26,
+      "height_m": 28
+    },
+    "ingredients": [
+      {
+        "item": "Desc_OreIron_C",
+        "amount": 20
+      }
+    ]
+  },
+  "Build_TrainDockingStationLiquid_C": {
+    "class_id": "Build_TrainDockingStationLiquid_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_TrainDockingFluid_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_TrainDockingStationLiquid_C/name/Fluid+Freight+Platform",
+    "name": "Fluid Freight Platform",
+    "power_used_mw": 50,
+    "size": {
+      "width_m": 16,
+      "length_m": 34,
+      "height_m": 20
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 2
+    },
+    "ingredients": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 100
+      }
+    ]
+  },
+  "Build_TrainDockingStation_C": {
+    "class_id": "Build_TrainDockingStation_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_DockingStation_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_TrainDockingStation_C/name/Freight+Platform",
+    "name": "Freight Platform",
+    "power_used_mw": 50,
+    "size": {
+      "width_m": 16,
+      "length_m": 34,
+      "height_m": 20
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 2
+    },
+    "ingredients": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 100
+      }
+    ]
+  },
+  "Build_TruckStation_C": {
+    "class_id": "Build_TruckStation_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_TruckStation_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_TruckStation_C/name/Truck+Station",
+    "name": "Truck Station",
+    "power_used_mw": 20,
+    "size": {
+      "width_m": 18,
+      "length_m": 15,
+      "height_m": 12
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 50
+      }
+    ]
+  },
+  "Build_WaterPump_C": {
+    "class_id": "Build_WaterPump_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/Waterpump_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_WaterPump_C/name/Water+Extractor",
+    "name": "Water Extractor",
+    "power_used_mw": 20,
+    "size": {
+      "width_m": 20,
+      "length_m": 20,
+      "height_m": 26
+    },
+    "ports": {
+      "outputs": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 10
+      }
+    ]
+  },
+  "Build_WorkBench_C": {
+    "class_id": "Build_WorkBench_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/Workbench_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_WorkBench_C/name/Crafting+Bench",
+    "name": "Crafting Bench",
+    "size": {
+      "width_m": 3,
+      "length_m": 6,
+      "height_m": 4
+    },
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 3
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 3
+      }
+    ]
+  },
+  "Build_Workshop_C": {
+    "class_id": "Build_Workshop_C",
+    "category": "buildings",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/Workshop_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_Workshop_C/name/Equipment+Workshop",
+    "name": "Equipment Workshop",
+    "size": {
+      "width_m": 6,
+      "length_m": 10,
+      "height_m": 6
+    },
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 6
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 4
+      }
+    ]
+  }
+}

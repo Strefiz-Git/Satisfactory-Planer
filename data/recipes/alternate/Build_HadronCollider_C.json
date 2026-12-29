@@ -1,0 +1,246 @@
+{
+  "Recipe_Alternate_DarkMatter_Crystallization_C": {
+    "name": "Alternate: Dark Matter Crystallization",
+    "alternate": true,
+    "duration_s": 3,
+    "ingredients": [
+      {
+        "item": "Desc_DarkEnergy_C",
+        "amount": 10000,
+        "per_min": 200000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_DarkMatter_C",
+        "amount": 1,
+        "per_min": 20.0
+      }
+    ],
+    "produced_in": [
+      "Build_HadronCollider_C"
+    ],
+    "crafted_in": [
+      "Build_HadronCollider_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 500,
+    "power_factor": 1000,
+    "unlocked_by": [
+      "Schematic_Alternate_DarkMatter_Crystallization_C"
+    ]
+  },
+  "Recipe_Alternate_DarkMatter_Trap_C": {
+    "name": "Alternate: Dark Matter Trap",
+    "alternate": true,
+    "duration_s": 2,
+    "ingredients": [
+      {
+        "item": "Desc_TimeCrystal_C",
+        "amount": 1,
+        "per_min": 30.0
+      },
+      {
+        "item": "Desc_DarkEnergy_C",
+        "amount": 5000,
+        "per_min": 150000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_DarkMatter_C",
+        "amount": 2,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_HadronCollider_C"
+    ],
+    "crafted_in": [
+      "Build_HadronCollider_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 500,
+    "power_factor": 1000,
+    "unlocked_by": [
+      "Schematic_Alternate_DarkMatter_Trap_C"
+    ]
+  },
+  "Recipe_Alternate_Diamond_Cloudy_C": {
+    "name": "Alternate: Cloudy Diamonds",
+    "alternate": true,
+    "duration_s": 3,
+    "ingredients": [
+      {
+        "item": "Desc_Coal_C",
+        "amount": 12,
+        "per_min": 240.0
+      },
+      {
+        "item": "Desc_Stone_C",
+        "amount": 24,
+        "per_min": 480.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Diamond_C",
+        "amount": 1,
+        "per_min": 20.0
+      }
+    ],
+    "produced_in": [
+      "Build_HadronCollider_C"
+    ],
+    "crafted_in": [
+      "Build_HadronCollider_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 250,
+    "power_factor": 500,
+    "unlocked_by": [
+      "Schematic_Alternate_Diamond_Cloudy_C"
+    ]
+  },
+  "Recipe_Alternate_Diamond_OilBased_C": {
+    "name": "Alternate: Oil-Based Diamonds",
+    "alternate": true,
+    "duration_s": 3,
+    "ingredients": [
+      {
+        "item": "Desc_LiquidOil_C",
+        "amount": 10000,
+        "per_min": 200000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Diamond_C",
+        "amount": 2,
+        "per_min": 40.0
+      }
+    ],
+    "produced_in": [
+      "Build_HadronCollider_C"
+    ],
+    "crafted_in": [
+      "Build_HadronCollider_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 250,
+    "power_factor": 500,
+    "unlocked_by": [
+      "Schematic_Alternate_Diamond_OilBased_C"
+    ]
+  },
+  "Recipe_Alternate_Diamond_Petroleum_C": {
+    "name": "Alternate: Petroleum Diamonds",
+    "alternate": true,
+    "duration_s": 2,
+    "ingredients": [
+      {
+        "item": "Desc_PetroleumCoke_C",
+        "amount": 24,
+        "per_min": 720.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Diamond_C",
+        "amount": 1,
+        "per_min": 30.0
+      }
+    ],
+    "produced_in": [
+      "Build_HadronCollider_C"
+    ],
+    "crafted_in": [
+      "Build_HadronCollider_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 250,
+    "power_factor": 500,
+    "unlocked_by": [
+      "Schematic_Alternate_Diamond_Petroleum_C"
+    ]
+  },
+  "Recipe_Alternate_Diamond_Turbo_C": {
+    "name": "Alternate: Turbo Diamonds",
+    "alternate": true,
+    "duration_s": 3,
+    "ingredients": [
+      {
+        "item": "Desc_Coal_C",
+        "amount": 30,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_TurboFuel_C",
+        "amount": 2,
+        "per_min": 40.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Diamond_C",
+        "amount": 3,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_HadronCollider_C"
+    ],
+    "crafted_in": [
+      "Build_HadronCollider_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 250,
+    "power_factor": 500,
+    "unlocked_by": [
+      "Schematic_Alternate_Diamond_Turbo_C"
+    ]
+  },
+  "Recipe_Alternate_InstantPlutoniumCell_C": {
+    "name": "Alternate: Instant Plutonium Cell",
+    "alternate": true,
+    "duration_s": 120,
+    "ingredients": [
+      {
+        "item": "Desc_NonFissibleUranium_C",
+        "amount": 150,
+        "per_min": 75.0
+      },
+      {
+        "item": "Desc_AluminumCasing_C",
+        "amount": 20,
+        "per_min": 10.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PlutoniumCell_C",
+        "amount": 20,
+        "per_min": 10.0
+      }
+    ],
+    "produced_in": [
+      "Build_HadronCollider_C"
+    ],
+    "crafted_in": [
+      "Build_HadronCollider_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 250,
+    "power_factor": 500,
+    "unlocked_by": [
+      "Schematic_Alternate_InstantPlutoniumCell_C"
+    ]
+  }
+}

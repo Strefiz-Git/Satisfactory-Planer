@@ -1,0 +1,1877 @@
+{
+  "Recipe_PortalSatellite_C": {
+    "name": "Satellite Portal",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_ModularFrameLightweight_C",
+        "amount": 5,
+        "per_min": 300.0
+      },
+      {
+        "item": "Desc_QuantumOscillator_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 25,
+        "per_min": 1500.0
+      },
+      {
+        "item": "Desc_FicsiteMesh_C",
+        "amount": 25,
+        "per_min": 1500.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PortalSatellite_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_9-4_C"
+    ]
+  },
+  "Recipe_Portal_C": {
+    "name": "Main Portal",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_MotorLightweight_C",
+        "amount": 5,
+        "per_min": 300.0
+      },
+      {
+        "item": "Desc_ModularFrameLightweight_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_QuantumOscillator_C",
+        "amount": 15,
+        "per_min": 900.0
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 25,
+        "per_min": 1500.0
+      },
+      {
+        "item": "Desc_FicsiteMesh_C",
+        "amount": 50,
+        "per_min": 3000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Portal_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_9-4_C"
+    ]
+  },
+  "Recipe_PowerLine_C": {
+    "name": "Power Line",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cable_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PowerLine_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Tutorial1_5_C"
+    ]
+  },
+  "Recipe_PowerPoleMk1_C": {
+    "name": "Power Pole Mk.1",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Wire_C",
+        "amount": 3,
+        "per_min": 180.0
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 1,
+        "per_min": 60.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PowerPoleMk1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Tutorial2_C"
+    ]
+  },
+  "Recipe_PowerPoleMk2_C": {
+    "name": "Power Pole Mk.2",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 6,
+        "per_min": 360.0
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PowerPoleMk2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Caterium_4_2_C"
+    ]
+  },
+  "Recipe_PowerPoleMk3_C": {
+    "name": "Power Pole Mk.3",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_HighSpeedConnector_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PowerPoleMk3_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Caterium_6_2_C"
+    ]
+  },
+  "Recipe_PowerPoleWallDoubleMk2_C": {
+    "name": "Double Wall Outlet Mk.2",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 16,
+        "per_min": 960.0
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 4,
+        "per_min": 240.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PowerPoleWallDoubleMk2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_WallPowerPolesMK2_C"
+    ]
+  },
+  "Recipe_PowerPoleWallDoubleMk3_C": {
+    "name": "Double Wall Outlet Mk.3",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_HighSpeedConnector_C",
+        "amount": 6,
+        "per_min": 360.0
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 6,
+        "per_min": 360.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PowerPoleWallDoubleMk3_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_WallPowerPolesMK3_C"
+    ]
+  },
+  "Recipe_PowerPoleWallDouble_C": {
+    "name": "Double Wall Outlet Mk.1",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Wire_C",
+        "amount": 8,
+        "per_min": 480.0
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PowerPoleWallDouble_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_WallPowerPoles_C"
+    ]
+  },
+  "Recipe_PowerPoleWallMk2_C": {
+    "name": "Wall Outlet Mk.2",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 8,
+        "per_min": 480.0
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PowerPoleWallMk2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_WallPowerPolesMK2_C"
+    ]
+  },
+  "Recipe_PowerPoleWallMk3_C": {
+    "name": "Wall Outlet Mk.3",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_HighSpeedConnector_C",
+        "amount": 3,
+        "per_min": 180.0
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PowerPoleWallMk3_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_WallPowerPolesMK3_C"
+    ]
+  },
+  "Recipe_PowerPoleWall_C": {
+    "name": "Wall Outlet Mk.1",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Wire_C",
+        "amount": 4,
+        "per_min": 240.0
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PowerPoleWall_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_WallPowerPoles_C"
+    ]
+  },
+  "Recipe_PowerStorageMk1_C": {
+    "name": "Power Storage",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 5,
+        "per_min": 300.0
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 100,
+        "per_min": 6000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PowerStorageMk1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_4-3_C"
+    ]
+  },
+  "Recipe_PowerSwitch_C": {
+    "name": "Power Switch",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 20,
+        "per_min": 1200.0
+      },
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 4,
+        "per_min": 240.0
+      },
+      {
+        "item": "Desc_CircuitBoardHighSpeed_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PowerSwitch_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Caterium_4_1_2_C"
+    ]
+  },
+  "Recipe_PowerTowerPlatform_C": {
+    "name": "Power Tower Platform",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 20,
+        "per_min": 1200.0
+      },
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 20,
+        "per_min": 1200.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PowerTowerPlatform_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_4-3_C"
+    ]
+  },
+  "Recipe_PowerTower_C": {
+    "name": "Power Tower",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 20,
+        "per_min": 1200.0
+      },
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 20,
+        "per_min": 1200.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PowerTower_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_4-3_C"
+    ]
+  },
+  "Recipe_PriorityPowerSwitch_C": {
+    "name": "Priority Power Switch",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_HighSpeedConnector_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 6,
+        "per_min": 360.0
+      },
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 50,
+        "per_min": 3000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PriorityPowerSwitch_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Caterium_5_1_C"
+    ]
+  },
+  "Recipe_QuantumEncoder_C": {
+    "name": "Quantum Encoder",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_MotorLightweight_C",
+        "amount": 20,
+        "per_min": 1200.0
+      },
+      {
+        "item": "Desc_ComputerSuper_C",
+        "amount": 20,
+        "per_min": 1200.0
+      },
+      {
+        "item": "Desc_CoolingSystem_C",
+        "amount": 50,
+        "per_min": 3000.0
+      },
+      {
+        "item": "Desc_TimeCrystal_C",
+        "amount": 50,
+        "per_min": 3000.0
+      },
+      {
+        "item": "Desc_FicsiteMesh_C",
+        "amount": 100,
+        "per_min": 6000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuantumEncoder_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_9-2_C"
+    ]
+  },
+  "Recipe_QuarterPipeCorner_01_C": {
+    "name": "Inner Corner Quarter Pipe",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeCorner_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_CurvedFoundationPack_C"
+    ]
+  },
+  "Recipe_QuarterPipeCorner_02_C": {
+    "name": "Inverted Inner Corner Quarter Pipe",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeCorner_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_CurvedFoundationPack_C"
+    ]
+  },
+  "Recipe_QuarterPipeCorner_03_C": {
+    "name": "Outer Corner Quarter Pipe",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeCorner_03_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_CurvedFoundationPack_C"
+    ]
+  },
+  "Recipe_QuarterPipeCorner_04_C": {
+    "name": "Inverted Outer Corner Quarter Pipe",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeCorner_04_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_CurvedFoundationPack_C"
+    ]
+  },
+  "Recipe_QuarterPipeInCorner_Asphalt_8x4_C": {
+    "name": "Inner Corner Quarter Pipe",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeInCorner_Asphalt_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_QuarterPipes_Asphalt_C"
+    ]
+  },
+  "Recipe_QuarterPipeInCorner_ConcretePolished_8x4_C": {
+    "name": "Inner Corner Quarter Pipe",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeInCorner_ConcretePolished_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_QuarterPipes_Coated_C"
+    ]
+  },
+  "Recipe_QuarterPipeInCorner_Concrete_8x4_C": {
+    "name": "Inner Corner Quarter Pipe",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeInCorner_Concrete_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_QuarterPipes_Concrete_C"
+    ]
+  },
+  "Recipe_QuarterPipeInCorner_Grip_8x4_C": {
+    "name": "Inner Corner Quarter Pipe",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeInCorner_Grip_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_QuarterPipes_GripMetal_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleInCorner_Asphalt_8x1_C": {
+    "name": "Inner Corner Extension (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleInCorner_Asphalt_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_Asphalt_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleInCorner_Asphalt_8x2_C": {
+    "name": "Inner Corner Extension (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleInCorner_Asphalt_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_Asphalt_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleInCorner_Asphalt_8x4_C": {
+    "name": "Inner Corner Extension (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleInCorner_Asphalt_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_Asphalt_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleInCorner_Concrete_8x1_C": {
+    "name": "Inner Corner Extension (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleInCorner_Concrete_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_Concrete_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleInCorner_Concrete_8x2_C": {
+    "name": "Inner Corner Extension (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleInCorner_Concrete_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_Concrete_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleInCorner_Concrete_8x4_C": {
+    "name": "Inner Corner Extension (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleInCorner_Concrete_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_Concrete_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleInCorner_Ficsit_8x1_C": {
+    "name": "Inner Corner Extension (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleInCorner_Ficsit_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_QuarterPipeExtensions_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleInCorner_Ficsit_8x2_C": {
+    "name": "Inner Corner Extension (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleInCorner_Ficsit_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_QuarterPipeExtensions_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleInCorner_Ficsit_8x4_C": {
+    "name": "Inner Corner Extension (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleInCorner_Ficsit_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_QuarterPipeExtensions_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleInCorner_Grip_8x1_C": {
+    "name": "Inner Corner Extension (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleInCorner_Grip_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_GripMetal_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleInCorner_Grip_8x2_C": {
+    "name": "Inner Corner Extension (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleInCorner_Grip_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_GripMetal_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleInCorner_Grip_8x4_C": {
+    "name": "Inner Corner Extension (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleInCorner_Grip_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_GripMetal_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleInCorner_PolishedConcrete_8x1_C": {
+    "name": "Inner Corner Extension (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_Polished_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleInCorner_PolishedConcrete_8x2_C": {
+    "name": "Inner Corner Extension (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_Polished_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleInCorner_PolishedConcrete_8x4_C": {
+    "name": "Inner Corner Extension (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_Polished_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleOutCorner_Asphalt_4x1_C": {
+    "name": "Outer Corner Extension (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_Asphalt_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleOutCorner_Asphalt_4x2_C": {
+    "name": "Outer Corner Extension (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_Asphalt_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleOutCorner_Asphalt_4x4_C": {
+    "name": "Outer Corner Extension (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_Asphalt_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleOutCorner_Concrete_4x1_C": {
+    "name": "Outer Corner Extension (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleOutCorner_Concrete_4x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_Concrete_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleOutCorner_Concrete_4x2_C": {
+    "name": "Outer Corner Extension (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleOutCorner_Concrete_4x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_Concrete_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleOutCorner_Concrete_4x4_C": {
+    "name": "Outer Corner Extension (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleOutCorner_Concrete_4x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_Concrete_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleOutCorner_Ficsit_4x1_C": {
+    "name": "Outer Corner Extension (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_QuarterPipeExtensions_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleOutCorner_Ficsit_4x2_C": {
+    "name": "Outer Corner Extension (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_QuarterPipeExtensions_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleOutCorner_Ficsit_4x4_C": {
+    "name": "Outer Corner Extension (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_QuarterPipeExtensions_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleOutCorner_Grip_4x1_C": {
+    "name": "Outer Corner Extension (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleOutCorner_Grip_4x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_GripMetal_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleOutCorner_Grip_4x2_C": {
+    "name": "Outer Corner Extension (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleOutCorner_Grip_4x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_GripMetal_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleOutCorner_Grip_4x4_C": {
+    "name": "Outer Corner Extension (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleOutCorner_Grip_4x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_GripMetal_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleOutCorner_PolishedConcrete_4x1_C": {
+    "name": "Outer Corner Extension (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_Polished_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleOutCorner_PolishedConcrete_4x2_C": {
+    "name": "Outer Corner Extension (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_Polished_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddleOutCorner_PolishedConcrete_4x4_C": {
+    "name": "Outer Corner Extension (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_ExtensionQuarterPipes_Polished_C"
+    ]
+  },
+  "Recipe_QuarterPipeMiddle_Asphalt_8x1_C": {
+    "name": "Half Foundation (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuarterPipeMiddle_Asphalt_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Half_Foundations_Asphalt_C"
+    ]
+  }
+}

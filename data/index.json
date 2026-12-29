@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "counts": {
+    "items": 1072,
+    "recipes": 872,
+    "alternate_recipes": 111,
+    "buildings": 540,
+    "schematics": 574,
+    "site_entries": 783,
+    "mapped_images": 1290,
+    "missing_images": 1290
+  },
+  "collections": {
+    "items": {
+      "index": "items/index.json",
+      "total": 1072,
+      "files": 19
+    },
+    "recipes": {
+      "index": "recipes/index.json",
+      "total": 872,
+      "files": 31
+    },
+    "buildings": {
+      "index": "buildings/index.json",
+      "total": 540,
+      "files": 12
+    },
+    "unlocks": {
+      "index": "unlocks/index.json",
+      "total": 574,
+      "files": 10
+    },
+    "site_catalog": {
+      "index": "site_catalog/index.json",
+      "total": 783,
+      "files": 10
+    },
+    "image_map": {
+      "index": "image_map/index.json",
+      "total": 1290,
+      "files": 11
+    }
+  },
+  "root_files": [
+    "meta.json",
+    "images_missing.json"
+  ]
+}

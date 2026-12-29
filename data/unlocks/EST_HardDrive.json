@@ -1,0 +1,17 @@
+{
+  "Research_HardDrive_0_C": {
+    "name": "Hard Drives",
+    "description": "",
+    "type": "EST_HardDrive",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_HardDrive_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  }
+}

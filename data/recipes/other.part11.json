@@ -1,0 +1,512 @@
+{
+  "Recipe_Wall_Window_Thin_8x4_02_C": {
+    "name": "Hex Frame Window",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Window_Thin_8x4_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_FrameWindows_C"
+    ]
+  },
+  "Recipe_WaterPump_C": {
+    "name": "Water Extractor",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 20,
+        "per_min": 1200.0
+      },
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 10,
+        "per_min": 600.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_WaterPump_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_3-1_C"
+    ]
+  },
+  "Recipe_WorkBench_C": {
+    "name": "Crafting Bench",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 3,
+        "per_min": 180.0
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_WorkBench_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_StartingRecipes_C"
+    ]
+  },
+  "Recipe_Workshop_C": {
+    "name": "Equipment Workshop",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 6,
+        "per_min": 360.0
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 4,
+        "per_min": 240.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Workshop_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Tutorial1_C"
+    ]
+  },
+  "Recipe_WreathDecor_C": {
+    "name": "FICSMAS Decoration",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_XmasWreath_C",
+        "amount": 1,
+        "per_min": 60.0
+      },
+      {
+        "item": "Desc_XmasBow_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_WreathDecor_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_XMas_4-1_C"
+    ]
+  },
+  "Recipe_XMassTree_C": {
+    "name": "Giant FICSMAS Tree",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_XmasBranch_C",
+        "amount": 100,
+        "per_min": 6000.0
+      },
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 50,
+        "per_min": 3000.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 500,
+        "per_min": 30000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_XMassTree_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_XMas_1_C"
+    ]
+  },
+  "Recipe_XenoBasher_C": {
+    "name": "Xeno-Basher",
+    "alternate": false,
+    "duration_s": 80,
+    "ingredients": [
+      {
+        "item": "BP_EquipmentDescriptorShockShank_C",
+        "amount": 2,
+        "per_min": 1.5
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 5,
+        "per_min": 3.75
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 25,
+        "per_min": 18.75
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 500,
+        "per_min": 375.0
+      }
+    ],
+    "products": [
+      {
+        "item": "BP_EquipmentDescriptorStunSpear_C",
+        "amount": 1,
+        "per_min": 0.75
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_4-2_C"
+    ]
+  },
+  "Recipe_XenoZapper_C": {
+    "name": "Xeno-Zapper",
+    "alternate": false,
+    "duration_s": 40,
+    "ingredients": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 10,
+        "per_min": 15.0
+      },
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 2,
+        "per_min": 3.0
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 15,
+        "per_min": 22.5
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 50,
+        "per_min": 75.0
+      }
+    ],
+    "products": [
+      {
+        "item": "BP_EquipmentDescriptorShockShank_C",
+        "amount": 1,
+        "per_min": 1.5
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_StartingRecipes_C"
+    ]
+  },
+  "Recipe_XmasDataCartridge1_C": {
+    "name": "FICSMAS Data Cartridge Day 1",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_Gift_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_XmasDataCartridge1_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_XMas_1_C"
+    ]
+  },
+  "Recipe_XmasDataCartridge2_C": {
+    "name": "FICSMAS Data Cartridge Day 4",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_Gift_C",
+        "amount": 4,
+        "per_min": 20.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_XmasDataCartridge2_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_XMas_2_C"
+    ]
+  },
+  "Recipe_XmasDataCartridge3_C": {
+    "name": "FICSMAS Data Cartridge Day 8",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_Gift_C",
+        "amount": 8,
+        "per_min": 40.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_XmasDataCartridge3_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_XMas_3_C"
+    ]
+  },
+  "Recipe_XmasDataCartridge4_C": {
+    "name": "FICSMAS Data Cartridge Day 14",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_Gift_C",
+        "amount": 14,
+        "per_min": 70.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_XmasDataCartridge4_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_XMas_4_C"
+    ]
+  },
+  "Recipe_ZipLine_C": {
+    "name": "Zipline",
+    "alternate": false,
+    "duration_s": 40,
+    "ingredients": [
+      {
+        "item": "BP_EquipmentDescriptorShockShank_C",
+        "amount": 1,
+        "per_min": 1.5
+      },
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 30,
+        "per_min": 45.0
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 3,
+        "per_min": 4.5
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 10,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "BP_EqDescZipLine_C",
+        "amount": 1,
+        "per_min": 1.5
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Caterium_2_1_C"
+    ]
+  },
+  "Recipe_xmassLights_C": {
+    "name": "FICSMAS Power Light",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cable_C",
+        "amount": 1,
+        "per_min": 60.0
+      },
+      {
+        "item": "Desc_XmasBallCluster_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_xmassLights_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_XMas_3-1_C"
+    ]
+  }
+}

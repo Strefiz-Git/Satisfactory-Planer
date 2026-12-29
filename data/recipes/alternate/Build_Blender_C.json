@@ -1,0 +1,378 @@
+{
+  "Recipe_Alternate_CoolingDevice_C": {
+    "name": "Alternate: Cooling Device",
+    "alternate": true,
+    "duration_s": 24,
+    "ingredients": [
+      {
+        "item": "Desc_AluminumPlateReinforced_C",
+        "amount": 4,
+        "per_min": 10.0
+      },
+      {
+        "item": "Desc_Motor_C",
+        "amount": 1,
+        "per_min": 2.5
+      },
+      {
+        "item": "Desc_NitrogenGas_C",
+        "amount": 24000,
+        "per_min": 60000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CoolingSystem_C",
+        "amount": 2,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [
+      "Build_Blender_C"
+    ],
+    "crafted_in": [
+      "Build_Blender_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_CoolingDevice_C"
+    ]
+  },
+  "Recipe_Alternate_DilutedFuel_C": {
+    "name": "Alternate: Diluted Fuel",
+    "alternate": true,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_HeavyOilResidue_C",
+        "amount": 5000,
+        "per_min": 50000.0
+      },
+      {
+        "item": "Desc_Water_C",
+        "amount": 10000,
+        "per_min": 100000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_LiquidFuel_C",
+        "amount": 10000,
+        "per_min": 100000.0
+      }
+    ],
+    "produced_in": [
+      "Build_Blender_C"
+    ],
+    "crafted_in": [
+      "Build_Blender_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_DilutedFuel_C"
+    ]
+  },
+  "Recipe_Alternate_FertileUranium_C": {
+    "name": "Alternate: Fertile Uranium",
+    "alternate": true,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_OreUranium_C",
+        "amount": 5,
+        "per_min": 25.0
+      },
+      {
+        "item": "Desc_NuclearWaste_C",
+        "amount": 5,
+        "per_min": 25.0
+      },
+      {
+        "item": "Desc_NitricAcid_C",
+        "amount": 3000,
+        "per_min": 15000.0
+      },
+      {
+        "item": "Desc_SulfuricAcid_C",
+        "amount": 5000,
+        "per_min": 25000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_NonFissibleUranium_C",
+        "amount": 20,
+        "per_min": 100.0
+      },
+      {
+        "item": "Desc_Water_C",
+        "amount": 8000,
+        "per_min": 40000.0
+      }
+    ],
+    "produced_in": [
+      "Build_Blender_C"
+    ],
+    "crafted_in": [
+      "Build_Blender_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_FertileUranium_C"
+    ]
+  },
+  "Recipe_Alternate_HeatFusedFrame_C": {
+    "name": "Alternate: Heat-Fused Frame",
+    "alternate": true,
+    "duration_s": 20,
+    "ingredients": [
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 1,
+        "per_min": 3.0
+      },
+      {
+        "item": "Desc_AluminumIngot_C",
+        "amount": 50,
+        "per_min": 150.0
+      },
+      {
+        "item": "Desc_NitricAcid_C",
+        "amount": 8000,
+        "per_min": 24000.0
+      },
+      {
+        "item": "Desc_LiquidFuel_C",
+        "amount": 10000,
+        "per_min": 30000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_ModularFrameFused_C",
+        "amount": 1,
+        "per_min": 3.0
+      }
+    ],
+    "produced_in": [
+      "Build_Blender_C"
+    ],
+    "crafted_in": [
+      "Build_Blender_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_HeatFusedFrame_C"
+    ]
+  },
+  "Recipe_Alternate_InstantScrap_C": {
+    "name": "Alternate: Instant Scrap",
+    "alternate": true,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_OreBauxite_C",
+        "amount": 15,
+        "per_min": 150.0
+      },
+      {
+        "item": "Desc_Coal_C",
+        "amount": 10,
+        "per_min": 100.0
+      },
+      {
+        "item": "Desc_SulfuricAcid_C",
+        "amount": 5000,
+        "per_min": 50000.0
+      },
+      {
+        "item": "Desc_Water_C",
+        "amount": 6000,
+        "per_min": 60000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_AluminumScrap_C",
+        "amount": 30,
+        "per_min": 300.0
+      },
+      {
+        "item": "Desc_Water_C",
+        "amount": 5000,
+        "per_min": 50000.0
+      }
+    ],
+    "produced_in": [
+      "Build_Blender_C"
+    ],
+    "crafted_in": [
+      "Build_Blender_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_InstantScrap_C"
+    ]
+  },
+  "Recipe_Alternate_RocketFuel_Nitro_C": {
+    "name": "Alternate: Nitro Rocket Fuel",
+    "alternate": true,
+    "duration_s": 2.4,
+    "ingredients": [
+      {
+        "item": "Desc_LiquidFuel_C",
+        "amount": 4000,
+        "per_min": 100000.0
+      },
+      {
+        "item": "Desc_NitrogenGas_C",
+        "amount": 3000,
+        "per_min": 75000.0
+      },
+      {
+        "item": "Desc_Sulfur_C",
+        "amount": 4,
+        "per_min": 100.0
+      },
+      {
+        "item": "Desc_Coal_C",
+        "amount": 2,
+        "per_min": 50.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_RocketFuel_C",
+        "amount": 6000,
+        "per_min": 150000.0
+      },
+      {
+        "item": "Desc_CompactedCoal_C",
+        "amount": 1,
+        "per_min": 25.0
+      }
+    ],
+    "produced_in": [
+      "Build_Blender_C"
+    ],
+    "crafted_in": [
+      "Build_Blender_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_RocketFuel_Nitro_C"
+    ]
+  },
+  "Recipe_Alternate_Silica_Distilled_C": {
+    "name": "Alternate: Distilled Silica",
+    "alternate": true,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_DissolvedSilica_C",
+        "amount": 12000,
+        "per_min": 120000.0
+      },
+      {
+        "item": "Desc_Stone_C",
+        "amount": 5,
+        "per_min": 50.0
+      },
+      {
+        "item": "Desc_Water_C",
+        "amount": 10000,
+        "per_min": 100000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 27,
+        "per_min": 270.0
+      },
+      {
+        "item": "Desc_Water_C",
+        "amount": 8000,
+        "per_min": 80000.0
+      }
+    ],
+    "produced_in": [
+      "Build_Blender_C"
+    ],
+    "crafted_in": [
+      "Build_Blender_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_Silica_Distilled_C"
+    ]
+  },
+  "Recipe_Alternate_TurboBlendFuel_C": {
+    "name": "Alternate: Turbo Blend Fuel",
+    "alternate": true,
+    "duration_s": 8,
+    "ingredients": [
+      {
+        "item": "Desc_LiquidFuel_C",
+        "amount": 2000,
+        "per_min": 15000.0
+      },
+      {
+        "item": "Desc_HeavyOilResidue_C",
+        "amount": 4000,
+        "per_min": 30000.0
+      },
+      {
+        "item": "Desc_Sulfur_C",
+        "amount": 3,
+        "per_min": 22.5
+      },
+      {
+        "item": "Desc_PetroleumCoke_C",
+        "amount": 3,
+        "per_min": 22.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_LiquidTurboFuel_C",
+        "amount": 6000,
+        "per_min": 45000.0
+      }
+    ],
+    "produced_in": [
+      "Build_Blender_C"
+    ],
+    "crafted_in": [
+      "Build_Blender_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_TurboBlendFuel_C"
+    ]
+  }
+}

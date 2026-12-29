@@ -1,0 +1,135 @@
+{
+  "Desc_DroneTransport_C": {
+    "name": "Drone",
+    "description": "Transports available input back and forth between its home Port and destination Ports. Drone Status and other details can be viewed at a Drone's home Port. Must be built on a Drone Port. Has 9 inventory slots. Can use any fuel type. Refuels at any of its connected Ports if possible.",
+    "native_class": "FGVehicleDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_Drone_512",
+    "image": "Desc_DroneTransport_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Desc_DroneTransport_C/name/Drone",
+    "site_category": "vehicles",
+    "recipes_produced_by": [
+      "Recipe_DroneTransport_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Explorer_C": {
+    "name": "Explorer",
+    "description": "Traverses rough terrain, including near-vertical surfaces. A fast and nimble exploration vehicle. Has 12 inventory slots and a built-in Crafting Bench. Fuel: Any fuel type",
+    "native_class": "FGVehicleDescriptor",
+    "stack_size": 1,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_Explorer_512",
+    "image": "Desc_Explorer_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Desc_Explorer_C/name/Explorer",
+    "site_category": "vehicles",
+    "recipes_produced_by": [
+      "Recipe_Explorer_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_FluidTruck_C": {
+    "name": "Fluid Truck",
+    "description": "Picks up and delivers liquids at Fluid Truck Stations. This process can be automated. Nicknamed 'The Soda Can' by FICSIT pioneers because of its bi-cylindrical frame. Has a capacity of 3200 m³ for fluid storage. Fuel: Any fuel type",
+    "native_class": "FGVehicleDescriptor",
+    "stack_size": 1,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_FluidTruck_512",
+    "image": "Desc_FluidTruck_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Desc_FluidTruck_C/name/Fluid+Truck",
+    "site_category": "vehicles",
+    "recipes_produced_by": [
+      "Recipe_FluidTruck_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_FreightWagon_C": {
+    "name": "Freight Car",
+    "description": "Attaches to an Electric Locomotive or other Freight Car to transport resources. Must be built on a Railway. Resources are loaded and unloaded at Freight Platforms. Has a 2400 m³ or 32-slot capacity, depending on whether resources are liquid or solid.",
+    "native_class": "FGVehicleDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "FreightCar_512",
+    "image": "Desc_FreightWagon_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Desc_FreightWagon_C/name/Freight+Car",
+    "site_category": "vehicles",
+    "recipes_produced_by": [
+      "Recipe_FreightWagon_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Locomotive_C": {
+    "name": "Electric Locomotive",
+    "description": "Moves Freight Cars from station to station. Requires between 25-110 MW of power to move. Must be built on a Railway. Nicknamed 'Leif' by FICSIT pioneers because of its reliability.",
+    "native_class": "FGVehicleDescriptor",
+    "stack_size": 1,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "Locomotive_512",
+    "image": "Desc_Locomotive_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Desc_Locomotive_C/name/Electric+Locomotive",
+    "site_category": "vehicles",
+    "recipes_produced_by": [
+      "Recipe_Locomotive_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Tractor_C": {
+    "name": "Tractor",
+    "description": "Picks up and delivers resources at Truck Stations. This process can be automated. Nicknamed 'Sugarcube' by FICSIT pioneers with the justification “It’s pretty sweet, y’know”. Has 25 inventory slots and a built-in Crafting Bench. Fuel: Any fuel type",
+    "native_class": "FGVehicleDescriptor",
+    "stack_size": 1,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_Tractor_512",
+    "image": "Desc_Tractor_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Desc_Tractor_C/name/Tractor",
+    "site_category": "vehicles",
+    "recipes_produced_by": [
+      "Recipe_Tractor_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Truck_C": {
+    "name": "Truck",
+    "description": "Picks up and delivers resources at Truck Stations. This process can be automated. Nicknamed 'The Unit' by FICSIT pioneers because of its massive frame. Has 48 inventory slots and a built-in Crafting Bench. Fuel: Any fuel type",
+    "native_class": "FGVehicleDescriptor",
+    "stack_size": 1,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_Truck_512",
+    "image": "Desc_Truck_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Desc_Truck_C/name/Truck",
+    "site_category": "vehicles",
+    "recipes_produced_by": [
+      "Recipe_Truck_C"
+    ],
+    "recipes_consumed_by": []
+  }
+}

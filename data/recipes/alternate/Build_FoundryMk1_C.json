@@ -1,0 +1,446 @@
+{
+  "Recipe_Alternate_CateriumIngot_Tempered_C": {
+    "name": "Alternate: Tempered Caterium Ingot",
+    "alternate": true,
+    "duration_s": 8,
+    "ingredients": [
+      {
+        "item": "Desc_OreGold_C",
+        "amount": 6,
+        "per_min": 45.0
+      },
+      {
+        "item": "Desc_PetroleumCoke_C",
+        "amount": 2,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_GoldIngot_C",
+        "amount": 3,
+        "per_min": 22.5
+      }
+    ],
+    "produced_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "crafted_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_CateriumIngot_Tempered_C"
+    ]
+  },
+  "Recipe_Alternate_CokeSteelIngot_C": {
+    "name": "Alternate: Coke Steel Ingot",
+    "alternate": true,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_OreIron_C",
+        "amount": 15,
+        "per_min": 75.0
+      },
+      {
+        "item": "Desc_PetroleumCoke_C",
+        "amount": 15,
+        "per_min": 75.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelIngot_C",
+        "amount": 20,
+        "per_min": 100.0
+      }
+    ],
+    "produced_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "crafted_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_CokeSteelIngot_C"
+    ]
+  },
+  "Recipe_Alternate_CopperAlloyIngot_C": {
+    "name": "Alternate: Copper Alloy Ingot",
+    "alternate": true,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_OreCopper_C",
+        "amount": 5,
+        "per_min": 50.0
+      },
+      {
+        "item": "Desc_OreIron_C",
+        "amount": 5,
+        "per_min": 50.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CopperIngot_C",
+        "amount": 10,
+        "per_min": 100.0
+      }
+    ],
+    "produced_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "crafted_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_CopperAlloyIngot_C"
+    ]
+  },
+  "Recipe_Alternate_CopperIngot_Tempered_C": {
+    "name": "Alternate: Tempered Copper Ingot",
+    "alternate": true,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_OreCopper_C",
+        "amount": 5,
+        "per_min": 25.0
+      },
+      {
+        "item": "Desc_PetroleumCoke_C",
+        "amount": 8,
+        "per_min": 40.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CopperIngot_C",
+        "amount": 12,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "crafted_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_CopperIngot_Tempered_C"
+    ]
+  },
+  "Recipe_Alternate_IngotIron_C": {
+    "name": "Alternate: Iron Alloy Ingot",
+    "alternate": true,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_OreIron_C",
+        "amount": 8,
+        "per_min": 40.0
+      },
+      {
+        "item": "Desc_OreCopper_C",
+        "amount": 2,
+        "per_min": 10.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_IronIngot_C",
+        "amount": 15,
+        "per_min": 75.0
+      }
+    ],
+    "produced_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "crafted_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_IngotIron_C"
+    ]
+  },
+  "Recipe_Alternate_IngotSteel_1_C": {
+    "name": "Alternate: Solid Steel Ingot",
+    "alternate": true,
+    "duration_s": 3,
+    "ingredients": [
+      {
+        "item": "Desc_IronIngot_C",
+        "amount": 2,
+        "per_min": 40.0
+      },
+      {
+        "item": "Desc_Coal_C",
+        "amount": 2,
+        "per_min": 40.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelIngot_C",
+        "amount": 3,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "crafted_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_IngotSteel1_C"
+    ]
+  },
+  "Recipe_Alternate_IngotSteel_2_C": {
+    "name": "Alternate: Compacted Steel Ingot",
+    "alternate": true,
+    "duration_s": 24,
+    "ingredients": [
+      {
+        "item": "Desc_OreIron_C",
+        "amount": 2,
+        "per_min": 5.0
+      },
+      {
+        "item": "Desc_CompactedCoal_C",
+        "amount": 1,
+        "per_min": 2.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelIngot_C",
+        "amount": 4,
+        "per_min": 10.0
+      }
+    ],
+    "produced_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "crafted_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_IngotSteel2_C"
+    ]
+  },
+  "Recipe_Alternate_IronIngot_Basic_C": {
+    "name": "Alternate: Basic Iron Ingot",
+    "alternate": true,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_OreIron_C",
+        "amount": 5,
+        "per_min": 25.0
+      },
+      {
+        "item": "Desc_Stone_C",
+        "amount": 8,
+        "per_min": 40.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_IronIngot_C",
+        "amount": 10,
+        "per_min": 50.0
+      }
+    ],
+    "produced_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "crafted_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_IronIngot_Basic_C"
+    ]
+  },
+  "Recipe_Alternate_Quartz_Fused_C": {
+    "name": "Alternate: Fused Quartz Crystal",
+    "alternate": true,
+    "duration_s": 20,
+    "ingredients": [
+      {
+        "item": "Desc_RawQuartz_C",
+        "amount": 25,
+        "per_min": 75.0
+      },
+      {
+        "item": "Desc_Coal_C",
+        "amount": 12,
+        "per_min": 36.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuartzCrystal_C",
+        "amount": 18,
+        "per_min": 54.0
+      }
+    ],
+    "produced_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "crafted_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_Quartz_Fused_C"
+    ]
+  },
+  "Recipe_Alternate_SteelBeam_Molded_C": {
+    "name": "Alternate: Molded Beam",
+    "alternate": true,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_SteelIngot_C",
+        "amount": 24,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 16,
+        "per_min": 80.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 9,
+        "per_min": 45.0
+      }
+    ],
+    "produced_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "crafted_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_SteelBeam_Molded_C"
+    ]
+  },
+  "Recipe_Alternate_SteelCastedPlate_C": {
+    "name": "Alternate: Steel Cast Plate",
+    "alternate": true,
+    "duration_s": 4,
+    "ingredients": [
+      {
+        "item": "Desc_IronIngot_C",
+        "amount": 1,
+        "per_min": 15.0
+      },
+      {
+        "item": "Desc_SteelIngot_C",
+        "amount": 1,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 3,
+        "per_min": 45.0
+      }
+    ],
+    "produced_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "crafted_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_SteelCastedPlate_C"
+    ]
+  },
+  "Recipe_Alternate_SteelPipe_Molded_C": {
+    "name": "Alternate: Molded Steel Pipe",
+    "alternate": true,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_SteelIngot_C",
+        "amount": 5,
+        "per_min": 50.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 30.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 5,
+        "per_min": 50.0
+      }
+    ],
+    "produced_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "crafted_in": [
+      "Build_FoundryMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_SteelPipe_Molded_C"
+    ]
+  }
+}

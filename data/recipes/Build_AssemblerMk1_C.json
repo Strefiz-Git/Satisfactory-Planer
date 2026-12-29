@@ -1,0 +1,1303 @@
+{
+  "Recipe_AILimiter_C": {
+    "name": "AI Limiter",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 5,
+        "per_min": 25.0
+      },
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 20,
+        "per_min": 100.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CircuitBoardHighSpeed_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Caterium_4_1_C",
+      "Schematic_7-4-1_C"
+    ]
+  },
+  "Recipe_AluminumSheet_C": {
+    "name": "Alclad Aluminum Sheet",
+    "alternate": false,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_AluminumIngot_C",
+        "amount": 3,
+        "per_min": 30.0
+      },
+      {
+        "item": "Desc_CopperIngot_C",
+        "amount": 1,
+        "per_min": 10.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_AluminumPlate_C",
+        "amount": 3,
+        "per_min": 30.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 2,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_7-1_C"
+    ]
+  },
+  "Recipe_CartridgeSmart_C": {
+    "name": "Homing Rifle Ammo",
+    "alternate": false,
+    "duration_s": 24,
+    "ingredients": [
+      {
+        "item": "Desc_CartridgeStandard_C",
+        "amount": 20,
+        "per_min": 50.0
+      },
+      {
+        "item": "Desc_HighSpeedConnector_C",
+        "amount": 1,
+        "per_min": 2.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CartridgeSmartProjectile_C",
+        "amount": 10,
+        "per_min": 25.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C",
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 0.666667,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Caterium_6_3_C"
+    ]
+  },
+  "Recipe_Cartridge_C": {
+    "name": "Rifle Ammo",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 3,
+        "per_min": 15.0
+      },
+      {
+        "item": "Desc_GunpowderMK2_C",
+        "amount": 2,
+        "per_min": 10.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CartridgeStandard_C",
+        "amount": 15,
+        "per_min": 75.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C",
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Sulfur_4_1_C",
+      "Research_Sulfur_4_2_1_C"
+    ]
+  },
+  "Recipe_CircuitBoard_C": {
+    "name": "Circuit Board",
+    "alternate": false,
+    "duration_s": 8,
+    "ingredients": [
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 2,
+        "per_min": 15.0
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 4,
+        "per_min": 30.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CircuitBoard_C",
+        "amount": 1,
+        "per_min": 7.5
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1.5,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-1_C"
+    ]
+  },
+  "Recipe_ElectromagneticControlRod_C": {
+    "name": "Electromagnetic Control Rod",
+    "alternate": false,
+    "duration_s": 30,
+    "ingredients": [
+      {
+        "item": "Desc_Stator_C",
+        "amount": 3,
+        "per_min": 6.0
+      },
+      {
+        "item": "Desc_CircuitBoardHighSpeed_C",
+        "amount": 2,
+        "per_min": 4.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_ElectromagneticControlRod_C",
+        "amount": 2,
+        "per_min": 4.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_8-1_C"
+    ]
+  },
+  "Recipe_EncasedIndustrialBeam_C": {
+    "name": "Encased Industrial Beam",
+    "alternate": false,
+    "duration_s": 10,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 3,
+        "per_min": 18.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 6,
+        "per_min": 36.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 1,
+        "per_min": 6.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_4-1_C"
+    ]
+  },
+  "Recipe_Fabric_C": {
+    "name": "Fabric",
+    "alternate": false,
+    "duration_s": 4,
+    "ingredients": [
+      {
+        "item": "Desc_Mycelia_C",
+        "amount": 1,
+        "per_min": 15.0
+      },
+      {
+        "item": "Desc_GenericBiomass_C",
+        "amount": 5,
+        "per_min": 75.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Fabric_C",
+        "amount": 1,
+        "per_min": 15.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Mycelia_2_C"
+    ]
+  },
+  "Recipe_Fireworks_01_C": {
+    "name": "Sweet Fireworks",
+    "alternate": false,
+    "duration_s": 24,
+    "ingredients": [
+      {
+        "item": "Desc_XmasBranch_C",
+        "amount": 6,
+        "per_min": 15.0
+      },
+      {
+        "item": "Desc_CandyCane_C",
+        "amount": 3,
+        "per_min": 7.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Fireworks_Projectile_01_C",
+        "amount": 1,
+        "per_min": 2.5
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "BP_WorkshopComponent_C",
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Ficsmas_Schematic_Fireworks_C"
+    ]
+  },
+  "Recipe_Fireworks_02_C": {
+    "name": "Fancy Fireworks",
+    "alternate": false,
+    "duration_s": 24,
+    "ingredients": [
+      {
+        "item": "Desc_XmasBranch_C",
+        "amount": 4,
+        "per_min": 10.0
+      },
+      {
+        "item": "Desc_XmasBow_C",
+        "amount": 3,
+        "per_min": 7.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Fireworks_Projectile_02_C",
+        "amount": 1,
+        "per_min": 2.5
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "BP_WorkshopComponent_C",
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Ficsmas_Schematic_Fireworks_C"
+    ]
+  },
+  "Recipe_Fireworks_03_C": {
+    "name": "Sparkly Fireworks",
+    "alternate": false,
+    "duration_s": 24,
+    "ingredients": [
+      {
+        "item": "Desc_XmasBranch_C",
+        "amount": 3,
+        "per_min": 7.5
+      },
+      {
+        "item": "Desc_Snow_C",
+        "amount": 2,
+        "per_min": 5.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Fireworks_Projectile_03_C",
+        "amount": 1,
+        "per_min": 2.5
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "BP_WorkshopComponent_C",
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Ficsmas_Schematic_Fireworks_C"
+    ]
+  },
+  "Recipe_Gunpowder_C": {
+    "name": "Black Powder",
+    "alternate": false,
+    "duration_s": 4,
+    "ingredients": [
+      {
+        "item": "Desc_Coal_C",
+        "amount": 1,
+        "per_min": 15.0
+      },
+      {
+        "item": "Desc_Sulfur_C",
+        "amount": 1,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Gunpowder_C",
+        "amount": 2,
+        "per_min": 30.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C",
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 2,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Sulfur_1_C"
+    ]
+  },
+  "Recipe_HeatSink_C": {
+    "name": "Heat Sink",
+    "alternate": false,
+    "duration_s": 8,
+    "ingredients": [
+      {
+        "item": "Desc_AluminumPlate_C",
+        "amount": 5,
+        "per_min": 37.5
+      },
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 3,
+        "per_min": 22.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_AluminumPlateReinforced_C",
+        "amount": 1,
+        "per_min": 7.5
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1.5,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_8-2_C"
+    ]
+  },
+  "Recipe_IronPlateReinforced_C": {
+    "name": "Reinforced Iron Plate",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 6,
+        "per_min": 30.0
+      },
+      {
+        "item": "Desc_IronScrew_C",
+        "amount": 12,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Tutorial2_C"
+    ]
+  },
+  "Recipe_ModularFrame_C": {
+    "name": "Modular Frame",
+    "alternate": false,
+    "duration_s": 60,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 3,
+        "per_min": 3.0
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 12,
+        "per_min": 12.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 2,
+        "per_min": 2.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 0.5,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_2-1_C"
+    ]
+  },
+  "Recipe_Motor_C": {
+    "name": "Motor",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 2,
+        "per_min": 10.0
+      },
+      {
+        "item": "Desc_Stator_C",
+        "amount": 2,
+        "per_min": 10.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 2,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_4-1_C"
+    ]
+  },
+  "Recipe_NobeliskCluster_C": {
+    "name": "Cluster Nobelisk",
+    "alternate": false,
+    "duration_s": 24,
+    "ingredients": [
+      {
+        "item": "Desc_NobeliskExplosive_C",
+        "amount": 3,
+        "per_min": 7.5
+      },
+      {
+        "item": "Desc_GunpowderMK2_C",
+        "amount": 4,
+        "per_min": 10.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_NobeliskCluster_C",
+        "amount": 1,
+        "per_min": 2.5
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "BP_WorkshopComponent_C",
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 0.666667,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Sulfur_4_C"
+    ]
+  },
+  "Recipe_NobeliskGas_C": {
+    "name": "Gas Nobelisk",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_NobeliskExplosive_C",
+        "amount": 1,
+        "per_min": 5.0
+      },
+      {
+        "item": "Desc_GenericBiomass_C",
+        "amount": 10,
+        "per_min": 50.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_NobeliskGas_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "BP_WorkshopComponent_C",
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 0.666667,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Mycelia_8_C"
+    ]
+  },
+  "Recipe_NobeliskShockwave_C": {
+    "name": "Pulse Nobelisk",
+    "alternate": false,
+    "duration_s": 60,
+    "ingredients": [
+      {
+        "item": "Desc_NobeliskExplosive_C",
+        "amount": 5,
+        "per_min": 5.0
+      },
+      {
+        "item": "Desc_CrystalOscillator_C",
+        "amount": 1,
+        "per_min": 1.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_NobeliskShockwave_C",
+        "amount": 5,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "BP_WorkshopComponent_C",
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 0.666666,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Quartz_3_4_C"
+    ]
+  },
+  "Recipe_Nobelisk_C": {
+    "name": "Nobelisk",
+    "alternate": false,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_Gunpowder_C",
+        "amount": 2,
+        "per_min": 20.0
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 2,
+        "per_min": 20.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_NobeliskExplosive_C",
+        "amount": 1,
+        "per_min": 10.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "BP_WorkshopComponent_C",
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1.333333,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Sulfur_3_2_1_C",
+      "Research_Sulfur_3_1_C"
+    ]
+  },
+  "Recipe_PlutoniumCell_C": {
+    "name": "Encased Plutonium Cell",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_PlutoniumPellet_C",
+        "amount": 2,
+        "per_min": 10.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 4,
+        "per_min": 20.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PlutoniumCell_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 0.5,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_8-5_C"
+    ]
+  },
+  "Recipe_PressureConversionCube_C": {
+    "name": "Pressure Conversion Cube",
+    "alternate": false,
+    "duration_s": 60,
+    "ingredients": [
+      {
+        "item": "Desc_ModularFrameFused_C",
+        "amount": 1,
+        "per_min": 1.0
+      },
+      {
+        "item": "Desc_ModularFrameLightweight_C",
+        "amount": 2,
+        "per_min": 2.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PressureConversionCube_C",
+        "amount": 1,
+        "per_min": 1.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 2,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_8-5_C"
+    ]
+  },
+  "Recipe_Rebar_Spreadshot_C": {
+    "name": "Shatter Rebar",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_SpikedRebar_C",
+        "amount": 2,
+        "per_min": 10.0
+      },
+      {
+        "item": "Desc_QuartzCrystal_C",
+        "amount": 3,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Rebar_Spreadshot_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C",
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Quartz_2_1_C"
+    ]
+  },
+  "Recipe_Rebar_Stunshot_C": {
+    "name": "Stun Rebar",
+    "alternate": false,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_SpikedRebar_C",
+        "amount": 1,
+        "per_min": 10.0
+      },
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 5,
+        "per_min": 50.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Rebar_Stunshot_C",
+        "amount": 1,
+        "per_min": 10.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C",
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1.333333,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Caterium_3_2_C"
+    ]
+  },
+  "Recipe_Rotor_C": {
+    "name": "Rotor",
+    "alternate": false,
+    "duration_s": 15,
+    "ingredients": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 5,
+        "per_min": 20.0
+      },
+      {
+        "item": "Desc_IronScrew_C",
+        "amount": 25,
+        "per_min": 100.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 1,
+        "per_min": 4.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 0.8,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_2-1_C"
+    ]
+  },
+  "Recipe_SpaceElevatorPart_1_C": {
+    "name": "Smart Plating",
+    "alternate": false,
+    "duration_s": 30,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 1,
+        "per_min": 2.0
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 1,
+        "per_min": 2.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SpaceElevatorPart_1_C",
+        "amount": 1,
+        "per_min": 2.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_2-1_C"
+    ]
+  },
+  "Recipe_SpaceElevatorPart_2_C": {
+    "name": "Versatile Framework",
+    "alternate": false,
+    "duration_s": 24,
+    "ingredients": [
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 1,
+        "per_min": 2.5
+      },
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 12,
+        "per_min": 30.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SpaceElevatorPart_2_C",
+        "amount": 2,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_3-4_C"
+    ]
+  },
+  "Recipe_SpaceElevatorPart_3_C": {
+    "name": "Automated Wiring",
+    "alternate": false,
+    "duration_s": 24,
+    "ingredients": [
+      {
+        "item": "Desc_Stator_C",
+        "amount": 1,
+        "per_min": 2.5
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 20,
+        "per_min": 50.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SpaceElevatorPart_3_C",
+        "amount": 1,
+        "per_min": 2.5
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_4-1_C"
+    ]
+  },
+  "Recipe_SpaceElevatorPart_6_C": {
+    "name": "Magnetic Field Generator",
+    "alternate": false,
+    "duration_s": 120,
+    "ingredients": [
+      {
+        "item": "Desc_SpaceElevatorPart_2_C",
+        "amount": 5,
+        "per_min": 2.5
+      },
+      {
+        "item": "Desc_ElectromagneticControlRod_C",
+        "amount": 2,
+        "per_min": 1.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SpaceElevatorPart_6_C",
+        "amount": 2,
+        "per_min": 1.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_8-1_C"
+    ]
+  },
+  "Recipe_SpaceElevatorPart_7_C": {
+    "name": "Assembly Director System",
+    "alternate": false,
+    "duration_s": 80,
+    "ingredients": [
+      {
+        "item": "Desc_SpaceElevatorPart_5_C",
+        "amount": 2,
+        "per_min": 1.5
+      },
+      {
+        "item": "Desc_ComputerSuper_C",
+        "amount": 1,
+        "per_min": 0.75
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SpaceElevatorPart_7_C",
+        "amount": 1,
+        "per_min": 0.75
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_7-5_C"
+    ]
+  },
+  "Recipe_Stator_C": {
+    "name": "Stator",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 3,
+        "per_min": 15.0
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 8,
+        "per_min": 40.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Stator_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1.5,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_4-1_C"
+    ]
+  },
+  "Recipe_XmasBallCluster_C": {
+    "name": "FICSMAS Ornament Bundle",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_XmasBall3_C",
+        "amount": 1,
+        "per_min": 5.0
+      },
+      {
+        "item": "Desc_XmasBall4_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_XmasBallCluster_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_XMas_3-1_C"
+    ]
+  },
+  "Recipe_XmasStar_C": {
+    "name": "FICSMAS Wonder Star",
+    "alternate": false,
+    "duration_s": 60,
+    "ingredients": [
+      {
+        "item": "Desc_XmasWreath_C",
+        "amount": 5,
+        "per_min": 5.0
+      },
+      {
+        "item": "Desc_CandyCane_C",
+        "amount": 20,
+        "per_min": 20.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_XmasStar_C",
+        "amount": 1,
+        "per_min": 1.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_XMas_4-1_C"
+    ]
+  },
+  "Recipe_XmasWreath_C": {
+    "name": "FICSMAS Wreath",
+    "alternate": false,
+    "duration_s": 60,
+    "ingredients": [
+      {
+        "item": "Desc_XmasBranch_C",
+        "amount": 15,
+        "per_min": 15.0
+      },
+      {
+        "item": "Desc_XmasBallCluster_C",
+        "amount": 6,
+        "per_min": 6.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_XmasWreath_C",
+        "amount": 2,
+        "per_min": 2.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_XMas_4_C"
+    ]
+  }
+}

@@ -1,0 +1,1187 @@
+{
+  "Recipe_Alternate_AILimiter_Plastic_C": {
+    "name": "Alternate: Plastic AI Limiter",
+    "alternate": true,
+    "duration_s": 15,
+    "ingredients": [
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 30,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 7,
+        "per_min": 28.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CircuitBoardHighSpeed_C",
+        "amount": 2,
+        "per_min": 8.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_AILimiter_Plastic_C"
+    ]
+  },
+  "Recipe_Alternate_AdheredIronPlate_C": {
+    "name": "Alternate: Adhered Iron Plate",
+    "alternate": true,
+    "duration_s": 16,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 3,
+        "per_min": 11.25
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 1,
+        "per_min": 3.75
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 1,
+        "per_min": 3.75
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_AdheredIronPlate_C"
+    ]
+  },
+  "Recipe_Alternate_AlcladCasing_C": {
+    "name": "Alternate: Alclad Casing",
+    "alternate": true,
+    "duration_s": 8,
+    "ingredients": [
+      {
+        "item": "Desc_AluminumIngot_C",
+        "amount": 20,
+        "per_min": 150.0
+      },
+      {
+        "item": "Desc_CopperIngot_C",
+        "amount": 10,
+        "per_min": 75.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_AluminumCasing_C",
+        "amount": 15,
+        "per_min": 112.5
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_AlcladCasing_C"
+    ]
+  },
+  "Recipe_Alternate_AutomatedMiner_C": {
+    "name": "Alternate: Automated Miner",
+    "alternate": true,
+    "duration_s": 60,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 4,
+        "per_min": 4.0
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 4,
+        "per_min": 4.0
+      }
+    ],
+    "products": [
+      {
+        "item": "BP_ItemDescriptorPortableMiner_C",
+        "amount": 1,
+        "per_min": 1.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_AutomatedMiner_C"
+    ]
+  },
+  "Recipe_Alternate_BoltedFrame_C": {
+    "name": "Alternate: Bolted Frame",
+    "alternate": true,
+    "duration_s": 24,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 3,
+        "per_min": 7.5
+      },
+      {
+        "item": "Desc_IronScrew_C",
+        "amount": 56,
+        "per_min": 140.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 2,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_BoltedFrame_C"
+    ]
+  },
+  "Recipe_Alternate_Cable_1_C": {
+    "name": "Alternate: Insulated Cable",
+    "alternate": true,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_Wire_C",
+        "amount": 9,
+        "per_min": 45.0
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 6,
+        "per_min": 30.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Cable_C",
+        "amount": 20,
+        "per_min": 100.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_Cable1_C"
+    ]
+  },
+  "Recipe_Alternate_Cable_2_C": {
+    "name": "Alternate: Quickwire Cable",
+    "alternate": true,
+    "duration_s": 24,
+    "ingredients": [
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 3,
+        "per_min": 7.5
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 2,
+        "per_min": 5.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Cable_C",
+        "amount": 11,
+        "per_min": 27.5
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_Cable2_C"
+    ]
+  },
+  "Recipe_Alternate_CircuitBoard_1_C": {
+    "name": "Alternate: Silicon Circuit Board",
+    "alternate": true,
+    "duration_s": 24,
+    "ingredients": [
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 11,
+        "per_min": 27.5
+      },
+      {
+        "item": "Desc_Silica_C",
+        "amount": 11,
+        "per_min": 27.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CircuitBoard_C",
+        "amount": 5,
+        "per_min": 12.5
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_CircuitBoard1_C"
+    ]
+  },
+  "Recipe_Alternate_CircuitBoard_2_C": {
+    "name": "Alternate: Caterium Circuit Board",
+    "alternate": true,
+    "duration_s": 48,
+    "ingredients": [
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 10,
+        "per_min": 12.5
+      },
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 30,
+        "per_min": 37.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CircuitBoard_C",
+        "amount": 7,
+        "per_min": 8.75
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_CircuitBoard2_C"
+    ]
+  },
+  "Recipe_Alternate_CoatedIronCanister_C": {
+    "name": "Alternate: Coated Iron Canister",
+    "alternate": true,
+    "duration_s": 4,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 2,
+        "per_min": 30.0
+      },
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 1,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_FluidCanister_C",
+        "amount": 4,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_CoatedIronCanister_C"
+    ]
+  },
+  "Recipe_Alternate_CoatedIronPlate_C": {
+    "name": "Alternate: Coated Iron Plate",
+    "alternate": true,
+    "duration_s": 8,
+    "ingredients": [
+      {
+        "item": "Desc_IronIngot_C",
+        "amount": 5,
+        "per_min": 37.5
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 1,
+        "per_min": 7.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 10,
+        "per_min": 75.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_CoatedIronPlate_C"
+    ]
+  },
+  "Recipe_Alternate_Computer_2_C": {
+    "name": "Alternate: Crystal Computer",
+    "alternate": true,
+    "duration_s": 36,
+    "ingredients": [
+      {
+        "item": "Desc_CircuitBoard_C",
+        "amount": 3,
+        "per_min": 5.0
+      },
+      {
+        "item": "Desc_CrystalOscillator_C",
+        "amount": 1,
+        "per_min": 1.666667
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Computer_C",
+        "amount": 2,
+        "per_min": 3.333333
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_Computer2_C"
+    ]
+  },
+  "Recipe_Alternate_Concrete_C": {
+    "name": "Alternate: Fine Concrete",
+    "alternate": true,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 3,
+        "per_min": 15.0
+      },
+      {
+        "item": "Desc_Stone_C",
+        "amount": 12,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 10,
+        "per_min": 50.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_Concrete_C"
+    ]
+  },
+  "Recipe_Alternate_CopperRotor_C": {
+    "name": "Alternate: Copper Rotor",
+    "alternate": true,
+    "duration_s": 16,
+    "ingredients": [
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 6,
+        "per_min": 22.5
+      },
+      {
+        "item": "Desc_IronScrew_C",
+        "amount": 52,
+        "per_min": 195.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 3,
+        "per_min": 11.25
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_CopperRotor_C"
+    ]
+  },
+  "Recipe_Alternate_ElectricMotor_C": {
+    "name": "Alternate: Electric Motor",
+    "alternate": true,
+    "duration_s": 16,
+    "ingredients": [
+      {
+        "item": "Desc_ElectromagneticControlRod_C",
+        "amount": 1,
+        "per_min": 3.75
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 2,
+        "per_min": 7.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 2,
+        "per_min": 7.5
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_ElectricMotor_C"
+    ]
+  },
+  "Recipe_Alternate_ElectrodeCircuitBoard_C": {
+    "name": "Alternate: Electrode Circuit Board",
+    "alternate": true,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 4,
+        "per_min": 20.0
+      },
+      {
+        "item": "Desc_PetroleumCoke_C",
+        "amount": 8,
+        "per_min": 40.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CircuitBoard_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_ElectrodeCircuitBoard_C"
+    ]
+  },
+  "Recipe_Alternate_ElectromagneticControlRod_1_C": {
+    "name": "Alternate: Electromagnetic Connection Rod",
+    "alternate": true,
+    "duration_s": 15,
+    "ingredients": [
+      {
+        "item": "Desc_Stator_C",
+        "amount": 2,
+        "per_min": 8.0
+      },
+      {
+        "item": "Desc_HighSpeedConnector_C",
+        "amount": 1,
+        "per_min": 4.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_ElectromagneticControlRod_C",
+        "amount": 2,
+        "per_min": 8.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_ElectromagneticControlRod1_C"
+    ]
+  },
+  "Recipe_Alternate_EncasedIndustrialBeam_C": {
+    "name": "Alternate: Encased Industrial Pipe",
+    "alternate": true,
+    "duration_s": 15,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 6,
+        "per_min": 24.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 20.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 1,
+        "per_min": 4.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_ReinforcedSteelPlate_C"
+    ]
+  },
+  "Recipe_Alternate_EnrichedCoal_C": {
+    "name": "Alternate: Compacted Coal",
+    "alternate": true,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_Coal_C",
+        "amount": 5,
+        "per_min": 25.0
+      },
+      {
+        "item": "Desc_Sulfur_C",
+        "amount": 5,
+        "per_min": 25.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CompactedCoal_C",
+        "amount": 5,
+        "per_min": 25.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_EnrichedCoal_C",
+      "Research_Sulfur_CompactedCoal_C"
+    ]
+  },
+  "Recipe_Alternate_FusedWire_C": {
+    "name": "Alternate: Fused Wire",
+    "alternate": true,
+    "duration_s": 20,
+    "ingredients": [
+      {
+        "item": "Desc_CopperIngot_C",
+        "amount": 4,
+        "per_min": 12.0
+      },
+      {
+        "item": "Desc_GoldIngot_C",
+        "amount": 1,
+        "per_min": 3.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wire_C",
+        "amount": 30,
+        "per_min": 90.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_FusedWire_C"
+    ]
+  },
+  "Recipe_Alternate_Gunpowder_1_C": {
+    "name": "Alternate: Fine Black Powder",
+    "alternate": true,
+    "duration_s": 8,
+    "ingredients": [
+      {
+        "item": "Desc_Sulfur_C",
+        "amount": 1,
+        "per_min": 7.5
+      },
+      {
+        "item": "Desc_CompactedCoal_C",
+        "amount": 2,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Gunpowder_C",
+        "amount": 6,
+        "per_min": 45.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_Gunpowder1_C"
+    ]
+  },
+  "Recipe_Alternate_HeatSink_1_C": {
+    "name": "Alternate: Heat Exchanger",
+    "alternate": true,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_AluminumCasing_C",
+        "amount": 3,
+        "per_min": 30.0
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 3,
+        "per_min": 30.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_AluminumPlateReinforced_C",
+        "amount": 1,
+        "per_min": 10.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_HeatSink1_C"
+    ]
+  },
+  "Recipe_Alternate_ModularFrame_C": {
+    "name": "Alternate: Steeled Frame",
+    "alternate": true,
+    "duration_s": 60,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 2,
+        "per_min": 2.0
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 10,
+        "per_min": 10.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 3,
+        "per_min": 3.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_ModularFrame_C"
+    ]
+  },
+  "Recipe_Alternate_OCSupercomputer_C": {
+    "name": "Alternate: OC Supercomputer",
+    "alternate": true,
+    "duration_s": 20,
+    "ingredients": [
+      {
+        "item": "Desc_ModularFrameLightweight_C",
+        "amount": 2,
+        "per_min": 6.0
+      },
+      {
+        "item": "Desc_CoolingSystem_C",
+        "amount": 2,
+        "per_min": 6.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_ComputerSuper_C",
+        "amount": 1,
+        "per_min": 3.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_OCSupercomputer_C"
+    ]
+  },
+  "Recipe_Alternate_PlutoniumFuelUnit_C": {
+    "name": "Alternate: Plutonium Fuel Unit",
+    "alternate": true,
+    "duration_s": 120,
+    "ingredients": [
+      {
+        "item": "Desc_PlutoniumCell_C",
+        "amount": 20,
+        "per_min": 10.0
+      },
+      {
+        "item": "Desc_PressureConversionCube_C",
+        "amount": 1,
+        "per_min": 0.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PlutoniumFuelRod_C",
+        "amount": 1,
+        "per_min": 0.5
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_PlutoniumFuelUnit_C"
+    ]
+  },
+  "Recipe_Alternate_Quickwire_C": {
+    "name": "Alternate: Fused Quickwire",
+    "alternate": true,
+    "duration_s": 8,
+    "ingredients": [
+      {
+        "item": "Desc_GoldIngot_C",
+        "amount": 1,
+        "per_min": 7.5
+      },
+      {
+        "item": "Desc_CopperIngot_C",
+        "amount": 5,
+        "per_min": 37.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 12,
+        "per_min": 90.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_Quickwire_C"
+    ]
+  },
+  "Recipe_Alternate_ReinforcedIronPlate_1_C": {
+    "name": "Alternate: Bolted Iron Plate",
+    "alternate": true,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 18,
+        "per_min": 90.0
+      },
+      {
+        "item": "Desc_IronScrew_C",
+        "amount": 50,
+        "per_min": 250.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 3,
+        "per_min": 15.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_ReinforcedIronPlate1_C"
+    ]
+  },
+  "Recipe_Alternate_ReinforcedIronPlate_2_C": {
+    "name": "Alternate: Stitched Iron Plate",
+    "alternate": true,
+    "duration_s": 32,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 10,
+        "per_min": 18.75
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 20,
+        "per_min": 37.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 3,
+        "per_min": 5.625
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_ReinforcedIronPlate2_C"
+    ]
+  },
+  "Recipe_Alternate_Rotor_C": {
+    "name": "Alternate: Steel Rotor",
+    "alternate": true,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 2,
+        "per_min": 10.0
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 6,
+        "per_min": 30.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_Rotor_C"
+    ]
+  },
+  "Recipe_Alternate_RubberConcrete_C": {
+    "name": "Alternate: Rubber Concrete",
+    "alternate": true,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_Stone_C",
+        "amount": 10,
+        "per_min": 100.0
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 2,
+        "per_min": 20.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 9,
+        "per_min": 90.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_RubberConcrete_C"
+    ]
+  },
+  "Recipe_Alternate_Silica_C": {
+    "name": "Alternate: Cheap Silica",
+    "alternate": true,
+    "duration_s": 8,
+    "ingredients": [
+      {
+        "item": "Desc_RawQuartz_C",
+        "amount": 3,
+        "per_min": 22.5
+      },
+      {
+        "item": "Desc_Stone_C",
+        "amount": 5,
+        "per_min": 37.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 7,
+        "per_min": 52.5
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_Silica_C"
+    ]
+  },
+  "Recipe_Alternate_Stator_C": {
+    "name": "Alternate: Quickwire Stator",
+    "alternate": true,
+    "duration_s": 15,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 4,
+        "per_min": 16.0
+      },
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 15,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Stator_C",
+        "amount": 2,
+        "per_min": 8.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_Stator_C"
+    ]
+  }
+}

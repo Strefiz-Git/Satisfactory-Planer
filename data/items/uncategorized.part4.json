@@ -1,0 +1,1800 @@
+{
+  "Desc_QuarterPipe_02_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "QuarterPipe_02_512",
+    "image": "Desc_QuarterPipe_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipe_02_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipe_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipe_Asphalt_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Asphalt_8x4_512",
+    "image": "Desc_QuarterPipe_Asphalt_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipe_Asphalt_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipe_Asphalt_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipe_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "QuarterPipe_01_512",
+    "image": "Desc_QuarterPipe_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipe_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipe_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipe_ConcretePolished_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_PConcrete_8x4_512",
+    "image": "Desc_QuarterPipe_ConcretePolished_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipe_ConcretePolished_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipe_ConcretePolished_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipe_Concrete_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Concrete_8x4_512",
+    "image": "Desc_QuarterPipe_Concrete_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipe_Concrete_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipe_Concrete_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipe_Grip_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Grip_8x4_512",
+    "image": "Desc_QuarterPipe_Grip_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipe_Grip_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipe_Grip_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RadarTower_C": {
+    "name": "",
+    "description": "Scans the surrounding area to display additional information on the Map. Information revealed on the Map includes: - Resource node locations - Terrain data - Flora & fauna information - Notable signal readings",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "RadarTower_512",
+    "image": "Desc_RadarTower_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RadarTower_C",
+    "recipes_produced_by": [
+      "Recipe_RadarTower_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Railing_01_C": {
+    "name": "",
+    "description": "Creates a safer working environment when built on the edge of Foundations. This Railing is 4 m long and automatically angles itself when built on Ramps.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_Railing_512",
+    "image": "Desc_Railing_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Railing_01_C",
+    "recipes_produced_by": [
+      "Recipe_Railing_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RailroadBlockSignal_C": {
+    "name": "",
+    "description": "Directs the movement of trains to avoid collisions and bottlenecks. Block Signals can be placed on Railways to create 'Blocks' between them. When a train is occupying one of these Blocks, other trains will be unable to enter it. Caution: Signals are directional! Trains are unable to move against this direction, so be sure to set up Signals in both directions for bi-directional Railways.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_BlockSignal_512",
+    "image": "Desc_RailroadBlockSignal_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RailroadBlockSignal_C",
+    "recipes_produced_by": [
+      "Recipe_RailroadBlockSignal_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RailroadEndStop_C": {
+    "name": "",
+    "description": "Prevents trains from derailing at the end of a railway. While automated driving systems have made Buffer Stops mostly obsolete, their use is still recommended to mitigate potential human error.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_BufferStop_512",
+    "image": "Desc_RailroadEndStop_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RailroadEndStop_C",
+    "recipes_produced_by": [
+      "Recipe_RailroadEndStop_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RailroadPathSignal_C": {
+    "name": "",
+    "description": "Directs the movement of trains to avoid collisions and bottlenecks. Path Signals are advanced signals that are especially useful for bi-directional Railways and complex intersections. They function similarly to Block Signals, but rather than occupying the entire Block, trains can reserve a specific path through it and will only enter the Block if their path allows them to fully pass through. Caution: Signals are directional! Trains are unable to move against this direction, so be sure to set up Signals in both directions for bi-directional Railways.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PathSignal_512",
+    "image": "Desc_RailroadPathSignal_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RailroadPathSignal_C",
+    "recipes_produced_by": [
+      "Recipe_RailroadPathSignal_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RailroadTrack_C": {
+    "name": "",
+    "description": "Carries trains reliably and quickly. Has a wide turn angle, so make sure to plan it out properly.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 1,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "Track_512",
+    "image": "Desc_RailroadTrack_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RailroadTrack_C",
+    "recipes_produced_by": [
+      "Recipe_RailroadTrack_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampDouble_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitDoubleRamp1m_512",
+    "image": "Desc_RampDouble_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampDouble_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_RampDouble_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampDouble_Asphalt_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltDouble8x1_512",
+    "image": "Desc_RampDouble_Asphalt_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampDouble_Asphalt_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_RampDouble_Asphalt_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampDouble_Asphalt_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltDouble8x2_512",
+    "image": "Desc_RampDouble_Asphalt_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampDouble_Asphalt_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_RampDouble_Asphalt_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampDouble_Asphalt_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 8 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltDouble8x4_512",
+    "image": "Desc_RampDouble_Asphalt_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampDouble_Asphalt_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_RampDouble_Asphalt_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampDouble_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitDoubleRamp2m_512",
+    "image": "Desc_RampDouble_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampDouble_C",
+    "recipes_produced_by": [
+      "Recipe_RampDouble_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampDouble_Concrete_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcDoubleRamp1m_512",
+    "image": "Desc_RampDouble_Concrete_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampDouble_Concrete_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_RampDouble_Concrete_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampDouble_Concrete_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcDoubleRamp2m_512",
+    "image": "Desc_RampDouble_Concrete_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampDouble_Concrete_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_RampDouble_Concrete_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampDouble_Concrete_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcDoubleRamp4m_512",
+    "image": "Desc_RampDouble_Concrete_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampDouble_Concrete_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_RampDouble_Concrete_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampDouble_Metal_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_MetalDoubleRamp1m_512",
+    "image": "Desc_RampDouble_Metal_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampDouble_Metal_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_RampDouble_Metal_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampDouble_Metal_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_MetalDoubleRamp2m_512",
+    "image": "Desc_RampDouble_Metal_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampDouble_Metal_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_RampDouble_Metal_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampDouble_Metal_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_MetalDoubleRamp4m_512",
+    "image": "Desc_RampDouble_Metal_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampDouble_Metal_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_RampDouble_Metal_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampDouble_Polished_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishDoubleRamp1m_512",
+    "image": "Desc_RampDouble_Polished_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampDouble_Polished_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_RampDouble_Polished_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampDouble_Polished_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishDoubleRamp2m_512",
+    "image": "Desc_RampDouble_Polished_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampDouble_Polished_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_RampDouble_Polished_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampDouble_Polished_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishDoubleRamp4m_512",
+    "image": "Desc_RampDouble_Polished_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampDouble_Polished_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_RampDouble_Polished_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampInverted_8x1_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitInvertRamp1m_512",
+    "image": "Desc_RampInverted_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampInverted_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_RampInverted_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampInverted_8x1_Corner_01_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitInvURamp1m_512",
+    "image": "Desc_RampInverted_8x1_Corner_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampInverted_8x1_Corner_01_C",
+    "recipes_produced_by": [
+      "Recipe_RampInverted_8x1_Corner_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampInverted_8x1_Corner_02_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitInvDRamp1m_512",
+    "image": "Desc_RampInverted_8x1_Corner_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampInverted_8x1_Corner_02_C",
+    "recipes_produced_by": [
+      "Recipe_RampInverted_8x1_Corner_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampInverted_8x2_01_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitInvertRamp2m_512",
+    "image": "Desc_RampInverted_8x2_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampInverted_8x2_01_C",
+    "recipes_produced_by": [
+      "Recipe_RampInverted_8x2_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampInverted_8x2_Corner_01_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitInvURamp2m_512",
+    "image": "Desc_RampInverted_8x2_Corner_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampInverted_8x2_Corner_01_C",
+    "recipes_produced_by": [
+      "Recipe_RampInverted_8x2_Corner_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampInverted_8x2_Corner_02_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitInvDRamp2m_512",
+    "image": "Desc_RampInverted_8x2_Corner_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampInverted_8x2_Corner_02_C",
+    "recipes_produced_by": [
+      "Recipe_RampInverted_8x2_Corner_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampInverted_8x4_Corner_01_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitInvURamp4m_512",
+    "image": "Desc_RampInverted_8x4_Corner_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampInverted_8x4_Corner_01_C",
+    "recipes_produced_by": [
+      "Recipe_RampInverted_8x4_Corner_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RampInverted_8x4_Corner_02_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitInvDRamp4m_512",
+    "image": "Desc_RampInverted_8x4_Corner_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_RampInverted_8x4_Corner_02_C",
+    "recipes_produced_by": [
+      "Recipe_RampInverted_8x4_Corner_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_8x1_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitRamp1m_512",
+    "image": "Desc_Ramp_8x1_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_8x1_01_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_8x1_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_8x2_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitRamp2m_512",
+    "image": "Desc_Ramp_8x2_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_8x2_01_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_8x2_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_8x4_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitRamp4m_512",
+    "image": "Desc_Ramp_8x4_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_8x4_01_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_8x4_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_8x4_Inverted_01_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitInvertRamp4m_512",
+    "image": "Desc_Ramp_8x4_Inverted_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_8x4_Inverted_01_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_8x4_Inverted_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_8x8x8_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 8 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitDoubleRamp4m_512",
+    "image": "Desc_Ramp_8x8x8_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_8x8x8_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_8x8x8_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_Asphalt_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltRamp8x2_256",
+    "image": "Desc_Ramp_Asphalt_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_Asphalt_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_Asphalt_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_Asphalt_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltRamp8x2_512",
+    "image": "Desc_Ramp_Asphalt_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_Asphalt_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_Asphalt_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_Asphalt_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltRamp8x4_512",
+    "image": "Desc_Ramp_Asphalt_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_Asphalt_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_Asphalt_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_Concrete_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcRamp1m_512",
+    "image": "Desc_Ramp_Concrete_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_Concrete_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_Concrete_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_Concrete_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcRamp2m_512",
+    "image": "Desc_Ramp_Concrete_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_Concrete_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_Concrete_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_Concrete_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcRamp4m_512",
+    "image": "Desc_Ramp_Concrete_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_Concrete_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_Concrete_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_Diagonal_8x1_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitRampDown1m_512",
+    "image": "Desc_Ramp_Diagonal_8x1_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_Diagonal_8x1_01_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_Diagonal_8x1_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_Diagonal_8x1_02_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitRampUp1m_512",
+    "image": "Desc_Ramp_Diagonal_8x1_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_Diagonal_8x1_02_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_Diagonal_8x1_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_Diagonal_8x2_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitRampDown2m_512",
+    "image": "Desc_Ramp_Diagonal_8x2_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_Diagonal_8x2_01_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_Diagonal_8x2_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_Diagonal_8x2_02_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitRampUp2m_512",
+    "image": "Desc_Ramp_Diagonal_8x2_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_Diagonal_8x2_02_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_Diagonal_8x2_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_Diagonal_8x4_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitRampDown4m_512",
+    "image": "Desc_Ramp_Diagonal_8x4_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_Diagonal_8x4_01_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_Diagonal_8x4_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_Diagonal_8x4_02_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitRampUp4m_512",
+    "image": "Desc_Ramp_Diagonal_8x4_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_Diagonal_8x4_02_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_Diagonal_8x4_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_DownCorner_Asphalt_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_Aspha_tRamp8x1_512",
+    "image": "Desc_Ramp_DownCorner_Asphalt_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_DownCorner_Asphalt_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_DownCorner_Asphalt_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_DownCorner_Asphalt_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltRampD8x2_512",
+    "image": "Desc_Ramp_DownCorner_Asphalt_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_DownCorner_Asphalt_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_DownCorner_Asphalt_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_DownCorner_Asphalt_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltRampD8x4_512",
+    "image": "Desc_Ramp_DownCorner_Asphalt_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_DownCorner_Asphalt_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_DownCorner_Asphalt_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_DownCorner_Concrete_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcRampDown1m_512",
+    "image": "Desc_Ramp_DownCorner_Concrete_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_DownCorner_Concrete_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_DownCorner_Concrete_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_DownCorner_Concrete_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcRampDown2m_512",
+    "image": "Desc_Ramp_DownCorner_Concrete_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_DownCorner_Concrete_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_DownCorner_Concrete_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_DownCorner_Concrete_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcRampDown4m_512",
+    "image": "Desc_Ramp_DownCorner_Concrete_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_DownCorner_Concrete_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_DownCorner_Concrete_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_DownCorner_Metal_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelRampDown1m_512",
+    "image": "Desc_Ramp_DownCorner_Metal_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_DownCorner_Metal_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_DownCorner_Metal_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_DownCorner_Metal_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelRampDown2m_512",
+    "image": "Desc_Ramp_DownCorner_Metal_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_DownCorner_Metal_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_DownCorner_Metal_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_DownCorner_Metal_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelRampDown4m_512",
+    "image": "Desc_Ramp_DownCorner_Metal_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_DownCorner_Metal_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_DownCorner_Metal_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_DownCorner_Polished_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishRampDown1m_512",
+    "image": "Desc_Ramp_DownCorner_Polished_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_DownCorner_Polished_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_DownCorner_Polished_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_DownCorner_Polished_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishRampDown2m_512",
+    "image": "Desc_Ramp_DownCorner_Polished_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_DownCorner_Polished_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_DownCorner_Polished_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_DownCorner_Polished_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishRampDown4m_512",
+    "image": "Desc_Ramp_DownCorner_Polished_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_DownCorner_Polished_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_DownCorner_Polished_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_Frame_01_C": {
+    "name": "",
+    "description": "Snaps to other structural buildings. Frames provide a more open factory aesthetic. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RampFrame_512",
+    "image": "Desc_Ramp_Frame_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_Frame_01_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_Frame_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_Frame_Inverted_01_C": {
+    "name": "",
+    "description": "Snaps to other structural buildings. Frames provide a more open factory aesthetic. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RampFrameInverted_512",
+    "image": "Desc_Ramp_Frame_Inverted_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_Frame_Inverted_01_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_Frame_Inverted_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_Metal_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelRamp1m_512",
+    "image": "Desc_Ramp_Metal_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_Metal_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_Metal_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_Metal_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelRamp2m_512",
+    "image": "Desc_Ramp_Metal_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_Metal_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_Metal_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_Metal_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelRamp4m_512",
+    "image": "Desc_Ramp_Metal_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_Metal_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_Metal_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_Polished_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishRamp1m_512",
+    "image": "Desc_Ramp_Polished_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_Polished_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_Polished_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_Polished_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishRamp2m_512",
+    "image": "Desc_Ramp_Polished_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_Polished_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_Polished_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_Polished_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishRamp4m_512",
+    "image": "Desc_Ramp_Polished_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_Polished_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_Polished_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_UpCorner_Asphalt_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltCornerU8x2_256",
+    "image": "Desc_Ramp_UpCorner_Asphalt_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_UpCorner_Asphalt_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_UpCorner_Asphalt_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_UpCorner_Asphalt_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltCornerU8x2_512",
+    "image": "Desc_Ramp_UpCorner_Asphalt_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_UpCorner_Asphalt_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_UpCorner_Asphalt_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_UpCorner_Asphalt_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltCornerU8x4_512",
+    "image": "Desc_Ramp_UpCorner_Asphalt_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_UpCorner_Asphalt_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_UpCorner_Asphalt_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_UpCorner_Concrete_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcRampUp1m_512",
+    "image": "Desc_Ramp_UpCorner_Concrete_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_UpCorner_Concrete_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_UpCorner_Concrete_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_UpCorner_Concrete_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcRampUp2m_512",
+    "image": "Desc_Ramp_UpCorner_Concrete_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_UpCorner_Concrete_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_UpCorner_Concrete_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_UpCorner_Concrete_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcRampUp4m_512",
+    "image": "Desc_Ramp_UpCorner_Concrete_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_UpCorner_Concrete_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_UpCorner_Concrete_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_UpCorner_Metal_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelRampUp1m_512",
+    "image": "Desc_Ramp_UpCorner_Metal_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_UpCorner_Metal_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_UpCorner_Metal_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_UpCorner_Metal_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelRampUp2m_512",
+    "image": "Desc_Ramp_UpCorner_Metal_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_UpCorner_Metal_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_UpCorner_Metal_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_UpCorner_Metal_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelRampUp4m_512",
+    "image": "Desc_Ramp_UpCorner_Metal_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_UpCorner_Metal_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_UpCorner_Metal_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_UpCorner_Polished_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishRampUp1m_512",
+    "image": "Desc_Ramp_UpCorner_Polished_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_UpCorner_Polished_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_UpCorner_Polished_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_UpCorner_Polished_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishRampUp2m_512",
+    "image": "Desc_Ramp_UpCorner_Polished_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_UpCorner_Polished_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_UpCorner_Polished_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ramp_UpCorner_Polished_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Buildings on top of the Ramp snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishRampUp4m_512",
+    "image": "Desc_Ramp_UpCorner_Polished_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ramp_UpCorner_Polished_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_Ramp_UpCorner_Polished_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ResourceSinkCoupon_C": {
+    "name": "AWESOME Coupon",
+    "description": "Virtual currency / research item (nao e um item fisico).",
+    "native_class": "Virtual",
+    "stack_size": 0,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": null,
+    "image": "Desc_ResourceSinkCoupon_C.png",
+    "site_url": null,
+    "site_category": null,
+    "virtual": true,
+    "recipes_produced_by": [],
+    "recipes_consumed_by": []
+  },
+  "Desc_ResourceSinkShop_C": {
+    "name": "",
+    "description": "Redeem your FICSIT Coupons here! For those employees going the extra kilometer we have set aside special bonus milestones and rewards! Get your Coupons in the AWESOME Sink program now! *No refunds possible.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "ResourceSinkShop_512",
+    "image": "Desc_ResourceSinkShop_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ResourceSinkShop_C",
+    "recipes_produced_by": [
+      "Recipe_ResourceSinkShop_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ResourceSink_C": {
+    "name": "",
+    "description": "Got excess resources? Fear not, for FICSIT does not waste! The newly developed AWESOME Sink turns any and all useful parts into research data just as fast as you can supply them! Participating pioneers will be compensated with Coupons that can be spent at the AWESOME Shop.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "ResourceSink_512",
+    "image": "Desc_ResourceSink_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ResourceSink_C",
+    "recipes_produced_by": [
+      "Recipe_ResourceSink_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_A_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x flat",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelRoofFlat_512",
+    "image": "Desc_Roof_A_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_A_01_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_A_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_A_02_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelRoof1m_512",
+    "image": "Desc_Roof_A_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_A_02_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_A_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_A_03_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelRoof2m_512",
+    "image": "Desc_Roof_A_03_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_A_03_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_A_03_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_A_04_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelRoof4m_512",
+    "image": "Desc_Roof_A_04_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_A_04_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_A_04_C"
+    ],
+    "recipes_consumed_by": []
+  }
+}

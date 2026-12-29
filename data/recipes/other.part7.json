@@ -1,0 +1,1862 @@
+{
+  "Recipe_Ramp_Concrete_8x2_C": {
+    "name": "Ramp (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_Concrete_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Foundations_Concrete_C"
+    ]
+  },
+  "Recipe_Ramp_Concrete_8x4_C": {
+    "name": "Ramp (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_Concrete_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Foundations_Concrete_C"
+    ]
+  },
+  "Recipe_Ramp_Diagonal_8x1_01_C": {
+    "name": "Down Corner Ramp (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_Diagonal_8x1_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_DiagonalRamps_C"
+    ]
+  },
+  "Recipe_Ramp_Diagonal_8x1_02_C": {
+    "name": "Up Corner Ramp (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_Diagonal_8x1_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_DiagonalRamps_C"
+    ]
+  },
+  "Recipe_Ramp_Diagonal_8x2_01_C": {
+    "name": "Down Corner Ramp (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_Diagonal_8x2_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_DiagonalRamps_C"
+    ]
+  },
+  "Recipe_Ramp_Diagonal_8x2_02_C": {
+    "name": "Up Corner Ramp (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_Diagonal_8x2_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_DiagonalRamps_C"
+    ]
+  },
+  "Recipe_Ramp_Diagonal_8x4_01_C": {
+    "name": "Down Corner Ramp (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_Diagonal_8x4_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_DiagonalRamps_C"
+    ]
+  },
+  "Recipe_Ramp_Diagonal_8x4_02_C": {
+    "name": "Up Corner Ramp (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_Diagonal_8x4_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_DiagonalRamps_C"
+    ]
+  },
+  "Recipe_Ramp_DownCorner_Asphalt_8x1_C": {
+    "name": "Down Corner Ramp (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_DownCorner_Asphalt_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Asphalt_C"
+    ]
+  },
+  "Recipe_Ramp_DownCorner_Asphalt_8x2_C": {
+    "name": "Down Corner Ramp (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_DownCorner_Asphalt_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Asphalt_C"
+    ]
+  },
+  "Recipe_Ramp_DownCorner_Asphalt_8x4_C": {
+    "name": "Down Corner Ramp (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_DownCorner_Asphalt_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Asphalt_C"
+    ]
+  },
+  "Recipe_Ramp_DownCorner_Concrete_8x1_C": {
+    "name": "Down Corner Ramp (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_DownCorner_Concrete_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Concrete_C"
+    ]
+  },
+  "Recipe_Ramp_DownCorner_Concrete_8x2_C": {
+    "name": "Down Corner Ramp (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_DownCorner_Concrete_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Concrete_C"
+    ]
+  },
+  "Recipe_Ramp_DownCorner_Concrete_8x4_C": {
+    "name": "Down Corner Ramp (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_DownCorner_Concrete_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Concrete_C"
+    ]
+  },
+  "Recipe_Ramp_DownCorner_Metal_8x1_C": {
+    "name": "Down Corner Ramp (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_DownCorner_Metal_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Metal_C"
+    ]
+  },
+  "Recipe_Ramp_DownCorner_Metal_8x2_C": {
+    "name": "Down Corner Ramp (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_DownCorner_Metal_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Metal_C"
+    ]
+  },
+  "Recipe_Ramp_DownCorner_Metal_8x4_C": {
+    "name": "Down Corner Ramp (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_DownCorner_Metal_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Metal_C"
+    ]
+  },
+  "Recipe_Ramp_DownCorner_Polished_8x1_C": {
+    "name": "Down Corner Ramp (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_DownCorner_Polished_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Coated_C"
+    ]
+  },
+  "Recipe_Ramp_DownCorner_Polished_8x2_C": {
+    "name": "Down Corner Ramp (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_DownCorner_Polished_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Coated_C"
+    ]
+  },
+  "Recipe_Ramp_DownCorner_Polished_8x4_C": {
+    "name": "Down Corner Ramp (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_DownCorner_Polished_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Coated_C"
+    ]
+  },
+  "Recipe_Ramp_Frame_01_C": {
+    "name": "Frame Ramp",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_Frame_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_FrameworkFoundations_C"
+    ]
+  },
+  "Recipe_Ramp_Frame_Inverted_01_C": {
+    "name": "Inverted Frame Ramp",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_Frame_Inverted_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_FrameworkFoundations_C"
+    ]
+  },
+  "Recipe_Ramp_Metal_8x1_C": {
+    "name": "Ramp (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_Metal_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Foundations_Metal_C"
+    ]
+  },
+  "Recipe_Ramp_Metal_8x2_C": {
+    "name": "Ramp (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_Metal_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Foundations_Metal_C"
+    ]
+  },
+  "Recipe_Ramp_Metal_8x4_C": {
+    "name": "Ramp (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_Metal_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Foundations_Metal_C"
+    ]
+  },
+  "Recipe_Ramp_Polished_8x1_C": {
+    "name": "Ramp (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_Polished_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Foundations_Coated_C"
+    ]
+  },
+  "Recipe_Ramp_Polished_8x2_C": {
+    "name": "Ramp (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_Polished_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Foundations_Coated_C"
+    ]
+  },
+  "Recipe_Ramp_Polished_8x4_C": {
+    "name": "Ramp (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_Polished_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Foundations_Coated_C"
+    ]
+  },
+  "Recipe_Ramp_UpCorner_Asphalt_8x1_C": {
+    "name": "Up Corner Ramp (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_UpCorner_Asphalt_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Asphalt_C"
+    ]
+  },
+  "Recipe_Ramp_UpCorner_Asphalt_8x2_C": {
+    "name": "Up Corner Ramp (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_UpCorner_Asphalt_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Asphalt_C"
+    ]
+  },
+  "Recipe_Ramp_UpCorner_Asphalt_8x4_C": {
+    "name": "Up Corner Ramp (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_UpCorner_Asphalt_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Asphalt_C"
+    ]
+  },
+  "Recipe_Ramp_UpCorner_Concrete_8x1_C": {
+    "name": "Up Corner Ramp (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_UpCorner_Concrete_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Concrete_C"
+    ]
+  },
+  "Recipe_Ramp_UpCorner_Concrete_8x2_C": {
+    "name": "Up Corner Ramp (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_UpCorner_Concrete_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Concrete_C"
+    ]
+  },
+  "Recipe_Ramp_UpCorner_Concrete_8x4_C": {
+    "name": "Up Corner Ramp (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_UpCorner_Concrete_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Concrete_C"
+    ]
+  },
+  "Recipe_Ramp_UpCorner_Metal_8x1_C": {
+    "name": "Up Corner Ramp (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_UpCorner_Metal_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Metal_C"
+    ]
+  },
+  "Recipe_Ramp_UpCorner_Metal_8x2_C": {
+    "name": "Up Corner Ramp (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_UpCorner_Metal_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Metal_C"
+    ]
+  },
+  "Recipe_Ramp_UpCorner_Metal_8x4_C": {
+    "name": "Up Corner Ramp (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_UpCorner_Metal_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Metal_C"
+    ]
+  },
+  "Recipe_Ramp_UpCorner_Polished_8x1_C": {
+    "name": "Up Corner Ramp (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_UpCorner_Polished_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Coated_C"
+    ]
+  },
+  "Recipe_Ramp_UpCorner_Polished_8x2_C": {
+    "name": "Up Corner Ramp (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_UpCorner_Polished_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Coated_C"
+    ]
+  },
+  "Recipe_Ramp_UpCorner_Polished_8x4_C": {
+    "name": "Up Corner Ramp (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ramp_UpCorner_Polished_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Ramps_Corners_Coated_C"
+    ]
+  },
+  "Recipe_RebarGun_C": {
+    "name": "Rebar Gun",
+    "alternate": false,
+    "duration_s": 60,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 6,
+        "per_min": 6.0
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 16,
+        "per_min": 16.0
+      },
+      {
+        "item": "Desc_IronScrew_C",
+        "amount": 100,
+        "per_min": 100.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_RebarGunProjectile_C",
+        "amount": 1,
+        "per_min": 1.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_ACarapace_2_C"
+    ]
+  },
+  "Recipe_ResourceSinkShop_C": {
+    "name": "AWESOME Shop",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronScrew_C",
+        "amount": 200,
+        "per_min": 12000.0
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 10,
+        "per_min": 600.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_ResourceSinkShop_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_2-5_C"
+    ]
+  },
+  "Recipe_ResourceSink_C": {
+    "name": "AWESOME Sink",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 15,
+        "per_min": 900.0
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 30,
+        "per_min": 1800.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 45,
+        "per_min": 2700.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_ResourceSink_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_2-5_C"
+    ]
+  },
+  "Recipe_Roof_A_01_C": {
+    "name": "Flat Roof",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_A_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Basic_Steel_C"
+    ]
+  },
+  "Recipe_Roof_A_02_C": {
+    "name": "Roof (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_A_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Basic_Steel_C"
+    ]
+  },
+  "Recipe_Roof_A_03_C": {
+    "name": "Roof (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_A_03_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Basic_Steel_C"
+    ]
+  },
+  "Recipe_Roof_A_04_C": {
+    "name": "Roof (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_A_04_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Basic_Steel_C"
+    ]
+  },
+  "Recipe_Roof_Metal_InCorner_01_C": {
+    "name": "Inner Corner Roof (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Metal_InCorner_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Corners_Steel_C"
+    ]
+  },
+  "Recipe_Roof_Metal_InCorner_02_C": {
+    "name": "Inner Corner Roof (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Metal_InCorner_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Corners_Steel_C"
+    ]
+  },
+  "Recipe_Roof_Metal_InCorner_03_C": {
+    "name": "Inner Corner Roof (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Metal_InCorner_03_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Corners_Steel_C"
+    ]
+  },
+  "Recipe_Roof_Metal_OutCorner_01_C": {
+    "name": "Outer Corner Roof (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Metal_OutCorner_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Corners_Steel_C"
+    ]
+  },
+  "Recipe_Roof_Metal_OutCorner_02_C": {
+    "name": "Outer Corner Roof (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Metal_OutCorner_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Corners_Steel_C"
+    ]
+  },
+  "Recipe_Roof_Metal_OutCorner_03_C": {
+    "name": "Outer Corner Roof (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Metal_OutCorner_03_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Corners_Steel_C"
+    ]
+  },
+  "Recipe_Roof_Orange_01_C": {
+    "name": "Flat Roof",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Orange_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Roofs_Basic_C"
+    ]
+  },
+  "Recipe_Roof_Orange_02_C": {
+    "name": "Roof (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Orange_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Roofs_Basic_C"
+    ]
+  },
+  "Recipe_Roof_Orange_03_C": {
+    "name": "Roof (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Orange_03_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Roofs_Basic_C"
+    ]
+  },
+  "Recipe_Roof_Orange_04_C": {
+    "name": "Roof (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Orange_04_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Roofs_Basic_C"
+    ]
+  },
+  "Recipe_Roof_Orange_InCorner_01_C": {
+    "name": "Inner Corner Roof (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Orange_InCorner_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Roofs_Corners_C"
+    ]
+  },
+  "Recipe_Roof_Orange_InCorner_02_C": {
+    "name": "Inner Corner Roof (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Orange_InCorner_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Roofs_Corners_C"
+    ]
+  },
+  "Recipe_Roof_Orange_InCorner_03_C": {
+    "name": "Inner Corner Roof (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Orange_InCorner_03_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Roofs_Corners_C"
+    ]
+  },
+  "Recipe_Roof_Orange_OutCorner_01_C": {
+    "name": "Outer Corner Roof (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Orange_OutCorner_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Roofs_Corners_C"
+    ]
+  }
+}

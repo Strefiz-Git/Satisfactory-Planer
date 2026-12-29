@@ -1,0 +1,163 @@
+{
+  "BP_FlyingBabyCrab_C": {
+    "class_id": "BP_FlyingBabyCrab_C",
+    "category": "fauna",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/BP_FlyingBabyCrab_C/name/Flying+Crab",
+    "name": "Flying Crab",
+    "image_url": "https://static.satisfactory-calculator.com/img/faunaIcons/Char_BabyCrab_C.png?v=1638440041"
+  },
+  "Char_AlphaHog_C": {
+    "class_id": "Char_AlphaHog_C",
+    "category": "fauna",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_HogAlpha_256.png?v=1725286521",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_AlphaHog_C/name/Alpha+Hog",
+    "name": "Alpha Hog"
+  },
+  "Char_BigCrabHatcher_C": {
+    "class_id": "Char_BigCrabHatcher_C",
+    "category": "fauna",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_Hatcher_256.png?v=1725286521",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_BigCrabHatcher_C/name/Big+Flying+Crab+Hatcher",
+    "name": "Big Flying Crab Hatcher"
+  },
+  "Char_CliffHog_C": {
+    "class_id": "Char_CliffHog_C",
+    "category": "fauna",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_CliffHog_256.png?v=1725286522",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_CliffHog_C/name/Cliff+Hog",
+    "name": "Cliff Hog"
+  },
+  "Char_CrabHatcher_C": {
+    "class_id": "Char_CrabHatcher_C",
+    "category": "fauna",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_Hatcher_256.png?v=1725286521",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_CrabHatcher_C/name/Flying+Crab+Hatcher",
+    "name": "Flying Crab Hatcher"
+  },
+  "Char_EliteStinger_C": {
+    "class_id": "Char_EliteStinger_C",
+    "category": "fauna",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_StingerElite_256.png?v=1725286522",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_EliteStinger_C/name/Elite+Stinger",
+    "name": "Elite Stinger"
+  },
+  "Char_Hog_C": {
+    "class_id": "Char_Hog_C",
+    "category": "fauna",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_Hog_256.png?v=1725286521",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_Hog_C/name/Fluffy-tailed+Hog",
+    "name": "Fluffy-tailed Hog"
+  },
+  "Char_Johnny_C": {
+    "class_id": "Char_Johnny_C",
+    "category": "fauna",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_Hog_256.png?v=1725286521",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_Johnny_C/name/Johnny+%27The+Jetpack%27+Hog",
+    "name": "Johnny 'The Jetpack' Hog"
+  },
+  "Char_NonFlyingBird_C": {
+    "class_id": "Char_NonFlyingBird_C",
+    "category": "fauna",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_NonFlyingBird_256.png?v=1725286522",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_NonFlyingBird_C/name/Non+Flying+Bird",
+    "name": "Non Flying Bird"
+  },
+  "Char_NuclearHog_C": {
+    "class_id": "Char_NuclearHog_C",
+    "category": "fauna",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_NuclearHog_256.png?v=1725286522",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_NuclearHog_C/name/Nuclear+Hog",
+    "name": "Nuclear Hog"
+  },
+  "Char_SpaceGiraffe_C": {
+    "class_id": "Char_SpaceGiraffe_C",
+    "category": "fauna",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_SpaceTick_256.png?v=1725286521",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_SpaceGiraffe_C/name/Space+Giraffe-Tick-Penguin-Whale+Thing",
+    "name": "Space Giraffe-Tick-Penguin-Whale Thing"
+  },
+  "Char_SpaceRabbit_C": {
+    "class_id": "Char_SpaceRabbit_C",
+    "category": "fauna",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_LizardDoggo_256.png?v=1725286522",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_SpaceRabbit_C/name/Lizard+Doggo",
+    "name": "Lizard Doggo"
+  },
+  "Char_SpitterAquaticAlpha_C": {
+    "class_id": "Char_SpitterAquaticAlpha_C",
+    "category": "fauna",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_SpitterAquaAlpha_256.png?v=1725286521",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_SpitterAquaticAlpha_C/name/Aquatic+Alpha+Spitter",
+    "name": "Aquatic Alpha Spitter"
+  },
+  "Char_SpitterAquaticSmall_C": {
+    "class_id": "Char_SpitterAquaticSmall_C",
+    "category": "fauna",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_SpitterAqua_256.png?v=1725286520",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_SpitterAquaticSmall_C/name/Aquatic+Spitter",
+    "name": "Aquatic Spitter"
+  },
+  "Char_SpitterDesertAlpha_C": {
+    "class_id": "Char_SpitterDesertAlpha_C",
+    "category": "fauna",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_SpitterDesertAlpha_256.png?v=1725286520",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_SpitterDesertAlpha_C/name/Desert+Alpha+Spitter",
+    "name": "Desert Alpha Spitter"
+  },
+  "Char_SpitterDesertSmall_C": {
+    "class_id": "Char_SpitterDesertSmall_C",
+    "category": "fauna",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_SpitterDesert_256.png?v=1725286521",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_SpitterDesertSmall_C/name/Desert+Spitter",
+    "name": "Desert Spitter"
+  },
+  "Char_SpitterForestAlpha_C": {
+    "class_id": "Char_SpitterForestAlpha_C",
+    "category": "fauna",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_SpitterForestAlpha_256.png?v=1725286520",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_SpitterForestAlpha_C/name/Forest+Alpha+Spitter",
+    "name": "Forest Alpha Spitter"
+  },
+  "Char_SpitterForestRedAlpha_C": {
+    "class_id": "Char_SpitterForestRedAlpha_C",
+    "category": "fauna",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_SpitterRForestAlpha_256.png?v=1725286523",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_SpitterForestRedAlpha_C/name/Red+Forest+Alpha+Spitter",
+    "name": "Red Forest Alpha Spitter"
+  },
+  "Char_SpitterForestRedSmall_C": {
+    "class_id": "Char_SpitterForestRedSmall_C",
+    "category": "fauna",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_SpitterRForest_256.png?v=1725286522",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_SpitterForestRedSmall_C/name/Red+Forest+Spitter",
+    "name": "Red Forest Spitter"
+  },
+  "Char_SpitterForestSmall_C": {
+    "class_id": "Char_SpitterForestSmall_C",
+    "category": "fauna",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_SpitterForest_256.png?v=1725286522",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_SpitterForestSmall_C/name/Forest+Spitter",
+    "name": "Forest Spitter"
+  },
+  "Char_Spitter_Alternative_C": {
+    "class_id": "Char_Spitter_Alternative_C",
+    "category": "fauna",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_Spitter_Alternative_C/name/Green+Alpha+Spitter",
+    "name": "Green Alpha Spitter",
+    "image_url": "https://static.satisfactory-calculator.com/img/faunaIcons/Char_Spitter_Small_C.png?v=1638444933"
+  },
+  "Char_Stinger_C": {
+    "class_id": "Char_Stinger_C",
+    "category": "fauna",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_Stinger_256.png?v=1725286521",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_Stinger_C/name/Big+Stinger",
+    "name": "Big Stinger"
+  },
+  "Char_Stinger_Child_C": {
+    "class_id": "Char_Stinger_Child_C",
+    "category": "fauna",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_StingerChild_256.png?v=1725286521",
+    "site_url": "https://satisfactory-calculator.com/en/fauna/detail/id/Char_Stinger_Child_C/name/Small+Stinger",
+    "name": "Small Stinger"
+  }
+}

@@ -1,0 +1,1897 @@
+{
+  "Build_AlienPowerBuilding_C": {
+    "name": "Alien Power Augmenter",
+    "description": "Generates power based on the total amount of power on the attached power grid. This experimental technology is somehow able to extract power from the Somersloop by blasting it with energy.",
+    "native_class": "FGBuildablePowerBooster",
+    "descriptor": "Desc_AlienPowerBuilding_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 28,
+      "length_m": 28,
+      "height_m": 28
+    },
+    "ports": {
+      "inputs": 1
+    },
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_WAT1_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Motor_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_Computer_C",
+        "amount": 10
+      }
+    ],
+    "icon_texture": "IconDesc_AlienPowerAugmenter_512",
+    "image": "Build_AlienPowerBuilding_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_AlienPowerBuilding_C/name/Alien+Power+Augmenter",
+    "site_category": "buildings"
+  },
+  "Build_AssemblerMk1_C": {
+    "name": "Assembler",
+    "description": "Crafts 2 parts into another part. Can be automated by feeding component parts in via Conveyor Belts connected to the input ports. The resulting parts can be automatically extracted by connecting a Conveyor Belt to the output port.",
+    "native_class": "FGBuildableManufacturer",
+    "descriptor": "Desc_AssemblerMk1_C",
+    "power_consumption_mw": 15,
+    "power_consumption_exponent": 1.321929,
+    "manufacturing_speed": 1,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 2,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 10,
+      "length_m": 15,
+      "height_m": 8
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 1
+    },
+    "power_used_mw_site": 15,
+    "build_cost": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 8
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 4
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 10
+      }
+    ],
+    "icon_texture": "IconDesc_AssemblerMk1_512",
+    "image": "Build_AssemblerMk1_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_AssemblerMk1_C/name/Assembler",
+    "site_category": "buildings"
+  },
+  "Build_Blender_C": {
+    "name": "Blender",
+    "description": "Blends fluids together or combines them with solid parts in a wide variety of processes. Head Lift: 10 m (Allows fluids to be transported 10 meters upwards.) Has both Conveyor Belt and Pipeline input and output ports.",
+    "native_class": "FGBuildableManufacturer",
+    "descriptor": "Desc_Blender_C",
+    "power_consumption_mw": 75,
+    "power_consumption_exponent": 1.321929,
+    "manufacturing_speed": 1,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 4,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 19,
+      "length_m": 16,
+      "height_m": 16
+    },
+    "ports": {
+      "inputs": 4,
+      "outputs": 2
+    },
+    "power_used_mw_site": 75,
+    "build_cost": [
+      {
+        "item": "Desc_Computer_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Motor_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_AluminumCasing_C",
+        "amount": 50
+      }
+    ],
+    "icon_texture": "IconDesc_Blender_512",
+    "image": "Build_Blender_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_Blender_C/name/Blender",
+    "site_category": "buildings"
+  },
+  "Build_BlueprintDesigner_C": {
+    "name": "Blueprint Designer Mk.1",
+    "description": "The Blueprint Designer is used to create custom factory designs and save them as Blueprints. Blueprints can be accessed from the Blueprint tab of the Build Menu. Note that buildings can only be placed in the Blueprint Designer if they are fully within the boundary frame. Dimensions: 32 m x 32 m x 32 m",
+    "native_class": "FGBuildableBlueprintDesigner",
+    "descriptor": "Desc_BlueprintDesigner_C",
+    "power_consumption_mw": null,
+    "power_consumption_exponent": null,
+    "manufacturing_speed": null,
+    "min_potential": null,
+    "max_potential": null,
+    "shard_slots": null,
+    "shard_slot_size": null,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 42,
+      "length_m": 42,
+      "height_m": 42
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 100
+      }
+    ],
+    "icon_texture": "IconDesc_BlueprintDesigner_512",
+    "image": "Build_BlueprintDesigner_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_BlueprintDesigner_C/name/Blueprint+Designer+Mk.1",
+    "site_category": "buildings"
+  },
+  "Build_BlueprintDesigner_MK2_C": {
+    "name": "Blueprint Designer Mk.2",
+    "description": "The Blueprint Designer is used to create custom factory designs and save them as Blueprints. Blueprints can be accessed from the Blueprint tab of the Build Menu. Note that buildings can only be placed in the Blueprint Designer if they are fully within the boundary frame. Dimensions: 40 m x 40 m x 40 m",
+    "native_class": "FGBuildableBlueprintDesigner",
+    "descriptor": "Desc_BlueprintDesigner_MK2_C",
+    "power_consumption_mw": null,
+    "power_consumption_exponent": null,
+    "manufacturing_speed": null,
+    "min_potential": null,
+    "max_potential": null,
+    "shard_slots": null,
+    "shard_slot_size": null,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 50,
+      "length_m": 50,
+      "height_m": 50
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Computer_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 100
+      }
+    ],
+    "icon_texture": "IconDesc_BlueprintDesignerMK2_512",
+    "image": "Build_BlueprintDesigner_MK2_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_BlueprintDesigner_MK2_C/name/Blueprint+Designer+Mk.2",
+    "site_category": "buildings"
+  },
+  "Build_BlueprintDesigner_Mk3_C": {
+    "name": "Blueprint Designer Mk.3",
+    "description": "The Blueprint Designer is used to create custom factory designs and save them as Blueprints. Blueprints can be accessed from the Blueprint tab of the Build Menu. Note that buildings can only be placed in the Blueprint Designer if they are fully within the boundary frame. Dimensions: 48 m x 48 m x 48 m",
+    "native_class": "FGBuildableBlueprintDesigner",
+    "descriptor": null,
+    "power_consumption_mw": null,
+    "power_consumption_exponent": null,
+    "manufacturing_speed": null,
+    "min_potential": null,
+    "max_potential": null,
+    "shard_slots": null,
+    "shard_slot_size": null,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 58,
+      "length_m": 58,
+      "height_m": 58
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_TemporalProcessor_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ModularFrameFused_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_TimeCrystal_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_FicsiteMesh_C",
+        "amount": 100
+      }
+    ],
+    "icon_texture": null,
+    "image": "Build_BlueprintDesigner_Mk3_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_BlueprintDesigner_Mk3_C/name/Blueprint+Designer+Mk.3",
+    "site_category": "buildings"
+  },
+  "Build_CentralStorage_C": {
+    "name": "Dimensional Depot Uploader",
+    "description": "The Dimensional Depot Uploader is used to upload resources to a dimensional storage deposit. From here resources can be used by the Build Gun and Crafting Stations, as if they were in the pioneer Inventory.",
+    "native_class": "FGCentralStorageContainer",
+    "descriptor": "Desc_CentralStorage_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 5,
+      "length_m": 10,
+      "height_m": 8
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 2
+    },
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_WAT2_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 100
+      }
+    ],
+    "icon_texture": "IconDesc_CentralStorage_512",
+    "image": "Build_CentralStorage_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_CentralStorage_C/name/Dimensional+Depot+Uploader",
+    "site_category": "buildings"
+  },
+  "Build_ConstructorMk1_C": {
+    "name": "Constructor",
+    "description": "Crafts 1 part into another part. Can be automated by feeding component parts in via a Conveyor Belt connected to the input port. The resulting parts can be automatically extracted by connecting a Conveyor Belt to the output port.",
+    "native_class": "FGBuildableManufacturer",
+    "descriptor": "Desc_ConstructorMk1_C",
+    "power_consumption_mw": 4,
+    "power_consumption_exponent": 1.321929,
+    "manufacturing_speed": 1,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 1,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 8,
+      "length_m": 10,
+      "height_m": 8
+    },
+    "ports": {
+      "inputs": 1,
+      "outputs": 1
+    },
+    "power_used_mw_site": 4,
+    "build_cost": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 2
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 8
+      }
+    ],
+    "icon_texture": "IconDesc_ConstructorMk1_512",
+    "image": "Build_ConstructorMk1_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_ConstructorMk1_C/name/Constructor",
+    "site_category": "buildings"
+  },
+  "Build_Converter_C": {
+    "name": "Converter",
+    "description": "The Converter harnesses Reanimated SAM to enable precise matter and energy transmutation. Warning: Power usage is very high and unstable.",
+    "native_class": "FGBuildableManufacturerVariablePower",
+    "descriptor": "Desc_Converter_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.321929,
+    "manufacturing_speed": 1,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 2,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 16,
+      "length_m": 16,
+      "height_m": 16
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 2
+    },
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_ModularFrameFused_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_CoolingSystem_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_ModularFrameLightweight_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 100
+      }
+    ],
+    "icon_texture": "IconDesc_Converter_512",
+    "image": "Build_Converter_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_Converter_C/name/Converter",
+    "site_category": "buildings"
+  },
+  "Build_DroneStation_C": {
+    "name": "Drone Port",
+    "description": "Functions as home Port to a single Drone, which transports available input back and forth between its home Port and destination Port. Drone Ports can have one other Port assigned as their transport destination. The Drone Port interface provides delivery details and allows management of Port connections.",
+    "native_class": "FGBuildableDroneStation",
+    "descriptor": "Desc_DroneStation_C",
+    "power_consumption_mw": 100,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 24,
+      "length_m": 24,
+      "height_m": 16
+    },
+    "ports": {
+      "inputs": 1,
+      "outputs": 1
+    },
+    "power_used_mw_site": 100,
+    "build_cost": [
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_HighSpeedConnector_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_AluminumPlate_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_AluminumCasing_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_ModularFrameLightweight_C",
+        "amount": 10
+      }
+    ],
+    "icon_texture": "IconDesc_DronePort_512",
+    "image": "Build_DroneStation_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_DroneStation_C/name/Drone+Port",
+    "site_category": "buildings"
+  },
+  "Build_FluidTruckStation_C": {
+    "name": "Fluid Truck Station",
+    "description": "Sends or receives fluid to/from vehicles. Has 3200 m³ of fluid storage capacity. Always refuels vehicles to maximum capacity if fuel is available. Fuel types can be prioritised.",
+    "native_class": "FGBuildableDockingStation",
+    "descriptor": "Desc_FluidTruckStation_C",
+    "power_consumption_mw": 20,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 18,
+      "length_m": 15,
+      "height_m": 12
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 1
+    },
+    "power_used_mw_site": 20,
+    "build_cost": [
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_Stator_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 50
+      }
+    ],
+    "icon_texture": "IconDesc_TruckStation_Fluid_512",
+    "image": "Build_FluidTruckStation_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_FluidTruckStation_C/name/Fluid+Truck+Station",
+    "site_category": "buildings"
+  },
+  "Build_FoundryMk1_C": {
+    "name": "Foundry",
+    "description": "Smelts 2 resources into alloy ingots. Can be automated by feeding ore in via Conveyor Belts connected to the input ports. The resulting ingots can be automatically extracted by connecting a Conveyor Belt to the output port.",
+    "native_class": "FGBuildableManufacturer",
+    "descriptor": "Desc_FoundryMk1_C",
+    "power_consumption_mw": 16,
+    "power_consumption_exponent": 1.321929,
+    "manufacturing_speed": 1,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 2,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 8,
+      "length_m": 9,
+      "height_m": 9
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 1
+    },
+    "power_used_mw_site": 16,
+    "build_cost": [
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 20
+      }
+    ],
+    "icon_texture": "IconDesc_Foundry_512",
+    "image": "Build_FoundryMk1_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_FoundryMk1_C/name/Foundry",
+    "site_category": "buildings"
+  },
+  "Build_FrackingExtractor_C": {
+    "name": "Resource Well Extractor",
+    "description": "Collects pressurized resources when placed on the activated sub-nodes of a Resource Well. Does not require power. Default Extraction Rate: 60 m³ of fluid per minute. Head Lift: 10 m (Allows fluids to be transported 10 meters upwards.)",
+    "native_class": "FGBuildableFrackingExtractor",
+    "descriptor": "Desc_FrackingExtractor_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.321929,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": 1,
+    "extractor_type": "None",
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 5,
+      "length_m": 5,
+      "height_m": 5
+    },
+    "ports": {
+      "outputs": 1
+    },
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_AluminumCasing_C",
+        "amount": 10
+      }
+    ],
+    "icon_texture": "IconDesc_Extractor_512",
+    "image": "Build_FrackingExtractor_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_FrackingExtractor_C/name/Resource+Well+Extractor",
+    "site_category": "buildings"
+  },
+  "Build_FrackingSmasher_C": {
+    "name": "Resource Well Pressurizer",
+    "description": "Activates a Resource Well by pressurizing the underground resource. Must be placed on a Resource Well. Once activated, Resource Well Extractors can be placed on the surrounding sub-nodes to extract the resource. Requires power. Overclocking increases the output potential of the entire Resource Well.",
+    "native_class": "FGBuildableFrackingActivator",
+    "descriptor": "Desc_FrackingSmasher_C",
+    "power_consumption_mw": 150,
+    "power_consumption_exponent": 1.321929,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": "None",
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 20,
+      "length_m": 20,
+      "height_m": 26
+    },
+    "ports": {
+      "outputs": 1
+    },
+    "power_used_mw_site": 150,
+    "build_cost": [
+      {
+        "item": "Desc_ModularFrameLightweight_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_Motor_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_AluminumPlate_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 100
+      }
+    ],
+    "icon_texture": "IconDesc_Smasher_512",
+    "image": "Build_FrackingSmasher_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_FrackingSmasher_C/name/Resource+Well+Pressurizer",
+    "site_category": "buildings"
+  },
+  "Build_GeneratorBiomass_Automated_C": {
+    "name": "Biomass Burner",
+    "description": "Burns various forms of Biomass to generate electricity for the power grid. Has a Conveyor Belt input port that allows the Biomass supply to be automated. Resource consumption will automatically be lowered to meet power demands.",
+    "native_class": "FGBuildableGeneratorFuel",
+    "descriptor": "Desc_GeneratorBiomass_Automated_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 8,
+      "length_m": 8,
+      "height_m": 10
+    },
+    "ports": {
+      "inputs": 1
+    },
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 25
+      }
+    ],
+    "icon_texture": "BiomassGenerator_512",
+    "image": "Build_GeneratorBiomass_Automated_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_GeneratorBiomass_Automated_C/name/Biomass+Burner",
+    "site_category": "buildings"
+  },
+  "Build_GeneratorCoal_C": {
+    "name": "Coal-Powered Generator",
+    "description": "Burns Coal to boil Water. The steam produced rotates turbines that generate electricity for the power grid. Has Conveyor Belt and Pipeline input ports that allow the Coal and Water supply to be automated. Caution: Always generates power at the set clock speed. Shuts down if fuel requirements are not met.",
+    "native_class": "FGBuildableGeneratorFuel",
+    "descriptor": "Desc_GeneratorCoal_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 10,
+      "length_m": 26,
+      "height_m": 32
+    },
+    "ports": {
+      "inputs": 1
+    },
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 30
+      }
+    ],
+    "icon_texture": "IconDesc_CoalGenerator_512",
+    "image": "Build_GeneratorCoal_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_GeneratorCoal_C/name/Coal-Powered+Generator",
+    "site_category": "buildings"
+  },
+  "Build_GeneratorFuel_C": {
+    "name": "Fuel-Powered Generator",
+    "description": "Consumes Fuel to generate electricity for the power grid. Has a Pipeline input port that allows the Fuel supply to be automated. Caution: Always generates power at the set clock speed. Shuts down if fuel requirements are not met.",
+    "native_class": "FGBuildableGeneratorFuel",
+    "descriptor": "Desc_GeneratorFuel_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 20,
+      "length_m": 20,
+      "height_m": 27
+    },
+    "ports": {
+      "inputs": 1
+    },
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 30
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 50
+      }
+    ],
+    "icon_texture": "FuelGenerator_512",
+    "image": "Build_GeneratorFuel_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_GeneratorFuel_C/name/Fuel-Powered+Generator",
+    "site_category": "buildings"
+  },
+  "Build_GeneratorGeoThermal_C": {
+    "name": "Geothermal Generator",
+    "description": "Harnesses geothermal energy to generate power. Must be built on a Geyser. Caution: Power production fluctuates. Power Production: Impure Geyser: 50-150 MW (100 MW average) Normal Geyser: 100-300 MW (200 MW average) Pure Geyser: 200-600 MW (400 MW average)",
+    "native_class": "FGBuildableGeneratorGeoThermal",
+    "descriptor": "Desc_GeneratorGeoThermal_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 19,
+      "length_m": 20,
+      "height_m": 34
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_HighSpeedConnector_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 250
+      }
+    ],
+    "icon_texture": "GeoThermalPowerGenerator_512",
+    "image": "Build_GeneratorGeoThermal_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_GeneratorGeoThermal_C/name/Geothermal+Generator",
+    "site_category": "buildings"
+  },
+  "Build_GeneratorNuclear_C": {
+    "name": "Nuclear Power Plant",
+    "description": "Consumes Nuclear Fuel Rods and Water to produce electricity for the power grid. Produces Nuclear Waste, which is extracted via the Conveyor Belt output. Caution: Always generates power at the set clock speed. Shuts down if fuel requirements are not met.",
+    "native_class": "FGBuildableGeneratorNuclear",
+    "descriptor": "Desc_GeneratorNuclear_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 38,
+      "length_m": 43,
+      "height_m": 49
+    },
+    "ports": {
+      "inputs": 1,
+      "outputs": 1
+    },
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_ComputerSuper_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_AluminumPlate_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 250
+      }
+    ],
+    "icon_texture": "NuclearPowerplant_512",
+    "image": "Build_GeneratorNuclear_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_GeneratorNuclear_C/name/Nuclear+Power+Plant",
+    "site_category": "buildings"
+  },
+  "Build_HadronCollider_C": {
+    "name": "Particle Accelerator",
+    "description": "Uses electromagnetic fields to propel particles to very high speeds and energies. The specific design allows for a variety of processes, including matter generation and conversion. Warning: Power usage is extremely high and unstable, and varies per recipe.",
+    "native_class": "FGBuildableManufacturerVariablePower",
+    "descriptor": "Desc_HadronCollider_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.321929,
+    "manufacturing_speed": 1,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 4,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 38,
+      "length_m": 24,
+      "height_m": 38
+    },
+    "ports": {
+      "inputs": 3,
+      "outputs": 1
+    },
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_MotorLightweight_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ComputerSuper_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ModularFrameFused_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_CoolingSystem_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 500
+      }
+    ],
+    "icon_texture": "IconDesc_HadronCollider_512",
+    "image": "Build_HadronCollider_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_HadronCollider_C/name/Particle+Accelerator",
+    "site_category": "buildings"
+  },
+  "Build_IndustrialTank_C": {
+    "name": "Industrial Fluid Buffer",
+    "description": "Holds up to 2400 m³ of fluid. Has Pipeline input and output ports.",
+    "native_class": "FGBuildablePipeReservoir",
+    "descriptor": "Desc_IndustrialTank_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 15,
+      "length_m": 15,
+      "height_m": 12
+    },
+    "ports": {
+      "inputs": 1,
+      "outputs": 1
+    },
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 25
+      }
+    ],
+    "icon_texture": "FluidStorageIndustrial_512",
+    "image": "Build_IndustrialTank_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_IndustrialTank_C/name/Industrial+Fluid+Buffer",
+    "site_category": "buildings"
+  },
+  "Build_LookoutTower_C": {
+    "name": "Lookout Tower",
+    "description": "Provides a good vantage point to facilitate factory construction.",
+    "native_class": "FGBuildable",
+    "descriptor": "Desc_LookoutTower_C",
+    "power_consumption_mw": null,
+    "power_consumption_exponent": null,
+    "manufacturing_speed": null,
+    "min_potential": null,
+    "max_potential": null,
+    "shard_slots": null,
+    "shard_slot_size": null,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 9,
+      "length_m": 9,
+      "height_m": 24
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 5
+      }
+    ],
+    "icon_texture": "LookOutTower_512",
+    "image": "Build_LookoutTower_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_LookoutTower_C/name/Lookout+Tower",
+    "site_category": "buildings"
+  },
+  "Build_Mam_C": {
+    "name": "MAM",
+    "description": "The Molecular Analysis Machine is used to analyze new and exotic materials found on alien planets. Through the MAM, R&D will assist pioneers in turning any valuable data into usable research options and new technologies.",
+    "native_class": "FGBuildableMAM",
+    "descriptor": "Desc_Mam_C",
+    "power_consumption_mw": null,
+    "power_consumption_exponent": null,
+    "manufacturing_speed": null,
+    "min_potential": null,
+    "max_potential": null,
+    "shard_slots": null,
+    "shard_slot_size": null,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 5,
+      "length_m": 10,
+      "height_m": 6
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 45
+      }
+    ],
+    "icon_texture": "MAM_512",
+    "image": "Build_Mam_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_Mam_C/name/MAM",
+    "site_category": "buildings"
+  },
+  "Build_ManufacturerMk1_C": {
+    "name": "Manufacturer",
+    "description": "Crafts 3 or 4 parts into another part. Can be automated by feeding component parts in via Conveyor Belts connected to the input ports. The resulting parts can be automatically extracted by connecting a Conveyor Belt to the output port.",
+    "native_class": "FGBuildableManufacturer",
+    "descriptor": "Desc_ManufacturerMk1_C",
+    "power_consumption_mw": 55,
+    "power_consumption_exponent": 1.321929,
+    "manufacturing_speed": 1,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 4,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 20,
+      "length_m": 22,
+      "height_m": 12
+    },
+    "ports": {
+      "inputs": 4,
+      "outputs": 1
+    },
+    "power_used_mw_site": 55,
+    "build_cost": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 50
+      }
+    ],
+    "icon_texture": "IconDesc_Manufacturer_512",
+    "image": "Build_ManufacturerMk1_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_ManufacturerMk1_C/name/Manufacturer",
+    "site_category": "buildings"
+  },
+  "Build_MinerMk1_C": {
+    "name": "Miner Mk.1",
+    "description": "Extracts solid resources from the resource node it is built on. Default extraction rate is 60 resources per minute. Extraction rate varies based on resource node purity. Outputs all extracted resources onto connected Conveyor Belts.",
+    "native_class": "FGBuildableResourceExtractor",
+    "descriptor": "Desc_MinerMk1_C",
+    "power_consumption_mw": 5,
+    "power_consumption_exponent": 1.321929,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": 1,
+    "extractor_type": "Miner",
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 8,
+      "length_m": 14,
+      "height_m": 18
+    },
+    "ports": {
+      "outputs": 1
+    },
+    "power_used_mw_site": 5,
+    "build_cost": [
+      {
+        "item": "BP_ItemDescriptorPortableMiner_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 10
+      }
+    ],
+    "icon_texture": "IconDesc_MinerMk1_512",
+    "image": "Build_MinerMk1_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_MinerMk1_C/name/Miner+Mk.1",
+    "site_category": "buildings"
+  },
+  "Build_MinerMk2_C": {
+    "name": "Miner Mk.2",
+    "description": "Extracts solid resources from the resource node it is built on. Default extraction rate is 120 resources per minute. Extraction rate varies based on resource node purity. Outputs all extracted resources onto connected Conveyor Belts.",
+    "native_class": "FGBuildableResourceExtractor",
+    "descriptor": "Desc_MinerMk2_C",
+    "power_consumption_mw": 15,
+    "power_consumption_exponent": 1.321929,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": 0.5,
+    "extractor_type": "Miner",
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 8,
+      "length_m": 14,
+      "height_m": 18
+    },
+    "ports": {
+      "outputs": 1
+    },
+    "power_used_mw_site": 15,
+    "build_cost": [
+      {
+        "item": "BP_ItemDescriptorPortableMiner_C",
+        "amount": 2
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 10
+      }
+    ],
+    "icon_texture": "IconDesc_MinerMk2_512",
+    "image": "Build_MinerMk2_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_MinerMk2_C/name/Miner+Mk.2",
+    "site_category": "buildings"
+  },
+  "Build_MinerMk3_C": {
+    "name": "Miner Mk.3",
+    "description": "Extracts solid resources from the resource node it is built on. Default extraction rate is 240 resources per minute. Extraction rate varies based on resource node purity. Outputs all extracted resources onto connected Conveyor Belts.",
+    "native_class": "FGBuildableResourceExtractor",
+    "descriptor": "Desc_MinerMk3_C",
+    "power_consumption_mw": 45,
+    "power_consumption_exponent": 1.321929,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": 0.25,
+    "extractor_type": "Miner",
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 8,
+      "length_m": 14,
+      "height_m": 18
+    },
+    "ports": {
+      "outputs": 1
+    },
+    "power_used_mw_site": 45,
+    "build_cost": [
+      {
+        "item": "BP_ItemDescriptorPortableMiner_C",
+        "amount": 3
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_ComputerSuper_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_ModularFrameFused_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_MotorLightweight_C",
+        "amount": 3
+      }
+    ],
+    "icon_texture": "IconDesc_MinerMk3_512",
+    "image": "Build_MinerMk3_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_MinerMk3_C/name/Miner+Mk.3",
+    "site_category": "buildings"
+  },
+  "Build_OilPump_C": {
+    "name": "Oil Extractor",
+    "description": "Extracts Crude Oil when built on an oil node. Extraction rates vary based on node purity. Default Extraction Rate: 120 m³ of oil per minute. Head Lift: 10 m (Allows fluids to be transported 10 meters upwards.)",
+    "native_class": "FGBuildableResourceExtractor",
+    "descriptor": "Desc_OilPump_C",
+    "power_consumption_mw": 40,
+    "power_consumption_exponent": 1.321929,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": 1,
+    "extractor_type": "None",
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 8,
+      "length_m": 14,
+      "height_m": 20
+    },
+    "ports": {
+      "outputs": 1
+    },
+    "power_used_mw_site": 40,
+    "build_cost": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 60
+      }
+    ],
+    "icon_texture": "OilPump_512",
+    "image": "Build_OilPump_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_OilPump_C/name/Oil+Extractor",
+    "site_category": "buildings"
+  },
+  "Build_OilRefinery_C": {
+    "name": "Refinery",
+    "description": "Refines fluid and/or solid parts into other parts. Head Lift: 10 m (Allows fluids to be transported 10 meters upwards.) Has both Conveyor Belt and Pipeline input and output ports so that a wide range of recipes can be automated.",
+    "native_class": "FGBuildableManufacturer",
+    "descriptor": "Desc_OilRefinery_C",
+    "power_consumption_mw": 30,
+    "power_consumption_exponent": 1.321929,
+    "manufacturing_speed": 1,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 2,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 10,
+      "length_m": 20,
+      "height_m": 31
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 2
+    },
+    "power_used_mw_site": 30,
+    "build_cost": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 30
+      },
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 20
+      }
+    ],
+    "icon_texture": "IconDesc_OilRefinery_512",
+    "image": "Build_OilRefinery_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_OilRefinery_C/name/Refinery",
+    "site_category": "buildings"
+  },
+  "Build_Packager_C": {
+    "name": "Packager",
+    "description": "Packages and unpackages fluids. Head Lift: 10 m (Allows fluids to be transported 10 meters upwards.) Has both Conveyor Belt and Pipeline input and output ports so that a wide range of recipes can be automated.",
+    "native_class": "FGBuildableManufacturer",
+    "descriptor": "Desc_Packager_C",
+    "power_consumption_mw": 10,
+    "power_consumption_exponent": 1.321929,
+    "manufacturing_speed": 1,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 8,
+      "length_m": 8,
+      "height_m": 12
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 2
+    },
+    "power_used_mw_site": 10,
+    "build_cost": [
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 10
+      }
+    ],
+    "icon_texture": "IconDesc_Packager_512",
+    "image": "Build_Packager_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_Packager_C/name/Packager",
+    "site_category": "buildings"
+  },
+  "Build_PipeStorageTank_C": {
+    "name": "Fluid Buffer",
+    "description": "Holds up to 400 m³ of fluid. Has Pipeline input and output ports.",
+    "native_class": "FGBuildablePipeReservoir",
+    "descriptor": "Desc_PipeStorageTank_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 4,
+      "length_m": 4,
+      "height_m": 8
+    },
+    "ports": {
+      "inputs": 1,
+      "outputs": 1
+    },
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 5
+      }
+    ],
+    "icon_texture": "IconDesc_FluidStorage_512",
+    "image": "Build_PipeStorageTank_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_PipeStorageTank_C/name/Fluid+Buffer",
+    "site_category": "buildings"
+  },
+  "Build_PortalPotty_C": {
+    "name": "SPWN",
+    "description": "The SAM-based Portable Waste Network can be placed down and used to set an alternative respawn point from the HUB. Upon fatal accidents, pioneers will respawn at their closest respawn point.",
+    "native_class": "FGBuildable",
+    "descriptor": "Desc_PortalPotty_C",
+    "power_consumption_mw": null,
+    "power_consumption_exponent": null,
+    "manufacturing_speed": null,
+    "min_potential": null,
+    "max_potential": null,
+    "shard_slots": null,
+    "shard_slot_size": null,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 2,
+      "length_m": 2,
+      "height_m": 3
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_GenericBiomass_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_SAMIngot_C",
+        "amount": 20
+      }
+    ],
+    "icon_texture": "IconDesc_PortableToilet_512",
+    "image": "Build_PortalPotty_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_PortalPotty_C/name/SPWN",
+    "site_category": "buildings"
+  },
+  "Build_PowerStorageMk1_C": {
+    "name": "Power Storage",
+    "description": "Connects to a power grid to store excess power produced. The stored power can be harnessed if power grid consumption exceeds production. Storage Capacity: 100 MWh (100 MW for 1 hour) Maximum Charge Rate: 100 MW Maximum Discharge Rate: Unlimited",
+    "native_class": "FGBuildablePowerStorage",
+    "descriptor": "Desc_PowerStorageMk1_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 6,
+      "length_m": 6,
+      "height_m": 12
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 100
+      }
+    ],
+    "icon_texture": "IconDesc_PowerStorage_512",
+    "image": "Build_PowerStorageMk1_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_PowerStorageMk1_C/name/Power+Storage",
+    "site_category": "buildings"
+  },
+  "Build_QuantumEncoder_C": {
+    "name": "Quantum Encoder",
+    "description": "The Quantum Encoder uses Excited Photonic Matter to produce the most complex of parts, controlling development up to the quantum level. Warning: Power usage is extremely high and unstable.",
+    "native_class": "FGBuildableManufacturerVariablePower",
+    "descriptor": "Desc_QuantumEncoder_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.321929,
+    "manufacturing_speed": 1,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 4,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 22,
+      "length_m": 48,
+      "height_m": 8
+    },
+    "ports": {
+      "inputs": 4,
+      "outputs": 2
+    },
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_MotorLightweight_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_ComputerSuper_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_CoolingSystem_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_TimeCrystal_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_FicsiteMesh_C",
+        "amount": 100
+      }
+    ],
+    "icon_texture": "IconDesc_QuantumEncoder_512",
+    "image": "Build_QuantumEncoder_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_QuantumEncoder_C/name/Quantum+Encoder",
+    "site_category": "buildings"
+  },
+  "Build_RadarTower_C": {
+    "name": "Radar Tower",
+    "description": "Scans the surrounding area to display additional information on the Map. Information revealed on the Map includes: - Resource node locations - Terrain data - Flora & fauna information - Notable signal readings",
+    "native_class": "FGBuildableRadarTower",
+    "descriptor": "Desc_RadarTower_C",
+    "power_consumption_mw": 30,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 10,
+      "length_m": 10,
+      "height_m": 118
+    },
+    "ports": null,
+    "power_used_mw_site": 30,
+    "build_cost": [
+      {
+        "item": "Desc_Computer_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_CrystalOscillator_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 100
+      }
+    ],
+    "icon_texture": "RadarTower_512",
+    "image": "Build_RadarTower_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_RadarTower_C/name/Radar+Tower",
+    "site_category": "buildings"
+  },
+  "Build_ResourceSinkShop_C": {
+    "name": "AWESOME Shop",
+    "description": "Redeem your FICSIT Coupons here! For those employees going the extra kilometer we have set aside special bonus milestones and rewards! Get your Coupons in the AWESOME Sink program now! *No refunds possible.",
+    "native_class": "FGBuildableResourceSinkShop",
+    "descriptor": "Desc_ResourceSinkShop_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 4,
+      "length_m": 6,
+      "height_m": 4
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_IronScrew_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 10
+      }
+    ],
+    "icon_texture": "ResourceSinkShop_512",
+    "image": "Build_ResourceSinkShop_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_ResourceSinkShop_C/name/AWESOME+Shop",
+    "site_category": "buildings"
+  },
+  "Build_ResourceSink_C": {
+    "name": "AWESOME Sink",
+    "description": "Got excess resources? Fear not, for FICSIT does not waste! The newly developed AWESOME Sink turns any and all useful parts into research data just as fast as you can supply them! Participating pioneers will be compensated with Coupons that can be spent at the AWESOME Shop.",
+    "native_class": "FGBuildableResourceSink",
+    "descriptor": "Desc_ResourceSink_C",
+    "power_consumption_mw": 30,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 16,
+      "length_m": 13,
+      "height_m": 24
+    },
+    "ports": {
+      "inputs": 1
+    },
+    "power_used_mw_site": 30,
+    "build_cost": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 30
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 45
+      }
+    ],
+    "icon_texture": "ResourceSink_512",
+    "image": "Build_ResourceSink_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_ResourceSink_C/name/AWESOME+Sink",
+    "site_category": "buildings"
+  },
+  "Build_SmelterMk1_C": {
+    "name": "Smelter",
+    "description": "Smelts ore into ingots. Can be automated by feeding ore in via a Conveyor Belt connected to the input port. The resulting ingots can be automatically extracted by connecting a Conveyor Belt to the output port.",
+    "native_class": "FGBuildableManufacturer",
+    "descriptor": "Desc_SmelterMk1_C",
+    "power_consumption_mw": 4,
+    "power_consumption_exponent": 1.321929,
+    "manufacturing_speed": 1,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 6,
+      "length_m": 9,
+      "height_m": 10
+    },
+    "ports": {
+      "inputs": 1,
+      "outputs": 1
+    },
+    "power_used_mw_site": 4,
+    "build_cost": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 8
+      }
+    ],
+    "icon_texture": "IconDesc_SmelterMk1_512",
+    "image": "Build_SmelterMk1_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_SmelterMk1_C/name/Smelter",
+    "site_category": "buildings"
+  },
+  "Build_SpaceElevator_C": {
+    "name": "Space Elevator",
+    "description": "Requires deliveries of special Project Parts to complete Project Assembly Phases. Completing these Phases will unlock new Tiers in the HUB Terminal.",
+    "native_class": "FGBuildableSpaceElevator",
+    "descriptor": "Desc_SpaceElevator_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 54,
+      "length_m": 54,
+      "height_m": 118
+    },
+    "ports": {
+      "inputs": 6
+    },
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 500
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 250
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 400
+      }
+    ],
+    "icon_texture": "SpaceElevator_512",
+    "image": "Build_SpaceElevator_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_SpaceElevator_C/name/Space+Elevator",
+    "site_category": "buildings"
+  },
+  "Build_StackableShelf_C": {
+    "name": "Basic Shelf Unit",
+    "description": "A stackable shelf. Each one can hold two Personal Storage Boxes.",
+    "native_class": "FGBuildableStackableShelf",
+    "descriptor": "Desc_StackableShelf_C",
+    "power_consumption_mw": null,
+    "power_consumption_exponent": null,
+    "manufacturing_speed": null,
+    "min_potential": null,
+    "max_potential": null,
+    "shard_slots": null,
+    "shard_slot_size": null,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 4,
+      "length_m": 2,
+      "height_m": 2
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 1
+      }
+    ],
+    "icon_texture": "IconDesc_StackableShelf_512",
+    "image": "Build_StackableShelf_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_StackableShelf_C/name/Basic+Shelf+Unit",
+    "site_category": "buildings"
+  }
+}

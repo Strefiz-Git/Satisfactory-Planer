@@ -1,0 +1,1818 @@
+{
+  "BP_EquipmentDescriptorCandyCane_C": {
+    "name": "Candy Cane Basher",
+    "description": "Self-defense is now not only fun, but also delicious for the target! Do not lick or consume.",
+    "native_class": "FGEquipmentDescriptor",
+    "stack_size": 1,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 7850,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_CaneEquipment_256",
+    "image": "BP_EquipmentDescriptorCandyCane_C.png",
+    "site_url": null,
+    "site_category": null,
+    "recipes_produced_by": [
+      "Recipe_CandyCaneBasher_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Build_SteelWall_8x4_C": {
+    "name": "Tilted Wall (4 m)",
+    "description": "",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": null,
+    "image": "Build_SteelWall_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": null,
+    "recipes_produced_by": [],
+    "recipes_consumed_by": []
+  },
+  "Desc_AlienPowerBuilding_C": {
+    "name": "",
+    "description": "Generates power based on the total amount of power on the attached power grid. This experimental technology is somehow able to extract power from the Somersloop by blasting it with energy.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AlienPowerAugmenter_512",
+    "image": "Desc_AlienPowerBuilding_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_AlienPowerBuilding_C",
+    "recipes_produced_by": [
+      "Recipe_AlienPowerBuilding_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_AssemblerMk1_C": {
+    "name": "",
+    "description": "Crafts 2 parts into another part. Can be automated by feeding component parts in via Conveyor Belts connected to the input ports. The resulting parts can be automatically extracted by connecting a Conveyor Belt to the output port.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AssemblerMk1_512",
+    "image": "Desc_AssemblerMk1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_AssemblerMk1_C",
+    "recipes_produced_by": [
+      "Recipe_AssemblerMk1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Barrier_Corner_C": {
+    "name": "",
+    "description": "Creates a safer and more efficient working environment.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoadBarrier_512",
+    "image": "Desc_Barrier_Corner_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Barrier_Corner_C",
+    "recipes_produced_by": [
+      "Recipe_Barrier_Corner_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Barrier_Low_01_C": {
+    "name": "",
+    "description": "Creates a safer and more efficient working environment.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_LowBarrier_512",
+    "image": "Desc_Barrier_Low_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Barrier_Low_01_C",
+    "recipes_produced_by": [
+      "Recipe_Barrier_Low_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Barrier_Tall_01_C": {
+    "name": "",
+    "description": "Creates a safer and more efficient working environment.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_TallBarrier_512",
+    "image": "Desc_Barrier_Tall_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Barrier_Tall_01_C",
+    "recipes_produced_by": [
+      "Recipe_Barrier_Tall_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Beam_C": {
+    "name": "",
+    "description": "Snaps to other Beams and various other structural buildings. Beams support multiple build modes for different use cases.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_Beam_512",
+    "image": "Desc_Beam_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Beam_C",
+    "recipes_produced_by": [
+      "Recipe_Beam_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Beam_Cable_C": {
+    "name": "",
+    "description": "Snaps to other Beams and various other structural buildings. Beams support multiple build modes for different use cases.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_CableBeam_512",
+    "image": "Desc_Beam_Cable_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Beam_Cable_C",
+    "recipes_produced_by": [
+      "Recipe_Beam_Cable_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Beam_Cable_Cluster_C": {
+    "name": "",
+    "description": "Snaps to other Beams and various other structural buildings. Beams support multiple build modes for different use cases.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ClusterCableBeam_512",
+    "image": "Desc_Beam_Cable_Cluster_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Beam_Cable_Cluster_C",
+    "recipes_produced_by": [
+      "Recipe_Beam_Cable_Cluster_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Beam_Concrete_C": {
+    "name": "",
+    "description": "Snaps to other Beams and various other structural buildings. Beams support multiple build modes for different use cases.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoundedConcretePillar_512",
+    "image": "Desc_Beam_Concrete_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Beam_Concrete_C",
+    "recipes_produced_by": [
+      "Recipe_Beam_Concrete_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Beam_Connector_C": {
+    "name": "",
+    "description": "Hides seams and makes Beam connections more visually pleasing.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_BeamConnector_512",
+    "image": "Desc_Beam_Connector_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Beam_Connector_C",
+    "recipes_produced_by": [
+      "Recipe_Beam_Connector_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Beam_Connector_Double_C": {
+    "name": "",
+    "description": "Hides seams and makes Beam connections more visually pleasing.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_BeamConnectorDouble_512",
+    "image": "Desc_Beam_Connector_Double_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Beam_Connector_Double_C",
+    "recipes_produced_by": [
+      "Recipe_Beam_Connector_Double_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Beam_Cross_C": {
+    "name": "",
+    "description": "Snaps to other Beams and various other structural buildings. Beams support multiple build modes for different use cases.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_CrossBeam_512",
+    "image": "Desc_Beam_Cross_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Beam_Cross_C",
+    "recipes_produced_by": [
+      "Recipe_Beam_Cross_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Beam_H_C": {
+    "name": "",
+    "description": "Snaps to other Beams and various other structural buildings. Beams support multiple build modes for different use cases.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_HBeam_512",
+    "image": "Desc_Beam_H_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Beam_H_C",
+    "recipes_produced_by": [
+      "Recipe_Beam_H_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Beam_Painted_C": {
+    "name": "",
+    "description": "Snaps to other Beams and various other structural buildings. Beams support multiple build modes for different use cases.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_BeamPainted_512",
+    "image": "Desc_Beam_Painted_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Beam_Painted_C",
+    "recipes_produced_by": [
+      "Recipe_Beam_Painted_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Beam_Shelf_C": {
+    "name": "",
+    "description": "Snaps to other Beams and various other structural buildings. Beams support multiple build modes for different use cases.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ShelfBeam_512",
+    "image": "Desc_Beam_Shelf_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Beam_Shelf_C",
+    "recipes_produced_by": [
+      "Recipe_Beam_Shelf_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Beam_Support_C": {
+    "name": "",
+    "description": "Snaps to Beams and various other structural buildings. Used to aesthetically connect beams to surfaces.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_BeamSupport_512",
+    "image": "Desc_Beam_Support_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Beam_Support_C",
+    "recipes_produced_by": [
+      "Recipe_Beam_Support_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_BigGarageDoor_16x8_C": {
+    "name": "",
+    "description": "An automatic roll-up gate large enough for all commonly used FICSIT vehicles to fit through. Gate settings can be configured. Snaps to Foundations and Walls. Size: 8 m x 16 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_GarageDoor_512",
+    "image": "Desc_BigGarageDoor_16x8_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_BigGarageDoor_16x8_C",
+    "recipes_produced_by": [
+      "Recipe_BigGarageDoor_16x8_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_BigGarageDoor_16x8_Concrete_C": {
+    "name": "",
+    "description": "An automatic roll-up gate large enough for all commonly used FICSIT vehicles to fit through. Gate settings can be configured. Snaps to Foundations and Walls. Size: 8 m x 16 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_GarageDoorConcrete_512",
+    "image": "Desc_BigGarageDoor_16x8_Concrete_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_BigGarageDoor_16x8_Concrete_C",
+    "recipes_produced_by": [
+      "Recipe_BigGarageDoor_16x8_Concrete_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_BigGarageDoor_16x8_Steel_C": {
+    "name": "",
+    "description": "An automatic roll-up gate large enough for all commonly used FICSIT vehicles to fit through. Gate settings can be configured. Snaps to Foundations and Walls. Size: 8 m x 16 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_GarageDoorSteel_513",
+    "image": "Desc_BigGarageDoor_16x8_Steel_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_BigGarageDoor_16x8_Steel_C",
+    "recipes_produced_by": [
+      "Recipe_BigGarageDoor_16x8_Steel_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Blender_C": {
+    "name": "",
+    "description": "Blends fluids together or combines them with solid parts in a wide variety of processes. Head Lift: 10 m (Allows fluids to be transported 10 meters upwards.) Has both Conveyor Belt and Pipeline input and output ports.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_Blender_512",
+    "image": "Desc_Blender_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Blender_C",
+    "recipes_produced_by": [
+      "Recipe_Blender_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_BlueprintDesigner_C": {
+    "name": "",
+    "description": "The Blueprint Designer is used to create custom factory designs and save them as Blueprints. Blueprints can be accessed from the Blueprint tab of the Build Menu. Note that buildings can only be placed in the Blueprint Designer if they are fully within the boundary frame. Dimensions: 32 m x 32 m x 32 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_BlueprintDesigner_512",
+    "image": "Desc_BlueprintDesigner_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_BlueprintDesigner_C",
+    "recipes_produced_by": [
+      "Recipe_BlueprintDesigner_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_BlueprintDesigner_MK2_C": {
+    "name": "",
+    "description": "The Blueprint Designer is used to create custom factory designs and save them as Blueprints. Blueprints can be accessed from the Blueprint tab of the Build Menu. Note that buildings can only be placed in the Blueprint Designer if they are fully within the boundary frame. Dimensions: 40 m x 40 m x 40 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_BlueprintDesignerMK2_512",
+    "image": "Desc_BlueprintDesigner_MK2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_BlueprintDesigner_MK2_C",
+    "recipes_produced_by": [
+      "Recipe_BlueprintDesigner_Mk2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_BlueprintDesigner_MK3_C": {
+    "name": "",
+    "description": "",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_BlueprintDesignerMK3_512",
+    "image": "Desc_BlueprintDesigner_MK3_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": null,
+    "recipes_produced_by": [
+      "Recipe_BlueprintDesigner_Mk3_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_CandyCaneDecor_C": {
+    "name": "",
+    "description": "A giant Candy Cane decoration. - Not for consumption. - Do not inhale close to it without appropriate protection. - Do not put in your eyes. - Keep away from overly curious wildlife.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_CandyCaneDecor_512",
+    "image": "Desc_CandyCaneDecor_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_CandyCaneDecor_C",
+    "recipes_produced_by": [
+      "Recipe_CandyCaneDecor_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_CatwalkCross_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walkways. Specifically designed for humans to walk on.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_CatwalkCross_512",
+    "image": "Desc_CatwalkCross_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_CatwalkCross_C",
+    "recipes_produced_by": [
+      "Recipe_Catwalk_Cross_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_CatwalkRamp_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walkways. Specifically designed for humans to walk on.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_CatwalkRamp_512",
+    "image": "Desc_CatwalkRamp_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_CatwalkRamp_C",
+    "recipes_produced_by": [
+      "Recipe_Catwalk_Ramp_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_CatwalkStairs_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walkways. Specifically designed for humans to walk on.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_CatwalkStairs_512",
+    "image": "Desc_CatwalkStairs_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_CatwalkStairs_C",
+    "recipes_produced_by": [
+      "Recipe_Catwalk_Stairs_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_CatwalkStraight_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walkways. Specifically designed for humans to walk on.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_CatwalkStraight_512",
+    "image": "Desc_CatwalkStraight_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_CatwalkStraight_C",
+    "recipes_produced_by": [
+      "Recipe_Catwalk_Straight_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_CatwalkT_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walkways. Specifically designed for humans to walk on.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_CatwalkT_512",
+    "image": "Desc_CatwalkT_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_CatwalkT_C",
+    "recipes_produced_by": [
+      "Recipe_Catwalk_T_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_CatwalkTurn_C": {
+    "name": "",
+    "description": "",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_CatwalkTurn_512",
+    "image": "Desc_CatwalkTurn_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": null,
+    "recipes_produced_by": [
+      "Recipe_Catwalk_Turn_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_CeilingLight_C": {
+    "name": "",
+    "description": "Lights up indoor factory spaces when placed on ceilings. Light color and intensity can be adjusted via a Light Control Panel. Allows for up to 2 Power Line connections.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_CeilingLight_512",
+    "image": "Desc_CeilingLight_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_CeilingLight_C",
+    "recipes_produced_by": [
+      "Recipe_CeilingLight_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_CentralStorage_C": {
+    "name": "",
+    "description": "The Dimensional Depot Uploader is used to upload resources to a dimensional storage deposit. From here resources can be used by the Build Gun and Crafting Stations, as if they were in the pioneer Inventory.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 1,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_CentralStorage_512",
+    "image": "Desc_CentralStorage_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_CentralStorage_C",
+    "recipes_produced_by": [
+      "Recipe_CentralStorage_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ChainLinkFence_C": {
+    "name": "",
+    "description": "Creates a safer and more efficient working environment.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ChainLinkFence_512",
+    "image": "Desc_ChainLinkFence_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ChainLinkFence_C",
+    "recipes_produced_by": [
+      "Recipe_ChainLinkFence_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Concrete_Barrier_01_C": {
+    "name": "",
+    "description": "Creates a safer and more efficient working environment.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcreteBarrier_512",
+    "image": "Desc_Concrete_Barrier_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Concrete_Barrier_01_C",
+    "recipes_produced_by": [
+      "Recipe_Concrete_Barrier_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConstructorMk1_C": {
+    "name": "",
+    "description": "Crafts 1 part into another part. Can be automated by feeding component parts in via a Conveyor Belt connected to the input port. The resulting parts can be automatically extracted by connecting a Conveyor Belt to the output port.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConstructorMk1_512",
+    "image": "Desc_ConstructorMk1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConstructorMk1_C",
+    "recipes_produced_by": [
+      "Recipe_ConstructorMk1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Converter_C": {
+    "name": "",
+    "description": "The Converter harnesses Reanimated SAM to enable precise matter and energy transmutation. Warning: Power usage is very high and unstable.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_Converter_512",
+    "image": "Desc_Converter_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Converter_C",
+    "recipes_produced_by": [
+      "Recipe_Converter_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorAttachmentMergerPriority_C": {
+    "name": "",
+    "description": "Merges up to three Conveyor Belts into one. Inputs can be prioritized to always be merged before others.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PriorityMerger_512",
+    "image": "Desc_ConveyorAttachmentMergerPriority_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorAttachmentMergerPriority_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorAttachmentMergerPriority_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorAttachmentMerger_C": {
+    "name": "",
+    "description": "Merges up to three Conveyor Belts into one.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConveyorMerger_512",
+    "image": "Desc_ConveyorAttachmentMerger_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorAttachmentMerger_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorAttachmentMerger_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorAttachmentSplitterProgrammable_C": {
+    "name": "",
+    "description": "Splits one Conveyor Belt into two or three. Multiple filters can be set for each output to allow specific parts to pass through.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ProgrammableSplitter_512",
+    "image": "Desc_ConveyorAttachmentSplitterProgrammable_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorAttachmentSplitterProgrammable_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorAttachmentSplitterProgrammable_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorAttachmentSplitterSmart_C": {
+    "name": "",
+    "description": "Splits one Conveyor Belt into two or three. A filter can be set for each output to allow a specific part to pass through.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SmartSplitter_512",
+    "image": "Desc_ConveyorAttachmentSplitterSmart_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorAttachmentSplitterSmart_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorAttachmentSplitterSmart_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorAttachmentSplitter_C": {
+    "name": "",
+    "description": "Splits one Conveyor Belt into two or three. Useful for diverting parts and resources away from backlogged Conveyor Belts.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConveyorSplitter_512",
+    "image": "Desc_ConveyorAttachmentSplitter_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorAttachmentSplitter_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorAttachmentSplitter_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorBeltMk1_C": {
+    "name": "",
+    "description": "Transports up to 60 resources per minute. Used to move resources between buildings.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "ConveyorMk1_512",
+    "image": "Desc_ConveyorBeltMk1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorBeltMk1_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorBeltMk1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorBeltMk2_C": {
+    "name": "",
+    "description": "Transports up to 120 resources per minute. Used to move resources between buildings.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "ConveyorMk2_512",
+    "image": "Desc_ConveyorBeltMk2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorBeltMk2_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorBeltMk2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorBeltMk3_C": {
+    "name": "",
+    "description": "Transports up to 270 resources per minute. Used to move resources between buildings.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "ConveyorMk3_512",
+    "image": "Desc_ConveyorBeltMk3_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorBeltMk3_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorBeltMk3_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorBeltMk4_C": {
+    "name": "",
+    "description": "Transports up to 480 resources per minute. Used to move resources between buildings.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "ConveyorMk4_512",
+    "image": "Desc_ConveyorBeltMk4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorBeltMk4_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorBeltMk4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorBeltMk5_C": {
+    "name": "",
+    "description": "Transports up to 780 resources per minute. Used to move resources between buildings.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "ConveyorMk5_512",
+    "image": "Desc_ConveyorBeltMk5_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorBeltMk5_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorBeltMk5_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorBeltMk6_C": {
+    "name": "",
+    "description": "Transports up to 1200 resources per minute. Used to move resources between buildings.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "ConveyorMk6_512",
+    "image": "Desc_ConveyorBeltMk6_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorBeltMk6_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorBeltMk6_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorCeilingAttachment_C": {
+    "name": "",
+    "description": "Attaches to ceilings and other ceiling mounts. Useful for routing Conveyor Belts more precisely and over long distances.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConvCeilingAttachment_512",
+    "image": "Desc_ConveyorCeilingAttachment_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorCeilingAttachment_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorCeilingAttachment_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorLiftMk1_C": {
+    "name": "",
+    "description": "Transports up to 60 resources per minute. Used to move resources between floors.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "ConveyorLiftMK1_512",
+    "image": "Desc_ConveyorLiftMk1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorLiftMk1_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorLiftMk1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorLiftMk2_C": {
+    "name": "",
+    "description": "Transports up to 120 resources per minute. Used to move resources between floors.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "ConveyorLiftMK2_512",
+    "image": "Desc_ConveyorLiftMk2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorLiftMk2_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorLiftMk2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorLiftMk3_C": {
+    "name": "",
+    "description": "Transports up to 270 resources per minute. Used to move resources between floors.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "ConveyorLiftMK3_512",
+    "image": "Desc_ConveyorLiftMk3_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorLiftMk3_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorLiftMk3_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorLiftMk4_C": {
+    "name": "",
+    "description": "Transports up to 480 resources per minute. Used to move resources between floors.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "ConveyorLiftMK4_512",
+    "image": "Desc_ConveyorLiftMk4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorLiftMk4_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorLiftMk4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorLiftMk5_C": {
+    "name": "",
+    "description": "Transports up to 780 resources per minute. Used to move resources between floors.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "ConveyorLiftMK5_512",
+    "image": "Desc_ConveyorLiftMk5_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorLiftMk5_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorLiftMk5_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorLiftMk6_C": {
+    "name": "",
+    "description": "Transports up to 1200 resources per minute. Used to move resources between floors.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "ConveyorLiftMK6_512",
+    "image": "Desc_ConveyorLiftMk6_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorLiftMk6_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorLiftMk6_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorMonitor_C": {
+    "name": "",
+    "description": "Attaches to Conveyor Belts. Monitors the number of parts travelling through it and displays the average throughput per minute. NOTE: Requires a full minute of data before complete accuracy is achieved.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConveyorThroughputMonitor_512",
+    "image": "Desc_ConveyorMonitor_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorMonitor_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorMonitor_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorPoleStackable_C": {
+    "name": "",
+    "description": "Supports Conveyor Belts. Can be stacked on other stackable supports.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "ConveyorPoleMulti_512",
+    "image": "Desc_ConveyorPoleStackable_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorPoleStackable_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorPoleStackable_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorPoleWall_C": {
+    "name": "",
+    "description": "Attaches to Walls. Useful for routing Conveyor Belts more precisely and over long distances.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConvWallAttachment_512",
+    "image": "Desc_ConveyorPoleWall_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorPoleWall_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorPoleWall_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorPole_C": {
+    "name": "",
+    "description": "Connects Conveyor Belt segments. Pole height can be adjusted. Useful for routing Conveyor Belts more precisely and across long distances.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConveyorPole_512",
+    "image": "Desc_ConveyorPole_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorPole_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorPole_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ConveyorWallHole_C": {
+    "name": "",
+    "description": "Attaches to Walls, allowing Conveyors to pass through.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConveyorWallHole_512",
+    "image": "Desc_ConveyorWallHole_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ConveyorWallHole_C",
+    "recipes_produced_by": [
+      "Recipe_ConveyorWallHole_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_CyberWagon_C": {
+    "name": "Cyber Wagon",
+    "description": "Absolutely indestructible. Needs no further introduction.",
+    "native_class": "FGVehicleDescriptor",
+    "stack_size": 1,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "Cyberwagon_512",
+    "image": "Desc_CyberWagon_C.png",
+    "site_url": null,
+    "site_category": null,
+    "recipes_produced_by": [
+      "Recipe_CyberWagon_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_DownQuarterPipeInCorner_Asphalt_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Asphalt_DownInCorner_8x4_512",
+    "image": "Desc_DownQuarterPipeInCorner_Asphalt_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_DownQuarterPipeInCorner_Asphalt_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_DownQuarterPipe_AsphaltInCorner_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_DownQuarterPipeInCorner_ConcretePolished_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_PConcrete_DownInCorner_8x4_512",
+    "image": "Desc_DownQuarterPipeInCorner_ConcretePolished_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_DownQuarterPipeInCorner_ConcretePolished_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_DownQuarterPipe_ConcretePolishedInCorner_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_DownQuarterPipeInCorner_Concrete_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Concrete_DownInCorner_8x4_512",
+    "image": "Desc_DownQuarterPipeInCorner_Concrete_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_DownQuarterPipeInCorner_Concrete_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_DownQuarterPipe_ConcreteInCorner_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_DownQuarterPipeInCorner_Grip_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Grip_DownInCorner_8x4_512",
+    "image": "Desc_DownQuarterPipeInCorner_Grip_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_DownQuarterPipeInCorner_Grip_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_DownQuarterPipe_GripInCorner_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_DownQuarterPipeOutCorner_Asphalt_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Asphalt_DownOutCorner_8x4_512",
+    "image": "Desc_DownQuarterPipeOutCorner_Asphalt_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_DownQuarterPipeOutCorner_Asphalt_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_DownQuarterPipe_AsphaltOutCorner_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_DownQuarterPipeOutCorner_ConcretePolished_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_PConcrete_DownOutCorner_8x4_512",
+    "image": "Desc_DownQuarterPipeOutCorner_ConcretePolished_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_DownQuarterPipeOutCorner_ConcretePolished_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_DownQuarterPipe_ConcretePolishedOutCorner_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_DownQuarterPipeOutCorner_Concrete_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Concrete_DownOutCorner_8x4_512",
+    "image": "Desc_DownQuarterPipeOutCorner_Concrete_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_DownQuarterPipeOutCorner_Concrete_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_DownQuarterPipe_ConcreteOutCorner_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_DownQuarterPipeOutCorner_Grip_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Grip_DownOutCorner_8x4_512",
+    "image": "Desc_DownQuarterPipeOutCorner_Grip_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_DownQuarterPipeOutCorner_Grip_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_DownQuarterPipe_GripOutCorner_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_DownQuarterPipe_Asphalt_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Asphalt_Down_8x4_512",
+    "image": "Desc_DownQuarterPipe_Asphalt_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_DownQuarterPipe_Asphalt_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_DownQuarterPipe_Asphalt_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_DownQuarterPipe_ConcretePolished_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_PConcrete_Down_8x4_512",
+    "image": "Desc_DownQuarterPipe_ConcretePolished_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_DownQuarterPipe_ConcretePolished_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_DownQuarterPipe_ConcretePolished_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_DownQuarterPipe_Concrete_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Concrete_Down_8x4_512",
+    "image": "Desc_DownQuarterPipe_Concrete_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_DownQuarterPipe_Concrete_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_DownQuarterPipe_Concrete_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_DownQuarterPipe_Grip_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Grip_Down_8x4_512",
+    "image": "Desc_DownQuarterPipe_Grip_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_DownQuarterPipe_Grip_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_DownQuarterPipe_Grip_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_DroneStation_C": {
+    "name": "",
+    "description": "Functions as home Port to a single Drone, which transports available input back and forth between its home Port and destination Port. Drone Ports can have one other Port assigned as their transport destination. The Drone Port interface provides delivery details and allows management of Port connections.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_DronePort_512",
+    "image": "Desc_DroneStation_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_DroneStation_C",
+    "recipes_produced_by": [
+      "Recipe_DroneStation_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ElevatorFloorStop_C": {
+    "name": "",
+    "description": "Attaches to a Personnel Elevator to add an additional floor stop and power connection.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PelevatorFloorstop_512",
+    "image": "Desc_ElevatorFloorStop_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ElevatorFloorStop_C",
+    "recipes_produced_by": [
+      "Recipe_ElevatorFloorStop_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Elevator_C": {
+    "name": "",
+    "description": "Transports FICSIT personnel between floors while meeting acceptable standards for efficiency and safety. Consumes power when in use and transports power between all attached Elevator Floor Stops. NOTE: Additional floor stops can be added with an Elevator Floor Stop.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PersonnelElevator_512",
+    "image": "Desc_Elevator_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Elevator_C",
+    "recipes_produced_by": [
+      "Recipe_Elevator_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Fence_01_C": {
+    "name": "",
+    "description": "Creates a safer working environment when built on the edge of Foundations.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_Fences_512",
+    "image": "Desc_Fence_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Fence_01_C",
+    "recipes_produced_by": [
+      "Recipe_Fence_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Flat_Frame_01_C": {
+    "name": "",
+    "description": "Snaps to other structural buildings. Frames provide a more open factory aesthetic. Size: 8 m x 0.5 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FlatFrame_512",
+    "image": "Desc_Flat_Frame_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Flat_Frame_01_C",
+    "recipes_produced_by": [
+      "Recipe_Flat_Frame_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_FloodlightPole_C": {
+    "name": "",
+    "description": "Illuminates large or outdoor spaces. Light color and intensity can be adjusted. Allows for up to 2 Power Line connections.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FloodLight_512",
+    "image": "Desc_FloodlightPole_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_FloodlightPole_C",
+    "recipes_produced_by": [
+      "Recipe_FloodlightPole_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_FloodlightWall_C": {
+    "name": "",
+    "description": "Attaches to Walls and Foundations to illuminate large spaces. Light color and intensity can be modified via a Light Control Panel. Allows for up to 2 Power Line connections.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FloodlightWall_512",
+    "image": "Desc_FloodlightWall_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_FloodlightWall_C",
+    "recipes_produced_by": [
+      "Recipe_FloodlightWall_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_FluidTruckStation_C": {
+    "name": "",
+    "description": "Sends or receives fluid to/from vehicles. Has 3200 m³ of fluid storage capacity. Always refuels vehicles to maximum capacity if fuel is available. Fuel types can be prioritised.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_TruckStation_Fluid_512",
+    "image": "Desc_FluidTruckStation_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_FluidTruckStation_C",
+    "recipes_produced_by": [
+      "Recipe_FluidTruckStation_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_FoundationGlass_01_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "Foundation_Glass_512",
+    "image": "Desc_FoundationGlass_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_FoundationGlass_01_C",
+    "recipes_produced_by": [
+      "Recipe_FoundationGlass_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_FoundationPassthrough_Hypertube_C": {
+    "name": "",
+    "description": "Attaches to Foundations, allowing Hypertubes to pass through.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_HypertubeFloorHole_512",
+    "image": "Desc_FoundationPassthrough_Hypertube_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_FoundationPassthrough_Hypertube_C",
+    "recipes_produced_by": [
+      "Recipe_FoundationPassthrough_Hypertube_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_FoundationPassthrough_Lift_C": {
+    "name": "",
+    "description": "Attaches to Foundations, allowing Conveyor Lifts to pass through.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConveyorFloorHole_512",
+    "image": "Desc_FoundationPassthrough_Lift_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_FoundationPassthrough_Lift_C",
+    "recipes_produced_by": [
+      "Recipe_FoundationPassthrough_Lift_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_FoundationPassthrough_Pipe_C": {
+    "name": "",
+    "description": "Attaches to Foundations, allowing Pipelines to pass through.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PipeFloorHole_512",
+    "image": "Desc_FoundationPassthrough_Pipe_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_FoundationPassthrough_Pipe_C",
+    "recipes_produced_by": [
+      "Recipe_FoundationPassthrough_Pipe_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Foundation_8x1_01_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitFoundation1m_512",
+    "image": "Desc_Foundation_8x1_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Foundation_8x1_01_C",
+    "recipes_produced_by": [
+      "Recipe_Foundation_8x1_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Foundation_8x2_01_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitFoundation2m_512",
+    "image": "Desc_Foundation_8x2_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Foundation_8x2_01_C",
+    "recipes_produced_by": [
+      "Recipe_Foundation_8x2_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Foundation_8x4_01_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitFoundation4m_512",
+    "image": "Desc_Foundation_8x4_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Foundation_8x4_01_C",
+    "recipes_produced_by": [
+      "Recipe_Foundation_8x4_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Foundation_Asphalt_8x1_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltFoundation8x1_512",
+    "image": "Desc_Foundation_Asphalt_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Foundation_Asphalt_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_Foundation_Asphalt_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Foundation_Asphalt_8x2_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltFoundation8x2_512",
+    "image": "Desc_Foundation_Asphalt_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Foundation_Asphalt_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_Foundation_Asphalt_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  }
+}

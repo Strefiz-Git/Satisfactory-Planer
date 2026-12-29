@@ -1,0 +1,51 @@
+{
+  "Desc_DroneTransport_C": {
+    "file": "Desc_DroneTransport_C.png",
+    "icon_texture": "IconDesc_Drone_512",
+    "name": "Drone",
+    "category": "vehicles",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Desc_DroneTransport_C/name/Drone"
+  },
+  "Desc_Explorer_C": {
+    "file": "Desc_Explorer_C.png",
+    "icon_texture": "IconDesc_Explorer_512",
+    "name": "Explorer",
+    "category": "vehicles",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Desc_Explorer_C/name/Explorer"
+  },
+  "Desc_FluidTruck_C": {
+    "file": "Desc_FluidTruck_C.png",
+    "icon_texture": "IconDesc_FluidTruck_512",
+    "name": "Fluid Truck",
+    "category": "vehicles",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Desc_FluidTruck_C/name/Fluid+Truck"
+  },
+  "Desc_FreightWagon_C": {
+    "file": "Desc_FreightWagon_C.png",
+    "icon_texture": "FreightCar_512",
+    "name": "Freight Car",
+    "category": "vehicles",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Desc_FreightWagon_C/name/Freight+Car"
+  },
+  "Desc_Locomotive_C": {
+    "file": "Desc_Locomotive_C.png",
+    "icon_texture": "Locomotive_512",
+    "name": "Electric Locomotive",
+    "category": "vehicles",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Desc_Locomotive_C/name/Electric+Locomotive"
+  },
+  "Desc_Tractor_C": {
+    "file": "Desc_Tractor_C.png",
+    "icon_texture": "IconDesc_Tractor_512",
+    "name": "Tractor",
+    "category": "vehicles",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Desc_Tractor_C/name/Tractor"
+  },
+  "Desc_Truck_C": {
+    "file": "Desc_Truck_C.png",
+    "icon_texture": "IconDesc_Truck_512",
+    "name": "Truck",
+    "category": "vehicles",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Desc_Truck_C/name/Truck"
+  }
+}

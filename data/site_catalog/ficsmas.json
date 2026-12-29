@@ -1,0 +1,352 @@
+{
+  "Build_CandyCaneDecor_C": {
+    "class_id": "Build_CandyCaneDecor_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_CandyCaneDecor_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-building/id/Build_CandyCaneDecor_C/name/FICSMAS+Candy+Cane",
+    "name": "FICSMAS Candy Cane",
+    "size": {
+      "width_m": 1,
+      "length_m": 1,
+      "height_m": 7
+    },
+    "ingredients": [
+      {
+        "item": "Desc_CandyCane_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_XmasBow_C",
+        "amount": 1
+      }
+    ]
+  },
+  "Build_SnowCannon_C": {
+    "class_id": "Build_SnowCannon_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SnowCannon_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-building/id/Build_SnowCannon_C/name/FICSMAS+Snow+Cannon",
+    "name": "FICSMAS Snow Cannon",
+    "power_used_mw": 5,
+    "size": {
+      "width_m": 1,
+      "length_m": 1,
+      "height_m": 4
+    },
+    "ingredients": [
+      {
+        "item": "Desc_XmasBow_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Snow_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_XmasBall3_C",
+        "amount": 20
+      }
+    ]
+  },
+  "Build_SnowDispenser_C": {
+    "class_id": "Build_SnowDispenser_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SnowDispenser_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-building/id/Build_SnowDispenser_C/name/FICSMAS+Snow+Dispenser",
+    "name": "FICSMAS Snow Dispenser",
+    "power_used_mw": 5,
+    "size": {
+      "width_m": 1,
+      "length_m": 4,
+      "height_m": 4
+    },
+    "ingredients": [
+      {
+        "item": "Desc_CandyCane_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Snow_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_XmasBall4_C",
+        "amount": 20
+      }
+    ]
+  },
+  "Build_Snowman_C": {
+    "class_id": "Build_Snowman_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Snowman_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-building/id/Build_Snowman_C/name/FICSMAS+Snowman",
+    "name": "FICSMAS Snowman",
+    "size": {
+      "width_m": 6,
+      "length_m": 6,
+      "height_m": 7
+    },
+    "ingredients": [
+      {
+        "item": "Desc_Snow_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_CandyCane_C",
+        "amount": 3
+      },
+      {
+        "item": "Desc_XmasBow_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_XmasBall1_C",
+        "amount": 3
+      },
+      {
+        "item": "Desc_XmasBall2_C",
+        "amount": 2
+      }
+    ]
+  },
+  "Build_TreeGiftProducer_C": {
+    "class_id": "Build_TreeGiftProducer_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ChristmasTree_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-building/id/Build_TreeGiftProducer_C/name/FICSMAS+Gift+Tree",
+    "name": "FICSMAS Gift Tree",
+    "size": {
+      "width_m": 8,
+      "length_m": 8,
+      "height_m": 18
+    },
+    "ingredients": [
+      {
+        "item": "Desc_Gift_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_XmasBranch_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_XmasBall1_C",
+        "amount": 30
+      },
+      {
+        "item": "Desc_XmasBall2_C",
+        "amount": 30
+      }
+    ]
+  },
+  "Build_WreathDecor_C": {
+    "class_id": "Build_WreathDecor_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Wreath_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-building/id/Build_WreathDecor_C/name/FICSMAS+Decoration",
+    "name": "FICSMAS Decoration",
+    "size": {
+      "width_m": 0.2,
+      "length_m": 1,
+      "height_m": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_XmasWreath_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_XmasBow_C",
+        "amount": 1
+      }
+    ]
+  },
+  "Build_XmassLightsLine_C": {
+    "class_id": "Build_XmassLightsLine_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_XmasLights_256.png?v=1725286503",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-building/id/Build_XmassLightsLine_C/name/FICSMAS+Power+Light",
+    "name": "FICSMAS Power Light",
+    "size": {
+      "width_m": 1,
+      "length_m": 25,
+      "height_m": 1
+    },
+    "ingredients": [
+      {
+        "item": "Desc_Cable_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_XmasBallCluster_C",
+        "amount": 1
+      }
+    ]
+  },
+  "Build_XmassTree_C": {
+    "class_id": "Build_XmassTree_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ChristmasTreeBare_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-building/id/Build_XmassTree_C/name/Giant+FICSMAS+Tree",
+    "name": "Giant FICSMAS Tree",
+    "size": {
+      "width_m": 24,
+      "length_m": 24,
+      "height_m": 48
+    },
+    "ingredients": [
+      {
+        "item": "Desc_XmasBranch_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 500
+      }
+    ]
+  },
+  "Desc_CandyCane_C": {
+    "class_id": "Desc_CandyCane_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_CanePart_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_CandyCane_C/name/Candy+Cane",
+    "name": "Candy Cane"
+  },
+  "Desc_Fireworks_Projectile_01_C": {
+    "class_id": "Desc_Fireworks_Projectile_01_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_Rocket01_256.png?v=1725286503",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_Fireworks_Projectile_01_C/name/Sweet+Fireworks",
+    "name": "Sweet Fireworks"
+  },
+  "Desc_Fireworks_Projectile_02_C": {
+    "class_id": "Desc_Fireworks_Projectile_02_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_Rocket02_256.png?v=1725286503",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_Fireworks_Projectile_02_C/name/Fancy+Fireworks",
+    "name": "Fancy Fireworks"
+  },
+  "Desc_Fireworks_Projectile_03_C": {
+    "class_id": "Desc_Fireworks_Projectile_03_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_Rocket03_256.png?v=1725286503",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_Fireworks_Projectile_03_C/name/Sparkly+Fireworks",
+    "name": "Sparkly Fireworks"
+  },
+  "Desc_Gift_C": {
+    "class_id": "Desc_Gift_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Gift_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_Gift_C/name/FICSMAS+Gift",
+    "name": "FICSMAS Gift"
+  },
+  "Desc_Snow_C": {
+    "class_id": "Desc_Snow_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Snow_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_Snow_C/name/FICSMAS+Actual+Snow",
+    "name": "FICSMAS Actual Snow"
+  },
+  "Desc_SnowballProjectile_C": {
+    "class_id": "Desc_SnowballProjectile_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SnowballProjectile_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_SnowballProjectile_C/name/Snowball",
+    "name": "Snowball"
+  },
+  "Desc_XmasBall1_C": {
+    "class_id": "Desc_XmasBall1_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_XmasBall_Red_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasBall1_C/name/Red+FICSMAS+Ornament",
+    "name": "Red FICSMAS Ornament"
+  },
+  "Desc_XmasBall2_C": {
+    "class_id": "Desc_XmasBall2_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_XmasBall_Blue_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasBall2_C/name/Blue+FICSMAS+Ornament",
+    "name": "Blue FICSMAS Ornament"
+  },
+  "Desc_XmasBall3_C": {
+    "class_id": "Desc_XmasBall3_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_XmasBall_Yellow_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasBall3_C/name/Copper+FICSMAS+Ornament",
+    "name": "Copper FICSMAS Ornament"
+  },
+  "Desc_XmasBall4_C": {
+    "class_id": "Desc_XmasBall4_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_XmasBall_Silver_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasBall4_C/name/Iron+FICSMAS+Ornament",
+    "name": "Iron FICSMAS Ornament"
+  },
+  "Desc_XmasBallCluster_C": {
+    "class_id": "Desc_XmasBallCluster_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Balls_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasBallCluster_C/name/FICSMAS+Ornament+Bundle",
+    "name": "FICSMAS Ornament Bundle"
+  },
+  "Desc_XmasBow_C": {
+    "class_id": "Desc_XmasBow_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Bow_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasBow_C/name/FICSMAS+Bow",
+    "name": "FICSMAS Bow"
+  },
+  "Desc_XmasBranch_C": {
+    "class_id": "Desc_XmasBranch_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Branch_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasBranch_C/name/FICSMAS+Tree+Branch",
+    "name": "FICSMAS Tree Branch"
+  },
+  "Desc_XmasDataCartridge1_C": {
+    "class_id": "Desc_XmasDataCartridge1_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_FICSMAS_Cartridge_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasDataCartridge1_C/name/FICSMAS+Data+Cartridge+Day+1",
+    "name": "FICSMAS Data Cartridge Day 1"
+  },
+  "Desc_XmasDataCartridge2_C": {
+    "class_id": "Desc_XmasDataCartridge2_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_FICSMAS_Cartridge_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasDataCartridge2_C/name/FICSMAS+Data+Cartridge+Day+4",
+    "name": "FICSMAS Data Cartridge Day 4"
+  },
+  "Desc_XmasDataCartridge3_C": {
+    "class_id": "Desc_XmasDataCartridge3_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_FICSMAS_Cartridge_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasDataCartridge3_C/name/FICSMAS+Data+Cartridge+Day+8",
+    "name": "FICSMAS Data Cartridge Day 8"
+  },
+  "Desc_XmasDataCartridge4_C": {
+    "class_id": "Desc_XmasDataCartridge4_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_FICSMAS_Cartridge_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasDataCartridge4_C/name/FICSMAS+Data+Cartridge+Day+14",
+    "name": "FICSMAS Data Cartridge Day 14"
+  },
+  "Desc_XmasStar_C": {
+    "class_id": "Desc_XmasStar_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Star_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasStar_C/name/FICSMAS+Wonder+Star",
+    "name": "FICSMAS Wonder Star"
+  },
+  "Desc_XmasWreath_C": {
+    "class_id": "Desc_XmasWreath_C",
+    "category": "ficsmas",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Wreath_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasWreath_C/name/FICSMAS+Wreath",
+    "name": "FICSMAS Wreath"
+  }
+}

@@ -1,0 +1,1251 @@
+{
+  "Recipe_AlienDNACapsule_C": {
+    "name": "Alien DNA Capsule",
+    "alternate": false,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_AlienProtein_C",
+        "amount": 1,
+        "per_min": 10.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_AlienDNACapsule_C",
+        "amount": 1,
+        "per_min": 10.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1.333333,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_AO_DNACapsule_C"
+    ]
+  },
+  "Recipe_AluminumCasing_C": {
+    "name": "Aluminum Casing",
+    "alternate": false,
+    "duration_s": 2,
+    "ingredients": [
+      {
+        "item": "Desc_AluminumIngot_C",
+        "amount": 3,
+        "per_min": 90.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_AluminumCasing_C",
+        "amount": 2,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 2,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_7-1_C"
+    ]
+  },
+  "Recipe_Biofuel_C": {
+    "name": "Solid Biofuel",
+    "alternate": false,
+    "duration_s": 4,
+    "ingredients": [
+      {
+        "item": "Desc_GenericBiomass_C",
+        "amount": 8,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Biofuel_C",
+        "amount": 4,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "Build_AutomatedWorkBench_C"
+    ],
+    "manual_manufacturing_multiplier": 5,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_2-2_C"
+    ]
+  },
+  "Recipe_Biomass_AlienProtein_C": {
+    "name": "Biomass (Alien Protein)",
+    "alternate": false,
+    "duration_s": 4,
+    "ingredients": [
+      {
+        "item": "Desc_AlienProtein_C",
+        "amount": 1,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_GenericBiomass_C",
+        "amount": 100,
+        "per_min": 1500.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_AO_DNACapsule_C"
+    ]
+  },
+  "Recipe_Biomass_Leaves_C": {
+    "name": "Biomass (Leaves)",
+    "alternate": false,
+    "duration_s": 5,
+    "ingredients": [
+      {
+        "item": "Desc_Leaves_C",
+        "amount": 10,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_GenericBiomass_C",
+        "amount": 5,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 0.4,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Tutorial5_C"
+    ]
+  },
+  "Recipe_Biomass_Mycelia_C": {
+    "name": "Biomass (Mycelia)",
+    "alternate": false,
+    "duration_s": 4,
+    "ingredients": [
+      {
+        "item": "Desc_Mycelia_C",
+        "amount": 1,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_GenericBiomass_C",
+        "amount": 10,
+        "per_min": 150.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 0.5,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Mycelia_1_C"
+    ]
+  },
+  "Recipe_Biomass_Wood_C": {
+    "name": "Biomass (Wood)",
+    "alternate": false,
+    "duration_s": 4,
+    "ingredients": [
+      {
+        "item": "Desc_Wood_C",
+        "amount": 4,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_GenericBiomass_C",
+        "amount": 20,
+        "per_min": 300.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Tutorial5_C"
+    ]
+  },
+  "Recipe_Cable_C": {
+    "name": "Cable",
+    "alternate": false,
+    "duration_s": 2,
+    "ingredients": [
+      {
+        "item": "Desc_Wire_C",
+        "amount": 2,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Cable_C",
+        "amount": 1,
+        "per_min": 30.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Tutorial1_5_C"
+    ]
+  },
+  "Recipe_CandyCane_C": {
+    "name": "Candy Cane",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_Gift_C",
+        "amount": 3,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CandyCane_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_XMas_1-1_C"
+    ]
+  },
+  "Recipe_Concrete_C": {
+    "name": "Concrete",
+    "alternate": false,
+    "duration_s": 4,
+    "ingredients": [
+      {
+        "item": "Desc_Stone_C",
+        "amount": 3,
+        "per_min": 45.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 1,
+        "per_min": 15.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Tutorial2_C"
+    ]
+  },
+  "Recipe_CopperDust_C": {
+    "name": "Copper Powder",
+    "alternate": false,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_CopperIngot_C",
+        "amount": 30,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CopperDust_C",
+        "amount": 5,
+        "per_min": 50.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_8-5_C"
+    ]
+  },
+  "Recipe_CopperSheet_C": {
+    "name": "Copper Sheet",
+    "alternate": false,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_CopperIngot_C",
+        "amount": 2,
+        "per_min": 20.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 1,
+        "per_min": 10.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_2-1_C"
+    ]
+  },
+  "Recipe_FicsiteMesh_C": {
+    "name": "Ficsite Trigon",
+    "alternate": false,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_FicsiteIngot_C",
+        "amount": 1,
+        "per_min": 10.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_FicsiteMesh_C",
+        "amount": 3,
+        "per_min": 30.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_9-1_C"
+    ]
+  },
+  "Recipe_FluidCanister_C": {
+    "name": "Empty Canister",
+    "alternate": false,
+    "duration_s": 4,
+    "ingredients": [
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 2,
+        "per_min": 30.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_FluidCanister_C",
+        "amount": 4,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-4_C"
+    ]
+  },
+  "Recipe_GasTank_C": {
+    "name": "Empty Fluid Tank",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_AluminumIngot_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_GasTank_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_8-2_C"
+    ]
+  },
+  "Recipe_IngotSAM_C": {
+    "name": "Reanimated SAM",
+    "alternate": false,
+    "duration_s": 2,
+    "ingredients": [
+      {
+        "item": "Desc_SAM_C",
+        "amount": 4,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SAMIngot_C",
+        "amount": 1,
+        "per_min": 30.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_9-1_C",
+      "Research_Alien_ActiveSAM_C"
+    ]
+  },
+  "Recipe_IronPlate_C": {
+    "name": "Iron Plate",
+    "alternate": false,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_IronIngot_C",
+        "amount": 3,
+        "per_min": 30.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 2,
+        "per_min": 20.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_StartingRecipes_C"
+    ]
+  },
+  "Recipe_IronRod_C": {
+    "name": "Iron Rod",
+    "alternate": false,
+    "duration_s": 4,
+    "ingredients": [
+      {
+        "item": "Desc_IronIngot_C",
+        "amount": 1,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 1,
+        "per_min": 15.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 0.5,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_StartingRecipes_C"
+    ]
+  },
+  "Recipe_PowerCrystalShard_1_C": {
+    "name": "Power Shard (1)",
+    "alternate": false,
+    "duration_s": 8,
+    "ingredients": [
+      {
+        "item": "Desc_Crystal_C",
+        "amount": 1,
+        "per_min": 7.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CrystalShard_C",
+        "amount": 1,
+        "per_min": 7.5
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_PowerSlugs_1_C"
+    ]
+  },
+  "Recipe_PowerCrystalShard_2_C": {
+    "name": "Power Shard (2)",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_Crystal_mk2_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CrystalShard_C",
+        "amount": 2,
+        "per_min": 10.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_PowerSlugs_4_C"
+    ]
+  },
+  "Recipe_PowerCrystalShard_3_C": {
+    "name": "Power Shard (5)",
+    "alternate": false,
+    "duration_s": 24,
+    "ingredients": [
+      {
+        "item": "Desc_Crystal_mk3_C",
+        "amount": 1,
+        "per_min": 2.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CrystalShard_C",
+        "amount": 5,
+        "per_min": 12.5
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_PowerSlugs_5_C"
+    ]
+  },
+  "Recipe_Protein_Crab_C": {
+    "name": "Hatcher Protein",
+    "alternate": false,
+    "duration_s": 3,
+    "ingredients": [
+      {
+        "item": "Desc_HatcherParts_C",
+        "amount": 1,
+        "per_min": 20.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_AlienProtein_C",
+        "amount": 1,
+        "per_min": 20.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1.333333,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_AO_Hatcher_C"
+    ]
+  },
+  "Recipe_Protein_Hog_C": {
+    "name": "Hog Protein",
+    "alternate": false,
+    "duration_s": 3,
+    "ingredients": [
+      {
+        "item": "Desc_HogParts_C",
+        "amount": 1,
+        "per_min": 20.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_AlienProtein_C",
+        "amount": 1,
+        "per_min": 20.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1.333333,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_ACarapace_0_C"
+    ]
+  },
+  "Recipe_Protein_Spitter_C": {
+    "name": "Spitter Protein",
+    "alternate": false,
+    "duration_s": 3,
+    "ingredients": [
+      {
+        "item": "Desc_SpitterParts_C",
+        "amount": 1,
+        "per_min": 20.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_AlienProtein_C",
+        "amount": 1,
+        "per_min": 20.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1.333333,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_AOrgans_0_C"
+    ]
+  },
+  "Recipe_Protein_Stinger_C": {
+    "name": "Stinger Protein",
+    "alternate": false,
+    "duration_s": 3,
+    "ingredients": [
+      {
+        "item": "Desc_StingerParts_C",
+        "amount": 1,
+        "per_min": 20.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_AlienProtein_C",
+        "amount": 1,
+        "per_min": 20.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1.333333,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_AO_Stinger_C"
+    ]
+  },
+  "Recipe_QuartzCrystal_C": {
+    "name": "Quartz Crystal",
+    "alternate": false,
+    "duration_s": 8,
+    "ingredients": [
+      {
+        "item": "Desc_RawQuartz_C",
+        "amount": 5,
+        "per_min": 37.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuartzCrystal_C",
+        "amount": 3,
+        "per_min": 22.5
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 2,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Quartz_1_1_C",
+      "Schematic_7-1-1_C"
+    ]
+  },
+  "Recipe_Quickwire_C": {
+    "name": "Quickwire",
+    "alternate": false,
+    "duration_s": 5,
+    "ingredients": [
+      {
+        "item": "Desc_GoldIngot_C",
+        "amount": 1,
+        "per_min": 12.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 5,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 2,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Caterium_2_C",
+      "Schematic_5-5-1_C"
+    ]
+  },
+  "Recipe_Screw_C": {
+    "name": "Screws",
+    "alternate": false,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 1,
+        "per_min": 10.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_IronScrew_C",
+        "amount": 4,
+        "per_min": 40.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Tutorial2_C"
+    ]
+  },
+  "Recipe_Silica_C": {
+    "name": "Silica",
+    "alternate": false,
+    "duration_s": 8,
+    "ingredients": [
+      {
+        "item": "Desc_RawQuartz_C",
+        "amount": 3,
+        "per_min": 22.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 5,
+        "per_min": 37.5
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 2,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Quartz_1_2_C",
+      "Schematic_7-1-1_C"
+    ]
+  },
+  "Recipe_Snow_C": {
+    "name": "FICSMAS Actual Snow",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_Gift_C",
+        "amount": 5,
+        "per_min": 25.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Snow_C",
+        "amount": 2,
+        "per_min": 10.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_XMas_2-1_C"
+    ]
+  },
+  "Recipe_Snowball_C": {
+    "name": "Snowball",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_Snow_C",
+        "amount": 3,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SnowballProjectile_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_XMas_4-2_C"
+    ]
+  },
+  "Recipe_SpikedRebar_C": {
+    "name": "Iron Rebar",
+    "alternate": false,
+    "duration_s": 4,
+    "ingredients": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 1,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SpikedRebar_C",
+        "amount": 1,
+        "per_min": 15.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_ACarapace_2_1_C",
+      "Research_ACarapace_2_C"
+    ]
+  },
+  "Recipe_SteelBeam_C": {
+    "name": "Steel Beam",
+    "alternate": false,
+    "duration_s": 4,
+    "ingredients": [
+      {
+        "item": "Desc_SteelIngot_C",
+        "amount": 4,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 1,
+        "per_min": 15.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_3-4_C"
+    ]
+  },
+  "Recipe_SteelPipe_C": {
+    "name": "Steel Pipe",
+    "alternate": false,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_SteelIngot_C",
+        "amount": 3,
+        "per_min": 30.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 2,
+        "per_min": 20.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_3-4_C"
+    ]
+  },
+  "Recipe_Wire_C": {
+    "name": "Wire",
+    "alternate": false,
+    "duration_s": 4,
+    "ingredients": [
+      {
+        "item": "Desc_CopperIngot_C",
+        "amount": 1,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wire_C",
+        "amount": 2,
+        "per_min": 30.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Tutorial1_5_C"
+    ]
+  },
+  "Recipe_XmasBow_C": {
+    "name": "FICSMAS Bow",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_Gift_C",
+        "amount": 2,
+        "per_min": 10.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_XmasBow_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_XMas_1-2_C"
+    ]
+  },
+  "Recipe_XmasBranch_C": {
+    "name": "FICSMAS Tree Branch",
+    "alternate": false,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_Gift_C",
+        "amount": 1,
+        "per_min": 10.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_XmasBranch_C",
+        "amount": 1,
+        "per_min": 10.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_XMas_1_C"
+    ]
+  }
+}

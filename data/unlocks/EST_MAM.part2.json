@@ -1,0 +1,714 @@
+{
+  "Research_Sulfur_3_1_C": {
+    "name": "The Nobelisk Detonator",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Gunpowder_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 200
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_NobeliskDetonator_C",
+      "Recipe_Nobelisk_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Sulfur_3_2_1_C": {
+    "name": "Discontinued - Nobelisk Explosives",
+    "description": "OLD! No longer in use",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Gunpowder_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 100
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Nobelisk_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Sulfur_3_2_C": {
+    "name": "",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Gunpowder_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Sulfur_3_C": {
+    "name": "Smokeless Powder",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Gunpowder_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_GunpowderMK2_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Sulfur_4_1_C": {
+    "name": "The Rifle",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_GunpowderMK2_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Motor_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 200
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_SpaceRifleMk1_C",
+      "Recipe_Cartridge_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Sulfur_4_2_1_C": {
+    "name": "Discontinued - Rifle Cartridges",
+    "description": "OLD! No longer in use",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Gunpowder_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 200
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Cartridge_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Sulfur_4_2_C": {
+    "name": "Explosive Rebar",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_GunpowderMK2_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_SpikedRebar_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 200
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Rebar_Explosive_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Sulfur_4_C": {
+    "name": "Cluster Nobelisk",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_GunpowderMK2_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_NobeliskExplosive_C",
+        "amount": 200
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_NobeliskCluster_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Sulfur_5_1_C": {
+    "name": "Nuclear Deterrent Development",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_NobeliskExplosive_C",
+        "amount": 500
+      },
+      {
+        "item": "Desc_UraniumCell_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_CircuitBoardHighSpeed_C",
+        "amount": 100
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_NobeliskNuke_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Sulfur_5_2_C": {
+    "name": "Turbo Rifle Ammo",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_CartridgeStandard_C",
+        "amount": 1000
+      },
+      {
+        "item": "Desc_TurboFuel_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_AluminumCasing_C",
+        "amount": 100
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_CartridgeChaos_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Sulfur_5_C": {
+    "name": "Expanded Toolbelt",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Gunpowder_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Sulfur_6_C": {
+    "name": "Inflated Pocket Dimension",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_GunpowderMK2_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Computer_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Sulfur_CompactedCoal_C": {
+    "name": "Compacted Coal",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_HardDrive_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_Sulfur_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_Coal_C",
+        "amount": 25
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Alternate_EnrichedCoal_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Sulfur_ExperimentalPower_C": {
+    "name": "Experimental Power Generation",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Sulfur_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 100
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Sulfur_IonizedFuel_C": {
+    "name": "Ionized Fuel",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_HardDrive_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_CrystalShard_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_PackagedRocketFuel_C",
+        "amount": 200
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_IonizedFuel_C",
+      "Recipe_PackagedIonizedFuel_C",
+      "Recipe_UnpackageIonizedFuel_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Sulfur_RocketFuel_C": {
+    "name": "Rocket Fuel",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_HardDrive_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_GasTank_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_TurboFuel_C",
+        "amount": 100
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_RocketFuel_C",
+      "Recipe_PackagedRocketFuel_C",
+      "Recipe_UnpackageRocketFuel_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Sulfur_TurboFuel_C": {
+    "name": "Turbofuel",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_HardDrive_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_CompactedCoal_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_Fuel_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Turbofuel_C",
+      "Recipe_PackagedTurboFuel_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_XMas_1-1_C": {
+    "name": "Candy Cane Basher",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_XmasBranch_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_CandyCaneBasher_C",
+      "Recipe_CandyCane_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_XMas_1-2_C": {
+    "name": "Candy Cane Decor",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_CandyCane_C",
+        "amount": 10
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_CandyCaneDecor_C",
+      "Recipe_XmasBow_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_XMas_1_C": {
+    "name": "FICSMAS Tree Base",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_XmasDataCartridge1_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_XMassTree_C",
+      "Recipe_XmasBranch_C",
+      "Recipe_XmasDataCartridge1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_XMas_2-1_C": {
+    "name": "A Friend",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_CandyCane_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_XmasBow_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Snowman_C",
+      "Recipe_Snow_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_XMas_2-2_C": {
+    "name": "FICSMAS Gift Tree",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_XmasBall1_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_XmasBall2_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_XmasBranch_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_TreeGiftProducer_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_XMas_2_C": {
+    "name": "Giant FICSMAS Tree: Upgrade 1",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_XmasDataCartridge2_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_CandyCane_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_XmasBow_C",
+        "amount": 30
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_XmasBall1_C",
+      "Recipe_XmasBall2_C",
+      "Recipe_XmasDataCartridge2_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_XMas_3-1_C": {
+    "name": "FICSMAS Lights",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_XmasBall1_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_XmasBall2_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_XmasBall3_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_XmasBall4_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_xmassLights_C",
+      "Recipe_XmasBallCluster_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_XMas_3-2_C": {
+    "name": "It's Snowing!",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Snow_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_XmasBall3_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_XmasBall4_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_CandyCane_C",
+        "amount": 200
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_SnowDispenser_C",
+      "Recipe_SnowCannon_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_XMas_3_C": {
+    "name": "Giant FICSMAS Tree: Upgrade 2",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_XmasDataCartridge3_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_XmasBall1_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_XmasBall2_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_Gift_C",
+        "amount": 100
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_XmasBall3_C",
+      "Recipe_XmasBall4_C",
+      "Recipe_XmasDataCartridge3_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_XMas_4-1_C": {
+    "name": "FICSMAS Decoration",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_XmasWreath_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_XmasBallCluster_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_XmasBow_C",
+        "amount": 500
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_WreathDecor_C",
+      "Recipe_XmasStar_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_XMas_4-2_C": {
+    "name": "Snowfight!",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Snow_C",
+        "amount": 500
+      },
+      {
+        "item": "Desc_CandyCane_C",
+        "amount": 500
+      },
+      {
+        "item": "Desc_XmasBow_C",
+        "amount": 500
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Snowball_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_XMas_4_C": {
+    "name": "Giant FICSMAS Tree: Upgrade 3",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_XmasDataCartridge4_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_XmasBranch_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_XmasBallCluster_C",
+        "amount": 400
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_XmasWreath_C",
+      "Recipe_XmasDataCartridge4_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_XMas_5_C": {
+    "name": "Giant FICSMAS Tree: Upgrade 4",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_XmasStar_C",
+        "amount": 500
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  }
+}

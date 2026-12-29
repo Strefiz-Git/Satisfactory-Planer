@@ -1,0 +1,34 @@
+{
+  "Recipe_PureAluminumIngot_C": {
+    "name": "Alternate: Pure Aluminum Ingot",
+    "alternate": true,
+    "duration_s": 2,
+    "ingredients": [
+      {
+        "item": "Desc_AluminumScrap_C",
+        "amount": 2,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_AluminumIngot_C",
+        "amount": 1,
+        "per_min": 30.0
+      }
+    ],
+    "produced_in": [
+      "Build_SmelterMk1_C"
+    ],
+    "crafted_in": [
+      "Build_SmelterMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_PureAluminumIngot_C"
+    ]
+  }
+}

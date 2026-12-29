@@ -1,0 +1,1872 @@
+{
+  "Recipe_Roof_Orange_OutCorner_02_C": {
+    "name": "Outer Corner Roof (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Orange_OutCorner_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Roofs_Corners_C"
+    ]
+  },
+  "Recipe_Roof_Orange_OutCorner_03_C": {
+    "name": "Outer Corner Roof (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Orange_OutCorner_03_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Roofs_Corners_C"
+    ]
+  },
+  "Recipe_Roof_Tar_01_C": {
+    "name": "Flat Roof",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Tar_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Basic_Tar_C"
+    ]
+  },
+  "Recipe_Roof_Tar_02_C": {
+    "name": "Roof (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Tar_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Basic_Tar_C"
+    ]
+  },
+  "Recipe_Roof_Tar_03_C": {
+    "name": "Roof (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Tar_03_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Basic_Tar_C"
+    ]
+  },
+  "Recipe_Roof_Tar_04_C": {
+    "name": "Roof (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Tar_04_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Basic_Tar_C"
+    ]
+  },
+  "Recipe_Roof_Tar_InCorner_01_C": {
+    "name": "Inner Corner Roof (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Tar_InCorner_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Corners_Tar_C"
+    ]
+  },
+  "Recipe_Roof_Tar_InCorner_02_C": {
+    "name": "Inner Corner Roof (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Tar_InCorner_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Corners_Tar_C"
+    ]
+  },
+  "Recipe_Roof_Tar_InCorner_03_C": {
+    "name": "Inner Corner Roof (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Tar_InCorner_03_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Corners_Tar_C"
+    ]
+  },
+  "Recipe_Roof_Tar_OutCorner_01_C": {
+    "name": "Outer Corner Roof (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Tar_OutCorner_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Corners_Tar_C"
+    ]
+  },
+  "Recipe_Roof_Tar_OutCorner_02_C": {
+    "name": "Outer Corner Roof (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Tar_OutCorner_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Corners_Tar_C"
+    ]
+  },
+  "Recipe_Roof_Tar_OutCorner_03_C": {
+    "name": "Outer Corner Roof (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Tar_OutCorner_03_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Corners_Tar_C"
+    ]
+  },
+  "Recipe_Roof_Window_01_C": {
+    "name": "Flat Roof",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Window_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Basic_Glass_C"
+    ]
+  },
+  "Recipe_Roof_Window_02_C": {
+    "name": "Roof (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Window_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Basic_Glass_C"
+    ]
+  },
+  "Recipe_Roof_Window_03_C": {
+    "name": "Roof (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Window_03_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Basic_Glass_C"
+    ]
+  },
+  "Recipe_Roof_Window_04_C": {
+    "name": "Roof (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Window_04_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Basic_Glass_C"
+    ]
+  },
+  "Recipe_Roof_Window_InCorner_01_C": {
+    "name": "Inner Corner Roof (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Window_InCorner_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Corners_Glass_C"
+    ]
+  },
+  "Recipe_Roof_Window_InCorner_02_C": {
+    "name": "Inner Corner Roof (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Window_InCorner_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Corners_Glass_C"
+    ]
+  },
+  "Recipe_Roof_Window_InCorner_03_C": {
+    "name": "Inner Corner Roof (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Window_InCorner_03_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Corners_Glass_C"
+    ]
+  },
+  "Recipe_Roof_Window_OutCorner_01_C": {
+    "name": "Outer Corner Roof (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Window_OutCorner_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Corners_Glass_C"
+    ]
+  },
+  "Recipe_Roof_Window_OutCorner_02_C": {
+    "name": "Outer Corner Roof (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Window_OutCorner_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Corners_Glass_C"
+    ]
+  },
+  "Recipe_Roof_Window_OutCorner_03_C": {
+    "name": "Outer Corner Roof (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Roof_Window_OutCorner_03_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Roofs_Corners_Glass_C"
+    ]
+  },
+  "Recipe_SmelterBasicMk1_C": {
+    "name": "Smelter",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 5,
+        "per_min": 300.0
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 8,
+        "per_min": 480.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SmelterMk1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Tutorial1_5_C"
+    ]
+  },
+  "Recipe_SmelterMk1_C": {
+    "name": "Foundry",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 20,
+        "per_min": 1200.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_FoundryMk1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_3-4_C"
+    ]
+  },
+  "Recipe_SnowCannon_C": {
+    "name": "FICSMAS Snow Cannon",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_XmasBow_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_Snow_C",
+        "amount": 100,
+        "per_min": 6000.0
+      },
+      {
+        "item": "Desc_XmasBall3_C",
+        "amount": 20,
+        "per_min": 1200.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SnowCannon_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_XMas_3-2_C"
+    ]
+  },
+  "Recipe_SnowDispenser_C": {
+    "name": "FICSMAS Snow Dispenser",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_CandyCane_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_Snow_C",
+        "amount": 100,
+        "per_min": 6000.0
+      },
+      {
+        "item": "Desc_XmasBall4_C",
+        "amount": 20,
+        "per_min": 1200.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SnowDispenser_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_XMas_3-2_C"
+    ]
+  },
+  "Recipe_Snowman_C": {
+    "name": "FICSMAS Snowman",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Snow_C",
+        "amount": 50,
+        "per_min": 3000.0
+      },
+      {
+        "item": "Desc_CandyCane_C",
+        "amount": 3,
+        "per_min": 180.0
+      },
+      {
+        "item": "Desc_XmasBow_C",
+        "amount": 1,
+        "per_min": 60.0
+      },
+      {
+        "item": "Desc_XmasBall1_C",
+        "amount": 3,
+        "per_min": 180.0
+      },
+      {
+        "item": "Desc_XmasBall2_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Snowman_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_XMas_2-1_C"
+    ]
+  },
+  "Recipe_SpaceElevator_C": {
+    "name": "Space Elevator",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 500,
+        "per_min": 30000.0
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 250,
+        "per_min": 15000.0
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 400,
+        "per_min": 24000.0
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 1500,
+        "per_min": 90000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SpaceElevator_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "FGBuildGun"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Tutorial5_C"
+    ]
+  },
+  "Recipe_SpaceRifleMk1_C": {
+    "name": "Rifle",
+    "alternate": false,
+    "duration_s": 120,
+    "ingredients": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 2,
+        "per_min": 1.0
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 10,
+        "per_min": 5.0
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 25,
+        "per_min": 12.5
+      },
+      {
+        "item": "Desc_IronScrew_C",
+        "amount": 250,
+        "per_min": 125.0
+      }
+    ],
+    "products": [
+      {
+        "item": "BP_EquipmentDescriptorRifle_C",
+        "amount": 1,
+        "per_min": 0.5
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Sulfur_4_1_C"
+    ]
+  },
+  "Recipe_StackableShelf_C": {
+    "name": "Basic Shelf Unit",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 1,
+        "per_min": 60.0
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_StackableShelf_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_StackableShelf_C"
+    ]
+  },
+  "Recipe_Stair_Asphalt_8x1_C": {
+    "name": "Foundation Stairs (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Stair_Asphalt_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Stairs_Asphalt_C"
+    ]
+  },
+  "Recipe_Stair_Asphalt_8x2_C": {
+    "name": "Foundation Stairs (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Stair_Asphalt_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Stairs_Asphalt_C"
+    ]
+  },
+  "Recipe_Stair_Asphalt_8x4_C": {
+    "name": "Foundation Stairs (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Stair_Asphalt_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Stairs_Asphalt_C"
+    ]
+  },
+  "Recipe_Stair_Concrete_8x1_C": {
+    "name": "Foundation Stairs (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Stair_Concrete_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Stairs_Concrete_C"
+    ]
+  },
+  "Recipe_Stair_Concrete_8x2_C": {
+    "name": "Foundation Stairs (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Stair_Concrete_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Stairs_Concrete_C"
+    ]
+  },
+  "Recipe_Stair_Concrete_8x4_C": {
+    "name": "Foundation Stairs (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Stair_Concrete_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Stairs_Concrete_C"
+    ]
+  },
+  "Recipe_Stair_FicsitSet_8x1_01_C": {
+    "name": "Foundation Stairs (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Stair_FicsitSet_8x1_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_FoundationStairs_C"
+    ]
+  },
+  "Recipe_Stair_FicsitSet_8x2_01_C": {
+    "name": "Foundation Stairs (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Stair_FicsitSet_8x2_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_FoundationStairs_C"
+    ]
+  },
+  "Recipe_Stair_FicsitSet_8x4_01_C": {
+    "name": "Foundation Stairs (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Stair_FicsitSet_8x4_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_FoundationStairs_C"
+    ]
+  },
+  "Recipe_Stair_GripMetal_8x1_C": {
+    "name": "Foundation Stairs (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Stair_GripMetal_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Stairs_Metal_C"
+    ]
+  },
+  "Recipe_Stair_GripMetal_8x2_C": {
+    "name": "Foundation Stairs (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Stair_GripMetal_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Stairs_Metal_C"
+    ]
+  },
+  "Recipe_Stair_GripMetal_8x4_C": {
+    "name": "Foundation Stairs (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Stair_GripMetal_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Stairs_Metal_C"
+    ]
+  },
+  "Recipe_Stair_PolishedConcrete_8x1_C": {
+    "name": "Foundation Stairs (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Stair_PolishedConcrete_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Stairs_Coated_C"
+    ]
+  },
+  "Recipe_Stair_PolishedConcrete_8x2_C": {
+    "name": "Foundation Stairs (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Stair_PolishedConcrete_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Stairs_Coated_C"
+    ]
+  },
+  "Recipe_Stair_PolishedConcrete_8x4_C": {
+    "name": "Foundation Stairs (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Stair_PolishedConcrete_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Stairs_Coated_C"
+    ]
+  },
+  "Recipe_Stairs_Left_01_C": {
+    "name": "Stairs Left",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Stairs_Left_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_SaveCompatibility_C"
+    ]
+  },
+  "Recipe_Stairs_Right_01_C": {
+    "name": "Stairs Right",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Stairs_Right_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_SaveCompatibility_C"
+    ]
+  },
+  "Recipe_StandaloneWidgetSign_Huge_C": {
+    "name": "Large Billboard",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 12,
+        "per_min": 720.0
+      },
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 20,
+        "per_min": 1200.0
+      },
+      {
+        "item": "Desc_CrystalOscillator_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_StandaloneWidgetSign_Huge_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_BillboardSigns_C"
+    ]
+  },
+  "Recipe_StandaloneWidgetSign_Large_C": {
+    "name": "Small Billboard",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 3,
+        "per_min": 180.0
+      },
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 4,
+        "per_min": 240.0
+      },
+      {
+        "item": "Desc_CrystalOscillator_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_StandaloneWidgetSign_Large_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_BillboardSigns_C"
+    ]
+  },
+  "Recipe_StandaloneWidgetSign_Medium_C": {
+    "name": "Display Sign",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_QuartzCrystal_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_StandaloneWidgetSign_Medium_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_DisplaySigns_C"
+    ]
+  },
+  "Recipe_StandaloneWidgetSign_Portrait_C": {
+    "name": "Portrait Sign",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 4,
+        "per_min": 240.0
+      },
+      {
+        "item": "Desc_QuartzCrystal_C",
+        "amount": 10,
+        "per_min": 600.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_StandaloneWidgetSign_Portrait_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_DisplaySigns_C"
+    ]
+  },
+  "Recipe_StandaloneWidgetSign_SmallVeryWide_C": {
+    "name": "Label Sign (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 4,
+        "per_min": 240.0
+      },
+      {
+        "item": "Desc_QuartzCrystal_C",
+        "amount": 4,
+        "per_min": 240.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_StandaloneWidgetSign_SmallVeryWide_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_LabelSigns_C"
+    ]
+  },
+  "Recipe_StandaloneWidgetSign_SmallWide_C": {
+    "name": "Label Sign (3 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 3,
+        "per_min": 180.0
+      },
+      {
+        "item": "Desc_QuartzCrystal_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_StandaloneWidgetSign_SmallWide_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_LabelSigns_C"
+    ]
+  },
+  "Recipe_StandaloneWidgetSign_Small_C": {
+    "name": "Label Sign (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_QuartzCrystal_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_StandaloneWidgetSign_Small_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_LabelSigns_C"
+    ]
+  },
+  "Recipe_StandaloneWidgetSign_Square_C": {
+    "name": "Square Sign (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 3,
+        "per_min": 180.0
+      },
+      {
+        "item": "Desc_QuartzCrystal_C",
+        "amount": 10,
+        "per_min": 600.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_StandaloneWidgetSign_Square_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_DisplaySigns_C"
+    ]
+  },
+  "Recipe_StandaloneWidgetSign_Square_Small_C": {
+    "name": "Square Sign (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 1,
+        "per_min": 60.0
+      },
+      {
+        "item": "Desc_QuartzCrystal_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_StandaloneWidgetSign_Square_Small_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_DisplaySigns_C"
+    ]
+  },
+  "Recipe_StandaloneWidgetSign_Square_Tiny_C": {
+    "name": "Square Sign (0.5 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 1,
+        "per_min": 60.0
+      },
+      {
+        "item": "Desc_QuartzCrystal_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_StandaloneWidgetSign_Square_Tiny_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_LabelSigns_C"
+    ]
+  }
+}

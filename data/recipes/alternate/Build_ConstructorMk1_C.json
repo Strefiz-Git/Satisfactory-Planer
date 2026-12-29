@@ -1,0 +1,356 @@
+{
+  "Recipe_Alternate_AluminumRod_C": {
+    "name": "Alternate: Aluminum Rod",
+    "alternate": true,
+    "duration_s": 8,
+    "ingredients": [
+      {
+        "item": "Desc_AluminumIngot_C",
+        "amount": 1,
+        "per_min": 7.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 7,
+        "per_min": 52.5
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_AluminumRod_C"
+    ]
+  },
+  "Recipe_Alternate_Coal_1_C": {
+    "name": "Alternate: Charcoal",
+    "alternate": true,
+    "duration_s": 4,
+    "ingredients": [
+      {
+        "item": "Desc_Wood_C",
+        "amount": 1,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Coal_C",
+        "amount": 10,
+        "per_min": 150.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_EnrichedCoal_C",
+      "Schematic_Alternate_Coal1_C"
+    ]
+  },
+  "Recipe_Alternate_Coal_2_C": {
+    "name": "Alternate: Biocoal",
+    "alternate": true,
+    "duration_s": 8,
+    "ingredients": [
+      {
+        "item": "Desc_GenericBiomass_C",
+        "amount": 5,
+        "per_min": 37.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Coal_C",
+        "amount": 6,
+        "per_min": 45.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_EnrichedCoal_C",
+      "Schematic_Alternate_Coal2_C"
+    ]
+  },
+  "Recipe_Alternate_Screw_2_C": {
+    "name": "Alternate: Steel Screws",
+    "alternate": true,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_IronScrew_C",
+        "amount": 52,
+        "per_min": 260.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_Screw2_C"
+    ]
+  },
+  "Recipe_Alternate_Screw_C": {
+    "name": "Alternate: Cast Screws",
+    "alternate": true,
+    "duration_s": 24,
+    "ingredients": [
+      {
+        "item": "Desc_IronIngot_C",
+        "amount": 5,
+        "per_min": 12.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_IronScrew_C",
+        "amount": 20,
+        "per_min": 50.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_Screw_C"
+    ]
+  },
+  "Recipe_Alternate_SteelBeam_Aluminum_C": {
+    "name": "Alternate: Aluminum Beam",
+    "alternate": true,
+    "duration_s": 8,
+    "ingredients": [
+      {
+        "item": "Desc_AluminumIngot_C",
+        "amount": 3,
+        "per_min": 22.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 3,
+        "per_min": 22.5
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_SteelBeam_Aluminum_C"
+    ]
+  },
+  "Recipe_Alternate_SteelCanister_C": {
+    "name": "Alternate: Steel Canister",
+    "alternate": true,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_SteelIngot_C",
+        "amount": 4,
+        "per_min": 40.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_FluidCanister_C",
+        "amount": 4,
+        "per_min": 40.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_SteelCanister_C"
+    ]
+  },
+  "Recipe_Alternate_SteelPipe_Iron_C": {
+    "name": "Alternate: Iron Pipe",
+    "alternate": true,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_IronIngot_C",
+        "amount": 20,
+        "per_min": 100.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 5,
+        "per_min": 25.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_SteelPipe_Iron_C"
+    ]
+  },
+  "Recipe_Alternate_SteelRod_C": {
+    "name": "Alternate: Steel Rod",
+    "alternate": true,
+    "duration_s": 5,
+    "ingredients": [
+      {
+        "item": "Desc_SteelIngot_C",
+        "amount": 1,
+        "per_min": 12.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 4,
+        "per_min": 48.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_SteelRod_C"
+    ]
+  },
+  "Recipe_Alternate_Wire_1_C": {
+    "name": "Alternate: Iron Wire",
+    "alternate": true,
+    "duration_s": 24,
+    "ingredients": [
+      {
+        "item": "Desc_IronIngot_C",
+        "amount": 5,
+        "per_min": 12.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wire_C",
+        "amount": 9,
+        "per_min": 22.5
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_Wire1_C"
+    ]
+  },
+  "Recipe_Alternate_Wire_2_C": {
+    "name": "Alternate: Caterium Wire",
+    "alternate": true,
+    "duration_s": 4,
+    "ingredients": [
+      {
+        "item": "Desc_GoldIngot_C",
+        "amount": 1,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wire_C",
+        "amount": 8,
+        "per_min": 120.0
+      }
+    ],
+    "produced_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ConstructorMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_Wire2_C"
+    ]
+  }
+}

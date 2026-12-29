@@ -1,0 +1,346 @@
+{
+  "Build_CandyCaneDecor_C": {
+    "name": "FICSMAS Candy Cane",
+    "description": "A giant Candy Cane decoration. - Not for consumption. - Do not inhale close to it without appropriate protection. - Do not put in your eyes. - Keep away from overly curious wildlife.",
+    "native_class": "FGBuildable",
+    "descriptor": "Desc_CandyCaneDecor_C",
+    "power_consumption_mw": null,
+    "power_consumption_exponent": null,
+    "manufacturing_speed": null,
+    "min_potential": null,
+    "max_potential": null,
+    "shard_slots": null,
+    "shard_slot_size": null,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 1,
+      "length_m": 1,
+      "height_m": 7
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_CandyCane_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_XmasBow_C",
+        "amount": 1
+      }
+    ],
+    "icon_texture": "IconDesc_CandyCaneDecor_512",
+    "image": "Build_CandyCaneDecor_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-building/id/Build_CandyCaneDecor_C/name/FICSMAS+Candy+Cane",
+    "site_category": "ficsmas"
+  },
+  "Build_SnowCannon_C": {
+    "name": "FICSMAS Snow Cannon",
+    "description": "For those who want to aggressively celebrate the holidays.",
+    "native_class": "FGBuildableSnowCannon",
+    "descriptor": "Desc_SnowCannon_C",
+    "power_consumption_mw": null,
+    "power_consumption_exponent": null,
+    "manufacturing_speed": null,
+    "min_potential": null,
+    "max_potential": null,
+    "shard_slots": null,
+    "shard_slot_size": null,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 1,
+      "length_m": 1,
+      "height_m": 4
+    },
+    "ports": null,
+    "power_used_mw_site": 5,
+    "build_cost": [
+      {
+        "item": "Desc_XmasBow_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Snow_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_XmasBall3_C",
+        "amount": 20
+      }
+    ],
+    "icon_texture": "IconDesc_SnowCannon_512",
+    "image": "Build_SnowCannon_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-building/id/Build_SnowCannon_C/name/FICSMAS+Snow+Cannon",
+    "site_category": "ficsmas"
+  },
+  "Build_SnowDispenser_C": {
+    "name": "FICSMAS Snow Dispenser",
+    "description": "Dispenses a mixture of water, air, and liquid nitrogen, practically identical to actual snow. Can be attached to Walls and ceilings.",
+    "native_class": "FGBuildableSnowDispenser",
+    "descriptor": "Desc_SnowDispenser_C",
+    "power_consumption_mw": null,
+    "power_consumption_exponent": null,
+    "manufacturing_speed": null,
+    "min_potential": null,
+    "max_potential": null,
+    "shard_slots": null,
+    "shard_slot_size": null,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 1,
+      "length_m": 4,
+      "height_m": 4
+    },
+    "ports": null,
+    "power_used_mw_site": 5,
+    "build_cost": [
+      {
+        "item": "Desc_CandyCane_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Snow_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_XmasBall4_C",
+        "amount": 20
+      }
+    ],
+    "icon_texture": "IconDesc_SnowDispenser_512",
+    "image": "Build_SnowDispenser_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-building/id/Build_SnowDispenser_C/name/FICSMAS+Snow+Dispenser",
+    "site_category": "ficsmas"
+  },
+  "Build_Snowman_C": {
+    "name": "FICSMAS Snowman",
+    "description": "The closest thing you'll get to having a friend.",
+    "native_class": "FGBuildable",
+    "descriptor": "Desc_Snowman_C",
+    "power_consumption_mw": null,
+    "power_consumption_exponent": null,
+    "manufacturing_speed": null,
+    "min_potential": null,
+    "max_potential": null,
+    "shard_slots": null,
+    "shard_slot_size": null,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 6,
+      "length_m": 6,
+      "height_m": 7
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_Snow_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_CandyCane_C",
+        "amount": 3
+      },
+      {
+        "item": "Desc_XmasBow_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_XmasBall1_C",
+        "amount": 3
+      },
+      {
+        "item": "Desc_XmasBall2_C",
+        "amount": 2
+      }
+    ],
+    "icon_texture": "IconDesc_Snowman_512",
+    "image": "Build_Snowman_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-building/id/Build_Snowman_C/name/FICSMAS+Snowman",
+    "site_category": "ficsmas"
+  },
+  "Build_TreeGiftProducer_C": {
+    "name": "FICSMAS Gift Tree",
+    "description": "A festively disguised production building. Reminder: Nothing is ever truly free. Produces 15 Gifts per minute.",
+    "native_class": "FGBuildableFactorySimpleProducer",
+    "descriptor": "Desc_TreeGiftProducer_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 8,
+      "length_m": 8,
+      "height_m": 18
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_Gift_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_XmasBranch_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_XmasBall1_C",
+        "amount": 30
+      },
+      {
+        "item": "Desc_XmasBall2_C",
+        "amount": 30
+      }
+    ],
+    "icon_texture": "IconDesc_ChristmasTree_512",
+    "image": "Build_TreeGiftProducer_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-building/id/Build_TreeGiftProducer_C/name/FICSMAS+Gift+Tree",
+    "site_category": "ficsmas"
+  },
+  "Build_WreathDecor_C": {
+    "name": "FICSMAS Decoration",
+    "description": "A wreath woven from dead plants to bring that holiday spirit to your Walls.",
+    "native_class": "FGBuildable",
+    "descriptor": "Desc_WreathDecor_C",
+    "power_consumption_mw": null,
+    "power_consumption_exponent": null,
+    "manufacturing_speed": null,
+    "min_potential": null,
+    "max_potential": null,
+    "shard_slots": null,
+    "shard_slot_size": null,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 0.2,
+      "length_m": 1,
+      "height_m": 1
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_XmasWreath_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_XmasBow_C",
+        "amount": 1
+      }
+    ],
+    "icon_texture": "IconDesc_Wreath_256",
+    "image": "Build_WreathDecor_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-building/id/Build_WreathDecor_C/name/FICSMAS+Decoration",
+    "site_category": "ficsmas"
+  },
+  "Build_XmassLightsLine_C": {
+    "name": "FICSMAS Power Light",
+    "description": "A more festive take on the Power Line.",
+    "native_class": "FGBuildableWire",
+    "descriptor": null,
+    "power_consumption_mw": null,
+    "power_consumption_exponent": null,
+    "manufacturing_speed": null,
+    "min_potential": null,
+    "max_potential": null,
+    "shard_slots": null,
+    "shard_slot_size": null,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 1,
+      "length_m": 25,
+      "height_m": 1
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_Cable_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_XmasBallCluster_C",
+        "amount": 1
+      }
+    ],
+    "icon_texture": null,
+    "image": "Build_XmassLightsLine_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-building/id/Build_XmassLightsLine_C/name/FICSMAS+Power+Light",
+    "site_category": "ficsmas"
+  },
+  "Build_XmassTree_C": {
+    "name": "Giant FICSMAS Tree",
+    "description": "Decorate this unique one-of-a-kind tree by progressing through the FICSMAS Holiday Event in the MAM.",
+    "native_class": "FGBuildable",
+    "descriptor": null,
+    "power_consumption_mw": null,
+    "power_consumption_exponent": null,
+    "manufacturing_speed": null,
+    "min_potential": null,
+    "max_potential": null,
+    "shard_slots": null,
+    "shard_slot_size": null,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 24,
+      "length_m": 24,
+      "height_m": 48
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_XmasBranch_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 500
+      }
+    ],
+    "icon_texture": null,
+    "image": "Build_XmassTree_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-building/id/Build_XmassTree_C/name/Giant+FICSMAS+Tree",
+    "site_category": "ficsmas"
+  }
+}

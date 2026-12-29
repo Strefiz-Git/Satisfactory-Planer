@@ -1,0 +1,93 @@
+{
+  "Build_VehiclePath_Explorer_C": {
+    "class_id": "Build_VehiclePath_Explorer_C",
+    "category": "vehicles",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ExplorerPath_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Build_VehiclePath_Explorer_C/name/Explorer+Vehicle+Path",
+    "name": "Explorer Vehicle Path"
+  },
+  "Build_VehiclePath_FactoryCart_C": {
+    "class_id": "Build_VehiclePath_FactoryCart_C",
+    "category": "vehicles",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_CartPath_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Build_VehiclePath_FactoryCart_C/name/Factory+Cart+Vehicle+Path",
+    "name": "Factory Cart Vehicle Path"
+  },
+  "Build_VehiclePath_Tractor_C": {
+    "class_id": "Build_VehiclePath_Tractor_C",
+    "category": "vehicles",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_TractorPath_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Build_VehiclePath_Tractor_C/name/Tractor+Vehicle+Path",
+    "name": "Tractor Vehicle Path"
+  },
+  "Build_VehiclePath_Truck_C": {
+    "class_id": "Build_VehiclePath_Truck_C",
+    "category": "vehicles",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_TruckPath_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Build_VehiclePath_Truck_C/name/Truck+Vehicle+Path",
+    "name": "Truck Vehicle Path"
+  },
+  "Build_VehiclePath_Universal_C": {
+    "class_id": "Build_VehiclePath_Universal_C",
+    "category": "vehicles",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_AllPath_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Build_VehiclePath_Universal_C/name/Universal+Vehicle+Path",
+    "name": "Universal Vehicle Path"
+  },
+  "Desc_DroneTransport_C": {
+    "class_id": "Desc_DroneTransport_C",
+    "category": "vehicles",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Drone_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Desc_DroneTransport_C/name/Drone",
+    "name": "Drone"
+  },
+  "Desc_Explorer_C": {
+    "class_id": "Desc_Explorer_C",
+    "category": "vehicles",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Explorer_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Desc_Explorer_C/name/Explorer",
+    "name": "Explorer"
+  },
+  "Desc_FluidTruck_C": {
+    "class_id": "Desc_FluidTruck_C",
+    "category": "vehicles",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_FluidTruck_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Desc_FluidTruck_C/name/Fluid+Truck",
+    "name": "Fluid Truck"
+  },
+  "Desc_FreightWagon_C": {
+    "class_id": "Desc_FreightWagon_C",
+    "category": "vehicles",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/FreightCar_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Desc_FreightWagon_C/name/Freight+Car",
+    "name": "Freight Car"
+  },
+  "Desc_Locomotive_C": {
+    "class_id": "Desc_Locomotive_C",
+    "category": "vehicles",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/Locomotive_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Desc_Locomotive_C/name/Electric+Locomotive",
+    "name": "Electric Locomotive"
+  },
+  "Desc_Tractor_C": {
+    "class_id": "Desc_Tractor_C",
+    "category": "vehicles",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Tractor_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Desc_Tractor_C/name/Tractor",
+    "name": "Tractor"
+  },
+  "Desc_Truck_C": {
+    "class_id": "Desc_Truck_C",
+    "category": "vehicles",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Truck_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Desc_Truck_C/name/Truck",
+    "name": "Truck"
+  },
+  "Testa_BP_WB_C": {
+    "class_id": "Testa_BP_WB_C",
+    "category": "vehicles",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/Cyberwagon_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/vehicles/detail/id/Testa_BP_WB_C/name/Cyber+Wagon",
+    "name": "Cyber Wagon"
+  }
+}

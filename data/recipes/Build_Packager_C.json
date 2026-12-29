@@ -1,0 +1,895 @@
+{
+  "Recipe_Fuel_C": {
+    "name": "Packaged Fuel",
+    "alternate": false,
+    "duration_s": 3,
+    "ingredients": [
+      {
+        "item": "Desc_LiquidFuel_C",
+        "amount": 2000,
+        "per_min": 40000.0
+      },
+      {
+        "item": "Desc_FluidCanister_C",
+        "amount": 2,
+        "per_min": 40.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Fuel_C",
+        "amount": 2,
+        "per_min": 40.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-4_C"
+    ]
+  },
+  "Recipe_PackagedAlumina_C": {
+    "name": "Packaged Alumina Solution",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_AluminaSolution_C",
+        "amount": 2000,
+        "per_min": 120000.0
+      },
+      {
+        "item": "Desc_FluidCanister_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PackagedAlumina_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_7-1_C"
+    ]
+  },
+  "Recipe_PackagedBiofuel_C": {
+    "name": "Packaged Liquid Biofuel",
+    "alternate": false,
+    "duration_s": 3,
+    "ingredients": [
+      {
+        "item": "Desc_LiquidBiofuel_C",
+        "amount": 2000,
+        "per_min": 40000.0
+      },
+      {
+        "item": "Desc_FluidCanister_C",
+        "amount": 2,
+        "per_min": 40.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PackagedBiofuel_C",
+        "amount": 2,
+        "per_min": 40.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-4_C"
+    ]
+  },
+  "Recipe_PackagedCrudeOil_C": {
+    "name": "Packaged Oil",
+    "alternate": false,
+    "duration_s": 4,
+    "ingredients": [
+      {
+        "item": "Desc_LiquidOil_C",
+        "amount": 2000,
+        "per_min": 30000.0
+      },
+      {
+        "item": "Desc_FluidCanister_C",
+        "amount": 2,
+        "per_min": 30.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PackagedOil_C",
+        "amount": 2,
+        "per_min": 30.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-4_C"
+    ]
+  },
+  "Recipe_PackagedIonizedFuel_C": {
+    "name": "Packaged Ionized Fuel",
+    "alternate": false,
+    "duration_s": 3,
+    "ingredients": [
+      {
+        "item": "Desc_IonizedFuel_C",
+        "amount": 4000,
+        "per_min": 80000.0
+      },
+      {
+        "item": "Desc_GasTank_C",
+        "amount": 2,
+        "per_min": 40.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PackagedIonizedFuel_C",
+        "amount": 2,
+        "per_min": 40.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Sulfur_IonizedFuel_C"
+    ]
+  },
+  "Recipe_PackagedNitricAcid_C": {
+    "name": "Packaged Nitric Acid",
+    "alternate": false,
+    "duration_s": 2,
+    "ingredients": [
+      {
+        "item": "Desc_NitricAcid_C",
+        "amount": 1000,
+        "per_min": 30000.0
+      },
+      {
+        "item": "Desc_GasTank_C",
+        "amount": 1,
+        "per_min": 30.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PackagedNitricAcid_C",
+        "amount": 1,
+        "per_min": 30.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_8-5_C"
+    ]
+  },
+  "Recipe_PackagedNitrogen_C": {
+    "name": "Packaged Nitrogen Gas",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_NitrogenGas_C",
+        "amount": 4000,
+        "per_min": 240000.0
+      },
+      {
+        "item": "Desc_GasTank_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PackagedNitrogenGas_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_8-2_C"
+    ]
+  },
+  "Recipe_PackagedOilResidue_C": {
+    "name": "Packaged Heavy Oil Residue",
+    "alternate": false,
+    "duration_s": 4,
+    "ingredients": [
+      {
+        "item": "Desc_HeavyOilResidue_C",
+        "amount": 2000,
+        "per_min": 30000.0
+      },
+      {
+        "item": "Desc_FluidCanister_C",
+        "amount": 2,
+        "per_min": 30.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PackagedOilResidue_C",
+        "amount": 2,
+        "per_min": 30.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-4_C"
+    ]
+  },
+  "Recipe_PackagedRocketFuel_C": {
+    "name": "Packaged Rocket Fuel",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_RocketFuel_C",
+        "amount": 2000,
+        "per_min": 120000.0
+      },
+      {
+        "item": "Desc_GasTank_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PackagedRocketFuel_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Sulfur_RocketFuel_C"
+    ]
+  },
+  "Recipe_PackagedSulfuricAcid_C": {
+    "name": "Packaged Sulfuric Acid",
+    "alternate": false,
+    "duration_s": 3,
+    "ingredients": [
+      {
+        "item": "Desc_SulfuricAcid_C",
+        "amount": 2000,
+        "per_min": 40000.0
+      },
+      {
+        "item": "Desc_FluidCanister_C",
+        "amount": 2,
+        "per_min": 40.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PackagedSulfuricAcid_C",
+        "amount": 2,
+        "per_min": 40.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_7-5_C"
+    ]
+  },
+  "Recipe_PackagedTurboFuel_C": {
+    "name": "Packaged Turbofuel",
+    "alternate": false,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_LiquidTurboFuel_C",
+        "amount": 2000,
+        "per_min": 20000.0
+      },
+      {
+        "item": "Desc_FluidCanister_C",
+        "amount": 2,
+        "per_min": 20.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_TurboFuel_C",
+        "amount": 2,
+        "per_min": 20.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_TurboFuel_C",
+      "Research_Sulfur_TurboFuel_C",
+      "Schematic_Alternate_TurboBlendFuel_C",
+      "Schematic_Alternate_TurboHeavyFuel_C"
+    ]
+  },
+  "Recipe_PackagedWater_C": {
+    "name": "Packaged Water",
+    "alternate": false,
+    "duration_s": 2,
+    "ingredients": [
+      {
+        "item": "Desc_Water_C",
+        "amount": 2000,
+        "per_min": 60000.0
+      },
+      {
+        "item": "Desc_FluidCanister_C",
+        "amount": 2,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PackagedWater_C",
+        "amount": 2,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-4_C"
+    ]
+  },
+  "Recipe_UnpackageAlumina_C": {
+    "name": "Unpackage Alumina Solution",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_PackagedAlumina_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_AluminaSolution_C",
+        "amount": 2000,
+        "per_min": 120000.0
+      },
+      {
+        "item": "Desc_FluidCanister_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_7-1-1_C"
+    ]
+  },
+  "Recipe_UnpackageBioFuel_C": {
+    "name": "Unpackage Liquid Biofuel",
+    "alternate": false,
+    "duration_s": 2,
+    "ingredients": [
+      {
+        "item": "Desc_PackagedBiofuel_C",
+        "amount": 2,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_LiquidBiofuel_C",
+        "amount": 2000,
+        "per_min": 60000.0
+      },
+      {
+        "item": "Desc_FluidCanister_C",
+        "amount": 2,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-4-1_C"
+    ]
+  },
+  "Recipe_UnpackageFuel_C": {
+    "name": "Unpackage Fuel",
+    "alternate": false,
+    "duration_s": 2,
+    "ingredients": [
+      {
+        "item": "Desc_Fuel_C",
+        "amount": 2,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_LiquidFuel_C",
+        "amount": 2000,
+        "per_min": 60000.0
+      },
+      {
+        "item": "Desc_FluidCanister_C",
+        "amount": 2,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-4-1_C"
+    ]
+  },
+  "Recipe_UnpackageIonizedFuel_C": {
+    "name": "Unpackage Ionized Fuel",
+    "alternate": false,
+    "duration_s": 3,
+    "ingredients": [
+      {
+        "item": "Desc_PackagedIonizedFuel_C",
+        "amount": 2,
+        "per_min": 40.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_IonizedFuel_C",
+        "amount": 4000,
+        "per_min": 80000.0
+      },
+      {
+        "item": "Desc_GasTank_C",
+        "amount": 2,
+        "per_min": 40.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Sulfur_IonizedFuel_C"
+    ]
+  },
+  "Recipe_UnpackageNitricAcid_C": {
+    "name": "Unpackage Nitric Acid",
+    "alternate": false,
+    "duration_s": 3,
+    "ingredients": [
+      {
+        "item": "Desc_PackagedNitricAcid_C",
+        "amount": 1,
+        "per_min": 20.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_NitricAcid_C",
+        "amount": 1000,
+        "per_min": 20000.0
+      },
+      {
+        "item": "Desc_GasTank_C",
+        "amount": 1,
+        "per_min": 20.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_8-5-1_C"
+    ]
+  },
+  "Recipe_UnpackageNitrogen_C": {
+    "name": "Unpackage Nitrogen Gas",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_PackagedNitrogenGas_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_NitrogenGas_C",
+        "amount": 4000,
+        "per_min": 240000.0
+      },
+      {
+        "item": "Desc_GasTank_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_8-2-1_C"
+    ]
+  },
+  "Recipe_UnpackageOilResidue_C": {
+    "name": "Unpackage Heavy Oil Residue",
+    "alternate": false,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_PackagedOilResidue_C",
+        "amount": 2,
+        "per_min": 20.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_HeavyOilResidue_C",
+        "amount": 2000,
+        "per_min": 20000.0
+      },
+      {
+        "item": "Desc_FluidCanister_C",
+        "amount": 2,
+        "per_min": 20.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-4-1_C"
+    ]
+  },
+  "Recipe_UnpackageOil_C": {
+    "name": "Unpackage Oil",
+    "alternate": false,
+    "duration_s": 2,
+    "ingredients": [
+      {
+        "item": "Desc_PackagedOil_C",
+        "amount": 2,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_LiquidOil_C",
+        "amount": 2000,
+        "per_min": 60000.0
+      },
+      {
+        "item": "Desc_FluidCanister_C",
+        "amount": 2,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-4-1_C"
+    ]
+  },
+  "Recipe_UnpackageRocketFuel_C": {
+    "name": "Unpackage Rocket Fuel",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_PackagedRocketFuel_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_RocketFuel_C",
+        "amount": 2000,
+        "per_min": 120000.0
+      },
+      {
+        "item": "Desc_GasTank_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Sulfur_RocketFuel_C"
+    ]
+  },
+  "Recipe_UnpackageSulfuricAcid_C": {
+    "name": "Unpackage Sulfuric Acid",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_PackagedSulfuricAcid_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SulfuricAcid_C",
+        "amount": 1000,
+        "per_min": 60000.0
+      },
+      {
+        "item": "Desc_FluidCanister_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_7-4-1_C"
+    ]
+  },
+  "Recipe_UnpackageTurboFuel_C": {
+    "name": "Unpackage Turbofuel",
+    "alternate": false,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_TurboFuel_C",
+        "amount": 2,
+        "per_min": 20.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_LiquidTurboFuel_C",
+        "amount": 2000,
+        "per_min": 20000.0
+      },
+      {
+        "item": "Desc_FluidCanister_C",
+        "amount": 2,
+        "per_min": 20.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_TurboFuel_C",
+      "Schematic_Alternate_TurboBlendFuel_C",
+      "Schematic_Alternate_TurboHeavyFuel_C"
+    ]
+  },
+  "Recipe_UnpackageWater_C": {
+    "name": "Unpackage Water",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_PackagedWater_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Water_C",
+        "amount": 2000,
+        "per_min": 120000.0
+      },
+      {
+        "item": "Desc_FluidCanister_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "produced_in": [
+      "Build_Packager_C"
+    ],
+    "crafted_in": [
+      "Build_Packager_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-4-1_C"
+    ]
+  }
+}

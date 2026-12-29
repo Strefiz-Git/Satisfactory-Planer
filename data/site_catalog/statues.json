@@ -1,0 +1,51 @@
+{
+  "Desc_CharacterClap_Statue_C": {
+    "class_id": "Desc_CharacterClap_Statue_C",
+    "category": "statues",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_AwardStatue_Char_256.png?v=1725286579",
+    "site_url": "https://satisfactory-calculator.com/en/statues/detail/id/Desc_CharacterClap_Statue_C/name/Pretty+Good+Pioneering",
+    "name": "Pretty Good Pioneering"
+  },
+  "Desc_CharacterRunStatue_C": {
+    "class_id": "Desc_CharacterRunStatue_C",
+    "category": "statues",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/TXUI_Award_CharBronze_256.png?v=1725286579",
+    "site_url": "https://satisfactory-calculator.com/en/statues/detail/id/Desc_CharacterRunStatue_C/name/Adequate+Pioneering",
+    "name": "Adequate Pioneering"
+  },
+  "Desc_CharacterSpin_Statue_C": {
+    "class_id": "Desc_CharacterSpin_Statue_C",
+    "category": "statues",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/TXUI_Award_CharGold_256.png?v=1725286579",
+    "site_url": "https://satisfactory-calculator.com/en/statues/detail/id/Desc_CharacterSpin_Statue_C/name/Satisfactory+Pioneering",
+    "name": "Satisfactory Pioneering"
+  },
+  "Desc_DoggoStatue_C": {
+    "class_id": "Desc_DoggoStatue_C",
+    "category": "statues",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/TXUI_Award_LizardDoggo_256.png?v=1725286579",
+    "site_url": "https://satisfactory-calculator.com/en/statues/detail/id/Desc_DoggoStatue_C/name/Lizard+Doggo+Statue",
+    "name": "Lizard Doggo Statue"
+  },
+  "Desc_GoldenNut_Statue_C": {
+    "class_id": "Desc_GoldenNut_Statue_C",
+    "category": "statues",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/TXUI_Award_Nut_256.png?v=1725286578",
+    "site_url": "https://satisfactory-calculator.com/en/statues/detail/id/Desc_GoldenNut_Statue_C/name/Golden+Nut",
+    "name": "Golden Nut"
+  },
+  "Desc_Hog_Statue_C": {
+    "class_id": "Desc_Hog_Statue_C",
+    "category": "statues",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/TXUI_Award_Hog_256.png?v=1725286578",
+    "site_url": "https://satisfactory-calculator.com/en/statues/detail/id/Desc_Hog_Statue_C/name/Silver+Hog",
+    "name": "Silver Hog"
+  },
+  "Desc_SpaceGiraffeStatue_C": {
+    "class_id": "Desc_SpaceGiraffeStatue_C",
+    "category": "statues",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/TXUI_Award_SpaceGiraffe_256.png?v=1725286578",
+    "site_url": "https://satisfactory-calculator.com/en/statues/detail/id/Desc_SpaceGiraffeStatue_C/name/Confusing+Creature",
+    "name": "Confusing Creature"
+  }
+}

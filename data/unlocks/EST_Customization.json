@@ -1,0 +1,302 @@
+{
+  "Schematic_Helmet_Beta_C": {
+    "name": "B-374 Helmet",
+    "description": "Unlocked by finding it in the world.",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Helmet_Bobble_C": {
+    "name": "Bobblehead Helmet",
+    "description": "Originally from april fools",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Helmet_Coffee_C": {
+    "name": "",
+    "description": "",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Helmet_Default_C": {
+    "name": "Standard FICSIT Helmet",
+    "description": "Selected by default",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Helmet_Doggo_C": {
+    "name": "",
+    "description": "",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Helmet_Ficsmas_C": {
+    "name": "FICSMAS Hat",
+    "description": "Unlocked in the FICSMAS Calendar",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Helmet_Golden_C": {
+    "name": "Golden Helmet",
+    "description": "Early Access supporter content",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Helmet_Mecha_C": {
+    "name": "",
+    "description": "",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Helmet_Neko_C": {
+    "name": "Neko Helmet",
+    "description": "Cat",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Helmet_Neon_C": {
+    "name": "Neon Helmet",
+    "description": "It slaps.",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Helmet_Scarf_C": {
+    "name": "Neko Helmet",
+    "description": "Cat",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Helmet_Scout_C": {
+    "name": "Scout Helmet",
+    "description": "Always unlocked",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Helmet_Welder_C": {
+    "name": "Welder Helmet",
+    "description": "Always unlocked",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Skin_Buildgun_Camo_C": {
+    "name": "Camo Build Gun",
+    "description": "Always available for customization",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Skin_Buildgun_ColoredSides_C": {
+    "name": "Alternative FICSIT Build Gun",
+    "description": "Always available for customization",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Skin_Buildgun_Default_C": {
+    "name": "Standard FICSIT Build Gun",
+    "description": "Selected by default",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Skin_Buildgun_Golden_C": {
+    "name": "Golden Build Gun",
+    "description": "Golden skin part of DLC",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Skin_Buildgun_HalfNHalf_C": {
+    "name": "FICSIT Half 'n' Half Build Gun",
+    "description": "Always available for customization",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Skin_Buildgun_Neon_C": {
+    "name": "Neon Build Gun",
+    "description": "Neon skin part of DLC",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Skin_Buildgun_Striped_C": {
+    "name": "Striped Build Gun",
+    "description": "Always available for customization",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Trinket_AirFreshener_C": {
+    "name": "Fresh Factory Trinket",
+    "description": "It smells so... Efficient.",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Trinket_Alpaca_C": {
+    "name": "Alpaca Trinket",
+    "description": "",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Trinket_Checkit_C": {
+    "name": "Checkit Trinket",
+    "description": "Always available for customization",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Trinket_Default_C": {
+    "name": "Wrench Trinket",
+    "description": "Selected by default",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Trinket_FicsitCoupon_C": {
+    "name": "Coupon Trinket",
+    "description": "Always available for customization",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Trinket_FicsmasBall_C": {
+    "name": "Red Ornament Trinket",
+    "description": "Unlocked in the FICSMAS Calendar",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Trinket_FicsmasStar_C": {
+    "name": "Wonder Star Trinket",
+    "description": "Unlocked by completing the FICSMAS MAM Tree",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Trinket_NuclearWaste_C": {
+    "name": "Nuclear Waste Trinket",
+    "description": "Always available and not radioactive",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Trinket_Nut_C": {
+    "name": "Golden Nut Trinket",
+    "description": "Nut trinket part of DLC",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Trinket_Somersloop_C": {
+    "name": "Somersloop Trinket",
+    "description": "Always available for customization",
+    "type": "EST_Customization",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  }
+}

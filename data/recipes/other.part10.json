@@ -1,0 +1,1865 @@
+{
+  "Recipe_Wall_Concrete_8x4_Window_01_C": {
+    "name": "Single Window",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_8x4_Window_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_Windows_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_8x4_Window_02_C": {
+    "name": "Frame Window",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_8x4_Window_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_Windows_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_8x4_Window_03_C": {
+    "name": "Panel Window",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_8x4_Window_03_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_Windows_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_8x4_Window_04_C": {
+    "name": "Reinforced Window",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_8x4_Window_04_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_Windows_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_8x8_Corner_01_C": {
+    "name": "Tilted Corner Wall (8 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_8x8_Corner_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_Tilted_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_8x8_Corner_2_C": {
+    "name": "Tilted Concave Wall (8 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_8x8_Corner_2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_Tilted_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_Angular_8x4_C": {
+    "name": "Tilted Wall (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_Angular_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_Tilted_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_Angular_8x8_C": {
+    "name": "Tilted Wall (8 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_Angular_8x8_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_Tilted_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_CDoor_8x4_C": {
+    "name": "Center Door Wall",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_CDoor_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_Doors_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_FlipTris_8x1_C": {
+    "name": "Inverted Ramp Wall (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_8x1_FlipTris_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_DiagonalDown_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_FlipTris_8x2_C": {
+    "name": "Inverted Ramp Wall (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_8x2_FlipTris_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_DiagonalDown_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_FlipTris_8x4_C": {
+    "name": "Inverted Ramp Wall (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_8x4_FlipTris_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_DiagonalDown_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_FlipTris_8x8_C": {
+    "name": "Inverted Ramp Wall (8 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_8x8_FlipTris_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_DiagonalDown_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_Gate_8x4_C": {
+    "name": "Gate Hole Wall",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_Gate_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_Gates_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_SDoor_8x4_C": {
+    "name": "Side Door Wall",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_SDoor_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_Doors_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_Tris_8x1_C": {
+    "name": "Ramp Wall (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_8x1_Tris_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_DiagonalUp_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_Tris_8x2_C": {
+    "name": "Ramp Wall (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_8x2_Tris_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_DiagonalUp_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_Tris_8x4_C": {
+    "name": "Ramp Wall (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_8x4_Tris_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_DiagonalUp_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_Tris_8x8_C": {
+    "name": "Ramp Wall (8 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_8x8_Tris_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_DiagonalUp_C"
+    ]
+  },
+  "Recipe_Wall_Conveyor_8x4_01_C": {
+    "name": "Conveyor Wall x 3",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Conveyor_8x4_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_ConveryWalls_Normal_C"
+    ]
+  },
+  "Recipe_Wall_Conveyor_8x4_01_Steel_C": {
+    "name": "Conveyor Wall x 3",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Conveyor_8x4_01_Steel_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_Conveyor_C"
+    ]
+  },
+  "Recipe_Wall_Conveyor_8x4_02_C": {
+    "name": "Conveyor Wall x 2",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Conveyor_8x4_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_ConveryWalls_Normal_C"
+    ]
+  },
+  "Recipe_Wall_Conveyor_8x4_02_Steel_C": {
+    "name": "Conveyor Wall x 2",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Conveyor_8x4_02_Steel_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_Conveyor_C"
+    ]
+  },
+  "Recipe_Wall_Conveyor_8x4_03_C": {
+    "name": "Conveyor Wall x 1",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Conveyor_8x4_03_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_ConveryWalls_Normal_C"
+    ]
+  },
+  "Recipe_Wall_Conveyor_8x4_03_Steel_C": {
+    "name": "Conveyor Wall x 1",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Conveyor_8x4_03_Steel_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_Conveyor_C"
+    ]
+  },
+  "Recipe_Wall_Conveyor_8x4_04_C": {
+    "name": "Perpendicular Wall Conveyor",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 3,
+        "per_min": 180.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Conveyor_8x4_04_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_SaveCompatibility_C"
+    ]
+  },
+  "Recipe_Wall_Conveyor_8x4_04_Steel_C": {
+    "name": "Perpendicular Wall Conveyor",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 3,
+        "per_min": 180.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Conveyor_8x4_04_Steel_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_SaveCompatibility_C"
+    ]
+  },
+  "Recipe_Wall_Door_8x4_01_C": {
+    "name": "Center Door Wall",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Door_8x4_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_DoorWalls_Normal_C"
+    ]
+  },
+  "Recipe_Wall_Door_8x4_01_Steel_C": {
+    "name": "Center Door Wall",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Door_8x4_01_Steel_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_Doors_C"
+    ]
+  },
+  "Recipe_Wall_Door_8x4_03_C": {
+    "name": "Side Door Wall",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Door_8x4_03_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_DoorWalls_Normal_C"
+    ]
+  },
+  "Recipe_Wall_Door_8x4_03_Steel_C": {
+    "name": "Side Door Wall",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Door_8x4_03_Steel_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_Doors_C"
+    ]
+  },
+  "Recipe_Wall_Frame_01_C": {
+    "name": "Frame Wall",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Frame_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_FrameworkFoundations_C"
+    ]
+  },
+  "Recipe_Wall_Gate_8x4_01_C": {
+    "name": "Gate Hole Wall",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Gate_8x4_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_GateWalls_C"
+    ]
+  },
+  "Recipe_Wall_Orange_8x1_C": {
+    "name": "Basic Wall (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Orange_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_1-1_C"
+    ]
+  },
+  "Recipe_Wall_Orange_8x4_Corner_01_C": {
+    "name": "Tilted Corner Wall (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Orange_8x4_Corner_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Tilted_Walls_C"
+    ]
+  },
+  "Recipe_Wall_Orange_8x4_Corner_02_C": {
+    "name": "Tilted Concave Wall (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Orange_8x4_Corner_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Tilted_Walls_C"
+    ]
+  },
+  "Recipe_Wall_Orange_8x8_Corner_01_C": {
+    "name": "Tilted Corner Wall (8 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Orange_8x8_Corner_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Tilted_Walls_C"
+    ]
+  },
+  "Recipe_Wall_Orange_8x8_Corner_02_C": {
+    "name": "Tilted Concave Wall (8 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Orange_8x8_Corner_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Tilted_Walls_C"
+    ]
+  },
+  "Recipe_Wall_Orange_Angular_8x4_C": {
+    "name": "Tilted Wall (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Orange_Angular_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Tilted_Walls_C"
+    ]
+  },
+  "Recipe_Wall_Orange_Angular_8x8_C": {
+    "name": "Tilted Wall (8 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Orange_Angular_8x8_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Tilted_Walls_C"
+    ]
+  },
+  "Recipe_Wall_Orange_FlipTris_8x1_C": {
+    "name": "Inverted Ramp Wall (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Orange_8x1_FlipTris_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Diagonal_Down_Wallset_C"
+    ]
+  },
+  "Recipe_Wall_Orange_FlipTris_8x2_C": {
+    "name": "Inverted Ramp Wall (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Orange_8x2_FlipTris_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Diagonal_Down_Wallset_C"
+    ]
+  },
+  "Recipe_Wall_Orange_FlipTris_8x4_C": {
+    "name": "Inverted Ramp Wall (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Orange_8x4_FlipTris_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Diagonal_Down_Wallset_C"
+    ]
+  },
+  "Recipe_Wall_Orange_FlipTris_8x8_C": {
+    "name": "Inverted Ramp Wall (8 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Orange_8x8_FlipTris_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Diagonal_Down_Wallset_C"
+    ]
+  },
+  "Recipe_Wall_Orange_Tris_8x1_C": {
+    "name": "Ramp Wall (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Orange_8x1_Tris_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Diagonal_Up_WallSet_C"
+    ]
+  },
+  "Recipe_Wall_Orange_Tris_8x2_C": {
+    "name": "Ramp Wall (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Orange_8x2_Tris_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Diagonal_Up_WallSet_C"
+    ]
+  },
+  "Recipe_Wall_Orange_Tris_8x4_C": {
+    "name": "Ramp Wall (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Orange_8x4_Tris_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Diagonal_Up_WallSet_C"
+    ]
+  },
+  "Recipe_Wall_Orange_Tris_8x8_C": {
+    "name": "Ramp Wall (8 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Orange_8x8_Tris_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Diagonal_Up_WallSet_C"
+    ]
+  },
+  "Recipe_Wall_Steel_8x4_Corner_01_C": {
+    "name": "Tilted Corner Wall (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Steel_8x4_Corner_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_Tilted_C"
+    ]
+  },
+  "Recipe_Wall_Steel_8x4_Corner_2_C": {
+    "name": "Tilted Concave Wall (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Steel_8x4_Corner_2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_Tilted_C"
+    ]
+  },
+  "Recipe_Wall_Steel_8x8_Corner_01_C": {
+    "name": "Tilted Corner Wall (8 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Steel_8x8_Corner_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_Tilted_C"
+    ]
+  },
+  "Recipe_Wall_Steel_8x8_Corner_2_C": {
+    "name": "Tilted Concave Wall (8 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Steel_8x8_Corner_2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_Tilted_C"
+    ]
+  },
+  "Recipe_Wall_Window_8x4_01_C": {
+    "name": "Single Window",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Window_8x4_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_WindowedWalls_C"
+    ]
+  },
+  "Recipe_Wall_Window_8x4_02_C": {
+    "name": "Frame Window",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Window_8x4_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_WindowedWalls_C"
+    ]
+  },
+  "Recipe_Wall_Window_8x4_03_C": {
+    "name": "Panel Window",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Window_8x4_03_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_WindowedWalls_C"
+    ]
+  },
+  "Recipe_Wall_Window_8x4_03_Steel_C": {
+    "name": "Panel Window",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 3,
+        "per_min": 180.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Window_8x4_03_Steel_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_SaveCompatibility_C"
+    ]
+  },
+  "Recipe_Wall_Window_8x4_04_C": {
+    "name": "Reinforced Window",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Window_8x4_04_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_WindowedWalls_C"
+    ]
+  },
+  "Recipe_Wall_Window_8x4_05_C": {
+    "name": "Angled Frame Window",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Window_8x4_05_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_FrameWindows_C"
+    ]
+  },
+  "Recipe_Wall_Window_8x4_06_C": {
+    "name": "Honeycomb Frame Window",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Window_8x4_06_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_FrameWindows_C"
+    ]
+  },
+  "Recipe_Wall_Window_8x4_07_C": {
+    "name": "Triple Frame Window",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Window_8x4_07_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_FrameWindows_C"
+    ]
+  },
+  "Recipe_Wall_Window_Thin_8x4_01_C": {
+    "name": "Full Frame Window",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Window_Thin_8x4_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_FrameWindows_C"
+    ]
+  }
+}

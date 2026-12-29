@@ -1,0 +1,790 @@
+{
+  "Recipe_Alternate_CateriumIngot_Leached_C": {
+    "name": "Alternate: Leached Caterium Ingot",
+    "alternate": true,
+    "duration_s": 10,
+    "ingredients": [
+      {
+        "item": "Desc_OreGold_C",
+        "amount": 9,
+        "per_min": 54.0
+      },
+      {
+        "item": "Desc_SulfuricAcid_C",
+        "amount": 5000,
+        "per_min": 30000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_GoldIngot_C",
+        "amount": 6,
+        "per_min": 36.0
+      }
+    ],
+    "produced_in": [
+      "Build_OilRefinery_C"
+    ],
+    "crafted_in": [
+      "Build_OilRefinery_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_CateriumIngot_Leached_C"
+    ]
+  },
+  "Recipe_Alternate_CoatedCable_C": {
+    "name": "Alternate: Coated Cable",
+    "alternate": true,
+    "duration_s": 8,
+    "ingredients": [
+      {
+        "item": "Desc_Wire_C",
+        "amount": 5,
+        "per_min": 37.5
+      },
+      {
+        "item": "Desc_HeavyOilResidue_C",
+        "amount": 2000,
+        "per_min": 15000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Cable_C",
+        "amount": 9,
+        "per_min": 67.5
+      }
+    ],
+    "produced_in": [
+      "Build_OilRefinery_C"
+    ],
+    "crafted_in": [
+      "Build_OilRefinery_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_CoatedCable_C"
+    ]
+  },
+  "Recipe_Alternate_CopperIngot_Leached_C": {
+    "name": "Alternate: Leached Copper Ingot",
+    "alternate": true,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_OreCopper_C",
+        "amount": 9,
+        "per_min": 45.0
+      },
+      {
+        "item": "Desc_SulfuricAcid_C",
+        "amount": 5000,
+        "per_min": 25000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CopperIngot_C",
+        "amount": 22,
+        "per_min": 110.0
+      }
+    ],
+    "produced_in": [
+      "Build_OilRefinery_C"
+    ],
+    "crafted_in": [
+      "Build_OilRefinery_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_CopperIngot_Leached_C"
+    ]
+  },
+  "Recipe_Alternate_DilutedPackagedFuel_C": {
+    "name": "Alternate: Diluted Packaged Fuel",
+    "alternate": true,
+    "duration_s": 2,
+    "ingredients": [
+      {
+        "item": "Desc_HeavyOilResidue_C",
+        "amount": 1000,
+        "per_min": 30000.0
+      },
+      {
+        "item": "Desc_PackagedWater_C",
+        "amount": 2,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Fuel_C",
+        "amount": 2,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_OilRefinery_C"
+    ],
+    "crafted_in": [
+      "Build_OilRefinery_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_DilutedPackagedFuel_C"
+    ]
+  },
+  "Recipe_Alternate_ElectroAluminumScrap_C": {
+    "name": "Alternate: Electrode Aluminum Scrap",
+    "alternate": true,
+    "duration_s": 4,
+    "ingredients": [
+      {
+        "item": "Desc_AluminaSolution_C",
+        "amount": 12000,
+        "per_min": 180000.0
+      },
+      {
+        "item": "Desc_PetroleumCoke_C",
+        "amount": 4,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_AluminumScrap_C",
+        "amount": 20,
+        "per_min": 300.0
+      },
+      {
+        "item": "Desc_Water_C",
+        "amount": 7000,
+        "per_min": 105000.0
+      }
+    ],
+    "produced_in": [
+      "Build_OilRefinery_C"
+    ],
+    "crafted_in": [
+      "Build_OilRefinery_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_ElectroAluminumScrap_C"
+    ]
+  },
+  "Recipe_Alternate_HeavyOilResidue_C": {
+    "name": "Alternate: Heavy Oil Residue",
+    "alternate": true,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_LiquidOil_C",
+        "amount": 3000,
+        "per_min": 30000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_HeavyOilResidue_C",
+        "amount": 4000,
+        "per_min": 40000.0
+      },
+      {
+        "item": "Desc_PolymerResin_C",
+        "amount": 2,
+        "per_min": 20.0
+      }
+    ],
+    "produced_in": [
+      "Build_OilRefinery_C"
+    ],
+    "crafted_in": [
+      "Build_OilRefinery_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_HeavyOilResidue_C"
+    ]
+  },
+  "Recipe_Alternate_IronIngot_Leached_C": {
+    "name": "Alternate: Leached Iron Ingot",
+    "alternate": true,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_OreIron_C",
+        "amount": 5,
+        "per_min": 50.0
+      },
+      {
+        "item": "Desc_SulfuricAcid_C",
+        "amount": 1000,
+        "per_min": 10000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_IronIngot_C",
+        "amount": 10,
+        "per_min": 100.0
+      }
+    ],
+    "produced_in": [
+      "Build_OilRefinery_C"
+    ],
+    "crafted_in": [
+      "Build_OilRefinery_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_IronIngot_Leached_C"
+    ]
+  },
+  "Recipe_Alternate_Plastic_1_C": {
+    "name": "Alternate: Recycled Plastic",
+    "alternate": true,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 6,
+        "per_min": 30.0
+      },
+      {
+        "item": "Desc_LiquidFuel_C",
+        "amount": 6000,
+        "per_min": 30000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 12,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_OilRefinery_C"
+    ],
+    "crafted_in": [
+      "Build_OilRefinery_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_Plastic1_C"
+    ]
+  },
+  "Recipe_Alternate_PolyesterFabric_C": {
+    "name": "Alternate: Polyester Fabric",
+    "alternate": true,
+    "duration_s": 2,
+    "ingredients": [
+      {
+        "item": "Desc_PolymerResin_C",
+        "amount": 1,
+        "per_min": 30.0
+      },
+      {
+        "item": "Desc_Water_C",
+        "amount": 1000,
+        "per_min": 30000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Fabric_C",
+        "amount": 1,
+        "per_min": 30.0
+      }
+    ],
+    "produced_in": [
+      "Build_OilRefinery_C"
+    ],
+    "crafted_in": [
+      "Build_OilRefinery_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Mycelia_2_1_C"
+    ]
+  },
+  "Recipe_Alternate_PolymerResin_C": {
+    "name": "Alternate: Polymer Resin",
+    "alternate": true,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_LiquidOil_C",
+        "amount": 6000,
+        "per_min": 60000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PolymerResin_C",
+        "amount": 13,
+        "per_min": 130.0
+      },
+      {
+        "item": "Desc_HeavyOilResidue_C",
+        "amount": 2000,
+        "per_min": 20000.0
+      }
+    ],
+    "produced_in": [
+      "Build_OilRefinery_C"
+    ],
+    "crafted_in": [
+      "Build_OilRefinery_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_PolymerResin_C"
+    ]
+  },
+  "Recipe_Alternate_PureCateriumIngot_C": {
+    "name": "Alternate: Pure Caterium Ingot",
+    "alternate": true,
+    "duration_s": 5,
+    "ingredients": [
+      {
+        "item": "Desc_OreGold_C",
+        "amount": 2,
+        "per_min": 24.0
+      },
+      {
+        "item": "Desc_Water_C",
+        "amount": 2000,
+        "per_min": 24000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_GoldIngot_C",
+        "amount": 1,
+        "per_min": 12.0
+      }
+    ],
+    "produced_in": [
+      "Build_OilRefinery_C"
+    ],
+    "crafted_in": [
+      "Build_OilRefinery_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_PureCateriumIngot_C"
+    ]
+  },
+  "Recipe_Alternate_PureCopperIngot_C": {
+    "name": "Alternate: Pure Copper Ingot",
+    "alternate": true,
+    "duration_s": 24,
+    "ingredients": [
+      {
+        "item": "Desc_OreCopper_C",
+        "amount": 6,
+        "per_min": 15.0
+      },
+      {
+        "item": "Desc_Water_C",
+        "amount": 4000,
+        "per_min": 10000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CopperIngot_C",
+        "amount": 15,
+        "per_min": 37.5
+      }
+    ],
+    "produced_in": [
+      "Build_OilRefinery_C"
+    ],
+    "crafted_in": [
+      "Build_OilRefinery_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_PureCopperIngot_C"
+    ]
+  },
+  "Recipe_Alternate_PureIronIngot_C": {
+    "name": "Alternate: Pure Iron Ingot",
+    "alternate": true,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_OreIron_C",
+        "amount": 7,
+        "per_min": 35.0
+      },
+      {
+        "item": "Desc_Water_C",
+        "amount": 4000,
+        "per_min": 20000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_IronIngot_C",
+        "amount": 13,
+        "per_min": 65.0
+      }
+    ],
+    "produced_in": [
+      "Build_OilRefinery_C"
+    ],
+    "crafted_in": [
+      "Build_OilRefinery_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_PureIronIngot_C"
+    ]
+  },
+  "Recipe_Alternate_PureQuartzCrystal_C": {
+    "name": "Alternate: Pure Quartz Crystal",
+    "alternate": true,
+    "duration_s": 8,
+    "ingredients": [
+      {
+        "item": "Desc_RawQuartz_C",
+        "amount": 9,
+        "per_min": 67.5
+      },
+      {
+        "item": "Desc_Water_C",
+        "amount": 5000,
+        "per_min": 37500.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuartzCrystal_C",
+        "amount": 7,
+        "per_min": 52.5
+      }
+    ],
+    "produced_in": [
+      "Build_OilRefinery_C"
+    ],
+    "crafted_in": [
+      "Build_OilRefinery_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_PureQuartzCrystal_C"
+    ]
+  },
+  "Recipe_Alternate_Quartz_Purified_C": {
+    "name": "Alternate: Quartz Purification",
+    "alternate": true,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_RawQuartz_C",
+        "amount": 24,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_NitricAcid_C",
+        "amount": 2000,
+        "per_min": 10000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuartzCrystal_C",
+        "amount": 15,
+        "per_min": 75.0
+      },
+      {
+        "item": "Desc_DissolvedSilica_C",
+        "amount": 12000,
+        "per_min": 60000.0
+      }
+    ],
+    "produced_in": [
+      "Build_OilRefinery_C"
+    ],
+    "crafted_in": [
+      "Build_OilRefinery_C"
+    ],
+    "manual_manufacturing_multiplier": 99,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_Quartz_Purified_C"
+    ]
+  },
+  "Recipe_Alternate_RecycledRubber_C": {
+    "name": "Alternate: Recycled Rubber",
+    "alternate": true,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 6,
+        "per_min": 30.0
+      },
+      {
+        "item": "Desc_LiquidFuel_C",
+        "amount": 6000,
+        "per_min": 30000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 12,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [
+      "Build_OilRefinery_C"
+    ],
+    "crafted_in": [
+      "Build_OilRefinery_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_RecycledRubber_C"
+    ]
+  },
+  "Recipe_Alternate_SloppyAlumina_C": {
+    "name": "Alternate: Sloppy Alumina",
+    "alternate": true,
+    "duration_s": 3,
+    "ingredients": [
+      {
+        "item": "Desc_OreBauxite_C",
+        "amount": 10,
+        "per_min": 200.0
+      },
+      {
+        "item": "Desc_Water_C",
+        "amount": 10000,
+        "per_min": 200000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_AluminaSolution_C",
+        "amount": 12000,
+        "per_min": 240000.0
+      }
+    ],
+    "produced_in": [
+      "Build_OilRefinery_C"
+    ],
+    "crafted_in": [
+      "Build_OilRefinery_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_SloppyAlumina_C"
+    ]
+  },
+  "Recipe_Alternate_SteamedCopperSheet_C": {
+    "name": "Alternate: Steamed Copper Sheet",
+    "alternate": true,
+    "duration_s": 8,
+    "ingredients": [
+      {
+        "item": "Desc_CopperIngot_C",
+        "amount": 3,
+        "per_min": 22.5
+      },
+      {
+        "item": "Desc_Water_C",
+        "amount": 3000,
+        "per_min": 22500.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 3,
+        "per_min": 22.5
+      }
+    ],
+    "produced_in": [
+      "Build_OilRefinery_C"
+    ],
+    "crafted_in": [
+      "Build_OilRefinery_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_SteamedCopperSheet_C"
+    ]
+  },
+  "Recipe_Alternate_TurboHeavyFuel_C": {
+    "name": "Alternate: Turbo Heavy Fuel",
+    "alternate": true,
+    "duration_s": 8,
+    "ingredients": [
+      {
+        "item": "Desc_HeavyOilResidue_C",
+        "amount": 5000,
+        "per_min": 37500.0
+      },
+      {
+        "item": "Desc_CompactedCoal_C",
+        "amount": 4,
+        "per_min": 30.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_LiquidTurboFuel_C",
+        "amount": 4000,
+        "per_min": 30000.0
+      }
+    ],
+    "produced_in": [
+      "Build_OilRefinery_C"
+    ],
+    "crafted_in": [
+      "Build_OilRefinery_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_TurboHeavyFuel_C"
+    ]
+  },
+  "Recipe_Alternate_Turbofuel_C": {
+    "name": "Turbofuel",
+    "alternate": true,
+    "duration_s": 16,
+    "ingredients": [
+      {
+        "item": "Desc_LiquidFuel_C",
+        "amount": 6000,
+        "per_min": 22500.0
+      },
+      {
+        "item": "Desc_CompactedCoal_C",
+        "amount": 4,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_LiquidTurboFuel_C",
+        "amount": 5000,
+        "per_min": 18750.0
+      }
+    ],
+    "produced_in": [
+      "Build_OilRefinery_C"
+    ],
+    "crafted_in": [
+      "Build_OilRefinery_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_TurboFuel_C",
+      "Research_Sulfur_TurboFuel_C"
+    ]
+  },
+  "Recipe_Alternate_WetConcrete_C": {
+    "name": "Alternate: Wet Concrete",
+    "alternate": true,
+    "duration_s": 3,
+    "ingredients": [
+      {
+        "item": "Desc_Stone_C",
+        "amount": 6,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_Water_C",
+        "amount": 5000,
+        "per_min": 100000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 4,
+        "per_min": 80.0
+      }
+    ],
+    "produced_in": [
+      "Build_OilRefinery_C"
+    ],
+    "crafted_in": [
+      "Build_OilRefinery_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_WetConcrete_C"
+    ]
+  }
+}

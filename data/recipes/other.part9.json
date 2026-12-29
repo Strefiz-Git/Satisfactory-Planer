@@ -1,0 +1,1860 @@
+{
+  "Recipe_SteelWall_8x1_C": {
+    "name": "Basic Wall (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelWall_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_Basic_C"
+    ]
+  },
+  "Recipe_SteelWall_8x4_C": {
+    "name": "Tilted Wall (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 3,
+        "per_min": 180.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelWall_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_SaveCompatibility_C"
+    ]
+  },
+  "Recipe_SteelWall_8x4_Gate_01_C": {
+    "name": "Gate Hole Wall",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelWall_8x4_Gate_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_Gates_C"
+    ]
+  },
+  "Recipe_SteelWall_8x4_Window_01_C": {
+    "name": "Single Window",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelWall_8x4_Window_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_WIndows_C"
+    ]
+  },
+  "Recipe_SteelWall_8x4_Window_02_C": {
+    "name": "Reinforced Window",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelWall_8x4_Window_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_WIndows_C"
+    ]
+  },
+  "Recipe_SteelWall_8x4_Window_03_C": {
+    "name": "Frame Window",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelWall_8x4_Window_03_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_WIndows_C"
+    ]
+  },
+  "Recipe_SteelWall_8x4_Window_04_C": {
+    "name": "Panel Window",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelWall_8x4_Window_04_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_WIndows_C"
+    ]
+  },
+  "Recipe_SteelWall_FlipTris_8x1_C": {
+    "name": "Inverted Ramp Wall (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelWall_FlipTris_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_DiagonalDown_C"
+    ]
+  },
+  "Recipe_SteelWall_FlipTris_8x2_C": {
+    "name": "Inverted Ramp Wall (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelWall_FlipTris_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_DiagonalDown_C"
+    ]
+  },
+  "Recipe_SteelWall_FlipTris_8x4_C": {
+    "name": "Inverted Ramp Wall (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelWall_FlipTris_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_DiagonalDown_C"
+    ]
+  },
+  "Recipe_SteelWall_FlipTris_8x8_C": {
+    "name": "Inverted Ramp Wall (8 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelWall_FlipTris_8x8_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_DiagonalDown_C"
+    ]
+  },
+  "Recipe_SteelWall_Tris_8x1_C": {
+    "name": "Ramp Wall (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelWall_Tris_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_DiagonalUp_C"
+    ]
+  },
+  "Recipe_SteelWall_Tris_8x2_C": {
+    "name": "Ramp Wall (2 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelWall_Tris_8x2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_DiagonalUp_C"
+    ]
+  },
+  "Recipe_SteelWall_Tris_8x4_C": {
+    "name": "Ramp Wall (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelWall_Tris_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_DiagonalUp_C"
+    ]
+  },
+  "Recipe_SteelWall_Tris_8x8_C": {
+    "name": "Ramp Wall (8 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SteelWall_Tris_8x8_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_DiagonalUp_C"
+    ]
+  },
+  "Recipe_StorageContainerMk1_C": {
+    "name": "Storage Container",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 10,
+        "per_min": 600.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_StorageContainerMk1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Tutorial4_C"
+    ]
+  },
+  "Recipe_StorageContainerMk2_C": {
+    "name": "Industrial Storage Container",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 20,
+        "per_min": 1200.0
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 20,
+        "per_min": 1200.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_StorageContainerMk2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-3_C"
+    ]
+  },
+  "Recipe_StorageHazard_C": {
+    "name": "Hazard Storage Box",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 6,
+        "per_min": 360.0
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 6,
+        "per_min": 360.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_StorageHazard_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_HazardBoxSkin_C"
+    ]
+  },
+  "Recipe_StorageMedkit_C": {
+    "name": "Medical Storage Box",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 6,
+        "per_min": 360.0
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 6,
+        "per_min": 360.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_StorageMedkit_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_MedicalBoxSkin_C"
+    ]
+  },
+  "Recipe_StoragePlayer_C": {
+    "name": "Personal Storage Box",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 6,
+        "per_min": 360.0
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 6,
+        "per_min": 360.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_StoragePlayer_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_1-3_C"
+    ]
+  },
+  "Recipe_StreetLight_C": {
+    "name": "Street Light",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 4,
+        "per_min": 240.0
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 4,
+        "per_min": 240.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_StreetLight_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_StreetLight_C"
+    ]
+  },
+  "Recipe_TarpFence_C": {
+    "name": "Tarp Construction Fence",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_TarpFence_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Fences_C"
+    ]
+  },
+  "Recipe_TherapeuticInhaler_C": {
+    "name": "Therapeutic Inhaler",
+    "alternate": false,
+    "duration_s": 20,
+    "ingredients": [
+      {
+        "item": "Desc_Mycelia_C",
+        "amount": 15,
+        "per_min": 45.0
+      },
+      {
+        "item": "Desc_AlienProtein_C",
+        "amount": 1,
+        "per_min": 3.0
+      },
+      {
+        "item": "Desc_Shroom_C",
+        "amount": 1,
+        "per_min": 3.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Medkit_C",
+        "amount": 1,
+        "per_min": 3.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Mycelia_6_C"
+    ]
+  },
+  "Recipe_Tractor_C": {
+    "name": "Tractor",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 5,
+        "per_min": 300.0
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 5,
+        "per_min": 300.0
+      },
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 10,
+        "per_min": 600.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Tractor_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_3-3_C"
+    ]
+  },
+  "Recipe_TradingPost_C": {
+    "name": "The HUB",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_OreIron_C",
+        "amount": 20,
+        "per_min": 1200.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_TradingPost_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_StartingRecipes_C"
+    ]
+  },
+  "Recipe_TrainDockingStationLiquid_C": {
+    "name": "Fluid Freight Platform",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 5,
+        "per_min": 300.0
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 25,
+        "per_min": 1500.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 50,
+        "per_min": 3000.0
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 100,
+        "per_min": 6000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_TrainDockingStationLiquid_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_6-3_C"
+    ]
+  },
+  "Recipe_TrainDockingStation_C": {
+    "name": "Freight Platform",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 5,
+        "per_min": 300.0
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 25,
+        "per_min": 1500.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 50,
+        "per_min": 3000.0
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 100,
+        "per_min": 6000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_TrainDockingStation_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_6-3_C"
+    ]
+  },
+  "Recipe_TrainPlatformEmpty_02_C": {
+    "name": "Empty Platform With Catwalk",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 50,
+        "per_min": 3000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_TrainPlatformEmpty_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_6-3_C"
+    ]
+  },
+  "Recipe_TrainPlatformEmpty_C": {
+    "name": "Empty Platform",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 50,
+        "per_min": 3000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_TrainPlatformEmpty_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_6-3_C"
+    ]
+  },
+  "Recipe_TrainStation_C": {
+    "name": "Train Station",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 50,
+        "per_min": 3000.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 50,
+        "per_min": 3000.0
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 200,
+        "per_min": 12000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_TrainStation_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_6-3_C"
+    ]
+  },
+  "Recipe_TreeGiftProducer_C": {
+    "name": "FICSMAS Gift Tree",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Gift_C",
+        "amount": 50,
+        "per_min": 3000.0
+      },
+      {
+        "item": "Desc_XmasBranch_C",
+        "amount": 100,
+        "per_min": 6000.0
+      },
+      {
+        "item": "Desc_XmasBall1_C",
+        "amount": 30,
+        "per_min": 1800.0
+      },
+      {
+        "item": "Desc_XmasBall2_C",
+        "amount": 30,
+        "per_min": 1800.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_TreeGiftProducer_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_XMas_2-2_C"
+    ]
+  },
+  "Recipe_TruckStation_C": {
+    "name": "Truck Station",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 15,
+        "per_min": 900.0
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 20,
+        "per_min": 1200.0
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 50,
+        "per_min": 3000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_TruckStation_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_3-3_C"
+    ]
+  },
+  "Recipe_Truck_C": {
+    "name": "Truck",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 15,
+        "per_min": 900.0
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 20,
+        "per_min": 1200.0
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 20,
+        "per_min": 1200.0
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 50,
+        "per_min": 3000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Truck_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_6-1_C"
+    ]
+  },
+  "Recipe_UJellyLandingPad_C": {
+    "name": "U-Jelly Landing Pad",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 20,
+        "per_min": 1200.0
+      },
+      {
+        "item": "Desc_GenericBiomass_C",
+        "amount": 200,
+        "per_min": 12000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_LandingPad_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_2-3_C"
+    ]
+  },
+  "Recipe_Valve_C": {
+    "name": "Valve",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 4,
+        "per_min": 240.0
+      },
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 4,
+        "per_min": 240.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Valve_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-1_C"
+    ]
+  },
+  "Recipe_VehiclePath_Explorer_C": {
+    "name": "Explorer Vehicle Path",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [],
+    "products": [
+      {
+        "item": "Desc_VehiclePath_Explorer_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Quartz_3_1_C"
+    ]
+  },
+  "Recipe_VehiclePath_FactoryCart_C": {
+    "name": "Factory Cart Vehicle Path",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [],
+    "products": [
+      {
+        "item": "Desc_VehiclePath_FactoryCart_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_FactoryCart_C"
+    ]
+  },
+  "Recipe_VehiclePath_Tractor_C": {
+    "name": "Tractor Vehicle Path",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [],
+    "products": [
+      {
+        "item": "Desc_VehiclePath_Tractor_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_3-3_C"
+    ]
+  },
+  "Recipe_VehiclePath_Truck_C": {
+    "name": "Truck Vehicle Path",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [],
+    "products": [
+      {
+        "item": "Desc_VehiclePath_Truck_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_6-1_C"
+    ]
+  },
+  "Recipe_VehiclePath_Universal_C": {
+    "name": "Universal Vehicle Path",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [],
+    "products": [
+      {
+        "item": "Desc_VehiclePath_Universal_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_3-3_C"
+    ]
+  },
+  "Recipe_Walkway_Cross_C": {
+    "name": "Walkway Intersection",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_WalkwayCross_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_SaveCompatibility_C",
+      "ResourceSink_Walkways_C"
+    ]
+  },
+  "Recipe_Walkway_Ramp_C": {
+    "name": "Walkway Ramp",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_WalkwayRamp_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_SaveCompatibility_C",
+      "ResourceSink_Walkways_C"
+    ]
+  },
+  "Recipe_Walkway_Straight_C": {
+    "name": "Straight Walkway",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_WalkwayStraight_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_SaveCompatibility_C",
+      "ResourceSink_Walkways_C"
+    ]
+  },
+  "Recipe_Walkway_T_C": {
+    "name": "Walkway T-Junction",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_WalkwayT_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_SaveCompatibility_C",
+      "ResourceSink_Walkways_C"
+    ]
+  },
+  "Recipe_Walkway_Turn_C": {
+    "name": "Walkway Corner",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_WalkwayTurn_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_SaveCompatibility_C",
+      "ResourceSink_Walkways_C"
+    ]
+  },
+  "Recipe_WallSet_Steel_Angular_8x4_C": {
+    "name": "Tilted Wall (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_WallSet_Steel_Angular_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_Tilted_C"
+    ]
+  },
+  "Recipe_WallSet_Steel_Angular_8x8_C": {
+    "name": "Tilted Wall (8 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_WallSet_Steel_Angular_8x8_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_Tilted_C"
+    ]
+  },
+  "Recipe_Wall_8x4_01_C": {
+    "name": "Basic Wall (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_8x4_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_1-1_C"
+    ]
+  },
+  "Recipe_Wall_8x4_02_C": {
+    "name": "Basic Wall (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_8x4_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Steel_Walls_Basic_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_8x1_C": {
+    "name": "Basic Wall (1 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_8x1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_Basic_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_8x4_C": {
+    "name": "Basic Wall (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_8x4_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_Basic_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_8x4_ConveyorHole_01_C": {
+    "name": "Conveyor Wall x 1",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_8x4_ConveyorHole_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_Conveyor_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_8x4_ConveyorHole_02_C": {
+    "name": "Conveyor Wall x 2",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_8x4_ConveyorHole_02_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_Conveyor_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_8x4_ConveyorHole_03_C": {
+    "name": "Conveyor Wall x 3",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_8x4_ConveyorHole_03_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_Conveyor_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_8x4_Corner_01_C": {
+    "name": "Tilted Corner Wall (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_8x4_Corner_01_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_Tilted_C"
+    ]
+  },
+  "Recipe_Wall_Concrete_8x4_Corner_2_C": {
+    "name": "Tilted Concave Wall (4 m)",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Wall_Concrete_8x4_Corner_2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "CBG_Concrete_Walls_Tilted_C"
+    ]
+  }
+}

@@ -1,0 +1,1808 @@
+{
+  "Research_ACarapace_0_C": {
+    "name": "Hog Research",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_HogParts_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Protein_Hog_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_ACarapace_1_C": {
+    "name": "Discontinued - Structural Analysis",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_HogParts_C",
+        "amount": 10
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_ACarapace_2_1_C": {
+    "name": "Discontinued - Spiked Rebars",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 200
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_SpikedRebar_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_ACarapace_2_C": {
+    "name": "The Rebar Gun",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_IronScrew_C",
+        "amount": 500
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_RebarGun_C",
+      "Recipe_SpikedRebar_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_ACarapace_3_C": {
+    "name": "Expanded Toolbelt",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_AlienDNACapsule_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 500
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_AO_DNACapsule_C": {
+    "name": "Bio-Organic Properties",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_AlienProtein_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_AlienDNACapsule_C",
+      "Recipe_Biomass_AlienProtein_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_AO_Hatcher_C": {
+    "name": "Hatcher Research",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_HatcherParts_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Protein_Crab_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_AO_Pre_Rebar_C": {
+    "name": "Structural Analysis",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_AlienDNACapsule_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 100
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_AO_Stinger_C": {
+    "name": "Stinger Research",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_StingerParts_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Protein_Stinger_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_AOrganisms_1_C": {
+    "name": "Discontinued - Object Scanner Improvements",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_CrystalOscillator_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_Stator_C",
+        "amount": 10
+      },
+      {
+        "item": "BP_EquipmentDescriptorObjectScanner_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_AOrganisms_2_C": {
+    "name": "Hostile Organism Detection",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_AlienDNACapsule_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_CrystalOscillator_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_HighSpeedConnector_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_AOrgans_0_C": {
+    "name": "Spitter Research",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_SpitterParts_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Protein_Spitter_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_AOrgans_1_C": {
+    "name": "Discontinued - Organic Properties",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_SpitterParts_C",
+        "amount": 3
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_AOrgans_2_C": {
+    "name": "Protein Inhaler",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_AlienProtein_C",
+        "amount": 2
+      },
+      {
+        "item": "Desc_Nut_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_MedicinalInhalerAlienOrgans_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_AOrgans_3_C": {
+    "name": "Inflated Pocket Dimension",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_AlienProtein_C",
+        "amount": 3
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 1000
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Alien_ActiveSAM_C": {
+    "name": "SAM Reanimation",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_SAM_C",
+        "amount": 20
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_IngotSAM_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Alien_BoosterBlocker_C": {
+    "name": "Alien Energy Harnessing",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 10
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Alien_BoosterFuel_C": {
+    "name": "Alien Power Matrix",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_SingularityCell_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_CrystalShard_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 500
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_AlienPowerFuel_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Alien_CentralInventory_C": {
+    "name": "Manual Depot Uploader",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_WAT2_C",
+        "amount": 3
+      },
+      {
+        "item": "Desc_Computer_C",
+        "amount": 17
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 29
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Alien_CentralStackExpansion_01_C": {
+    "name": "Depot Expansion (200%)",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_WAT2_C",
+        "amount": 3
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 47
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Alien_CentralStackExpansion_02_C": {
+    "name": "Depot Expansion (300%)",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_WAT2_C",
+        "amount": 7
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 103
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Alien_CentralStackExpansion_03_C": {
+    "name": "Depot Expansion (400%)",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_WAT2_C",
+        "amount": 13
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 151
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Alien_CentralStackExpansion_04_C": {
+    "name": "Depot Expansion (500%)",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_WAT2_C",
+        "amount": 23
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 199
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Alien_CentralStorage_C": {
+    "name": "Dimensional Depot",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_WAT2_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 11
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_CentralStorage_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Alien_CentralUploadBoost_01_C": {
+    "name": "Upload Upgrade: 30/min",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_WAT2_C",
+        "amount": 3
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 47
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Alien_CentralUploadBoost_02_C": {
+    "name": "Upload Upgrade: 60/min",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_WAT2_C",
+        "amount": 7
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 103
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Alien_CentralUploadBoost_03_C": {
+    "name": "Upload Upgrade: 120/min",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_WAT2_C",
+        "amount": 13
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 151
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Alien_CentralUploadBoost_04_C": {
+    "name": "Upload Upgrade: 240/min",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_WAT2_C",
+        "amount": 23
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 199
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Alien_MercerSphere_C": {
+    "name": "Mercer Sphere Analysis",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_WAT2_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Alien_PortalPotty_C": {
+    "name": "SPWN",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_WAT2_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 11
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 20
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_PortalPotty_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Alien_PowerBooster_C": {
+    "name": "Power Augmenter",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_WAT1_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Computer_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_AlienPowerBuilding_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Alien_ProductionBooster_C": {
+    "name": "Production Amplifier",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_WAT1_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_CircuitBoard_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Alien_SAMFluctuator_C": {
+    "name": "SAM Fluctuator",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_SAMIngot_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 200
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_SAMFluctuator_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Alien_SAM_C": {
+    "name": "SAM Analysis",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_SAM_C",
+        "amount": 10
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Alien_Somersloop_C": {
+    "name": "Somersloop Analysis",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_WAT1_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Caterium_0_C": {
+    "name": "Caterium",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_OreGold_C",
+        "amount": 10
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Caterium_1_C": {
+    "name": "Caterium Ingots",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_OreGold_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_IngotCaterium_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Caterium_2_1_C": {
+    "name": "Zipline",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_ZipLine_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Caterium_2_C": {
+    "name": "Quickwire",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_GoldIngot_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Quickwire_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Caterium_3_1_C": {
+    "name": "Inflated Pocket Dimension",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 200
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Caterium_3_2_C": {
+    "name": "Stun Rebar",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_SpikedRebar_C",
+        "amount": 10
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Rebar_Stunshot_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Caterium_3_C": {
+    "name": "Caterium Electronics",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 100
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Caterium_4_1_1_C": {
+    "name": "Smart Splitter",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_CircuitBoardHighSpeed_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_ConveyorAttachmentSplitterSmart_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Caterium_4_1_2_C": {
+    "name": "Power Switch",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_CircuitBoardHighSpeed_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_PowerSwitch_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Caterium_4_1_C": {
+    "name": "AI Limiter",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_AILimiter_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Caterium_4_2_C": {
+    "name": "Power Poles Mk.2",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 300
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_PowerPoleMk2_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Caterium_4_3_C": {
+    "name": "Blade Runners",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Silica_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 10
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_BladeRunners_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Caterium_5_1_C": {
+    "name": "Priority Power Switch",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_HighSpeedConnector_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 500
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_PriorityPowerSwitch_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Caterium_5_2_C": {
+    "name": "Upgraded Power Connectors",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Computer_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_HighSpeedConnector_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 500
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Caterium_5_C": {
+    "name": "High-Speed Connector",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 500
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_HighSpeedConnector_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Caterium_6_2_C": {
+    "name": "Power Poles Mk.3",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_HighSpeedConnector_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 200
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_PowerPoleMk3_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Caterium_6_3_C": {
+    "name": "Bullet Guidance System",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_HighSpeedConnector_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_CartridgeStandard_C",
+        "amount": 500
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_CartridgeSmart_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Caterium_7_1_C": {
+    "name": "Programmable Splitter",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_CircuitBoardHighSpeed_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Computer_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_ConveyorAttachmentSplitterProgrammable_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Caterium_7_2_C": {
+    "name": "Geothermal Generator",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_HighSpeedConnector_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 1000
+      },
+      {
+        "item": "Desc_Motor_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_GeneratorGeoThermal_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Mycelia_1_C": {
+    "name": "Mycelia",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Mycelia_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Biomass_Mycelia_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Mycelia_2_1_C": {
+    "name": "Synthetic Polyester Fabric",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Fabric_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_PolymerResin_C",
+        "amount": 100
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Alternate_PolyesterFabric_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Mycelia_2_C": {
+    "name": "Fabric",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Mycelia_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_GenericBiomass_C",
+        "amount": 100
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Fabric_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Mycelia_3_C": {
+    "name": "Parachute",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Fabric_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Parachute_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Mycelia_4_C": {
+    "name": "Medical Properties",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Mycelia_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_Stator_C",
+        "amount": 10
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Mycelia_5_C": {
+    "name": "Vitamin Inhaler",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Mycelia_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Berry_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_MedicinalInhaler_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Mycelia_6_C": {
+    "name": "Therapeutic Inhaler",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Mycelia_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_Shroom_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_AlienProtein_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_TherapeuticInhaler_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Mycelia_7_C": {
+    "name": "Expanded Toolbelt",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Fabric_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 100
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Mycelia_8_C": {
+    "name": "Toxic Cellular Modification",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_NobeliskExplosive_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Mycelia_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_GenericBiomass_C",
+        "amount": 200
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_NobeliskGas_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Mycelia_GasMask_C": {
+    "name": "Gas Mask",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Coal_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Fabric_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Gasmask_C",
+      "Recipe_FilterGasMask_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Nutrients_0_C": {
+    "name": "Paleberry",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Berry_C",
+        "amount": 2
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Nutrients_1_C": {
+    "name": "Beryl Nut",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Nut_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Nutrients_2_C": {
+    "name": "Bacon Agaric",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Shroom_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Nutrients_3_C": {
+    "name": "Nutritional Processor",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 500
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Nutrients_4_C": {
+    "name": "Nutritional Inhaler",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Shroom_C",
+        "amount": 2
+      },
+      {
+        "item": "Desc_Berry_C",
+        "amount": 4
+      },
+      {
+        "item": "Desc_Nut_C",
+        "amount": 10
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_NutritionalInhaler_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_PowerSlugs_1_C": {
+    "name": "Blue Power Slugs",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Crystal_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_PowerCrystalShard_1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_PowerSlugs_2_C": {
+    "name": "Overclock Production",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_CrystalShard_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_PowerSlugs_3_C": {
+    "name": "Slug Scanning",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_IronScrew_C",
+        "amount": 200
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_PowerSlugs_4_C": {
+    "name": "Yellow Power Slugs",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Crystal_mk2_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 100
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_PowerCrystalShard_2_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_PowerSlugs_5_C": {
+    "name": "Purple Power Slugs",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Crystal_mk3_C",
+        "amount": 1
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 100
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_PowerCrystalShard_3_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_PowerSlugs_6_C": {
+    "name": "Synthetic Power Shards",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_CrystalShard_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_TimeCrystal_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_QuartzCrystal_C",
+        "amount": 200
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_SyntheticPowerShard_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Quartz_0_C": {
+    "name": "Quartz",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_RawQuartz_C",
+        "amount": 10
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Quartz_1_1_C": {
+    "name": "Quartz Crystals",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_RawQuartz_C",
+        "amount": 20
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_QuartzCrystal_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Quartz_1_2_C": {
+    "name": "Silica",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_RawQuartz_C",
+        "amount": 20
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Silica_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Quartz_2_1_C": {
+    "name": "Shatter Rebar",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_QuartzCrystal_C",
+        "amount": 30
+      },
+      {
+        "item": "Desc_SpikedRebar_C",
+        "amount": 150
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Rebar_Spreadshot_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Quartz_2_C": {
+    "name": "Crystal Oscillator",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_QuartzCrystal_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_CrystalOscillator_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Quartz_3_1_C": {
+    "name": "The Explorer",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_CrystalOscillator_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 100
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Explorer_C",
+      "Recipe_VehiclePath_Explorer_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Quartz_3_3_C": {
+    "name": "Discontinued - Radio Control Unit",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_CrystalOscillator_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_AluminumPlate_C",
+        "amount": 200
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_RadioControlUnit_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Quartz_3_4_C": {
+    "name": "Explosive Resonance Application",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_CrystalOscillator_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_NobeliskExplosive_C",
+        "amount": 100
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_NobeliskShockwave_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Quartz_3_C": {
+    "name": "Signal Systems",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_CrystalOscillator_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_CircuitBoard_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Quartz_4_1_C": {
+    "name": "Radio Signal Scanning",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_CrystalOscillator_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Motor_C",
+        "amount": 100
+      },
+      {
+        "item": "BP_EquipmentDescriptorObjectScanner_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Quartz_4_C": {
+    "name": "Radar Technology",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_CrystalOscillator_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Computer_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_RadarTower_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Quartz_PriorityMerger_C": {
+    "name": "Material Resonance Screening",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_CrystalOscillator_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 100
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_ConveyorAttachmentMergerPriority_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Sulfur_0_C": {
+    "name": "Sulfur",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Sulfur_C",
+        "amount": 10
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Sulfur_1_C": {
+    "name": "Black Powder",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Sulfur_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Coal_C",
+        "amount": 25
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Gunpowder_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Research_Sulfur_2_C": {
+    "name": "Volatile Applications",
+    "description": "",
+    "type": "EST_MAM",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_Gunpowder_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  }
+}

@@ -1,0 +1,1059 @@
+{
+  "BP_EquipmentDescriptorBeacon_C": {
+    "class_id": "BP_EquipmentDescriptorBeacon_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_Beacon_256.png?v=1725286505",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/BP_EquipmentDescriptorBeacon_C/name/Beacon",
+    "name": "Beacon"
+  },
+  "Desc_AlienDNACapsule_C": {
+    "class_id": "Desc_AlienDNACapsule_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_AlienDNA_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_AlienDNACapsule_C/name/Alien+DNA+Capsule",
+    "name": "Alien DNA Capsule"
+  },
+  "Desc_AlienPowerFuel_C": {
+    "class_id": "Desc_AlienPowerFuel_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_AlienPowerMatrix_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_AlienPowerFuel_C/name/Alien+Power+Matrix",
+    "name": "Alien Power Matrix"
+  },
+  "Desc_AlienProtein_C": {
+    "class_id": "Desc_AlienProtein_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_AlienProtein_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_AlienProtein_C/name/Alien+Protein",
+    "name": "Alien Protein"
+  },
+  "Desc_AluminaSolution_C": {
+    "class_id": "Desc_AluminaSolution_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/LiquidAlumina_Pipe_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_AluminaSolution_C/name/Alumina+Solution",
+    "name": "Alumina Solution"
+  },
+  "Desc_AluminumCasing_C": {
+    "class_id": "Desc_AluminumCasing_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_AluminiumCasing_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_AluminumCasing_C/name/Aluminum+Casing",
+    "name": "Aluminum Casing"
+  },
+  "Desc_AluminumIngot_C": {
+    "class_id": "Desc_AluminumIngot_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_AluminiumIngot_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_AluminumIngot_C/name/Aluminum+Ingot",
+    "name": "Aluminum Ingot"
+  },
+  "Desc_AluminumPlateReinforced_C": {
+    "class_id": "Desc_AluminumPlateReinforced_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Heatsink_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_AluminumPlateReinforced_C/name/Heat+Sink",
+    "name": "Heat Sink"
+  },
+  "Desc_AluminumPlate_C": {
+    "class_id": "Desc_AluminumPlate_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_AluminiumSheet_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_AluminumPlate_C/name/Alclad+Aluminum+Sheet",
+    "name": "Alclad Aluminum Sheet"
+  },
+  "Desc_AluminumScrap_C": {
+    "class_id": "Desc_AluminumScrap_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_AluminiumScrap_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_AluminumScrap_C/name/Aluminum+Scrap",
+    "name": "Aluminum Scrap"
+  },
+  "Desc_Battery_C": {
+    "class_id": "Desc_Battery_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Battery_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Battery_C/name/Battery",
+    "name": "Battery"
+  },
+  "Desc_Biofuel_C": {
+    "class_id": "Desc_Biofuel_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SolidBiofuel_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Biofuel_C/name/Solid+Biofuel",
+    "name": "Solid Biofuel"
+  },
+  "Desc_Cable_C": {
+    "class_id": "Desc_Cable_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Cables_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Cable_C/name/Cable",
+    "name": "Cable"
+  },
+  "Desc_CartridgeChaos_C": {
+    "class_id": "Desc_CartridgeChaos_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_TurboRifle_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_CartridgeChaos_C/name/Turbo+Rifle+Ammo",
+    "name": "Turbo Rifle Ammo"
+  },
+  "Desc_CartridgeSmartProjectile_C": {
+    "class_id": "Desc_CartridgeSmartProjectile_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_HomingRifle_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_CartridgeSmartProjectile_C/name/Homing+Rifle+Ammo",
+    "name": "Homing Rifle Ammo"
+  },
+  "Desc_CartridgeStandard_C": {
+    "class_id": "Desc_CartridgeStandard_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Rifle_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_CartridgeStandard_C/name/Rifle+Ammo",
+    "name": "Rifle Ammo"
+  },
+  "Desc_Cement_C": {
+    "class_id": "Desc_Cement_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Concrete_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Cement_C/name/Concrete",
+    "name": "Concrete"
+  },
+  "Desc_CircuitBoardHighSpeed_C": {
+    "class_id": "Desc_CircuitBoardHighSpeed_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_AILimiter_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_CircuitBoardHighSpeed_C/name/AI+Limiter",
+    "name": "AI Limiter"
+  },
+  "Desc_CircuitBoard_C": {
+    "class_id": "Desc_CircuitBoard_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_CircuitBoard_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_CircuitBoard_C/name/Circuit+Board",
+    "name": "Circuit Board"
+  },
+  "Desc_Coal_C": {
+    "class_id": "Desc_Coal_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_CoalOre_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Coal_C/name/Coal",
+    "name": "Coal"
+  },
+  "Desc_ColorCartridge_C": {
+    "class_id": "Desc_ColorCartridge_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_ColorCartridge_256.png?v=1725286507",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_ColorCartridge_C/name/Color+Cartridge",
+    "name": "Color Cartridge"
+  },
+  "Desc_CompactedCoal_C": {
+    "class_id": "Desc_CompactedCoal_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_CompactedCoal_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_CompactedCoal_C/name/Compacted+Coal",
+    "name": "Compacted Coal"
+  },
+  "Desc_ComputerSuper_C": {
+    "class_id": "Desc_ComputerSuper_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_QuantumComputer_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_ComputerSuper_C/name/Supercomputer",
+    "name": "Supercomputer"
+  },
+  "Desc_Computer_C": {
+    "class_id": "Desc_Computer_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Computer_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Computer_C/name/Computer",
+    "name": "Computer"
+  },
+  "Desc_CoolingSystem_C": {
+    "class_id": "Desc_CoolingSystem_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_CoolingSystem_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_CoolingSystem_C/name/Cooling+System",
+    "name": "Cooling System"
+  },
+  "Desc_CopperDust_C": {
+    "class_id": "Desc_CopperDust_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_CopperDust_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_CopperDust_C/name/Copper+Powder",
+    "name": "Copper Powder"
+  },
+  "Desc_CopperIngot_C": {
+    "class_id": "Desc_CopperIngot_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_CopperIngot_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_CopperIngot_C/name/Copper+Ingot",
+    "name": "Copper Ingot"
+  },
+  "Desc_CopperSheet_C": {
+    "class_id": "Desc_CopperSheet_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_CopperSheet_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_CopperSheet_C/name/Copper+Sheet",
+    "name": "Copper Sheet"
+  },
+  "Desc_CrystalOscillator_C": {
+    "class_id": "Desc_CrystalOscillator_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_CrystalOscillator_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_CrystalOscillator_C/name/Crystal+Oscillator",
+    "name": "Crystal Oscillator"
+  },
+  "Desc_CrystalShard_C": {
+    "class_id": "Desc_CrystalShard_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/PowerShard_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_CrystalShard_C/name/Power+Shard",
+    "name": "Power Shard"
+  },
+  "Desc_Crystal_C": {
+    "class_id": "Desc_Crystal_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/PowerSlugGreen_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Crystal_C/name/Blue+Power+Slug",
+    "name": "Blue Power Slug"
+  },
+  "Desc_Crystal_mk2_C": {
+    "class_id": "Desc_Crystal_mk2_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/PowerSlugYellow_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Crystal_mk2_C/name/Yellow+Power+Slug",
+    "name": "Yellow Power Slug"
+  },
+  "Desc_Crystal_mk3_C": {
+    "class_id": "Desc_Crystal_mk3_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/PowerSlugPurple_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Crystal_mk3_C/name/Purple+Power+Slug",
+    "name": "Purple Power Slug"
+  },
+  "Desc_DarkEnergy_C": {
+    "class_id": "Desc_DarkEnergy_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_DarkEnergy_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_DarkEnergy_C/name/Dark+Matter+Residue",
+    "name": "Dark Matter Residue"
+  },
+  "Desc_DarkMatter_C": {
+    "class_id": "Desc_DarkMatter_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_TimeCrystal_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_DarkMatter_C/name/Dark+Matter+Crystal",
+    "name": "Dark Matter Crystal"
+  },
+  "Desc_Diamond_C": {
+    "class_id": "Desc_Diamond_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Diamonds_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Diamond_C/name/Diamonds",
+    "name": "Diamonds"
+  },
+  "Desc_DissolvedSilica_C": {
+    "class_id": "Desc_DissolvedSilica_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_DissolvedSilica_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_DissolvedSilica_C/name/Dissolved+Silica",
+    "name": "Dissolved Silica"
+  },
+  "Desc_ElectromagneticControlRod_C": {
+    "class_id": "Desc_ElectromagneticControlRod_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ElectromagneticControlRod_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_ElectromagneticControlRod_C/name/Electromagnetic+Control+Rod",
+    "name": "Electromagnetic Control Rod"
+  },
+  "Desc_Fabric_C": {
+    "class_id": "Desc_Fabric_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Fabric_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Fabric_C/name/Fabric",
+    "name": "Fabric"
+  },
+  "Desc_FicsiteIngot_C": {
+    "class_id": "Desc_FicsiteIngot_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_FicsiteIngot_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_FicsiteIngot_C/name/Ficsite+Ingot",
+    "name": "Ficsite Ingot"
+  },
+  "Desc_FicsiteMesh_C": {
+    "class_id": "Desc_FicsiteMesh_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_FicsiteMesh_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_FicsiteMesh_C/name/Ficsite+Trigon",
+    "name": "Ficsite Trigon"
+  },
+  "Desc_FicsoniumFuelRod_C": {
+    "class_id": "Desc_FicsoniumFuelRod_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_FicsoniumFuelRod_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_FicsoniumFuelRod_C/name/Ficsonium+Fuel+Rod",
+    "name": "Ficsonium Fuel Rod"
+  },
+  "Desc_Ficsonium_C": {
+    "class_id": "Desc_Ficsonium_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_FicsoniumCell_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Ficsonium_C/name/Ficsonium",
+    "name": "Ficsonium"
+  },
+  "Desc_Filter_C": {
+    "class_id": "Desc_Filter_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_GasMaskFilter_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Filter_C/name/Gas+Filter",
+    "name": "Gas Filter"
+  },
+  "Desc_FlowerPetals_C": {
+    "class_id": "Desc_FlowerPetals_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/FlowerPetals_Final_256.png?v=1687261562",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_FlowerPetals_C/name/Flower+Petals",
+    "name": "Flower Petals"
+  },
+  "Desc_FluidCanister_C": {
+    "class_id": "Desc_FluidCanister_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_EmptyCannister_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_FluidCanister_C/name/Empty+Canister",
+    "name": "Empty Canister"
+  },
+  "Desc_Fuel_C": {
+    "class_id": "Desc_Fuel_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Fuel_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Fuel_C/name/Packaged+Fuel",
+    "name": "Packaged Fuel"
+  },
+  "Desc_GasTank_C": {
+    "class_id": "Desc_GasTank_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PressureTank_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_GasTank_C/name/Empty+Fluid+Tank",
+    "name": "Empty Fluid Tank"
+  },
+  "Desc_GenericBiomass_C": {
+    "class_id": "Desc_GenericBiomass_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Biomass_Final_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_GenericBiomass_C/name/Biomass",
+    "name": "Biomass"
+  },
+  "Desc_GoldIngot_C": {
+    "class_id": "Desc_GoldIngot_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_CateriumIngot_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_GoldIngot_C/name/Caterium+Ingot",
+    "name": "Caterium Ingot"
+  },
+  "Desc_GunpowderMK2_C": {
+    "class_id": "Desc_GunpowderMK2_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_GunpowderMk2_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_GunpowderMK2_C/name/Smokeless+Powder",
+    "name": "Smokeless Powder"
+  },
+  "Desc_Gunpowder_C": {
+    "class_id": "Desc_Gunpowder_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Gunpowder_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Gunpowder_C/name/Black+Powder",
+    "name": "Black Powder"
+  },
+  "Desc_HazmatFilter_C": {
+    "class_id": "Desc_HazmatFilter_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_HazmatFilter_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_HazmatFilter_C/name/Iodine-Infused+Filter",
+    "name": "Iodine-Infused Filter"
+  },
+  "Desc_HeavyOilResidue_C": {
+    "class_id": "Desc_HeavyOilResidue_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_LiquidHeavyOilResidue_Pipe_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_HeavyOilResidue_C/name/Heavy+Oil+Residue",
+    "name": "Heavy Oil Residue"
+  },
+  "Desc_HighSpeedConnector_C": {
+    "class_id": "Desc_HighSpeedConnector_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_HighSpeedConnector_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_HighSpeedConnector_C/name/High-Speed+Connector",
+    "name": "High-Speed Connector"
+  },
+  "Desc_HighSpeedWire_C": {
+    "class_id": "Desc_HighSpeedWire_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Quickwire_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_HighSpeedWire_C/name/Quickwire",
+    "name": "Quickwire"
+  },
+  "Desc_IonizedFuel_C": {
+    "class_id": "Desc_IonizedFuel_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_IonizedFuel_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_IonizedFuel_C/name/Ionized+Fuel",
+    "name": "Ionized Fuel"
+  },
+  "Desc_IronIngot_C": {
+    "class_id": "Desc_IronIngot_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_IronIngot_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_IronIngot_C/name/Iron+Ingot",
+    "name": "Iron Ingot"
+  },
+  "Desc_IronPlateReinforced_C": {
+    "class_id": "Desc_IronPlateReinforced_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ReinforcedIronPlates_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_IronPlateReinforced_C/name/Reinforced+Iron+Plate",
+    "name": "Reinforced Iron Plate"
+  },
+  "Desc_IronPlate_C": {
+    "class_id": "Desc_IronPlate_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_IronPlates_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_IronPlate_C/name/Iron+Plate",
+    "name": "Iron Plate"
+  },
+  "Desc_IronRod_C": {
+    "class_id": "Desc_IronRod_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_IronRods_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_IronRod_C/name/Iron+Rod",
+    "name": "Iron Rod"
+  },
+  "Desc_IronScrew_C": {
+    "class_id": "Desc_IronScrew_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_IronScrews_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_IronScrew_C/name/Screws",
+    "name": "Screws"
+  },
+  "Desc_Leaves_C": {
+    "class_id": "Desc_Leaves_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Leaves_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Leaves_C/name/Leaves",
+    "name": "Leaves"
+  },
+  "Desc_LiquidBiofuel_C": {
+    "class_id": "Desc_LiquidBiofuel_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_LiquidBiofuel_Pipe_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_LiquidBiofuel_C/name/Liquid+Biofuel",
+    "name": "Liquid Biofuel"
+  },
+  "Desc_LiquidFuel_C": {
+    "class_id": "Desc_LiquidFuel_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_LiquidFuel_Pipe_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_LiquidFuel_C/name/Fuel",
+    "name": "Fuel"
+  },
+  "Desc_LiquidOil_C": {
+    "class_id": "Desc_LiquidOil_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/LiquidOil_Pipe_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_LiquidOil_C/name/Crude+Oil",
+    "name": "Crude Oil"
+  },
+  "Desc_LiquidTurboFuel_C": {
+    "class_id": "Desc_LiquidTurboFuel_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_LiquidTurboFuel_Pipe_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_LiquidTurboFuel_C/name/Turbofuel",
+    "name": "Turbofuel"
+  },
+  "Desc_ModularFrameFused_C": {
+    "class_id": "Desc_ModularFrameFused_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_FusedModularFrame_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_ModularFrameFused_C/name/Fused+Modular+Frame",
+    "name": "Fused Modular Frame"
+  },
+  "Desc_ModularFrameHeavy_C": {
+    "class_id": "Desc_ModularFrameHeavy_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ModularFrameHeavy_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_ModularFrameHeavy_C/name/Heavy+Modular+Frame",
+    "name": "Heavy Modular Frame"
+  },
+  "Desc_ModularFrameLightweight_C": {
+    "class_id": "Desc_ModularFrameLightweight_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_RadioControlUnit_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_ModularFrameLightweight_C/name/Radio+Control+Unit",
+    "name": "Radio Control Unit"
+  },
+  "Desc_ModularFrame_C": {
+    "class_id": "Desc_ModularFrame_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ModularFrame_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_ModularFrame_C/name/Modular+Frame",
+    "name": "Modular Frame"
+  },
+  "Desc_MotorLightweight_C": {
+    "class_id": "Desc_MotorLightweight_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_TurboMotor_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_MotorLightweight_C/name/Turbo+Motor",
+    "name": "Turbo Motor"
+  },
+  "Desc_Motor_C": {
+    "class_id": "Desc_Motor_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Engine_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Motor_C/name/Motor",
+    "name": "Motor"
+  },
+  "Desc_Mycelia_C": {
+    "class_id": "Desc_Mycelia_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Mycelia_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Mycelia_C/name/Mycelia",
+    "name": "Mycelia"
+  },
+  "Desc_NitricAcid_C": {
+    "class_id": "Desc_NitricAcid_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_NitricAcid_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_NitricAcid_C/name/Nitric+Acid",
+    "name": "Nitric Acid"
+  },
+  "Desc_NitrogenGas_C": {
+    "class_id": "Desc_NitrogenGas_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_NitrogenGas_256.png?v=",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_NitrogenGas_C/name/Nitrogen+Gas",
+    "name": "Nitrogen Gas"
+  },
+  "Desc_NobeliskCluster_C": {
+    "class_id": "Desc_NobeliskCluster_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Cluster_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_NobeliskCluster_C/name/Cluster+Nobelisk",
+    "name": "Cluster Nobelisk"
+  },
+  "Desc_NobeliskExplosive_C": {
+    "class_id": "Desc_NobeliskExplosive_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Explosive_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_NobeliskExplosive_C/name/Nobelisk",
+    "name": "Nobelisk"
+  },
+  "Desc_NobeliskGas_C": {
+    "class_id": "Desc_NobeliskGas_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Gas_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_NobeliskGas_C/name/Gas+Nobelisk",
+    "name": "Gas Nobelisk"
+  },
+  "Desc_NobeliskNuke_C": {
+    "class_id": "Desc_NobeliskNuke_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Nuke_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_NobeliskNuke_C/name/Nuke+Nobelisk",
+    "name": "Nuke Nobelisk"
+  },
+  "Desc_NobeliskShockwave_C": {
+    "class_id": "Desc_NobeliskShockwave_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Shock_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_NobeliskShockwave_C/name/Pulse+Nobelisk",
+    "name": "Pulse Nobelisk"
+  },
+  "Desc_NonFissibleUranium_C": {
+    "class_id": "Desc_NonFissibleUranium_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_NonFissileUranium_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_NonFissibleUranium_C/name/Non-Fissile+Uranium",
+    "name": "Non-Fissile Uranium"
+  },
+  "Desc_NuclearFuelRod_C": {
+    "class_id": "Desc_NuclearFuelRod_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_NuclearFuelRod_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_NuclearFuelRod_C/name/Uranium+Fuel+Rod",
+    "name": "Uranium Fuel Rod"
+  },
+  "Desc_NuclearWaste_C": {
+    "class_id": "Desc_NuclearWaste_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_NuclearWaste_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_NuclearWaste_C/name/Uranium+Waste",
+    "name": "Uranium Waste"
+  },
+  "Desc_OreBauxite_C": {
+    "class_id": "Desc_OreBauxite_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Bauxite_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_OreBauxite_C/name/Bauxite",
+    "name": "Bauxite"
+  },
+  "Desc_OreCopper_C": {
+    "class_id": "Desc_OreCopper_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_copper_new_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_OreCopper_C/name/Copper+Ore",
+    "name": "Copper Ore"
+  },
+  "Desc_OreGold_C": {
+    "class_id": "Desc_OreGold_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_CateriumOre_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_OreGold_C/name/Caterium+Ore",
+    "name": "Caterium Ore"
+  },
+  "Desc_OreIron_C": {
+    "class_id": "Desc_OreIron_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_iron_new_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_OreIron_C/name/Iron+Ore",
+    "name": "Iron Ore"
+  },
+  "Desc_OreUranium_C": {
+    "class_id": "Desc_OreUranium_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_UraniumOre_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_OreUranium_C/name/Uranium",
+    "name": "Uranium"
+  },
+  "Desc_PackagedAlumina_C": {
+    "class_id": "Desc_PackagedAlumina_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PackagedAluminaSolution_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_PackagedAlumina_C/name/Packaged+Alumina+Solution",
+    "name": "Packaged Alumina Solution"
+  },
+  "Desc_PackagedBiofuel_C": {
+    "class_id": "Desc_PackagedBiofuel_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_LiquidBiofuel_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_PackagedBiofuel_C/name/Packaged+Liquid+Biofuel",
+    "name": "Packaged Liquid Biofuel"
+  },
+  "Desc_PackagedIonizedFuel_C": {
+    "class_id": "Desc_PackagedIonizedFuel_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_IonizedRocketFuel_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_PackagedIonizedFuel_C/name/Packaged+Ionized+Fuel",
+    "name": "Packaged Ionized Fuel"
+  },
+  "Desc_PackagedNitricAcid_C": {
+    "class_id": "Desc_PackagedNitricAcid_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PackagedNitricAcid_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_PackagedNitricAcid_C/name/Packaged+Nitric+Acid",
+    "name": "Packaged Nitric Acid"
+  },
+  "Desc_PackagedNitrogenGas_C": {
+    "class_id": "Desc_PackagedNitrogenGas_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PackagedNitrogen_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_PackagedNitrogenGas_C/name/Packaged+Nitrogen+Gas",
+    "name": "Packaged Nitrogen Gas"
+  },
+  "Desc_PackagedOilResidue_C": {
+    "class_id": "Desc_PackagedOilResidue_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/OilResidue_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_PackagedOilResidue_C/name/Packaged+Heavy+Oil+Residue",
+    "name": "Packaged Heavy Oil Residue"
+  },
+  "Desc_PackagedOil_C": {
+    "class_id": "Desc_PackagedOil_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/Oil_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_PackagedOil_C/name/Packaged+Oil",
+    "name": "Packaged Oil"
+  },
+  "Desc_PackagedRocketFuel_C": {
+    "class_id": "Desc_PackagedRocketFuel_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PackagedRocketFuel_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_PackagedRocketFuel_C/name/Packaged+Rocket+Fuel",
+    "name": "Packaged Rocket Fuel"
+  },
+  "Desc_PackagedSulfuricAcid_C": {
+    "class_id": "Desc_PackagedSulfuricAcid_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PckagedSulphuricAcid_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_PackagedSulfuricAcid_C/name/Packaged+Sulfuric+Acid",
+    "name": "Packaged Sulfuric Acid"
+  },
+  "Desc_PackagedWater_C": {
+    "class_id": "Desc_PackagedWater_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PackagedWater_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_PackagedWater_C/name/Packaged+Water",
+    "name": "Packaged Water"
+  },
+  "Desc_PetroleumCoke_C": {
+    "class_id": "Desc_PetroleumCoke_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PetroleumCoke_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_PetroleumCoke_C/name/Petroleum+Coke",
+    "name": "Petroleum Coke"
+  },
+  "Desc_Plastic_C": {
+    "class_id": "Desc_Plastic_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Plastic_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Plastic_C/name/Plastic",
+    "name": "Plastic"
+  },
+  "Desc_PlutoniumCell_C": {
+    "class_id": "Desc_PlutoniumCell_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_EncasedPlutoniumCell_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_PlutoniumCell_C/name/Encased+Plutonium+Cell",
+    "name": "Encased Plutonium Cell"
+  },
+  "Desc_PlutoniumFuelRod_C": {
+    "class_id": "Desc_PlutoniumFuelRod_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PlutoniumFuelRod_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_PlutoniumFuelRod_C/name/Plutonium+Fuel+Rod",
+    "name": "Plutonium Fuel Rod"
+  },
+  "Desc_PlutoniumPellet_C": {
+    "class_id": "Desc_PlutoniumPellet_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PlutoniumPellet_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_PlutoniumPellet_C/name/Plutonium+Pellet",
+    "name": "Plutonium Pellet"
+  },
+  "Desc_PlutoniumWaste_C": {
+    "class_id": "Desc_PlutoniumWaste_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PlutoniumWaste_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_PlutoniumWaste_C/name/Plutonium+Waste",
+    "name": "Plutonium Waste"
+  },
+  "Desc_PolymerResin_C": {
+    "class_id": "Desc_PolymerResin_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PolymerResin_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_PolymerResin_C/name/Polymer+Resin",
+    "name": "Polymer Resin"
+  },
+  "Desc_PressureConversionCube_C": {
+    "class_id": "Desc_PressureConversionCube_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ConversionCube_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_PressureConversionCube_C/name/Pressure+Conversion+Cube",
+    "name": "Pressure Conversion Cube"
+  },
+  "Desc_QuantumEnergy_C": {
+    "class_id": "Desc_QuantumEnergy_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_QuantumEnergy_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_QuantumEnergy_C/name/Excited+Photonic+Matter",
+    "name": "Excited Photonic Matter"
+  },
+  "Desc_QuantumOscillator_C": {
+    "class_id": "Desc_QuantumOscillator_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SuperPositionOscillator_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_QuantumOscillator_C/name/Superposition+Oscillator",
+    "name": "Superposition Oscillator"
+  },
+  "Desc_QuartzCrystal_C": {
+    "class_id": "Desc_QuartzCrystal_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_QuartzResource_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_QuartzCrystal_C/name/Quartz+Crystal",
+    "name": "Quartz Crystal"
+  },
+  "Desc_RawQuartz_C": {
+    "class_id": "Desc_RawQuartz_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_QuartzCrystal_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_RawQuartz_C/name/Raw+Quartz",
+    "name": "Raw Quartz"
+  },
+  "Desc_Rebar_Explosive_C": {
+    "class_id": "Desc_Rebar_Explosive_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ExpRebar_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Rebar_Explosive_C/name/Explosive+Rebar",
+    "name": "Explosive Rebar"
+  },
+  "Desc_Rebar_Spreadshot_C": {
+    "class_id": "Desc_Rebar_Spreadshot_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ScatterRebar_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Rebar_Spreadshot_C/name/Shatter+Rebar",
+    "name": "Shatter Rebar"
+  },
+  "Desc_Rebar_Stunshot_C": {
+    "class_id": "Desc_Rebar_Stunshot_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_StunRebar_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Rebar_Stunshot_C/name/Stun+Rebar",
+    "name": "Stun Rebar"
+  },
+  "Desc_ResourceSinkCoupon_C": {
+    "class_id": "Desc_ResourceSinkCoupon_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_Ficsit_Coupon_256.png?v=1725286507",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_ResourceSinkCoupon_C/name/FICSIT+Coupon",
+    "name": "FICSIT Coupon"
+  },
+  "Desc_RocketFuel_C": {
+    "class_id": "Desc_RocketFuel_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_RocketFuelPipe_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_RocketFuel_C/name/Rocket+Fuel",
+    "name": "Rocket Fuel"
+  },
+  "Desc_Rotor_C": {
+    "class_id": "Desc_Rotor_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Rotor_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Rotor_C/name/Rotor",
+    "name": "Rotor"
+  },
+  "Desc_Rubber_C": {
+    "class_id": "Desc_Rubber_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Rubber_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Rubber_C/name/Rubber",
+    "name": "Rubber"
+  },
+  "Desc_SAMFluctuator_C": {
+    "class_id": "Desc_SAMFluctuator_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SamFluctuator_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SAMFluctuator_C/name/SAM+Fluctuator",
+    "name": "SAM Fluctuator"
+  },
+  "Desc_SAMIngot_C": {
+    "class_id": "Desc_SAMIngot_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ReanimatedSam_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SAMIngot_C/name/Reanimated+SAM",
+    "name": "Reanimated SAM"
+  },
+  "Desc_SAM_C": {
+    "class_id": "Desc_SAM_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SameOre_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SAM_C/name/SAM",
+    "name": "SAM"
+  },
+  "Desc_Silica_C": {
+    "class_id": "Desc_Silica_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Silica_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Silica_C/name/Silica",
+    "name": "Silica"
+  },
+  "Desc_SingularityCell_C": {
+    "class_id": "Desc_SingularityCell_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SingularityCell_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SingularityCell_C/name/Singularity+Cell",
+    "name": "Singularity Cell"
+  },
+  "Desc_SpaceElevatorPart_10_C": {
+    "class_id": "Desc_SpaceElevatorPart_10_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_BiochemicalSculptor_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_10_C/name/Biochemical+Sculptor",
+    "name": "Biochemical Sculptor"
+  },
+  "Desc_SpaceElevatorPart_11_C": {
+    "class_id": "Desc_SpaceElevatorPart_11_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_BallisticWarpDrive_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_11_C/name/Ballistic+Warp+Drive",
+    "name": "Ballistic Warp Drive"
+  },
+  "Desc_SpaceElevatorPart_12_C": {
+    "class_id": "Desc_SpaceElevatorPart_12_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_AIExpension_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_12_C/name/AI+Expansion+Server",
+    "name": "AI Expansion Server"
+  },
+  "Desc_SpaceElevatorPart_1_C": {
+    "class_id": "Desc_SpaceElevatorPart_1_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SpelevatorPart_1_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_1_C/name/Smart+Plating",
+    "name": "Smart Plating"
+  },
+  "Desc_SpaceElevatorPart_2_C": {
+    "class_id": "Desc_SpaceElevatorPart_2_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SpelevatorPart_2_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_2_C/name/Versatile+Framework",
+    "name": "Versatile Framework"
+  },
+  "Desc_SpaceElevatorPart_3_C": {
+    "class_id": "Desc_SpaceElevatorPart_3_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/SpelevatorPart_3_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_3_C/name/Automated+Wiring",
+    "name": "Automated Wiring"
+  },
+  "Desc_SpaceElevatorPart_4_C": {
+    "class_id": "Desc_SpaceElevatorPart_4_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SpelevatorPart_4_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_4_C/name/Modular+Engine",
+    "name": "Modular Engine"
+  },
+  "Desc_SpaceElevatorPart_5_C": {
+    "class_id": "Desc_SpaceElevatorPart_5_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SpelevatorPart_5_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_5_C/name/Adaptive+Control+Unit",
+    "name": "Adaptive Control Unit"
+  },
+  "Desc_SpaceElevatorPart_6_C": {
+    "class_id": "Desc_SpaceElevatorPart_6_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_MagneticFieldGenerator_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_6_C/name/Magnetic+Field+Generator",
+    "name": "Magnetic Field Generator"
+  },
+  "Desc_SpaceElevatorPart_7_C": {
+    "class_id": "Desc_SpaceElevatorPart_7_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_AssemblyDirectorSystem_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_7_C/name/Assembly+Director+System",
+    "name": "Assembly Director System"
+  },
+  "Desc_SpaceElevatorPart_8_C": {
+    "class_id": "Desc_SpaceElevatorPart_8_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ThermalPropulsionRocket_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_8_C/name/Thermal+Propulsion+Rocket",
+    "name": "Thermal Propulsion Rocket"
+  },
+  "Desc_SpaceElevatorPart_9_C": {
+    "class_id": "Desc_SpaceElevatorPart_9_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_NuclearPasta_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_9_C/name/Nuclear+Pasta",
+    "name": "Nuclear Pasta"
+  },
+  "Desc_SpikedRebar_C": {
+    "class_id": "Desc_SpikedRebar_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Rebar_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpikedRebar_C/name/Iron+Rebar",
+    "name": "Iron Rebar"
+  },
+  "Desc_Stator_C": {
+    "class_id": "Desc_Stator_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Stator_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Stator_C/name/Stator",
+    "name": "Stator"
+  },
+  "Desc_SteelIngot_C": {
+    "class_id": "Desc_SteelIngot_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SteelIngot_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SteelIngot_C/name/Steel+Ingot",
+    "name": "Steel Ingot"
+  },
+  "Desc_SteelPipe_C": {
+    "class_id": "Desc_SteelPipe_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SteelPipe_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SteelPipe_C/name/Steel+Pipe",
+    "name": "Steel Pipe"
+  },
+  "Desc_SteelPlateReinforced_C": {
+    "class_id": "Desc_SteelPlateReinforced_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_EncasedSteelBeam_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SteelPlateReinforced_C/name/Encased+Industrial+Beam",
+    "name": "Encased Industrial Beam"
+  },
+  "Desc_SteelPlate_C": {
+    "class_id": "Desc_SteelPlate_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SteelBeam_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SteelPlate_C/name/Steel+Beam",
+    "name": "Steel Beam"
+  },
+  "Desc_Stone_C": {
+    "class_id": "Desc_Stone_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/Stone_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Stone_C/name/Limestone",
+    "name": "Limestone"
+  },
+  "Desc_Sulfur_C": {
+    "class_id": "Desc_Sulfur_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/Sulfur_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Sulfur_C/name/Sulfur",
+    "name": "Sulfur"
+  },
+  "Desc_SulfuricAcid_C": {
+    "class_id": "Desc_SulfuricAcid_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_LiquidSulfuricAcid_Pipe_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SulfuricAcid_C/name/Sulfuric+Acid",
+    "name": "Sulfuric Acid"
+  },
+  "Desc_TemporalProcessor_C": {
+    "class_id": "Desc_TemporalProcessor_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_TemporalProcessor_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_TemporalProcessor_C/name/Neural-Quantum+Processor",
+    "name": "Neural-Quantum Processor"
+  },
+  "Desc_TimeCrystal_C": {
+    "class_id": "Desc_TimeCrystal_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ExoticMatter_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_TimeCrystal_C/name/Time+Crystal",
+    "name": "Time Crystal"
+  },
+  "Desc_TurboFuel_C": {
+    "class_id": "Desc_TurboFuel_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_TurboFuel_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_TurboFuel_C/name/Packaged+Turbofuel",
+    "name": "Packaged Turbofuel"
+  },
+  "Desc_UraniumCell_C": {
+    "class_id": "Desc_UraniumCell_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_NuclearCell_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_UraniumCell_C/name/Encased+Uranium+Cell",
+    "name": "Encased Uranium Cell"
+  },
+  "Desc_Water_C": {
+    "class_id": "Desc_Water_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/LiquidWater_Pipe_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Water_C/name/Water",
+    "name": "Water"
+  },
+  "Desc_Wire_C": {
+    "class_id": "Desc_Wire_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Wire_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Wire_C/name/Wire",
+    "name": "Wire"
+  },
+  "Desc_Wood_C": {
+    "class_id": "Desc_Wood_C",
+    "category": "items",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Wood_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Wood_C/name/Wood",
+    "name": "Wood"
+  }
+}

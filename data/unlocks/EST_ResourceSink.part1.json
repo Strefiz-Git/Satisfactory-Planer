@@ -1,0 +1,1782 @@
+{
+  "ResourceSink_AILimiter_C": {
+    "name": "AI Limiter",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 3
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_AdvancedAmmoPack_C": {
+    "name": "Rifle Ammo Pack",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_AlcladSheet_C": {
+    "name": "Alclad Aluminum Sheet",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 2
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_AluminumCasing_C": {
+    "name": "Aluminum Casing",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_AmmoPack_C": {
+    "name": "Iron Rebar Pack",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Arrows_FoundationPatterns_C": {
+    "name": "Arrow Patterns",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Battery_C": {
+    "name": "Battery",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 3
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_BeamSet2_C": {
+    "name": "Beam Expansion Pack",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 4
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Beam_Concrete_C",
+      "Recipe_Beam_H_C",
+      "Recipe_Beam_Shelf_C",
+      "Recipe_Beam_Cross_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_BeamSet_C": {
+    "name": "Structural Beam Pack",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 4
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Beam_C",
+      "Recipe_Beam_Painted_C",
+      "Recipe_Beam_Support_C",
+      "Recipe_Beam_Connector_C",
+      "Recipe_Beam_Connector_Double_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_BeamSet_Cables_C": {
+    "name": "Structural Cable Pack",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 4
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Beam_Cable_C",
+      "Recipe_Beam_Cable_Cluster_C",
+      "Recipe_Beam_Support_C",
+      "Recipe_Beam_Connector_C",
+      "Recipe_Beam_Connector_Double_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_BillboardSigns_C": {
+    "name": "Billboard Set",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 10
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_StandaloneWidgetSign_Large_C",
+      "Recipe_StandaloneWidgetSign_Huge_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Biofuel_C": {
+    "name": "Biofuel",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 2
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Biomass_C": {
+    "name": "Biomass",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_BlackPowder_C": {
+    "name": "Black Powder",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Boombox_C": {
+    "name": "Boombox",
+    "description": "Boost your efficiency right now with the completely unnecessary FICSIT Boombox! *Tapes sold separately.",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 3
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Cable_C": {
+    "name": "Cable",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 2
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_CarbonSteel_PaintFinish_C": {
+    "name": "Carbon Steel Finish",
+    "description": "Adds the premium Carbon Steel Paint Finish to the Customizer, from where it can be applied to any building.",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 8
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Caterium_PaintFinish_C": {
+    "name": "Caterium Paint Finish",
+    "description": "Adds the premium Caterium Paint Finish to the Customizer, from where it can be applied to any building.",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 10
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Catwalks_C": {
+    "name": "Modern Catwalks",
+    "description": "Ever wanted to admire your factories from a safe and convenient overlook? Build some Walkways and let your own labor inspire you to do even better!",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Catwalk_Straight_C",
+      "Recipe_Catwalk_Cross_C",
+      "Recipe_Catwalk_T_C",
+      "Recipe_Catwalk_Turn_C",
+      "Recipe_Catwalk_Ramp_C",
+      "Recipe_Catwalk_Stairs_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_CeilingLight_C": {
+    "name": "Indoor Lighting",
+    "description": "Ceiling Lights are the perfect choice for indoor illumination. Simply attach them to the ceiling, hook up power, and watch your Conveyor Belts shine bright even in the darkest of factories.",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 3
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_CeilingLight_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Checkmark_C": {
+    "name": "FICSIT Checkmark™",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 8
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Chrome_PaintFinish_C": {
+    "name": "Chrome Paint Finish",
+    "description": "Adds the premium Chrome Paint Finish to the Customizer, from where it can be applied to any building.",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_CircuitBoard_C": {
+    "name": "Circuit Board",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 3
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_CoffeeCup_C": {
+    "name": "FICSIT™ Coffee Cup",
+    "description": "Worried about your body's superfluous energy demands interrupting your work? We're proud to provide our pioneers with the means to stay efficient! Get your Coffee Cup now! (Coffee not included).",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_CompactedCoal_C": {
+    "name": "Compacted Coal",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Computer_C": {
+    "name": "Computer",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 6
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_ConcretePillarSet_C": {
+    "name": "Concrete Pillar Set",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 2
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_PillarMiddle_Concrete_C",
+      "Recipe_PillarBase_C",
+      "Recipe_Pillar_Small_Concrete_C",
+      "Recipe_PillarBase_Small_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Concrete_C": {
+    "name": "Concrete",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 2
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_ConveryWalls_Normal_C": {
+    "name": "Conveyor Walls",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Wall_Conveyor_8x4_01_C",
+      "Recipe_Wall_Conveyor_8x4_02_C",
+      "Recipe_Wall_Conveyor_8x4_03_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_ConveyorCeilingMount_C": {
+    "name": "Conveyor Ceiling Mount",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_ConveyorCeilingAttachment_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_ConveyorLiftHole_C": {
+    "name": "Conveyor Lift Floor Hole",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_FoundationPassthrough_Lift_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_ConveyorMonitor_C": {
+    "name": "Conveyor Throughput Monitor",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_ConveyorMonitor_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_ConveyorWallHole_C": {
+    "name": "Conveyor Wall Hole",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_ConveyorWallHole_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_ConveyorWallMount_C": {
+    "name": "Conveyor Wall Mount",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_ConveyorPoleWall_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_CoolingSystem_C": {
+    "name": "Cooling System",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_CopperPowder_C": {
+    "name": "Copper Powder",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_CopperSheet_C": {
+    "name": "Copper Sheet",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 2
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Copper_PaintFinish_C": {
+    "name": "Copper Paint Finish",
+    "description": "Adds the premium Copper Paint Finish to the Customizer, from where it can be applied to any building.",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_CrystalOscillator_C": {
+    "name": "Crystal Oscillator",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 4
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_CurvedFoundationPack_C": {
+    "name": "Quarter Pipes Pack",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 6
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_QuarterPipe_C",
+      "Recipe_QuarterPipe_02_C",
+      "Recipe_QuarterPipeCorner_01_C",
+      "Recipe_QuarterPipeCorner_02_C",
+      "Recipe_QuarterPipeCorner_03_C",
+      "Recipe_QuarterPipeCorner_04_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Customizer_Asphalt_FoundationMaterial_C": {
+    "name": "Asphalt Foundation Material",
+    "description": "Adds the Asphalt Foundation Material to the Customizer, from where it can be applied to any Foundation or Ramp.",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 4
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Customizer_ConcreteWallMaterial_C": {
+    "name": "Concrete Wall Material",
+    "description": "Adds the Concrete Wall Material to the Customizer, from where it can be applied to any Wall.",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 3
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Customizer_Concrete_FoundationMaterial_C": {
+    "name": "Concrete Foundation Material",
+    "description": "Adds the Concrete Foundation Material to the Customizer, from where it can be applied to any Foundation or Ramp.",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 3
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Customizer_GlassRoofMaterial_C": {
+    "name": "Glass Roof Material",
+    "description": "Adds the Glass Roof Material to the Customizer, from where it can be applied to any Roof.",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Customizer_GripMetal_FoundationMaterial_C": {
+    "name": "Grip Metal Foundation Material",
+    "description": "Adds the Grip Metal Foundation Material to the Customizer, from where it can be applied to any Foundation or Ramp.",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Customizer_PolishedConcrete_FoundationMaterial_C": {
+    "name": "Coated Concrete Foundation Material",
+    "description": "Adds the Coated Concrete Foundation Material to the Customizer, from where it can be applied to any Foundation or Ramp.",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 6
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Customizer_SteelRoofMaterial_C": {
+    "name": "Metal Roof Material",
+    "description": "Adds the Metal Roof Material to the Customizer, from where it can be applied to any Roof.",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 3
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Customizer_SteelWallMaterial_C": {
+    "name": "Steel Wall Material",
+    "description": "Adds the Steel Wall Material to the Customizer, from where it can be applied to any Wall.",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Customizer_TarRoofMaterial_C": {
+    "name": "Tar Roof Material",
+    "description": "Adds the Tar Roof Material to the Customizer, from where it can be applied to any Roof.",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 2
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_CyberWagon_C": {
+    "name": "Cyber Wagon",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 20
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_CyberWagon_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_DiagonalRamps_C": {
+    "name": "Corner Ramp Pack",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Ramp_Diagonal_8x1_02_C",
+      "Recipe_Ramp_Diagonal_8x2_02_C",
+      "Recipe_Ramp_Diagonal_8x4_02_C",
+      "Recipe_Ramp_Diagonal_8x1_01_C",
+      "Recipe_Ramp_Diagonal_8x2_01_C",
+      "Recipe_Ramp_Diagonal_8x4_01_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Diagonal_Down_Wallset_C": {
+    "name": "Inverted Ramp Wall Bundle",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 2
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Wall_Orange_FlipTris_8x1_C",
+      "Recipe_Wall_Orange_FlipTris_8x2_C",
+      "Recipe_Wall_Orange_FlipTris_8x4_C",
+      "Recipe_Wall_Orange_FlipTris_8x8_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Diagonal_Up_WallSet_C": {
+    "name": "Ramp Wall Bundle",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 4
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Wall_Orange_Tris_8x1_C",
+      "Recipe_Wall_Orange_Tris_8x2_C",
+      "Recipe_Wall_Orange_Tris_8x4_C",
+      "Recipe_Wall_Orange_Tris_8x8_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_DisplaySigns_C": {
+    "name": "Display Sign Bundle",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_StandaloneWidgetSign_Medium_C",
+      "Recipe_StandaloneWidgetSign_Portrait_C",
+      "Recipe_StandaloneWidgetSign_Square_Small_C",
+      "Recipe_StandaloneWidgetSign_Square_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_DoorWalls_Normal_C": {
+    "name": "Door Walls",
+    "description": "Space dilation is still in the R&D phase at FICSIT research facilities. Trying to walk through Walls is not yet recommended. Purchase a Door today for safe factory traversal!",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 2
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Wall_Door_8x4_01_C",
+      "Recipe_Wall_Door_8x4_03_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_DotLines_FoundationPatterns_C": {
+    "name": "Dotted Line Patterns",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 4
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_ElectromagneticControlRod_C": {
+    "name": "Electromagnetic Control Rod",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 4
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_EmptyCanister_C": {
+    "name": "Empty Canister",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_EmptyFluidTank_C": {
+    "name": "Empty Fluid Tank",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_EncasedIndustrialBeam_C": {
+    "name": "Encased Industrial Beam",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 3
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Explosives_C": {
+    "name": "Nobelisk Pack",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Fabric_C": {
+    "name": "Fabric",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 3
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_FactoryBarrier2_C": {
+    "name": "Metal Barriers",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 2
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Barrier_Low_01_C",
+      "Recipe_Barrier_Tall_01_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_FactoryBarrier_C": {
+    "name": "Road Barriers",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Concrete_Barrier_01_C",
+      "Recipe_Barrier_Corner_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_FactoryCart_C": {
+    "name": "FICSIT Factory Cart™",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 10
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_FactoryCart_C",
+      "Recipe_VehiclePath_FactoryCart_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_FactoryFence_C": {
+    "name": "Modern Railing",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Railing_01_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_FactoryRailing_C": {
+    "name": "Industrial Railing",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Fence_01_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Fences_C": {
+    "name": "Construction Fences",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 3
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_TarpFence_C",
+      "Recipe_ChainLinkFence_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_FicsiteTrigon_C": {
+    "name": "Ficsite Trigon",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_FoudationPillar_C": {
+    "name": "Metal Pillar Set",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 2
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_PillarMiddle_C",
+      "Recipe_PillarBase_C",
+      "Recipe_Pillar_Small_Metal_C",
+      "Recipe_PillarBase_Small_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_FoundationExpansionPack_C": {
+    "name": "Double Ramp Set",
+    "description": "Never again will you have to build a Ramp one step at a time. Take over the world efficiently, increase your productivity, and enjoy building diagonally with the new Double Ramps!",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 3
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_RampDouble_8x1_C",
+      "Recipe_RampDouble_C",
+      "Recipe_Ramp_8x8x8_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_FoundationStairs_C": {
+    "name": "Foundation Stairs Set",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 2
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Stair_FicsitSet_8x1_01_C",
+      "Recipe_Stair_FicsitSet_8x2_01_C",
+      "Recipe_Stair_FicsitSet_8x4_01_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_FramePillarSet_C": {
+    "name": "Frame Pillar Set",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 2
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_PillarMiddle_Frame_C",
+      "Recipe_PillarBase_C",
+      "Recipe_Pillar_Small_Frame_C",
+      "Recipe_PillarBase_Small_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_FrameWindows_C": {
+    "name": "Steel-Framed Windows",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 6
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Wall_Window_Thin_8x4_01_C",
+      "Recipe_Wall_Window_Thin_8x4_02_C",
+      "Recipe_Wall_Window_8x4_06_C",
+      "Recipe_Wall_Window_8x4_07_C",
+      "Recipe_Wall_Window_8x4_05_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_FrameworkFoundations_C": {
+    "name": "Structural Frame Set",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 10
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Flat_Frame_01_C",
+      "Recipe_FoundationGlass_01_C",
+      "Recipe_Foundation_Frame_01_C",
+      "Recipe_Wall_Frame_01_C",
+      "Recipe_Ramp_Frame_01_C",
+      "Recipe_Ramp_Frame_Inverted_01_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_FullLines_FoundationPatterns_C": {
+    "name": "Solid Line Patterns",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_FusedModularFrame_C": {
+    "name": "Fused Modular Frame",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 7
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_GasFilters_C": {
+    "name": "Gas Filters",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_GateWalls_C": {
+    "name": "Gates",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Wall_Gate_8x4_01_C",
+      "Recipe_Gate_Automated_8x4_C",
+      "Recipe_BigGarageDoor_16x8_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_GoldenCart_C": {
+    "name": "Golden FICSIT Factory Cart™",
+    "description": "How did you even figure out how to get this? Whatever... You deserve it.",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_GoldenCart_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_GoldenCup_C": {
+    "name": "'Employee of the Planet' Cup",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_HalfFoundations_C": {
+    "name": "Half Foundation Set",
+    "description": "Are regular Foundations too wide for your needs? Want to keep space on your floor for Conveyor Lifts? Introducing: Half Foundations! Half the size, full price!",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 4
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_QuarterPipeMiddle_Ficsit_4x1_C",
+      "Recipe_QuarterPipeMiddle_Ficsit_4x2_C",
+      "Recipe_QuarterPipeMiddle_Ficsit_4x4_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_HazardBoxSkin_C": {
+    "name": "Hazard Box - Personal Storage Skin",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_StorageHazard_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_HealthPack_C": {
+    "name": "Health Pack",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_HeatSink_C": {
+    "name": "Heat Sink",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 3
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_HeavyModularFrame_C": {
+    "name": "Heavy Modular Frame",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 6
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_HighSpeedConnector_C": {
+    "name": "High-Speed Connector",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 4
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_HyperTubeFloorHole_C": {
+    "name": "Hypertube Floor Hole",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_FoundationPassthrough_Hypertube_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_HyperTubeWallAttachements_C": {
+    "name": "Hypertube Wall Attachments",
+    "description": "Never again will a wall stop you from swooping through your factory. With the new next-gen Hypertube Wall Hole included in this pack, speed has no limits!",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 2
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_HyperTubeWallSupport_C",
+      "Recipe_HyperTubeWallHole_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_IconsFactory_FoundationPatterns_C": {
+    "name": "Factory Icon Patterns",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 3
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_IconsTransport_FoundationPatterns_C": {
+    "name": "Transportation Icon Patterns",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 3
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_InvertedCornerRamps_C": {
+    "name": "Inverted Corner Ramp Pack",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_RampInverted_8x1_Corner_01_C",
+      "Recipe_RampInverted_8x2_Corner_01_C",
+      "Recipe_RampInverted_8x4_Corner_01_C",
+      "Recipe_RampInverted_8x1_Corner_02_C",
+      "Recipe_RampInverted_8x2_Corner_02_C",
+      "Recipe_RampInverted_8x4_Corner_02_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_InvertedRampPack_C": {
+    "name": "Inverted Ramp Set",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 2
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_RampInverted_8x1_C",
+      "Recipe_RampInverted_8x2_01_C",
+      "Recipe_Ramp_8x4_Inverted_01_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_IonizedFuel_C": {
+    "name": "Packaged Ionized Fuel",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 8
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_LabelSigns_C": {
+    "name": "Label Sign Bundle",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 2
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_StandaloneWidgetSign_Small_C",
+      "Recipe_StandaloneWidgetSign_SmallWide_C",
+      "Recipe_StandaloneWidgetSign_SmallVeryWide_C",
+      "Recipe_StandaloneWidgetSign_Square_Tiny_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Ladders_C": {
+    "name": "Factory Ladder",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 3
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Ladder_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_LightControlPanel_C": {
+    "name": "Light Control Panel",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 2
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_LightsControlPanel_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_LightTower_C": {
+    "name": "Flood Lights",
+    "description": "Specifically designed to illuminate outdoor areas, the Flood Lights are the perfect choice for lighting up construction sites or outposts. Their height makes them tower over even the largest of buildings. And for additional convenience, the Wall version can be placed on any Wall, which is ideal for indoor settings or if more precise light placement is required.",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_FloodlightPole_C",
+      "Recipe_FloodlightWall_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_MedicalBoxSkin_C": {
+    "name": "Medical Box - Personal Storage Skin",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_StorageMedkit_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_ModularFrame_C": {
+    "name": "Modular Frame",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 4
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_Motor_C": {
+    "name": "Motor",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 5
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_NeuralQuantumProcessor_C": {
+    "name": "Neural-Quantum Processor",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 10
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_NoIndicator_PipelineMK1_C": {
+    "name": "Clean Pipeline Mk.1",
+    "description": "This clean version of the Mk.1 Pipeline does not feature the external fluid indicator, sacrificing feedback for style.",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Pipeline_NoIndicator_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_NoIndicator_PipelineMK2_C": {
+    "name": "Clean Pipeline Mk.2",
+    "description": "This clean version of the Mk.2 Pipeline does not feature the external fluid indicator, sacrificing feedback for style.",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_PipelineMK2_NoIndicator_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_NobeliskCluster_C": {
+    "name": "Cluster Nobelisk Pack",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 2
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_NobeliskGas_C": {
+    "name": "Gas Nobelisk Pack",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "ResourceSink_NobeliskPulse_C": {
+    "name": "Pulse Nobelisk Pack",
+    "description": "",
+    "type": "EST_ResourceSink",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_ResourceSinkCoupon_C",
+        "amount": 1
+      }
+    ],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  }
+}

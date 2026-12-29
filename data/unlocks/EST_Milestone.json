@@ -1,0 +1,1285 @@
+{
+  "Schematic_1-1_C": {
+    "name": "Base Building",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 100
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_LookoutTower_C",
+      "Recipe_Foundation_8x1_01_C",
+      "Recipe_Foundation_8x2_01_C",
+      "Recipe_Foundation_8x4_01_C",
+      "Recipe_Ramp_8x1_01_C",
+      "Recipe_Ramp_8x2_01_C",
+      "Recipe_Ramp_8x4_01_C",
+      "Recipe_Wall_8x4_01_C",
+      "Recipe_Wall_Orange_8x1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_1-2_C": {
+    "name": "Logistics",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 150
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 150
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 300
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_ConveyorAttachmentSplitter_C",
+      "Recipe_ConveyorAttachmentMerger_C",
+      "Recipe_ConveyorLiftMk1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_1-3_C": {
+    "name": "Field Research",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 1,
+    "cost": [
+      {
+        "item": "Desc_Wire_C",
+        "amount": 300
+      },
+      {
+        "item": "Desc_IronScrew_C",
+        "amount": 300
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 100
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Mam_C",
+      "Recipe_ObjectScanner_C",
+      "Recipe_StoragePlayer_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_2-1_C": {
+    "name": "Part Assembly",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 2,
+    "cost": [
+      {
+        "item": "Desc_Cable_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_IronScrew_C",
+        "amount": 500
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 300
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_AssemblerMk1_C",
+      "Recipe_CopperSheet_C",
+      "Recipe_Rotor_C",
+      "Recipe_ModularFrame_C",
+      "Recipe_SpaceElevatorPart_1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_2-2_C": {
+    "name": "Obstacle Clearing",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 2,
+    "cost": [
+      {
+        "item": "Desc_IronScrew_C",
+        "amount": 500
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 100
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Chainsaw_C",
+      "Recipe_Biofuel_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_2-3_C": {
+    "name": "Jump Pads",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 2,
+    "cost": [
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 300
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 150
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_JumpPadAdjustable_C",
+      "Recipe_UJellyLandingPad_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_2-5_C": {
+    "name": "Resource Sink Bonus Program",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 2,
+    "cost": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 400
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 500
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 200
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_ResourceSink_C",
+      "Recipe_ResourceSinkShop_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_3-1_C": {
+    "name": "Coal Power",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 150
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 500
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_GeneratorCoal_C",
+      "Recipe_WaterPump_C",
+      "Recipe_Pipeline_C",
+      "Recipe_PipeSupport_C",
+      "Recipe_PipelineJunction_Cross_C",
+      "Recipe_PipelineJunction_T_C",
+      "Recipe_PipelinePump_C",
+      "Recipe_PipeStorageTank_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_3-2_C": {
+    "name": "Logistics Mk.2",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 2,
+    "cost": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 300
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 300
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_ConveyorBeltMk2_C",
+      "Recipe_ConveyorPoleStackable_C",
+      "Recipe_ConveyorLiftMk2_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_3-3_C": {
+    "name": "Vehicular Transport",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 400
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Tractor_C",
+      "Recipe_TruckStation_C",
+      "Recipe_VehiclePath_Tractor_C",
+      "Recipe_VehiclePath_Universal_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_3-4_C": {
+    "name": "Basic Steel Production",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 150
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 500
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 1000
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_SmelterMk1_C",
+      "Recipe_IngotSteel_C",
+      "Recipe_SteelBeam_C",
+      "Recipe_SteelPipe_C",
+      "Recipe_SpaceElevatorPart_2_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_4-1_C": {
+    "name": "Advanced Steel Production",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 4,
+    "cost": [
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 500
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_MinerMk2_C",
+      "Recipe_EncasedIndustrialBeam_C",
+      "Recipe_Stator_C",
+      "Recipe_Motor_C",
+      "Recipe_SpaceElevatorPart_3_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_4-2_C": {
+    "name": "Enhanced Asset Security",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 3,
+    "cost": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 600
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 1500
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_XenoBasher_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_4-3_C": {
+    "name": "Expanded Power Infrastructure",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 4,
+    "cost": [
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 2000
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_PowerStorageMk1_C",
+      "Recipe_PowerTower_C",
+      "Recipe_PowerTowerPlatform_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_4-4_C": {
+    "name": "Hypertubes",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 4,
+    "cost": [
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 300
+      },
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 500
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_PipeHyperStart_C",
+      "Recipe_PipeHyper_C",
+      "Recipe_PipeHyperSupport_C",
+      "Recipe_HyperPoleStackable_C",
+      "Recipe_HyperTubeJunction_C",
+      "Recipe_HyperTubeTJunction_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_4-5_C": {
+    "name": "FICSIT Blueprints",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 4,
+    "cost": [
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 500
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 1000
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_BlueprintDesigner_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_5-1_C": {
+    "name": "Oil Processing",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 5,
+    "cost": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 500
+      },
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 500
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_PetroleumCoke_C",
+      "Recipe_CircuitBoard_C",
+      "Recipe_OilPump_C",
+      "Recipe_OilRefinery_C",
+      "Recipe_Valve_C",
+      "Recipe_Plastic_C",
+      "Recipe_Rubber_C",
+      "Recipe_LiquidFuel_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_5-2_C": {
+    "name": "Industrial Manufacturing",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 6,
+    "cost": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 400
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 1000
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_ManufacturerMk1_C",
+      "Recipe_Computer_C",
+      "Recipe_ModularFrameHeavy_C",
+      "Recipe_SpaceElevatorPart_4_C",
+      "Recipe_SpaceElevatorPart_5_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_5-3_C": {
+    "name": "Logistics Mk.3",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 4,
+    "cost": [
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 400
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_StorageContainerMk2_C",
+      "Recipe_ConveyorBeltMk3_C",
+      "Recipe_ConveyorLiftMk3_C",
+      "Recipe_PipeSupportStackable_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_5-4_C": {
+    "name": "Fluid Packaging",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 5,
+    "cost": [
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 400
+      },
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 1000
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Packager_C",
+      "Recipe_FluidCanister_C",
+      "Recipe_PackagedWater_C",
+      "Recipe_PackagedCrudeOil_C",
+      "Recipe_Fuel_C",
+      "Recipe_PackagedOilResidue_C",
+      "Recipe_PackagedBiofuel_C",
+      "Recipe_LiquidBiofuel_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_5-5_C": {
+    "name": "Petroleum Power",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 5,
+    "cost": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 200
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_GeneratorFuel_C",
+      "Recipe_IndustrialTank_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_6-1_C": {
+    "name": "Logistics Mk.4",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 5,
+    "cost": [
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 300
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 400
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_ConveyorBeltMk4_C",
+      "Recipe_ConveyorLiftMk4_C",
+      "Recipe_Truck_C",
+      "Recipe_FluidTruck_C",
+      "Recipe_FluidTruckStation_C",
+      "Recipe_VehiclePath_Truck_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_6-2_C": {
+    "name": "Jetpack",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 5,
+    "cost": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 1000
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 1000
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_JetPack_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_6-3_C": {
+    "name": "Monorail Train Technology",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 6,
+    "cost": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 250
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 500
+      },
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 1000
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 1000
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Locomotive_C",
+      "Recipe_FreightWagon_C",
+      "Recipe_RailroadTrack_C",
+      "Recipe_TrainStation_C",
+      "Recipe_TrainDockingStation_C",
+      "Recipe_TrainDockingStationLiquid_C",
+      "Recipe_TrainPlatformEmpty_C",
+      "Recipe_TrainPlatformEmpty_02_C",
+      "Recipe_RailroadEndStop_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_6-5_C": {
+    "name": "Pipeline Engineering Mk.2",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 6,
+    "cost": [
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 1000
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 1000
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_PipelineMK2_C",
+      "Recipe_PipelinePumpMK2_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_6-6_C": {
+    "name": "FICSIT Blueprints Mk.2",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 6,
+    "cost": [
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Computer_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 400
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 1500
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_BlueprintDesigner_Mk2_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_6-7_C": {
+    "name": "Railway Signalling",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 6,
+    "cost": [
+      {
+        "item": "Desc_Computer_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 400
+      },
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 1000
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_RailroadBlockSignal_C",
+      "Recipe_RailroadPathSignal_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_7-1_C": {
+    "name": "Bauxite Refinement",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 7,
+    "cost": [
+      {
+        "item": "Desc_Computer_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Motor_C",
+        "amount": 250
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 500
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_AluminaSolution_C",
+      "Recipe_PackagedAlumina_C",
+      "Recipe_AluminumScrap_C",
+      "Recipe_IngotAluminum_C",
+      "Recipe_AluminumSheet_C",
+      "Recipe_AluminumCasing_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_7-2_C": {
+    "name": "Logistics Mk.5",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 7,
+    "cost": [
+      {
+        "item": "Desc_AluminumPlate_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 400
+      },
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 600
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_ConveyorBeltMk5_C",
+      "Recipe_ConveyorLiftMk5_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_7-3_C": {
+    "name": "Hazmat Suit",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 7,
+    "cost": [
+      {
+        "item": "Desc_Filter_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_AluminumCasing_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 500
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_HazmatSuit_C",
+      "Recipe_FilterHazmat_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_7-4_C": {
+    "name": "Aeronautical Engineering",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 8,
+    "cost": [
+      {
+        "item": "Desc_ModularFrameLightweight_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_AluminumPlate_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_AluminumCasing_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_Motor_C",
+        "amount": 300
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_DroneTransport_C",
+      "Recipe_DroneStation_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_7-5_C": {
+    "name": "Control System Development",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 7,
+    "cost": [
+      {
+        "item": "Desc_AluminumPlate_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_AluminumCasing_C",
+        "amount": 400
+      },
+      {
+        "item": "Desc_Computer_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 1000
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_SulfuricAcid_C",
+      "Recipe_PackagedSulfuricAcid_C",
+      "Recipe_Battery_C",
+      "Recipe_RadioControlUnit_C",
+      "Recipe_ComputerSuper_C",
+      "Recipe_SpaceElevatorPart_7_C",
+      "Recipe_Blender_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_8-1_C": {
+    "name": "Nuclear Power",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 8,
+    "cost": [
+      {
+        "item": "Desc_ComputerSuper_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 1000
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2000
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_UraniumCell_C",
+      "Recipe_ElectromagneticControlRod_C",
+      "Recipe_NuclearFuelRod_C",
+      "Recipe_GeneratorNuclear_C",
+      "Recipe_SpaceElevatorPart_6_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_8-2_C": {
+    "name": "Advanced Aluminum Production",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 8,
+    "cost": [
+      {
+        "item": "Desc_ModularFrameLightweight_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_AluminumCasing_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_AluminumPlate_C",
+        "amount": 400
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 3000
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_FrackingSmasher_C",
+      "Recipe_FrackingExtractor_C",
+      "Recipe_GasTank_C",
+      "Recipe_PackagedNitrogen_C",
+      "Recipe_HeatSink_C",
+      "Recipe_CoolingSystem_C",
+      "Recipe_FusedModularFrame_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_8-3_C": {
+    "name": "Hoverpack",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 7,
+    "cost": [
+      {
+        "item": "Desc_AluminumPlate_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Computer_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Motor_C",
+        "amount": 250
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Hoverpack_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_8-4_C": {
+    "name": "Leading-Edge Production",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 8,
+    "cost": [
+      {
+        "item": "Desc_ModularFrameFused_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_ComputerSuper_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 1000
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_MotorTurbo_C",
+      "Recipe_MinerMk3_C",
+      "Recipe_SpaceElevatorPart_8_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_8-5_C": {
+    "name": "Particle Enrichment",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 8,
+    "cost": [
+      {
+        "item": "Desc_MotorLightweight_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_ModularFrameFused_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_CoolingSystem_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 2500
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_NitricAcid_C",
+      "Recipe_PackagedNitricAcid_C",
+      "Recipe_NonFissileUranium_C",
+      "Recipe_Plutonium_C",
+      "Recipe_PlutoniumCell_C",
+      "Recipe_PlutoniumFuelRod_C",
+      "Recipe_HadronCollider_C",
+      "Recipe_CopperDust_C",
+      "Recipe_PressureConversionCube_C",
+      "Recipe_SpaceElevatorPart_9_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_9-1_C": {
+    "name": "Matter Conversion",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 9,
+    "cost": [
+      {
+        "item": "Desc_ModularFrameFused_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_ModularFrameLightweight_C",
+        "amount": 250
+      },
+      {
+        "item": "Desc_CoolingSystem_C",
+        "amount": 500
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Converter_C",
+      "Recipe_FicsiteIngot_Iron_C",
+      "Recipe_FicsiteMesh_C",
+      "Recipe_Diamond_C",
+      "Recipe_TimeCrystal_C",
+      "Recipe_SpaceElevatorPart_10_C",
+      "Recipe_IngotSAM_C",
+      "Recipe_SAMFluctuator_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_9-2_C": {
+    "name": "Quantum Encoding",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 9,
+    "cost": [
+      {
+        "item": "Desc_TimeCrystal_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_FicsiteMesh_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_MotorLightweight_C",
+        "amount": 200
+      },
+      {
+        "item": "Desc_ComputerSuper_C",
+        "amount": 400
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_QuantumEncoder_C",
+      "Recipe_QuantumEnergy_C",
+      "Recipe_DarkEnergy_C",
+      "Recipe_DarkMatter_C",
+      "Recipe_SuperpositionOscillator_C",
+      "Recipe_TemporalProcessor_C",
+      "Recipe_SpaceElevatorPart_12_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_9-3_C": {
+    "name": "FICSIT Blueprints Mk.3",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 9,
+    "cost": [
+      {
+        "item": "Desc_TemporalProcessor_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_TimeCrystal_C",
+        "amount": 250
+      },
+      {
+        "item": "Desc_FicsiteMesh_C",
+        "amount": 500
+      },
+      {
+        "item": "Desc_ModularFrameFused_C",
+        "amount": 500
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_BlueprintDesigner_Mk3_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_9-4_C": {
+    "name": "Spatial Energy Regulation",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 9,
+    "cost": [
+      {
+        "item": "Desc_QuantumOscillator_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_MotorLightweight_C",
+        "amount": 250
+      },
+      {
+        "item": "Desc_ModularFrameLightweight_C",
+        "amount": 500
+      },
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 1000
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Portal_C",
+      "Recipe_PortalSatellite_C",
+      "Recipe_SingularityCell_C",
+      "Recipe_SpaceElevatorPart_11_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_9-5_C": {
+    "name": "Peak Efficiency",
+    "description": "",
+    "type": "EST_Milestone",
+    "tier": 9,
+    "cost": [
+      {
+        "item": "Desc_TimeCrystal_C",
+        "amount": 250
+      },
+      {
+        "item": "Desc_FicsiteMesh_C",
+        "amount": 250
+      },
+      {
+        "item": "Desc_AluminumPlate_C",
+        "amount": 5000
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 10000
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_ConveyorBeltMk6_C",
+      "Recipe_ConveyorLiftMk6_C",
+      "Recipe_Ficsonium_C",
+      "Recipe_FicsoniumFuelRod_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  }
+}

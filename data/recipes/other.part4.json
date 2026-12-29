@@ -1,0 +1,1885 @@
+{
+  "Recipe_JetPack_C": {
+    "name": "Jetpack",
+    "alternate": false,
+    "duration_s": 60,
+    "ingredients": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 5,
+        "per_min": 5.0
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 10,
+        "per_min": 10.0
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 25,
+        "per_min": 25.0
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 50,
+        "per_min": 50.0
+      }
+    ],
+    "products": [
+      {
+        "item": "BP_EquipmentDescriptorJetPack_C",
+        "amount": 1,
+        "per_min": 1.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_6-2_C"
+    ]
+  },
+  "Recipe_JumpPadAdjustable_C": {
+    "name": "Jump Pad",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 15,
+        "per_min": 900.0
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 10,
+        "per_min": 600.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_JumpPadAdjustable_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_2-3_C"
+    ]
+  },
+  "Recipe_JumpPadTilted_C": {
+    "name": "Old Tilted Jump Pad",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 15,
+        "per_min": 900.0
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 10,
+        "per_min": 600.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_JumpPadTilted_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_SaveCompatibility_C"
+    ]
+  },
+  "Recipe_JumpPad_C": {
+    "name": "Old Jump Pad",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 15,
+        "per_min": 900.0
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 10,
+        "per_min": 600.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_JumpPad_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_SaveCompatibility_C"
+    ]
+  },
+  "Recipe_Ladder_C": {
+    "name": "Ladder",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ladder_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_Ladders_C"
+    ]
+  },
+  "Recipe_LargeFan_C": {
+    "name": "Large Fan",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 1,
+        "per_min": 60.0
+      },
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_LargeFan_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_VentilationBundle_C"
+    ]
+  },
+  "Recipe_LargeVent_C": {
+    "name": "Large Vent",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 1,
+        "per_min": 60.0
+      },
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_LargeVent_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_VentilationBundle_C"
+    ]
+  },
+  "Recipe_LightsControlPanel_C": {
+    "name": "Light Control Panel",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cable_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 5,
+        "per_min": 300.0
+      },
+      {
+        "item": "Desc_CircuitBoardHighSpeed_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_LightsControlPanel_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_LightControlPanel_C"
+    ]
+  },
+  "Recipe_Locomotive_C": {
+    "name": "Electric Locomotive",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 5,
+        "per_min": 300.0
+      },
+      {
+        "item": "Desc_Motor_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 20,
+        "per_min": 1200.0
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 20,
+        "per_min": 1200.0
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 50,
+        "per_min": 3000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Locomotive_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_6-3_C"
+    ]
+  },
+  "Recipe_LookoutTower_C": {
+    "name": "Lookout Tower",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 5,
+        "per_min": 300.0
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_LookoutTower_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_1-1_C"
+    ]
+  },
+  "Recipe_Mam_C": {
+    "name": "MAM",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 5,
+        "per_min": 300.0
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 15,
+        "per_min": 900.0
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 45,
+        "per_min": 2700.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Mam_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_1-3_C"
+    ]
+  },
+  "Recipe_ManufacturerMk1_C": {
+    "name": "Manufacturer",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 20,
+        "per_min": 1200.0
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 50,
+        "per_min": 3000.0
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 50,
+        "per_min": 3000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_ManufacturerMk1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-2_C"
+    ]
+  },
+  "Recipe_MedicinalInhalerAlienOrgans_C": {
+    "name": "Protein Inhaler",
+    "alternate": false,
+    "duration_s": 20,
+    "ingredients": [
+      {
+        "item": "Desc_AlienProtein_C",
+        "amount": 1,
+        "per_min": 3.0
+      },
+      {
+        "item": "Desc_Nut_C",
+        "amount": 10,
+        "per_min": 30.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Medkit_C",
+        "amount": 1,
+        "per_min": 3.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_AOrgans_2_C"
+    ]
+  },
+  "Recipe_MedicinalInhaler_C": {
+    "name": "Vitamin Inhaler",
+    "alternate": false,
+    "duration_s": 20,
+    "ingredients": [
+      {
+        "item": "Desc_Mycelia_C",
+        "amount": 10,
+        "per_min": 30.0
+      },
+      {
+        "item": "Desc_Berry_C",
+        "amount": 5,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Medkit_C",
+        "amount": 1,
+        "per_min": 3.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Mycelia_5_C"
+    ]
+  },
+  "Recipe_MinerMk1_C": {
+    "name": "Miner Mk.1",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "BP_ItemDescriptorPortableMiner_C",
+        "amount": 1,
+        "per_min": 60.0
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 10,
+        "per_min": 600.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_MinerMk1_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Tutorial4_C"
+    ]
+  },
+  "Recipe_MinerMk2_C": {
+    "name": "Miner Mk.2",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "BP_ItemDescriptorPortableMiner_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 20,
+        "per_min": 1200.0
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 10,
+        "per_min": 600.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_MinerMk2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_4-1_C"
+    ]
+  },
+  "Recipe_MinerMk3_C": {
+    "name": "Miner Mk.3",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "BP_ItemDescriptorPortableMiner_C",
+        "amount": 3,
+        "per_min": 180.0
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 50,
+        "per_min": 3000.0
+      },
+      {
+        "item": "Desc_ComputerSuper_C",
+        "amount": 5,
+        "per_min": 300.0
+      },
+      {
+        "item": "Desc_ModularFrameFused_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_MotorLightweight_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_MinerMk3_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_8-4_C"
+    ]
+  },
+  "Recipe_NobeliskDetonator_C": {
+    "name": "Nobelisk Detonator",
+    "alternate": false,
+    "duration_s": 80,
+    "ingredients": [
+      {
+        "item": "BP_EquipmentDescriptorObjectScanner_C",
+        "amount": 1,
+        "per_min": 0.75
+      },
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 10,
+        "per_min": 7.5
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 50,
+        "per_min": 37.5
+      }
+    ],
+    "products": [
+      {
+        "item": "BP_EquipmentDescriptorNobeliskDetonator_C",
+        "amount": 1,
+        "per_min": 0.75
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Sulfur_3_1_C"
+    ]
+  },
+  "Recipe_NutritionalInhaler_C": {
+    "name": "Nutritional Inhaler",
+    "alternate": false,
+    "duration_s": 20,
+    "ingredients": [
+      {
+        "item": "Desc_Shroom_C",
+        "amount": 1,
+        "per_min": 3.0
+      },
+      {
+        "item": "Desc_Berry_C",
+        "amount": 2,
+        "per_min": 6.0
+      },
+      {
+        "item": "Desc_Nut_C",
+        "amount": 5,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Medkit_C",
+        "amount": 1,
+        "per_min": 3.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Nutrients_4_C"
+    ]
+  },
+  "Recipe_ObjectScanner_C": {
+    "name": "Object Scanner",
+    "alternate": false,
+    "duration_s": 40,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 4,
+        "per_min": 6.0
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 20,
+        "per_min": 30.0
+      },
+      {
+        "item": "Desc_IronScrew_C",
+        "amount": 50,
+        "per_min": 75.0
+      }
+    ],
+    "products": [
+      {
+        "item": "BP_EquipmentDescriptorObjectScanner_C",
+        "amount": 1,
+        "per_min": 1.5
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_1-3_C"
+    ]
+  },
+  "Recipe_OilPump_C": {
+    "name": "Oil Extractor",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 15,
+        "per_min": 900.0
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 20,
+        "per_min": 1200.0
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 60,
+        "per_min": 3600.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_OilPump_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-1_C"
+    ]
+  },
+  "Recipe_OilRefinery_C": {
+    "name": "Refinery",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 30,
+        "per_min": 1800.0
+      },
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 20,
+        "per_min": 1200.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_OilRefinery_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-1_C"
+    ]
+  },
+  "Recipe_Packager_C": {
+    "name": "Packager",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 20,
+        "per_min": 1200.0
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 10,
+        "per_min": 600.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Packager_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-4_C"
+    ]
+  },
+  "Recipe_Parachute_C": {
+    "name": "Parachute",
+    "alternate": false,
+    "duration_s": 40,
+    "ingredients": [
+      {
+        "item": "Desc_Fabric_C",
+        "amount": 20,
+        "per_min": 30.0
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 10,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Parachute_C",
+        "amount": 1,
+        "per_min": 1.5
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Mycelia_3_C"
+    ]
+  },
+  "Recipe_PillarBase_C": {
+    "name": "Big Pillar Support",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PillarBase_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_FoudationPillar_C",
+      "ResourceSink_FramePillarSet_C",
+      "ResourceSink_ConcretePillarSet_C"
+    ]
+  },
+  "Recipe_PillarBase_Small_C": {
+    "name": "Small Pillar Support",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PillarBase_Small_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_FoudationPillar_C",
+      "ResourceSink_FramePillarSet_C",
+      "ResourceSink_ConcretePillarSet_C"
+    ]
+  },
+  "Recipe_PillarMiddle_C": {
+    "name": "Big Metal Pillar",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PillarMiddle_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_FoudationPillar_C"
+    ]
+  },
+  "Recipe_PillarMiddle_Concrete_C": {
+    "name": "Big Concrete Pillar",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PillarMiddle_Concrete_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_ConcretePillarSet_C"
+    ]
+  },
+  "Recipe_PillarMiddle_Frame_C": {
+    "name": "Big Frame Pillar",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PillarMiddle_Frame_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_FramePillarSet_C"
+    ]
+  },
+  "Recipe_PillarTop_C": {
+    "name": "Pillar Top",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 6,
+        "per_min": 360.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PillarTop_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_SaveCompatibility_C"
+    ]
+  },
+  "Recipe_Pillar_Small_Concrete_C": {
+    "name": "Small Concrete Pillar",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_Cement_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Pillar_Small_Concrete_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_ConcretePillarSet_C"
+    ]
+  },
+  "Recipe_Pillar_Small_Frame_C": {
+    "name": "Small Frame Pillar",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 3,
+        "per_min": 180.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Pillar_Small_Frame_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_FramePillarSet_C"
+    ]
+  },
+  "Recipe_Pillar_Small_Metal_C": {
+    "name": "Small Metal Pillar",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 1,
+        "per_min": 60.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Pillar_Small_Metal_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_FoudationPillar_C"
+    ]
+  },
+  "Recipe_PipeHyperStart_C": {
+    "name": "Hypertube Entrance",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 4,
+        "per_min": 240.0
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 4,
+        "per_min": 240.0
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 10,
+        "per_min": 600.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PipeHyperStart_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_4-4_C"
+    ]
+  },
+  "Recipe_PipeHyperSupport_C": {
+    "name": "Hypertube Support",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PipeHyperSupport_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_4-4_C"
+    ]
+  },
+  "Recipe_PipeHyper_C": {
+    "name": "Hypertube",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 1,
+        "per_min": 60.0
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PipeHyper_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_4-4_C"
+    ]
+  },
+  "Recipe_PipeStorageTank_C": {
+    "name": "Fluid Buffer",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 10,
+        "per_min": 600.0
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PipeStorageTank_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_3-1_C"
+    ]
+  },
+  "Recipe_PipeSupportStackable_C": {
+    "name": "Stackable Pipeline Support",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 4,
+        "per_min": 240.0
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PipeSupportStackable_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-3_C"
+    ]
+  },
+  "Recipe_PipeSupportWallHole_C": {
+    "name": "Pipeline Wall Hole",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 1,
+        "per_min": 60.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PipelineSupportWallHole_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_PipelineWallAttachments_C"
+    ]
+  },
+  "Recipe_PipeSupportWall_C": {
+    "name": "Pipeline Wall Support",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 1,
+        "per_min": 60.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PipelineSupportWall_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_PipelineWallAttachments_C"
+    ]
+  },
+  "Recipe_PipeSupport_C": {
+    "name": "Pipeline Support",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PipelineSupport_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_3-1_C"
+    ]
+  },
+  "Recipe_PipelineJunction_Cross_C": {
+    "name": "Pipeline Junction",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PipelineJunction_Cross_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_3-1_C"
+    ]
+  },
+  "Recipe_PipelineJunction_T_C": {
+    "name": "Pipeline T-Junction",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 5,
+        "per_min": 300.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PipelineJunction_T_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_3-1_C"
+    ]
+  },
+  "Recipe_PipelineMK2_C": {
+    "name": "Pipeline Mk.2",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PipelineMK2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_6-5_C"
+    ]
+  },
+  "Recipe_PipelineMK2_NoIndicator_C": {
+    "name": "Clean Pipeline Mk.2",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PipelineMK2_NoIndicator_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_NoIndicator_PipelineMK2_C"
+    ]
+  },
+  "Recipe_PipelinePumpMK2_C": {
+    "name": "Pipeline Pump Mk.2",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 1,
+        "per_min": 60.0
+      },
+      {
+        "item": "Desc_Motor_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 10,
+        "per_min": 600.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PipelinePumpMk2_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_6-5_C"
+    ]
+  },
+  "Recipe_PipelinePump_C": {
+    "name": "Pipeline Pump Mk.1",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 2,
+        "per_min": 120.0
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 2,
+        "per_min": 120.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PipelinePump_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_3-1_C"
+    ]
+  },
+  "Recipe_Pipeline_C": {
+    "name": "Pipeline Mk.1",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Pipeline_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_3-1_C"
+    ]
+  },
+  "Recipe_Pipeline_NoIndicator_C": {
+    "name": "Clean Pipeline Mk.1",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Pipeline_NoIndicator_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "ResourceSink_NoIndicator_PipelineMK1_C"
+    ]
+  },
+  "Recipe_PortableMiner_C": {
+    "name": "Portable Miner",
+    "alternate": false,
+    "duration_s": 40,
+    "ingredients": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 2,
+        "per_min": 3.0
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 4,
+        "per_min": 6.0
+      }
+    ],
+    "products": [
+      {
+        "item": "BP_ItemDescriptorPortableMiner_C",
+        "amount": 1,
+        "per_min": 1.5
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Tutorial1_C"
+    ]
+  },
+  "Recipe_PortalPotty_C": {
+    "name": "SPWN",
+    "alternate": false,
+    "duration_s": 1,
+    "ingredients": [
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 20,
+        "per_min": 1200.0
+      },
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 5,
+        "per_min": 300.0
+      },
+      {
+        "item": "Desc_GenericBiomass_C",
+        "amount": 100,
+        "per_min": 6000.0
+      },
+      {
+        "item": "Desc_SAMIngot_C",
+        "amount": 20,
+        "per_min": 1200.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PortalPotty_C",
+        "amount": 1,
+        "per_min": 60.0
+      }
+    ],
+    "produced_in": [],
+    "crafted_in": [
+      "BP_BuildGun_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Alien_PortalPotty_C"
+    ]
+  }
+}

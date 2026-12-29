@@ -1,0 +1,219 @@
+{
+  "BP_EqDescZipLine_C": {
+    "class_id": "BP_EqDescZipLine_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Zipline_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EqDescZipLine_C/name/Zipline",
+    "name": "Zipline"
+  },
+  "BP_EquipmentDescriptorCupGold_C": {
+    "class_id": "BP_EquipmentDescriptorCupGold_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_CupGold_256.png?v=1725286523",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorCupGold_C/name/FICSIT%E2%84%A2+Gold+Coffee+Cup",
+    "name": "FICSIT™ Gold Coffee Cup"
+  },
+  "BP_EquipmentDescriptorCup_C": {
+    "class_id": "BP_EquipmentDescriptorCup_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_CoffeeCup_256.png?v=1725286528",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorCup_C/name/FICSIT%E2%84%A2+Coffee+Cup",
+    "name": "FICSIT™ Coffee Cup"
+  },
+  "BP_EquipmentDescriptorGasmask_C": {
+    "class_id": "BP_EquipmentDescriptorGasmask_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/GasMask_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorGasmask_C/name/Gas+Mask",
+    "name": "Gas Mask"
+  },
+  "BP_EquipmentDescriptorHazmatSuit_C": {
+    "class_id": "BP_EquipmentDescriptorHazmatSuit_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_HazmatSuit_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorHazmatSuit_C/name/Hazmat+Suit",
+    "name": "Hazmat Suit"
+  },
+  "BP_EquipmentDescriptorHoverPack_C": {
+    "class_id": "BP_EquipmentDescriptorHoverPack_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Hoverpack_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorHoverPack_C/name/Hoverpack",
+    "name": "Hoverpack"
+  },
+  "BP_EquipmentDescriptorJetPack_C": {
+    "class_id": "BP_EquipmentDescriptorJetPack_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/Jetpack_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorJetPack_C/name/Jetpack",
+    "name": "Jetpack"
+  },
+  "BP_EquipmentDescriptorJumpingStilts_C": {
+    "class_id": "BP_EquipmentDescriptorJumpingStilts_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SprintingStilts_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorJumpingStilts_C/name/Blade+Runners",
+    "name": "Blade Runners"
+  },
+  "BP_EquipmentDescriptorNobeliskDetonator_C": {
+    "class_id": "BP_EquipmentDescriptorNobeliskDetonator_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/Detonator_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorNobeliskDetonator_C/name/Nobelisk+Detonator",
+    "name": "Nobelisk Detonator"
+  },
+  "BP_EquipmentDescriptorObjectScanner_C": {
+    "class_id": "BP_EquipmentDescriptorObjectScanner_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/ObjectScanner_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorObjectScanner_C/name/Object+Scanner",
+    "name": "Object Scanner"
+  },
+  "BP_EquipmentDescriptorRifle_C": {
+    "class_id": "BP_EquipmentDescriptorRifle_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/RifleMk1_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorRifle_C/name/Rifle",
+    "name": "Rifle"
+  },
+  "BP_EquipmentDescriptorShockShank_C": {
+    "class_id": "BP_EquipmentDescriptorShockShank_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_XenoZapper_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorShockShank_C/name/Xeno-Zapper",
+    "name": "Xeno-Zapper"
+  },
+  "BP_EquipmentDescriptorStunSpear_C": {
+    "class_id": "BP_EquipmentDescriptorStunSpear_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_XenoBasher_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorStunSpear_C/name/Xeno-Basher",
+    "name": "Xeno-Basher"
+  },
+  "BP_ItemDescriptorPortableMiner_C": {
+    "class_id": "BP_ItemDescriptorPortableMiner_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PortableMiner_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_ItemDescriptorPortableMiner_C/name/Portable+Miner",
+    "name": "Portable Miner"
+  },
+  "Desc_Berry_C": {
+    "class_id": "Desc_Berry_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Berry_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_Berry_C/name/Paleberry",
+    "name": "Paleberry"
+  },
+  "Desc_BoomBox_C": {
+    "class_id": "Desc_BoomBox_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_Boombox_256.png?v=1725286524",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_BoomBox_C/name/The+Boombox",
+    "name": "The Boombox"
+  },
+  "Desc_Chainsaw_C": {
+    "class_id": "Desc_Chainsaw_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Chainsaw_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_Chainsaw_C/name/Chainsaw",
+    "name": "Chainsaw"
+  },
+  "Desc_GolfCartGold_C": {
+    "class_id": "Desc_GolfCartGold_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_GolfCartGold_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_GolfCartGold_C/name/Golden+Factory+Cart%E2%84%A2",
+    "name": "Golden Factory Cart™"
+  },
+  "Desc_GolfCart_C": {
+    "class_id": "Desc_GolfCart_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_GolfCart_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_GolfCart_C/name/Factory+Cart%E2%84%A2",
+    "name": "Factory Cart™"
+  },
+  "Desc_HardDrive_C": {
+    "class_id": "Desc_HardDrive_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.0/HardDrive_256.png?v=1725286505",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_HardDrive_C/name/Hard+Drive",
+    "name": "Hard Drive"
+  },
+  "Desc_HatcherParts_C": {
+    "class_id": "Desc_HatcherParts_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_HatcherPart_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_HatcherParts_C/name/Hatcher+Remains",
+    "name": "Hatcher Remains"
+  },
+  "Desc_HogParts_C": {
+    "class_id": "Desc_HogParts_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_HogPart_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_HogParts_C/name/Hog+Remains",
+    "name": "Hog Remains"
+  },
+  "Desc_Medkit_C": {
+    "class_id": "Desc_Medkit_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/Inhaler_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_Medkit_C/name/Medicinal+Inhaler",
+    "name": "Medicinal Inhaler"
+  },
+  "Desc_Nut_C": {
+    "class_id": "Desc_Nut_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/Nut_256_New.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_Nut_C/name/Beryl+Nut",
+    "name": "Beryl Nut"
+  },
+  "Desc_Parachute_C": {
+    "class_id": "Desc_Parachute_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/Parachute_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_Parachute_C/name/Parachute",
+    "name": "Parachute"
+  },
+  "Desc_RebarGunProjectile_C": {
+    "class_id": "Desc_RebarGunProjectile_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_RebarGun_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_RebarGunProjectile_C/name/Rebar+Gun",
+    "name": "Rebar Gun"
+  },
+  "Desc_Shroom_C": {
+    "class_id": "Desc_Shroom_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/Mushroom_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_Shroom_C/name/Bacon+Agaric",
+    "name": "Bacon Agaric"
+  },
+  "Desc_SpitterParts_C": {
+    "class_id": "Desc_SpitterParts_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SpitterPart_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_SpitterParts_C/name/Spitter+Remains",
+    "name": "Spitter Remains"
+  },
+  "Desc_StingerParts_C": {
+    "class_id": "Desc_StingerParts_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_StingerPart_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_StingerParts_C/name/Stinger+Remains",
+    "name": "Stinger Remains"
+  },
+  "Desc_WAT1_C": {
+    "class_id": "Desc_WAT1_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/Wat_1_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_WAT1_C/name/Somersloop",
+    "name": "Somersloop"
+  },
+  "Desc_WAT2_C": {
+    "class_id": "Desc_WAT2_C",
+    "category": "tools",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/Wat_2_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_WAT2_C/name/Mercer+Sphere",
+    "name": "Mercer Sphere"
+  }
+}

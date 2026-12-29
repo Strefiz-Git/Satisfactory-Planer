@@ -1,0 +1,314 @@
+{
+  "Recipe_AlienPowerFuel_C": {
+    "name": "Alien Power Matrix",
+    "alternate": false,
+    "duration_s": 24,
+    "ingredients": [
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 5,
+        "per_min": 12.5
+      },
+      {
+        "item": "Desc_CrystalShard_C",
+        "amount": 3,
+        "per_min": 7.5
+      },
+      {
+        "item": "Desc_QuantumOscillator_C",
+        "amount": 3,
+        "per_min": 7.5
+      },
+      {
+        "item": "Desc_QuantumEnergy_C",
+        "amount": 24000,
+        "per_min": 60000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_AlienPowerFuel_C",
+        "amount": 1,
+        "per_min": 2.5
+      },
+      {
+        "item": "Desc_DarkEnergy_C",
+        "amount": 24000,
+        "per_min": 60000.0
+      }
+    ],
+    "produced_in": [
+      "Build_QuantumEncoder_C"
+    ],
+    "crafted_in": [
+      "Build_QuantumEncoder_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 2000,
+    "unlocked_by": [
+      "Research_Alien_BoosterFuel_C"
+    ]
+  },
+  "Recipe_FicsoniumFuelRod_C": {
+    "name": "Ficsonium Fuel Rod",
+    "alternate": false,
+    "duration_s": 24,
+    "ingredients": [
+      {
+        "item": "Desc_Ficsonium_C",
+        "amount": 2,
+        "per_min": 5.0
+      },
+      {
+        "item": "Desc_ElectromagneticControlRod_C",
+        "amount": 2,
+        "per_min": 5.0
+      },
+      {
+        "item": "Desc_FicsiteMesh_C",
+        "amount": 40,
+        "per_min": 100.0
+      },
+      {
+        "item": "Desc_QuantumEnergy_C",
+        "amount": 20000,
+        "per_min": 50000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_FicsoniumFuelRod_C",
+        "amount": 1,
+        "per_min": 2.5
+      },
+      {
+        "item": "Desc_DarkEnergy_C",
+        "amount": 20000,
+        "per_min": 50000.0
+      }
+    ],
+    "produced_in": [
+      "Build_QuantumEncoder_C"
+    ],
+    "crafted_in": [
+      "Build_QuantumEncoder_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 2000,
+    "unlocked_by": [
+      "Schematic_9-5_C"
+    ]
+  },
+  "Recipe_SpaceElevatorPart_12_C": {
+    "name": "AI Expansion Server",
+    "alternate": false,
+    "duration_s": 15,
+    "ingredients": [
+      {
+        "item": "Desc_SpaceElevatorPart_6_C",
+        "amount": 1,
+        "per_min": 4.0
+      },
+      {
+        "item": "Desc_TemporalProcessor_C",
+        "amount": 1,
+        "per_min": 4.0
+      },
+      {
+        "item": "Desc_QuantumOscillator_C",
+        "amount": 1,
+        "per_min": 4.0
+      },
+      {
+        "item": "Desc_QuantumEnergy_C",
+        "amount": 25000,
+        "per_min": 100000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SpaceElevatorPart_12_C",
+        "amount": 1,
+        "per_min": 4.0
+      },
+      {
+        "item": "Desc_DarkEnergy_C",
+        "amount": 25000,
+        "per_min": 100000.0
+      }
+    ],
+    "produced_in": [
+      "Build_QuantumEncoder_C"
+    ],
+    "crafted_in": [
+      "Build_QuantumEncoder_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 2000,
+    "unlocked_by": [
+      "Schematic_9-2_C"
+    ]
+  },
+  "Recipe_SuperpositionOscillator_C": {
+    "name": "Superposition Oscillator",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_DarkMatter_C",
+        "amount": 6,
+        "per_min": 30.0
+      },
+      {
+        "item": "Desc_CrystalOscillator_C",
+        "amount": 1,
+        "per_min": 5.0
+      },
+      {
+        "item": "Desc_AluminumPlate_C",
+        "amount": 9,
+        "per_min": 45.0
+      },
+      {
+        "item": "Desc_QuantumEnergy_C",
+        "amount": 25000,
+        "per_min": 125000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_QuantumOscillator_C",
+        "amount": 1,
+        "per_min": 5.0
+      },
+      {
+        "item": "Desc_DarkEnergy_C",
+        "amount": 25000,
+        "per_min": 125000.0
+      }
+    ],
+    "produced_in": [
+      "Build_QuantumEncoder_C"
+    ],
+    "crafted_in": [
+      "Build_QuantumEncoder_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 2000,
+    "unlocked_by": [
+      "Schematic_9-2_C"
+    ]
+  },
+  "Recipe_SyntheticPowerShard_C": {
+    "name": "Synthetic Power Shard",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_TimeCrystal_C",
+        "amount": 2,
+        "per_min": 10.0
+      },
+      {
+        "item": "Desc_DarkMatter_C",
+        "amount": 2,
+        "per_min": 10.0
+      },
+      {
+        "item": "Desc_QuartzCrystal_C",
+        "amount": 12,
+        "per_min": 60.0
+      },
+      {
+        "item": "Desc_QuantumEnergy_C",
+        "amount": 12000,
+        "per_min": 60000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CrystalShard_C",
+        "amount": 1,
+        "per_min": 5.0
+      },
+      {
+        "item": "Desc_DarkEnergy_C",
+        "amount": 12000,
+        "per_min": 60000.0
+      }
+    ],
+    "produced_in": [
+      "Build_QuantumEncoder_C"
+    ],
+    "crafted_in": [
+      "Build_QuantumEncoder_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 2000,
+    "unlocked_by": [
+      "Research_PowerSlugs_6_C"
+    ]
+  },
+  "Recipe_TemporalProcessor_C": {
+    "name": "Neural-Quantum Processor",
+    "alternate": false,
+    "duration_s": 20,
+    "ingredients": [
+      {
+        "item": "Desc_TimeCrystal_C",
+        "amount": 5,
+        "per_min": 15.0
+      },
+      {
+        "item": "Desc_ComputerSuper_C",
+        "amount": 1,
+        "per_min": 3.0
+      },
+      {
+        "item": "Desc_FicsiteMesh_C",
+        "amount": 15,
+        "per_min": 45.0
+      },
+      {
+        "item": "Desc_QuantumEnergy_C",
+        "amount": 25000,
+        "per_min": 75000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_TemporalProcessor_C",
+        "amount": 1,
+        "per_min": 3.0
+      },
+      {
+        "item": "Desc_DarkEnergy_C",
+        "amount": 25000,
+        "per_min": 75000.0
+      }
+    ],
+    "produced_in": [
+      "Build_QuantumEncoder_C"
+    ],
+    "crafted_in": [
+      "Build_QuantumEncoder_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 2000,
+    "unlocked_by": [
+      "Schematic_9-2_C"
+    ]
+  }
+}

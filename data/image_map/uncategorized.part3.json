@@ -1,0 +1,772 @@
+{
+  "Desc_SteelWall_Tris_8x2_C": {
+    "file": "Desc_SteelWall_Tris_8x2_C.png",
+    "icon_texture": "IconDesc_SteelUpDiag2m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_SteelWall_Tris_8x4_C": {
+    "file": "Desc_SteelWall_Tris_8x4_C.png",
+    "icon_texture": "IconDesc_SteelUpDiag4m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_SteelWall_Tris_8x8_C": {
+    "file": "Desc_SteelWall_Tris_8x8_C.png",
+    "icon_texture": "IconDesc_SteelUpDiag8m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_StorageContainerMk1_C": {
+    "file": "Desc_StorageContainerMk1_C.png",
+    "icon_texture": "IconDesc_StorageContainer_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_StorageContainerMk2_C": {
+    "file": "Desc_StorageContainerMk2_C.png",
+    "icon_texture": "IconDesc_StorageContainerMk2_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_StorageHazard_C": {
+    "file": "Desc_StorageHazard_C.png",
+    "icon_texture": "IconDesc_StorageHazard_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_StorageMedkit_C": {
+    "file": "Desc_StorageMedkit_C.png",
+    "icon_texture": "IconDesc_StorageMedkit_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_StoragePlayer_C": {
+    "file": "Desc_StoragePlayer_C.png",
+    "icon_texture": "PlayerStorage_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_StreetLight_C": {
+    "file": "Desc_StreetLight_C.png",
+    "icon_texture": "IconDesc_StreetLight_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_TarpFence_C": {
+    "file": "Desc_TarpFence_C.png",
+    "icon_texture": "IconDesc_TarpFence_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_TradingPost_C": {
+    "file": "Desc_TradingPost_C.png",
+    "icon_texture": "Hub_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_TrainDockingStationLiquid_C": {
+    "file": "Desc_TrainDockingStationLiquid_C.png",
+    "icon_texture": "IconDesc_TrainDockingFluid_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_TrainDockingStation_C": {
+    "file": "Desc_TrainDockingStation_C.png",
+    "icon_texture": "IconDesc_DockingStation_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_TrainPlatformEmpty_02_C": {
+    "file": "Desc_TrainPlatformEmpty_02_C.png",
+    "icon_texture": "IconDesc_PlatformCatwalk_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_TrainPlatformEmpty_C": {
+    "file": "Desc_TrainPlatformEmpty_C.png",
+    "icon_texture": "IconDesc_EmptyPlatform_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_TrainStation_C": {
+    "file": "Desc_TrainStation_C.png",
+    "icon_texture": "IconDesc_TrainStation_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_TreeGiftProducer_C": {
+    "file": "Desc_TreeGiftProducer_C.png",
+    "icon_texture": "IconDesc_ChristmasTree_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_TruckStation_C": {
+    "file": "Desc_TruckStation_C.png",
+    "icon_texture": "IconDesc_TruckStation_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Valve_C": {
+    "file": "Desc_Valve_C.png",
+    "icon_texture": "IconDesc_Valve_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_VehiclePath_Explorer_C": {
+    "file": "Desc_VehiclePath_Explorer_C.png",
+    "icon_texture": "IconDesc_ExplorerPath_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_VehiclePath_FactoryCart_C": {
+    "file": "Desc_VehiclePath_FactoryCart_C.png",
+    "icon_texture": "IconDesc_CartPath_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_VehiclePath_Tractor_C": {
+    "file": "Desc_VehiclePath_Tractor_C.png",
+    "icon_texture": "IconDesc_TractorPath_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_VehiclePath_Truck_C": {
+    "file": "Desc_VehiclePath_Truck_C.png",
+    "icon_texture": "IconDesc_TruckPath_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_VehiclePath_Universal_C": {
+    "file": "Desc_VehiclePath_Universal_C.png",
+    "icon_texture": "IconDesc_AllPath_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_WalkwayCross_C": {
+    "file": "Desc_WalkwayCross_C.png",
+    "icon_texture": "IconDesc_WalkwayCross_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_WalkwayRamp_C": {
+    "file": "Desc_WalkwayRamp_C.png",
+    "icon_texture": "IconDesc_WalkwayRamp_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_WalkwayStraight_C": {
+    "file": "Desc_WalkwayStraight_C.png",
+    "icon_texture": "IconDesc_WalkwayStraight_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_WalkwayT_C": {
+    "file": "Desc_WalkwayT_C.png",
+    "icon_texture": "IconDesc_WalkwayT_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_WalkwayTurn_C": {
+    "file": "Desc_WalkwayTurn_C.png",
+    "icon_texture": "IconDesc_WalkwayTurn_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_WallSet_Steel_Angular_8x4_C": {
+    "file": "Desc_WallSet_Steel_Angular_8x4_C.png",
+    "icon_texture": "IconDesc_SteelAngWall4m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_WallSet_Steel_Angular_8x8_C": {
+    "file": "Desc_WallSet_Steel_Angular_8x8_C.png",
+    "icon_texture": "IconDesc_SteelAngWall8m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_8x4_01_C": {
+    "file": "Desc_Wall_8x4_01_C.png",
+    "icon_texture": "IconDesc_FicsitWall8x4_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_8x4_02_C": {
+    "file": "Desc_Wall_8x4_02_C.png",
+    "icon_texture": "IconDesc_SteelWall8x4_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_8x1_C": {
+    "file": "Desc_Wall_Concrete_8x1_C.png",
+    "icon_texture": "IconDesc_ConcWall8x1_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_8x1_FlipTris_C": {
+    "file": "Desc_Wall_Concrete_8x1_FlipTris_C.png",
+    "icon_texture": "IconDesc_ConcDownDiag1m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_8x1_Tris_C": {
+    "file": "Desc_Wall_Concrete_8x1_Tris_C.png",
+    "icon_texture": "IconDesc_ConcUpDiag1m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_8x2_FlipTris_C": {
+    "file": "Desc_Wall_Concrete_8x2_FlipTris_C.png",
+    "icon_texture": "IconDesc_ConcDownDiag2m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_8x2_Tris_C": {
+    "file": "Desc_Wall_Concrete_8x2_Tris_C.png",
+    "icon_texture": "IconDesc_ConcUpDiag2m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_8x4_C": {
+    "file": "Desc_Wall_Concrete_8x4_C.png",
+    "icon_texture": "IconDesc_ConcWall8x4_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_8x4_ConveyorHole_01_C": {
+    "file": "Desc_Wall_Concrete_8x4_ConveyorHole_01_C.png",
+    "icon_texture": "IconDesc_WallConcCovHole1_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_8x4_ConveyorHole_02_C": {
+    "file": "Desc_Wall_Concrete_8x4_ConveyorHole_02_C.png",
+    "icon_texture": "IconDesc_WallConcCovHole2_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_8x4_ConveyorHole_03_C": {
+    "file": "Desc_Wall_Concrete_8x4_ConveyorHole_03_C.png",
+    "icon_texture": "IconDesc_WallConcCovHole3_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_8x4_Corner_01_C": {
+    "file": "Desc_Wall_Concrete_8x4_Corner_01_C.png",
+    "icon_texture": "IconDesc_ConcTriangleWall4m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_8x4_Corner_2_C": {
+    "file": "Desc_Wall_Concrete_8x4_Corner_2_C.png",
+    "icon_texture": "IconDesc_ConcWallInwards_8x4_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_8x4_FlipTris_C": {
+    "file": "Desc_Wall_Concrete_8x4_FlipTris_C.png",
+    "icon_texture": "IconDesc_ConcDownDiag4m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_8x4_Tris_C": {
+    "file": "Desc_Wall_Concrete_8x4_Tris_C.png",
+    "icon_texture": "IconDesc_ConcUpDiag4m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_8x4_Window_01_C": {
+    "file": "Desc_Wall_Concrete_8x4_Window_01_C.png",
+    "icon_texture": "IconDesc_ConcWallWindow01_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_8x4_Window_02_C": {
+    "file": "Desc_Wall_Concrete_8x4_Window_02_C.png",
+    "icon_texture": "IconDesc_ConcWallWindow02_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_8x4_Window_03_C": {
+    "file": "Desc_Wall_Concrete_8x4_Window_03_C.png",
+    "icon_texture": "IconDesc_ConcWallWindow03_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_8x4_Window_04_C": {
+    "file": "Desc_Wall_Concrete_8x4_Window_04_C.png",
+    "icon_texture": "IconDesc_ConcWallWindow04_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_8x8_Corner_01_C": {
+    "file": "Desc_Wall_Concrete_8x8_Corner_01_C.png",
+    "icon_texture": "IconDesc_ConcTriangleWall8m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_8x8_Corner_2_C": {
+    "file": "Desc_Wall_Concrete_8x8_Corner_2_C.png",
+    "icon_texture": "IconDesc_ConcWallInwards_8x8_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_8x8_FlipTris_C": {
+    "file": "Desc_Wall_Concrete_8x8_FlipTris_C.png",
+    "icon_texture": "IconDesc_ConcDownDiag8m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_8x8_Tris_C": {
+    "file": "Desc_Wall_Concrete_8x8_Tris_C.png",
+    "icon_texture": "IconDesc_ConcUpDiag8m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_Angular_8x4_C": {
+    "file": "Desc_Wall_Concrete_Angular_8x4_C.png",
+    "icon_texture": "IconDesc_ConcAngWall4m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_Angular_8x8_C": {
+    "file": "Desc_Wall_Concrete_Angular_8x8_C.png",
+    "icon_texture": "IconDesc_ConcAngWall8m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_CDoor_8x4_C": {
+    "file": "Desc_Wall_Concrete_CDoor_8x4_C.png",
+    "icon_texture": "IconDesc_ConcreteCenterDoor_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_Gate_8x4_C": {
+    "file": "Desc_Wall_Concrete_Gate_8x4_C.png",
+    "icon_texture": "IconDesc_ConcreteGate_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Concrete_SDoor_8x4_C": {
+    "file": "Desc_Wall_Concrete_SDoor_8x4_C.png",
+    "icon_texture": "IconDesc_ConcreteSideDoor_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Conveyor_8x4_01_C": {
+    "file": "Desc_Wall_Conveyor_8x4_01_C.png",
+    "icon_texture": "Wall_Conveyor_x3_Orange_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Conveyor_8x4_01_Steel_C": {
+    "file": "Desc_Wall_Conveyor_8x4_01_Steel_C.png",
+    "icon_texture": "Wall_Conveyor_x3_Grey_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Conveyor_8x4_02_C": {
+    "file": "Desc_Wall_Conveyor_8x4_02_C.png",
+    "icon_texture": "Wall_Conveyor_x2_Orange_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Conveyor_8x4_02_Steel_C": {
+    "file": "Desc_Wall_Conveyor_8x4_02_Steel_C.png",
+    "icon_texture": "Wall_Conveyor_x2_Grey_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Conveyor_8x4_03_C": {
+    "file": "Desc_Wall_Conveyor_8x4_03_C.png",
+    "icon_texture": "Wall_Conveyor_x1_Orange_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Conveyor_8x4_03_Steel_C": {
+    "file": "Desc_Wall_Conveyor_8x4_03_Steel_C.png",
+    "icon_texture": "Wall_Conveyor_x1_Grey_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Conveyor_8x4_04_C": {
+    "file": "Desc_Wall_Conveyor_8x4_04_C.png",
+    "icon_texture": "01_White",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Conveyor_8x4_04_Steel_C": {
+    "file": "Desc_Wall_Conveyor_8x4_04_Steel_C.png",
+    "icon_texture": null,
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Door_8x4_01_C": {
+    "file": "Desc_Wall_Door_8x4_01_C.png",
+    "icon_texture": "IconDesc_FicsitCenterDoor_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Door_8x4_01_Steel_C": {
+    "file": "Desc_Wall_Door_8x4_01_Steel_C.png",
+    "icon_texture": "IconDesc_SteelCenterDoor_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Door_8x4_03_C": {
+    "file": "Desc_Wall_Door_8x4_03_C.png",
+    "icon_texture": "IconDesc_FicsitSideDoor_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Door_8x4_03_Steel_C": {
+    "file": "Desc_Wall_Door_8x4_03_Steel_C.png",
+    "icon_texture": "IconDesc_SteelSideDoor_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Frame_01_C": {
+    "file": "Desc_Wall_Frame_01_C.png",
+    "icon_texture": "IconDesc_WallFrame_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Gate_8x4_01_C": {
+    "file": "Desc_Wall_Gate_8x4_01_C.png",
+    "icon_texture": "IconDesc_FicsitGate_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Orange_8x1_C": {
+    "file": "Desc_Wall_Orange_8x1_C.png",
+    "icon_texture": "IconDesc_FicsitWall8x1_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Orange_8x1_FlipTris_C": {
+    "file": "Desc_Wall_Orange_8x1_FlipTris_C.png",
+    "icon_texture": "IconDesc_FicsitDownDiag1m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Orange_8x1_Tris_C": {
+    "file": "Desc_Wall_Orange_8x1_Tris_C.png",
+    "icon_texture": "IconDesc_FicsitUpDiag1m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Orange_8x2_FlipTris_C": {
+    "file": "Desc_Wall_Orange_8x2_FlipTris_C.png",
+    "icon_texture": "IconDesc_FicsitDownDiag2m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Orange_8x2_Tris_C": {
+    "file": "Desc_Wall_Orange_8x2_Tris_C.png",
+    "icon_texture": "IconDesc_FicsitUpDiag2m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Orange_8x4_Corner_01_C": {
+    "file": "Desc_Wall_Orange_8x4_Corner_01_C.png",
+    "icon_texture": "IconDesc_FicsitTriangleWall4m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Orange_8x4_Corner_02_C": {
+    "file": "Desc_Wall_Orange_8x4_Corner_02_C.png",
+    "icon_texture": "IconDesc_FICSITWallInwards_8x4_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Orange_8x4_FlipTris_C": {
+    "file": "Desc_Wall_Orange_8x4_FlipTris_C.png",
+    "icon_texture": "IconDesc_FicsitDownDiag4m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Orange_8x4_Tris_C": {
+    "file": "Desc_Wall_Orange_8x4_Tris_C.png",
+    "icon_texture": "IconDesc_FicsitUpDiag4m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Orange_8x8_Corner_01_C": {
+    "file": "Desc_Wall_Orange_8x8_Corner_01_C.png",
+    "icon_texture": "IconDesc_FicsitTriangleWall8m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Orange_8x8_Corner_02_C": {
+    "file": "Desc_Wall_Orange_8x8_Corner_02_C.png",
+    "icon_texture": "IconDesc_FICSITWallInwards_8x8_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Orange_8x8_FlipTris_C": {
+    "file": "Desc_Wall_Orange_8x8_FlipTris_C.png",
+    "icon_texture": "IconDesc_FicsitDownDiag8m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Orange_8x8_Tris_C": {
+    "file": "Desc_Wall_Orange_8x8_Tris_C.png",
+    "icon_texture": "IconDesc_FicsitUpDiag8m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Orange_Angular_8x4_C": {
+    "file": "Desc_Wall_Orange_Angular_8x4_C.png",
+    "icon_texture": "IconDesc_FicsitAngWall4m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Orange_Angular_8x8_C": {
+    "file": "Desc_Wall_Orange_Angular_8x8_C.png",
+    "icon_texture": "IconDesc_FicsitAngWall8m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Steel_8x4_Corner_01_C": {
+    "file": "Desc_Wall_Steel_8x4_Corner_01_C.png",
+    "icon_texture": "IconDesc_SteelTriangleWall4m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Steel_8x4_Corner_2_C": {
+    "file": "Desc_Wall_Steel_8x4_Corner_2_C.png",
+    "icon_texture": "IconDesc_SteelWallInwards_8x4_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Steel_8x8_Corner_01_C": {
+    "file": "Desc_Wall_Steel_8x8_Corner_01_C.png",
+    "icon_texture": "IconDesc_SteelTriangleWall8m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Steel_8x8_Corner_2_C": {
+    "file": "Desc_Wall_Steel_8x8_Corner_2_C.png",
+    "icon_texture": "IconDesc_SteelWallInwards_8x8_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Window_8x4_01_C": {
+    "file": "Desc_Wall_Window_8x4_01_C.png",
+    "icon_texture": "Wall_Window_8x4_01_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Window_8x4_02_C": {
+    "file": "Desc_Wall_Window_8x4_02_C.png",
+    "icon_texture": "Wall_Window_8x4_02_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Window_8x4_03_C": {
+    "file": "Desc_Wall_Window_8x4_03_C.png",
+    "icon_texture": "Wall_Window_8x4_03_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Window_8x4_03_Steel_C": {
+    "file": "Desc_Wall_Window_8x4_03_Steel_C.png",
+    "icon_texture": null,
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Window_8x4_04_C": {
+    "file": "Desc_Wall_Window_8x4_04_C.png",
+    "icon_texture": "Wall_Window_8x4_04_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Window_8x4_05_C": {
+    "file": "Desc_Wall_Window_8x4_05_C.png",
+    "icon_texture": "IconDesc_AWindow_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Window_8x4_06_C": {
+    "file": "Desc_Wall_Window_8x4_06_C.png",
+    "icon_texture": "IconDesc_HexWindow_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Window_8x4_07_C": {
+    "file": "Desc_Wall_Window_8x4_07_C.png",
+    "icon_texture": "IconDesc_ThreeWindow_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Window_Thin_8x4_01_C": {
+    "file": "Desc_Wall_Window_Thin_8x4_01_C.png",
+    "icon_texture": "IconDesc_FullWindow_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Wall_Window_Thin_8x4_02_C": {
+    "file": "Desc_Wall_Window_Thin_8x4_02_C.png",
+    "icon_texture": "IconDesc_HexagonWindow_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_WaterPump_C": {
+    "file": "Desc_WaterPump_C.png",
+    "icon_texture": "Waterpump_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_WorkBench_C": {
+    "file": "Desc_WorkBench_C.png",
+    "icon_texture": "Workbench_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_Workshop_C": {
+    "file": "Desc_Workshop_C.png",
+    "icon_texture": "Workshop_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_WreathDecor_C": {
+    "file": "Desc_WreathDecor_C.png",
+    "icon_texture": "IconDesc_Wreath_256",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_XMassTree_C": {
+    "file": "Desc_XMassTree_C.png",
+    "icon_texture": "IconDesc_ChristmasTreeBare_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Desc_xmassLights_C": {
+    "file": "Desc_xmassLights_C.png",
+    "icon_texture": "IconDesc_XmasLights_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Foundation_ConcretePolished_8x2_C": {
+    "file": "Foundation_ConcretePolished_8x2_C.png",
+    "icon_texture": "IconDesc_PolishFoundation2m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  },
+  "Foundation_ConcretePolished_8x4_C": {
+    "file": "Foundation_ConcretePolished_8x4_C.png",
+    "icon_texture": "IconDesc_PolishFoundation4m_512",
+    "name": "",
+    "category": "uncategorized",
+    "site_url": null
+  }
+}

@@ -1,0 +1,1556 @@
+{
+  "Build_Barrier_Corner_C": {
+    "file": "Build_Barrier_Corner_C.png",
+    "icon_texture": "IconDesc_RoadBarrier_512",
+    "name": "Corner Road Barrier",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Barrier_Corner_C/name/Corner+Road+Barrier"
+  },
+  "Build_Barrier_Low_01_C": {
+    "file": "Build_Barrier_Low_01_C.png",
+    "icon_texture": "IconDesc_LowBarrier_512",
+    "name": "Low Barrier",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Barrier_Low_01_C/name/Low+Barrier"
+  },
+  "Build_Barrier_Tall_01_C": {
+    "file": "Build_Barrier_Tall_01_C.png",
+    "icon_texture": "IconDesc_TallBarrier_512",
+    "name": "High Barrier",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Barrier_Tall_01_C/name/High+Barrier"
+  },
+  "Build_Beam_C": {
+    "file": "Build_Beam_C.png",
+    "icon_texture": "IconDesc_Beam_512",
+    "name": "Metal Beam",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Beam_C/name/Metal+Beam"
+  },
+  "Build_Beam_Cable_C": {
+    "file": "Build_Beam_Cable_C.png",
+    "icon_texture": "IconDesc_CableBeam_512",
+    "name": "Braided Cable",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Beam_Cable_C/name/Braided+Cable"
+  },
+  "Build_Beam_Cable_Cluster_C": {
+    "file": "Build_Beam_Cable_Cluster_C.png",
+    "icon_texture": "IconDesc_ClusterCableBeam_512",
+    "name": "Braided Cable Cluster",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Beam_Cable_Cluster_C/name/Braided+Cable+Cluster"
+  },
+  "Build_Beam_Concrete_C": {
+    "file": "Build_Beam_Concrete_C.png",
+    "icon_texture": "IconDesc_RoundedConcretePillar_512",
+    "name": "Round Concrete Beam",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Beam_Concrete_C/name/Round+Concrete+Beam"
+  },
+  "Build_Beam_Connector_C": {
+    "file": "Build_Beam_Connector_C.png",
+    "icon_texture": "IconDesc_BeamConnector_512",
+    "name": "Beam Connector",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Beam_Connector_C/name/Beam+Connector"
+  },
+  "Build_Beam_Connector_Double_C": {
+    "file": "Build_Beam_Connector_Double_C.png",
+    "icon_texture": "IconDesc_BeamConnectorDouble_512",
+    "name": "Double Beam Connector",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Beam_Connector_Double_C/name/Double+Beam+Connector"
+  },
+  "Build_Beam_Cross_C": {
+    "file": "Build_Beam_Cross_C.png",
+    "icon_texture": "IconDesc_CrossBeam_512",
+    "name": "Cross Beam",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Beam_Cross_C/name/Cross+Beam"
+  },
+  "Build_Beam_H_C": {
+    "file": "Build_Beam_H_C.png",
+    "icon_texture": "IconDesc_HBeam_512",
+    "name": "H-Beam",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Beam_H_C/name/H-Beam"
+  },
+  "Build_Beam_Painted_C": {
+    "file": "Build_Beam_Painted_C.png",
+    "icon_texture": "IconDesc_BeamPainted_512",
+    "name": "Painted Beam",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Beam_Painted_C/name/Painted+Beam"
+  },
+  "Build_Beam_Shelf_C": {
+    "file": "Build_Beam_Shelf_C.png",
+    "icon_texture": "IconDesc_ShelfBeam_512",
+    "name": "Shelf Beam",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Beam_Shelf_C/name/Shelf+Beam"
+  },
+  "Build_Beam_Support_C": {
+    "file": "Build_Beam_Support_C.png",
+    "icon_texture": "IconDesc_BeamSupport_512",
+    "name": "Beam Support",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Beam_Support_C/name/Beam+Support"
+  },
+  "Build_BigGarageDoor_16x8_C": {
+    "file": "Build_BigGarageDoor_16x8_C.png",
+    "icon_texture": "IconDesc_GarageDoor_512",
+    "name": "Roll-Up Gate",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_BigGarageDoor_16x8_C/name/Roll-Up+Gate"
+  },
+  "Build_BigGarageDoor_16x8_Concrete_C": {
+    "file": "Build_BigGarageDoor_16x8_Concrete_C.png",
+    "icon_texture": "IconDesc_GarageDoorConcrete_512",
+    "name": "Roll-Up Gate",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_BigGarageDoor_16x8_Concrete_C/name/Roll-Up+Gate"
+  },
+  "Build_BigGarageDoor_16x8_Steel_C": {
+    "file": "Build_BigGarageDoor_16x8_Steel_C.png",
+    "icon_texture": "IconDesc_GarageDoorSteel_513",
+    "name": "Roll-Up Gate",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_BigGarageDoor_16x8_Steel_C/name/Roll-Up+Gate"
+  },
+  "Build_CatwalkCorner_C": {
+    "file": "Build_CatwalkCorner_C.png",
+    "icon_texture": null,
+    "name": "Catwalk Corner",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_CatwalkCorner_C/name/Catwalk+Corner"
+  },
+  "Build_CatwalkCross_C": {
+    "file": "Build_CatwalkCross_C.png",
+    "icon_texture": "IconDesc_CatwalkCross_512",
+    "name": "Catwalk Intersection",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_CatwalkCross_C/name/Catwalk+Intersection"
+  },
+  "Build_CatwalkRamp_C": {
+    "file": "Build_CatwalkRamp_C.png",
+    "icon_texture": "IconDesc_CatwalkRamp_512",
+    "name": "Catwalk Ramp",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_CatwalkRamp_C/name/Catwalk+Ramp"
+  },
+  "Build_CatwalkStairs_C": {
+    "file": "Build_CatwalkStairs_C.png",
+    "icon_texture": "IconDesc_CatwalkStairs_512",
+    "name": "Catwalk Stairs",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_CatwalkStairs_C/name/Catwalk+Stairs"
+  },
+  "Build_CatwalkStraight_C": {
+    "file": "Build_CatwalkStraight_C.png",
+    "icon_texture": "IconDesc_CatwalkStraight_512",
+    "name": "Straight Catwalk",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_CatwalkStraight_C/name/Straight+Catwalk"
+  },
+  "Build_CatwalkT_C": {
+    "file": "Build_CatwalkT_C.png",
+    "icon_texture": "IconDesc_CatwalkT_512",
+    "name": "Catwalk T-Junction",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_CatwalkT_C/name/Catwalk+T-Junction"
+  },
+  "Build_ChainLinkFence_C": {
+    "file": "Build_ChainLinkFence_C.png",
+    "icon_texture": "IconDesc_ChainLinkFence_512",
+    "name": "Construction Fence",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_ChainLinkFence_C/name/Construction+Fence"
+  },
+  "Build_Concrete_Barrier_01_C": {
+    "file": "Build_Concrete_Barrier_01_C.png",
+    "icon_texture": "IconDesc_ConcreteBarrier_512",
+    "name": "Road Barrier",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Concrete_Barrier_01_C/name/Road+Barrier"
+  },
+  "Build_DownQuarterPipeInCorner_Asphalt_8x4_C": {
+    "file": "Build_DownQuarterPipeInCorner_Asphalt_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Asphalt_DownInCorner_8x4_512",
+    "name": "Inverted Inner Corner Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_DownQuarterPipeInCorner_Asphalt_8x4_C/name/Inverted+Inner+Corner+Quarter+Pipe"
+  },
+  "Build_DownQuarterPipeInCorner_ConcretePolished_8x4_C": {
+    "file": "Build_DownQuarterPipeInCorner_ConcretePolished_8x4_C.png",
+    "icon_texture": "IconDesc_QP_PConcrete_DownInCorner_8x4_512",
+    "name": "Inverted Inner Corner Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_DownQuarterPipeInCorner_ConcretePolished_8x4_C/name/Inverted+Inner+Corner+Quarter+Pipe"
+  },
+  "Build_DownQuarterPipeInCorner_Concrete_8x4_C": {
+    "file": "Build_DownQuarterPipeInCorner_Concrete_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Concrete_DownInCorner_8x4_512",
+    "name": "Inverted Inner Corner Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_DownQuarterPipeInCorner_Concrete_8x4_C/name/Inverted+Inner+Corner+Quarter+Pipe"
+  },
+  "Build_DownQuarterPipeInCorner_Grip_8x4_C": {
+    "file": "Build_DownQuarterPipeInCorner_Grip_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Grip_DownInCorner_8x4_512",
+    "name": "Inverted Inner Corner Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_DownQuarterPipeInCorner_Grip_8x4_C/name/Inverted+Inner+Corner+Quarter+Pipe"
+  },
+  "Build_DownQuarterPipeOutCorner_Asphalt_8x4_C": {
+    "file": "Build_DownQuarterPipeOutCorner_Asphalt_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Asphalt_DownOutCorner_8x4_512",
+    "name": "Inverted Outer Corner Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_DownQuarterPipeOutCorner_Asphalt_8x4_C/name/Inverted+Outer+Corner+Quarter+Pipe"
+  },
+  "Build_DownQuarterPipeOutCorner_ConcretePolished_8x4_C": {
+    "file": "Build_DownQuarterPipeOutCorner_ConcretePolished_8x4_C.png",
+    "icon_texture": "IconDesc_QP_PConcrete_DownOutCorner_8x4_512",
+    "name": "Inverted Outer Corner Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_DownQuarterPipeOutCorner_ConcretePolished_8x4_C/name/Inverted+Outer+Corner+Quarter+Pipe"
+  },
+  "Build_DownQuarterPipeOutCorner_Concrete_8x4_C": {
+    "file": "Build_DownQuarterPipeOutCorner_Concrete_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Concrete_DownOutCorner_8x4_512",
+    "name": "Inverted Outer Corner Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_DownQuarterPipeOutCorner_Concrete_8x4_C/name/Inverted+Outer+Corner+Quarter+Pipe"
+  },
+  "Build_DownQuarterPipeOutCorner_Grip_8x4_C": {
+    "file": "Build_DownQuarterPipeOutCorner_Grip_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Grip_DownOutCorner_8x4_512",
+    "name": "Inverted Outer Corner Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_DownQuarterPipeOutCorner_Grip_8x4_C/name/Inverted+Outer+Corner+Quarter+Pipe"
+  },
+  "Build_DownQuarterPipe_Asphalt_8x4_C": {
+    "file": "Build_DownQuarterPipe_Asphalt_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Asphalt_Down_8x4_512",
+    "name": "Inverted Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_DownQuarterPipe_Asphalt_8x4_C/name/Inverted+Quarter+Pipe"
+  },
+  "Build_DownQuarterPipe_ConcretePolished_8x4_C": {
+    "file": "Build_DownQuarterPipe_ConcretePolished_8x4_C.png",
+    "icon_texture": "IconDesc_QP_PConcrete_Down_8x4_512",
+    "name": "Inverted Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_DownQuarterPipe_ConcretePolished_8x4_C/name/Inverted+Quarter+Pipe"
+  },
+  "Build_DownQuarterPipe_Concrete_8x4_C": {
+    "file": "Build_DownQuarterPipe_Concrete_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Concrete_Down_8x4_512",
+    "name": "Inverted Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_DownQuarterPipe_Concrete_8x4_C/name/Inverted+Quarter+Pipe"
+  },
+  "Build_DownQuarterPipe_Grip_8x4_C": {
+    "file": "Build_DownQuarterPipe_Grip_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Grip_Down_8x4_512",
+    "name": "Inverted Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_DownQuarterPipe_Grip_8x4_C/name/Inverted+Quarter+Pipe"
+  },
+  "Build_Fence_01_C": {
+    "file": "Build_Fence_01_C.png",
+    "icon_texture": "IconDesc_Fences_512",
+    "name": "Industrial Railing",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Fence_01_C/name/Industrial+Railing"
+  },
+  "Build_Flat_Frame_01_C": {
+    "file": "Build_Flat_Frame_01_C.png",
+    "icon_texture": "IconDesc_FlatFrame_512",
+    "name": "Frame Floor",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Flat_Frame_01_C/name/Frame+Floor"
+  },
+  "Build_FoundationGlass_01_C": {
+    "file": "Build_FoundationGlass_01_C.png",
+    "icon_texture": "Foundation_Glass_512",
+    "name": "Glass Frame Foundation",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_FoundationGlass_01_C/name/Glass+Frame+Foundation"
+  },
+  "Build_Foundation_8x1_01_C": {
+    "file": "Build_Foundation_8x1_01_C.png",
+    "icon_texture": "IconDesc_FicsitFoundation1m_512",
+    "name": "Foundation (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Foundation_8x1_01_C/name/Foundation+%281+m%29"
+  },
+  "Build_Foundation_8x2_01_C": {
+    "file": "Build_Foundation_8x2_01_C.png",
+    "icon_texture": "IconDesc_FicsitFoundation2m_512",
+    "name": "Foundation (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Foundation_8x2_01_C/name/Foundation+%282+m%29"
+  },
+  "Build_Foundation_8x4_01_C": {
+    "file": "Build_Foundation_8x4_01_C.png",
+    "icon_texture": "IconDesc_FicsitFoundation4m_512",
+    "name": "Foundation (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Foundation_8x4_01_C/name/Foundation+%284+m%29"
+  },
+  "Build_Foundation_Asphalt_8x1_C": {
+    "file": "Build_Foundation_Asphalt_8x1_C.png",
+    "icon_texture": "IconDesc_AsphaltFoundation8x1_512",
+    "name": "Foundation (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Foundation_Asphalt_8x1_C/name/Foundation+%281+m%29"
+  },
+  "Build_Foundation_Asphalt_8x2_C": {
+    "file": "Build_Foundation_Asphalt_8x2_C.png",
+    "icon_texture": "IconDesc_AsphaltFoundation8x2_512",
+    "name": "Foundation (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Foundation_Asphalt_8x2_C/name/Foundation+%282+m%29"
+  },
+  "Build_Foundation_Asphalt_8x4_C": {
+    "file": "Build_Foundation_Asphalt_8x4_C.png",
+    "icon_texture": "IconDesc_AsphaltFoundation8x4_512",
+    "name": "Foundation (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Foundation_Asphalt_8x4_C/name/Foundation+%284+m%29"
+  },
+  "Build_Foundation_ConcretePolished_8x1_C": {
+    "file": "Build_Foundation_ConcretePolished_8x1_C.png",
+    "icon_texture": "IconDesc_PolishFoundation1m_512",
+    "name": "Foundation (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Foundation_ConcretePolished_8x1_C/name/Foundation+%281+m%29"
+  },
+  "Build_Foundation_ConcretePolished_8x2_2_C": {
+    "file": "Build_Foundation_ConcretePolished_8x2_2_C.png",
+    "icon_texture": null,
+    "name": "Foundation (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Foundation_ConcretePolished_8x2_2_C/name/Foundation+%282+m%29"
+  },
+  "Build_Foundation_ConcretePolished_8x4_C": {
+    "file": "Build_Foundation_ConcretePolished_8x4_C.png",
+    "icon_texture": null,
+    "name": "Foundation (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Foundation_ConcretePolished_8x4_C/name/Foundation+%284+m%29"
+  },
+  "Build_Foundation_Concrete_8x1_C": {
+    "file": "Build_Foundation_Concrete_8x1_C.png",
+    "icon_texture": "IconDesc_ConcFoundation1m_512",
+    "name": "Foundation (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Foundation_Concrete_8x1_C/name/Foundation+%281+m%29"
+  },
+  "Build_Foundation_Concrete_8x2_C": {
+    "file": "Build_Foundation_Concrete_8x2_C.png",
+    "icon_texture": "IconDesc_ConcFoundation2m_512",
+    "name": "Foundation (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Foundation_Concrete_8x2_C/name/Foundation+%282+m%29"
+  },
+  "Build_Foundation_Concrete_8x4_C": {
+    "file": "Build_Foundation_Concrete_8x4_C.png",
+    "icon_texture": "IconDesc_ConcFoundation4m_512",
+    "name": "Foundation (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Foundation_Concrete_8x4_C/name/Foundation+%284+m%29"
+  },
+  "Build_Foundation_Frame_01_C": {
+    "file": "Build_Foundation_Frame_01_C.png",
+    "icon_texture": "IconDesc_FoundationFrame_512",
+    "name": "Frame Foundation",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Foundation_Frame_01_C/name/Frame+Foundation"
+  },
+  "Build_Foundation_Metal_8x1_C": {
+    "file": "Build_Foundation_Metal_8x1_C.png",
+    "icon_texture": "IconDesc_SteelFoundation1m_512",
+    "name": "Foundation (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Foundation_Metal_8x1_C/name/Foundation+%281+m%29"
+  },
+  "Build_Foundation_Metal_8x2_C": {
+    "file": "Build_Foundation_Metal_8x2_C.png",
+    "icon_texture": "IconDesc_SteelFoundation2m_512",
+    "name": "Foundation (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Foundation_Metal_8x2_C/name/Foundation+%282+m%29"
+  },
+  "Build_Foundation_Metal_8x4_C": {
+    "file": "Build_Foundation_Metal_8x4_C.png",
+    "icon_texture": "IconDesc_SteelFoundation4m_512",
+    "name": "Foundation (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Foundation_Metal_8x4_C/name/Foundation+%284+m%29"
+  },
+  "Build_Gate_Automated_8x4_C": {
+    "file": "Build_Gate_Automated_8x4_C.png",
+    "icon_texture": "IconDesc_AutomatedGate_512",
+    "name": "Automated Gate",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Gate_Automated_8x4_C/name/Automated+Gate"
+  },
+  "Build_InvertedRamp_Asphalt_8x1_C": {
+    "file": "Build_InvertedRamp_Asphalt_8x1_C.png",
+    "icon_texture": "IconDesc_AsphaltInvertR8x1_512",
+    "name": "Inverted Ramp (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_Asphalt_8x1_C/name/Inverted+Ramp+%281+m%29"
+  },
+  "Build_InvertedRamp_Asphalt_8x2_C": {
+    "file": "Build_InvertedRamp_Asphalt_8x2_C.png",
+    "icon_texture": "IconDesc_AsphaltInvertR8x2_512",
+    "name": "Inverted Ramp (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_Asphalt_8x2_C/name/Inverted+Ramp+%282+m%29"
+  },
+  "Build_InvertedRamp_Asphalt_8x4_C": {
+    "file": "Build_InvertedRamp_Asphalt_8x4_C.png",
+    "icon_texture": "IconDesc_AsphaltInvertR8x4_512",
+    "name": "Inverted Ramp (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_Asphalt_8x4_C/name/Inverted+Ramp+%284+m%29"
+  },
+  "Build_InvertedRamp_Concrete_8x1_C": {
+    "file": "Build_InvertedRamp_Concrete_8x1_C.png",
+    "icon_texture": "IconDesc_ConcInvertRamp1m_512",
+    "name": "Inverted Ramp (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_Concrete_8x1_C/name/Inverted+Ramp+%281+m%29"
+  },
+  "Build_InvertedRamp_Concrete_8x2_C": {
+    "file": "Build_InvertedRamp_Concrete_8x2_C.png",
+    "icon_texture": "IconDesc_ConcInvertRamp2m_512",
+    "name": "Inverted Ramp (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_Concrete_8x2_C/name/Inverted+Ramp+%282+m%29"
+  },
+  "Build_InvertedRamp_Concrete_8x4_C": {
+    "file": "Build_InvertedRamp_Concrete_8x4_C.png",
+    "icon_texture": "IconDesc_ConcInvertRamp4m_512",
+    "name": "Inverted Ramp (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_Concrete_8x4_C/name/Inverted+Ramp+%284+m%29"
+  },
+  "Build_InvertedRamp_DCorner_Asphalt_8x1_C": {
+    "file": "Build_InvertedRamp_DCorner_Asphalt_8x1_C.png",
+    "icon_texture": "IconDesc_AsphaltInvertD8x1_512",
+    "name": "Inverted Down Corner (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_DCorner_Asphalt_8x1_C/name/Inverted+Down+Corner+%281+m%29"
+  },
+  "Build_InvertedRamp_DCorner_Asphalt_8x2_C": {
+    "file": "Build_InvertedRamp_DCorner_Asphalt_8x2_C.png",
+    "icon_texture": "IconDesc_AsphaltInvertD8x2_512",
+    "name": "Inverted Down Corner (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_DCorner_Asphalt_8x2_C/name/Inverted+Down+Corner+%282+m%29"
+  },
+  "Build_InvertedRamp_DCorner_Asphalt_8x4_C": {
+    "file": "Build_InvertedRamp_DCorner_Asphalt_8x4_C.png",
+    "icon_texture": "IconDesc_AspahltInvertD8x4_512",
+    "name": "Inverted Down Corner (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_DCorner_Asphalt_8x4_C/name/Inverted+Down+Corner+%284+m%29"
+  },
+  "Build_InvertedRamp_DCorner_Concrete_8x1_C": {
+    "file": "Build_InvertedRamp_DCorner_Concrete_8x1_C.png",
+    "icon_texture": "IconDesc_ConcInvDRamp1m_512",
+    "name": "Inverted Down Corner (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_DCorner_Concrete_8x1_C/name/Inverted+Down+Corner+%281+m%29"
+  },
+  "Build_InvertedRamp_DCorner_Concrete_8x2_C": {
+    "file": "Build_InvertedRamp_DCorner_Concrete_8x2_C.png",
+    "icon_texture": "IconDesc_ConcInvDRamp2m_512",
+    "name": "Inverted Down Corner (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_DCorner_Concrete_8x2_C/name/Inverted+Down+Corner+%282+m%29"
+  },
+  "Build_InvertedRamp_DCorner_Concrete_8x4_C": {
+    "file": "Build_InvertedRamp_DCorner_Concrete_8x4_C.png",
+    "icon_texture": "IconDesc_ConcInvDRamp4m_512",
+    "name": "Inverted Down Corner (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_DCorner_Concrete_8x4_C/name/Inverted+Down+Corner+%284+m%29"
+  },
+  "Build_InvertedRamp_DCorner_Metal_8x1_C": {
+    "file": "Build_InvertedRamp_DCorner_Metal_8x1_C.png",
+    "icon_texture": "IconDesc_SteelInvDRamp1m_512",
+    "name": "Inverted Down Corner (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_DCorner_Metal_8x1_C/name/Inverted+Down+Corner+%281+m%29"
+  },
+  "Build_InvertedRamp_DCorner_Metal_8x2_C": {
+    "file": "Build_InvertedRamp_DCorner_Metal_8x2_C.png",
+    "icon_texture": "IconDesc_SteelInvDRamp2m_512",
+    "name": "Inverted Down Corner (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_DCorner_Metal_8x2_C/name/Inverted+Down+Corner+%282+m%29"
+  },
+  "Build_InvertedRamp_DCorner_Metal_8x4_C": {
+    "file": "Build_InvertedRamp_DCorner_Metal_8x4_C.png",
+    "icon_texture": "IconDesc_SteelInvDRamp4m_512",
+    "name": "Inverted Down Corner (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_DCorner_Metal_8x4_C/name/Inverted+Down+Corner+%284+m%29"
+  },
+  "Build_InvertedRamp_DCorner_Polished_8x1_C": {
+    "file": "Build_InvertedRamp_DCorner_Polished_8x1_C.png",
+    "icon_texture": "IconDesc_PolishInvDRamp1m_512",
+    "name": "Inverted Down Corner (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_DCorner_Polished_8x1_C/name/Inverted+Down+Corner+%281+m%29"
+  },
+  "Build_InvertedRamp_DCorner_Polished_8x2_C": {
+    "file": "Build_InvertedRamp_DCorner_Polished_8x2_C.png",
+    "icon_texture": "IconDesc_PolishInvDRamp2m_512",
+    "name": "Inverted Down Corner (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_DCorner_Polished_8x2_C/name/Inverted+Down+Corner+%282+m%29"
+  },
+  "Build_InvertedRamp_DCorner_Polished_8x4_C": {
+    "file": "Build_InvertedRamp_DCorner_Polished_8x4_C.png",
+    "icon_texture": "IconDesc_PolishInvDRamp4m_512",
+    "name": "Inverted Down Corner (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_DCorner_Polished_8x4_C/name/Inverted+Down+Corner+%284+m%29"
+  },
+  "Build_InvertedRamp_Metal_8x1_C": {
+    "file": "Build_InvertedRamp_Metal_8x1_C.png",
+    "icon_texture": "IconDesc_SteelInvertRamp2m_512",
+    "name": "Inverted Ramp (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_Metal_8x1_C/name/Inverted+Ramp+%281+m%29"
+  },
+  "Build_InvertedRamp_Metal_8x2_C": {
+    "file": "Build_InvertedRamp_Metal_8x2_C.png",
+    "icon_texture": "IconDesc_SteelInvertRamp1m_512_",
+    "name": "Inverted Ramp (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_Metal_8x2_C/name/Inverted+Ramp+%282+m%29"
+  },
+  "Build_InvertedRamp_Metal_8x4_C": {
+    "file": "Build_InvertedRamp_Metal_8x4_C.png",
+    "icon_texture": "IconDesc_SteelInvertRamp4m_512",
+    "name": "Inverted Ramp (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_Metal_8x4_C/name/Inverted+Ramp+%284+m%29"
+  },
+  "Build_InvertedRamp_Polished_8x1_C": {
+    "file": "Build_InvertedRamp_Polished_8x1_C.png",
+    "icon_texture": "IconDesc_PolishInvertRamp1m_512",
+    "name": "Inverted Ramp (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_Polished_8x1_C/name/Inverted+Ramp+%281+m%29"
+  },
+  "Build_InvertedRamp_Polished_8x2_C": {
+    "file": "Build_InvertedRamp_Polished_8x2_C.png",
+    "icon_texture": "IconDesc_PolishInvertRamp2m_512",
+    "name": "Inverted Ramp (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_Polished_8x2_C/name/Inverted+Ramp+%282+m%29"
+  },
+  "Build_InvertedRamp_Polished_8x4_C": {
+    "file": "Build_InvertedRamp_Polished_8x4_C.png",
+    "icon_texture": "IconDesc_PolishInvertRamp4m_512",
+    "name": "Inverted Ramp (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_Polished_8x4_C/name/Inverted+Ramp+%284+m%29"
+  },
+  "Build_InvertedRamp_UCorner_Asphalt_8x1_C": {
+    "file": "Build_InvertedRamp_UCorner_Asphalt_8x1_C.png",
+    "icon_texture": "IconDesc_AsphaltInvertU8x1_512",
+    "name": "Inverted Up Corner (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_UCorner_Asphalt_8x1_C/name/Inverted+Up+Corner+%281+m%29"
+  },
+  "Build_InvertedRamp_UCorner_Asphalt_8x2_C": {
+    "file": "Build_InvertedRamp_UCorner_Asphalt_8x2_C.png",
+    "icon_texture": "IconDesc_AsphaltInvertU8x2_512",
+    "name": "Inverted Up Corner (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_UCorner_Asphalt_8x2_C/name/Inverted+Up+Corner+%282+m%29"
+  },
+  "Build_InvertedRamp_UCorner_Asphalt_8x4_C": {
+    "file": "Build_InvertedRamp_UCorner_Asphalt_8x4_C.png",
+    "icon_texture": "IconDesc_AsphaltInvertU8x4_512",
+    "name": "Inverted Up Corner (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_UCorner_Asphalt_8x4_C/name/Inverted+Up+Corner+%284+m%29"
+  },
+  "Build_InvertedRamp_UCorner_Concrete_8x1_C": {
+    "file": "Build_InvertedRamp_UCorner_Concrete_8x1_C.png",
+    "icon_texture": "IconDesc_ConcInvURamp1m_512",
+    "name": "Inverted Up Corner (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_UCorner_Concrete_8x1_C/name/Inverted+Up+Corner+%281+m%29"
+  },
+  "Build_InvertedRamp_UCorner_Concrete_8x2_C": {
+    "file": "Build_InvertedRamp_UCorner_Concrete_8x2_C.png",
+    "icon_texture": "IconDesc_ConcInvURamp2m_512",
+    "name": "Inverted Up Corner (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_UCorner_Concrete_8x2_C/name/Inverted+Up+Corner+%282+m%29"
+  },
+  "Build_InvertedRamp_UCorner_Concrete_8x4_C": {
+    "file": "Build_InvertedRamp_UCorner_Concrete_8x4_C.png",
+    "icon_texture": "IconDesc_ConcInvURamp4m_512",
+    "name": "Inverted Up Corner (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_UCorner_Concrete_8x4_C/name/Inverted+Up+Corner+%284+m%29"
+  },
+  "Build_InvertedRamp_UCorner_Metal_8x1_C": {
+    "file": "Build_InvertedRamp_UCorner_Metal_8x1_C.png",
+    "icon_texture": "IconDesc_SteelInvURamp1m_512",
+    "name": "Inverted Up Corner (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_UCorner_Metal_8x1_C/name/Inverted+Up+Corner+%281+m%29"
+  },
+  "Build_InvertedRamp_UCorner_Metal_8x2_C": {
+    "file": "Build_InvertedRamp_UCorner_Metal_8x2_C.png",
+    "icon_texture": "IconDesc_SteelInvUramp2m_512",
+    "name": "Inverted Up Corner (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_UCorner_Metal_8x2_C/name/Inverted+Up+Corner+%282+m%29"
+  },
+  "Build_InvertedRamp_UCorner_Metal_8x4_C": {
+    "file": "Build_InvertedRamp_UCorner_Metal_8x4_C.png",
+    "icon_texture": "IconDesc_SteelInvURamp4m_512",
+    "name": "Inverted Up Corner (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_UCorner_Metal_8x4_C/name/Inverted+Up+Corner+%284+m%29"
+  },
+  "Build_InvertedRamp_UCorner_Polished_8x1_C": {
+    "file": "Build_InvertedRamp_UCorner_Polished_8x1_C.png",
+    "icon_texture": "IconDesc_PolishInvURamp1m_512",
+    "name": "Inverted Up Corner (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_UCorner_Polished_8x1_C/name/Inverted+Up+Corner+%281+m%29"
+  },
+  "Build_InvertedRamp_UCorner_Polished_8x2_C": {
+    "file": "Build_InvertedRamp_UCorner_Polished_8x2_C.png",
+    "icon_texture": "IconDesc_PolishInvURamp2m_512",
+    "name": "Inverted Up Corner (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_UCorner_Polished_8x2_C/name/Inverted+Up+Corner+%282+m%29"
+  },
+  "Build_InvertedRamp_UCorner_Polished_8x4_C": {
+    "file": "Build_InvertedRamp_UCorner_Polished_8x4_C.png",
+    "icon_texture": "IconDesc_PolishInvURamp4m_512",
+    "name": "Inverted Up Corner (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_InvertedRamp_UCorner_Polished_8x4_C/name/Inverted+Up+Corner+%284+m%29"
+  },
+  "Build_Ladder_C": {
+    "file": "Build_Ladder_C.png",
+    "icon_texture": "IconDesc_Ladder_512",
+    "name": "Ladder",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ladder_C/name/Ladder"
+  },
+  "Build_LargeFan_C": {
+    "file": "Build_LargeFan_C.png",
+    "icon_texture": "IconDesc_Fan_512",
+    "name": "Large Fan",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_LargeFan_C/name/Large+Fan"
+  },
+  "Build_LargeVent_C": {
+    "file": "Build_LargeVent_C.png",
+    "icon_texture": "IconDesc_Vent_512",
+    "name": "Large Vent",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_LargeVent_C/name/Large+Vent"
+  },
+  "Build_PillarBase_C": {
+    "file": "Build_PillarBase_C.png",
+    "icon_texture": "Pillar_Bottom_512",
+    "name": "Big Pillar Support",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_PillarBase_C/name/Big+Pillar+Support"
+  },
+  "Build_PillarBase_Small_C": {
+    "file": "Build_PillarBase_Small_C.png",
+    "icon_texture": "IconDesc_PillarBaseSmall_512",
+    "name": "Small Pillar Support",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_PillarBase_Small_C/name/Small+Pillar+Support"
+  },
+  "Build_PillarMiddle_C": {
+    "file": "Build_PillarMiddle_C.png",
+    "icon_texture": "Pillar_Middle_512",
+    "name": "Big Metal Pillar",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_PillarMiddle_C/name/Big+Metal+Pillar"
+  },
+  "Build_PillarMiddle_Concrete_C": {
+    "file": "Build_PillarMiddle_Concrete_C.png",
+    "icon_texture": "IconDesc_PillarConcBig_512",
+    "name": "Big Concrete Pillar",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_PillarMiddle_Concrete_C/name/Big+Concrete+Pillar"
+  },
+  "Build_PillarMiddle_Frame_C": {
+    "file": "Build_PillarMiddle_Frame_C.png",
+    "icon_texture": "IconDesc_PillarFrameBig_512",
+    "name": "Big Frame Pillar",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_PillarMiddle_Frame_C/name/Big+Frame+Pillar"
+  },
+  "Build_Pillar_Small_Concrete_C": {
+    "file": "Build_Pillar_Small_Concrete_C.png",
+    "icon_texture": "IconDesc_PillarConcSmall_512",
+    "name": "Small Concrete Pillar",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Pillar_Small_Concrete_C/name/Small+Concrete+Pillar"
+  },
+  "Build_Pillar_Small_Frame_C": {
+    "file": "Build_Pillar_Small_Frame_C.png",
+    "icon_texture": "IconDesc_PillarFrameSmall_512",
+    "name": "Small Frame Pillar",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Pillar_Small_Frame_C/name/Small+Frame+Pillar"
+  },
+  "Build_Pillar_Small_Metal_C": {
+    "file": "Build_Pillar_Small_Metal_C.png",
+    "icon_texture": "IconDesc_PillarMetalSmall_512",
+    "name": "Small Metal Pillar",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Pillar_Small_Metal_C/name/Small+Metal+Pillar"
+  },
+  "Build_QuarterPipeCorner_01_C": {
+    "file": "Build_QuarterPipeCorner_01_C.png",
+    "icon_texture": "QuarterPipe_Corner_01_512",
+    "name": "Inner Corner Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeCorner_01_C/name/Inner+Corner+Quarter+Pipe"
+  },
+  "Build_QuarterPipeCorner_02_C": {
+    "file": "Build_QuarterPipeCorner_02_C.png",
+    "icon_texture": "QuarterPipe_Corner_02_512",
+    "name": "Inverted Inner Corner Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeCorner_02_C/name/Inverted+Inner+Corner+Quarter+Pipe"
+  },
+  "Build_QuarterPipeCorner_03_C": {
+    "file": "Build_QuarterPipeCorner_03_C.png",
+    "icon_texture": "IconDesc_Cnr_QuarterPipe_03_512",
+    "name": "Outer Corner Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeCorner_03_C/name/Outer+Corner+Quarter+Pipe"
+  },
+  "Build_QuarterPipeCorner_04_C": {
+    "file": "Build_QuarterPipeCorner_04_C.png",
+    "icon_texture": "IconDesc_QP_Ficsit_DownOutCorner_8x4_512",
+    "name": "Inverted Outer Corner Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeCorner_04_C/name/Inverted+Outer+Corner+Quarter+Pipe"
+  },
+  "Build_QuarterPipeInCorner_Asphalt_8x4_C": {
+    "file": "Build_QuarterPipeInCorner_Asphalt_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Asphalt_InCorner_8x4_512",
+    "name": "Inner Corner Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeInCorner_Asphalt_8x4_C/name/Inner+Corner+Quarter+Pipe"
+  },
+  "Build_QuarterPipeInCorner_ConcretePolished_8x4_C": {
+    "file": "Build_QuarterPipeInCorner_ConcretePolished_8x4_C.png",
+    "icon_texture": "IconDesc_QP_PConcrete_InCorner_8x4_512",
+    "name": "Inner Corner Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeInCorner_ConcretePolished_8x4_C/name/Inner+Corner+Quarter+Pipe"
+  },
+  "Build_QuarterPipeInCorner_Concrete_8x4_C": {
+    "file": "Build_QuarterPipeInCorner_Concrete_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Concrete_InCorner_8x4_512",
+    "name": "Inner Corner Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeInCorner_Concrete_8x4_C/name/Inner+Corner+Quarter+Pipe"
+  },
+  "Build_QuarterPipeInCorner_Grip_8x4_C": {
+    "file": "Build_QuarterPipeInCorner_Grip_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Grip_InCorner_8x4_512",
+    "name": "Inner Corner Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeInCorner_Grip_8x4_C/name/Inner+Corner+Quarter+Pipe"
+  },
+  "Build_QuarterPipeMiddleInCorner_Asphalt_8x1_C": {
+    "file": "Build_QuarterPipeMiddleInCorner_Asphalt_8x1_C.png",
+    "icon_texture": "IconDesc_QP_Asphalt_Mid_InCorner_8x1_512",
+    "name": "Inner Corner Extension (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleInCorner_Asphalt_8x1_C/name/Inner+Corner+Extension+%281+m%29"
+  },
+  "Build_QuarterPipeMiddleInCorner_Asphalt_8x2_C": {
+    "file": "Build_QuarterPipeMiddleInCorner_Asphalt_8x2_C.png",
+    "icon_texture": "IconDesc_QP_Asphalt_Mid_InCorner_8x2_512",
+    "name": "Inner Corner Extension (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleInCorner_Asphalt_8x2_C/name/Inner+Corner+Extension+%282+m%29"
+  },
+  "Build_QuarterPipeMiddleInCorner_Asphalt_8x4_C": {
+    "file": "Build_QuarterPipeMiddleInCorner_Asphalt_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Asphalt_Mid_InCorner_8x4_512",
+    "name": "Inner Corner Extension (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleInCorner_Asphalt_8x4_C/name/Inner+Corner+Extension+%284+m%29"
+  },
+  "Build_QuarterPipeMiddleInCorner_Concrete_8x1_C": {
+    "file": "Build_QuarterPipeMiddleInCorner_Concrete_8x1_C.png",
+    "icon_texture": "IconDesc_QP_Concrete_Mid_InCorner_8x1_512",
+    "name": "Inner Corner Extension (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleInCorner_Concrete_8x1_C/name/Inner+Corner+Extension+%281+m%29"
+  },
+  "Build_QuarterPipeMiddleInCorner_Concrete_8x2_C": {
+    "file": "Build_QuarterPipeMiddleInCorner_Concrete_8x2_C.png",
+    "icon_texture": "IconDesc_QP_Concrete_Mid_InCorner_8x2_512",
+    "name": "Inner Corner Extension (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleInCorner_Concrete_8x2_C/name/Inner+Corner+Extension+%282+m%29"
+  },
+  "Build_QuarterPipeMiddleInCorner_Concrete_8x4_C": {
+    "file": "Build_QuarterPipeMiddleInCorner_Concrete_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Concrete_Mid_InCorner_8x4_512",
+    "name": "Inner Corner Extension (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleInCorner_Concrete_8x4_C/name/Inner+Corner+Extension+%284+m%29"
+  },
+  "Build_QuarterPipeMiddleInCorner_Ficsit_8x1_C": {
+    "file": "Build_QuarterPipeMiddleInCorner_Ficsit_8x1_C.png",
+    "icon_texture": "IconDesc_QP_Ficsit_MidInCorner_8x1_512",
+    "name": "Inner Corner Extension (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleInCorner_Ficsit_8x1_C/name/Inner+Corner+Extension+%281+m%29"
+  },
+  "Build_QuarterPipeMiddleInCorner_Ficsit_8x2_C": {
+    "file": "Build_QuarterPipeMiddleInCorner_Ficsit_8x2_C.png",
+    "icon_texture": "IconDesc_QP_Ficsit_MidInCorner_8x2_512",
+    "name": "Inner Corner Extension (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleInCorner_Ficsit_8x2_C/name/Inner+Corner+Extension+%282+m%29"
+  },
+  "Build_QuarterPipeMiddleInCorner_Ficsit_8x4_C": {
+    "file": "Build_QuarterPipeMiddleInCorner_Ficsit_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Ficsit_MidInCorner_8x4_512",
+    "name": "Inner Corner Extension (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleInCorner_Ficsit_8x4_C/name/Inner+Corner+Extension+%284+m%29"
+  },
+  "Build_QuarterPipeMiddleInCorner_Grip_8x1_C": {
+    "file": "Build_QuarterPipeMiddleInCorner_Grip_8x1_C.png",
+    "icon_texture": "IconDesc_QP_Grip_MidInCorner_8x1_512",
+    "name": "Inner Corner Extension (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleInCorner_Grip_8x1_C/name/Inner+Corner+Extension+%281+m%29"
+  },
+  "Build_QuarterPipeMiddleInCorner_Grip_8x2_C": {
+    "file": "Build_QuarterPipeMiddleInCorner_Grip_8x2_C.png",
+    "icon_texture": "IconDesc_QP_Grip_MidInCorner_8x2_512",
+    "name": "Inner Corner Extension (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleInCorner_Grip_8x2_C/name/Inner+Corner+Extension+%282+m%29"
+  },
+  "Build_QuarterPipeMiddleInCorner_Grip_8x4_C": {
+    "file": "Build_QuarterPipeMiddleInCorner_Grip_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Grip_MidInCorner_8x4_512",
+    "name": "Inner Corner Extension (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleInCorner_Grip_8x4_C/name/Inner+Corner+Extension+%284+m%29"
+  },
+  "Build_QuarterPipeMiddleInCorner_PolishedConcrete_8x1_C": {
+    "file": "Build_QuarterPipeMiddleInCorner_PolishedConcrete_8x1_C.png",
+    "icon_texture": "IconDesc_QP_PConcrete_MidInCorner_8x1_512",
+    "name": "Inner Corner Extension (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleInCorner_PolishedConcrete_8x1_C/name/Inner+Corner+Extension+%281+m%29"
+  },
+  "Build_QuarterPipeMiddleInCorner_PolishedConcrete_8x2_C": {
+    "file": "Build_QuarterPipeMiddleInCorner_PolishedConcrete_8x2_C.png",
+    "icon_texture": "IconDesc_QP_PConcrete_MidInCorner_8x2_512",
+    "name": "Inner Corner Extension (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleInCorner_PolishedConcrete_8x2_C/name/Inner+Corner+Extension+%282+m%29"
+  },
+  "Build_QuarterPipeMiddleInCorner_PolishedConcrete_8x4_C": {
+    "file": "Build_QuarterPipeMiddleInCorner_PolishedConcrete_8x4_C.png",
+    "icon_texture": "IconDesc_QP_PConcrete_MidInCorner_8x4_512",
+    "name": "Inner Corner Extension (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleInCorner_PolishedConcrete_8x4_C/name/Inner+Corner+Extension+%284+m%29"
+  },
+  "Build_QuarterPipeMiddleOutCorner_Asphalt_4x1_C": {
+    "file": "Build_QuarterPipeMiddleOutCorner_Asphalt_4x1_C.png",
+    "icon_texture": "IconDesc_QP_Asphalt_Mid_OutCorner_8x1_512",
+    "name": "Outer Corner Extension (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleOutCorner_Asphalt_4x1_C/name/Outer+Corner+Extension+%281+m%29"
+  },
+  "Build_QuarterPipeMiddleOutCorner_Asphalt_4x2_C": {
+    "file": "Build_QuarterPipeMiddleOutCorner_Asphalt_4x2_C.png",
+    "icon_texture": "IconDesc_QP_Asphalt_Mid_OutCorner_8x2_512",
+    "name": "Outer Corner Extension (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleOutCorner_Asphalt_4x2_C/name/Outer+Corner+Extension+%282+m%29"
+  },
+  "Build_QuarterPipeMiddleOutCorner_Asphalt_4x4_C": {
+    "file": "Build_QuarterPipeMiddleOutCorner_Asphalt_4x4_C.png",
+    "icon_texture": "IconDesc_QP_Asphalt_Mid_OutCorner_8x4_512",
+    "name": "Outer Corner Extension (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleOutCorner_Asphalt_4x4_C/name/Outer+Corner+Extension+%284+m%29"
+  },
+  "Build_QuarterPipeMiddleOutCorner_Concrete_4x1_C": {
+    "file": "Build_QuarterPipeMiddleOutCorner_Concrete_4x1_C.png",
+    "icon_texture": "IconDesc_QP_Concrete_Mid_OutCorner_8x1_512",
+    "name": "Outer Corner Extension (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleOutCorner_Concrete_4x1_C/name/Outer+Corner+Extension+%281+m%29"
+  },
+  "Build_QuarterPipeMiddleOutCorner_Concrete_4x2_C": {
+    "file": "Build_QuarterPipeMiddleOutCorner_Concrete_4x2_C.png",
+    "icon_texture": "IconDesc_QP_Concrete_Mid_OutCorner_8x2_512",
+    "name": "Outer Corner Extension (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleOutCorner_Concrete_4x2_C/name/Outer+Corner+Extension+%282+m%29"
+  },
+  "Build_QuarterPipeMiddleOutCorner_Concrete_4x4_C": {
+    "file": "Build_QuarterPipeMiddleOutCorner_Concrete_4x4_C.png",
+    "icon_texture": "IconDesc_QP_Concrete_Mid_OutCorner_8x4_512",
+    "name": "Outer Corner Extension (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleOutCorner_Concrete_4x4_C/name/Outer+Corner+Extension+%284+m%29"
+  },
+  "Build_QuarterPipeMiddleOutCorner_Ficsit_4x1_C": {
+    "file": "Build_QuarterPipeMiddleOutCorner_Ficsit_4x1_C.png",
+    "icon_texture": "IconDesc_QP_Ficsit_MidOutCorner_8x1_512",
+    "name": "Outer Corner Extension (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleOutCorner_Ficsit_4x1_C/name/Outer+Corner+Extension+%281+m%29"
+  },
+  "Build_QuarterPipeMiddleOutCorner_Ficsit_4x2_C": {
+    "file": "Build_QuarterPipeMiddleOutCorner_Ficsit_4x2_C.png",
+    "icon_texture": "IconDesc_QP_Ficsit_MidOutCorner_8x2_512",
+    "name": "Outer Corner Extension (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleOutCorner_Ficsit_4x2_C/name/Outer+Corner+Extension+%282+m%29"
+  },
+  "Build_QuarterPipeMiddleOutCorner_Ficsit_4x4_C": {
+    "file": "Build_QuarterPipeMiddleOutCorner_Ficsit_4x4_C.png",
+    "icon_texture": "IconDesc_QP_Ficsit_MidOutCorner_8x4_512",
+    "name": "Outer Corner Extension (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleOutCorner_Ficsit_4x4_C/name/Outer+Corner+Extension+%284+m%29"
+  },
+  "Build_QuarterPipeMiddleOutCorner_Grip_4x1_C": {
+    "file": "Build_QuarterPipeMiddleOutCorner_Grip_4x1_C.png",
+    "icon_texture": "IconDesc_QP_Grip_MidOutCorner_8x1_512",
+    "name": "Outer Corner Extension (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleOutCorner_Grip_4x1_C/name/Outer+Corner+Extension+%281+m%29"
+  },
+  "Build_QuarterPipeMiddleOutCorner_Grip_4x2_C": {
+    "file": "Build_QuarterPipeMiddleOutCorner_Grip_4x2_C.png",
+    "icon_texture": "IconDesc_QP_Grip_MidOutCorner_8x2_512",
+    "name": "Outer Corner Extension (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleOutCorner_Grip_4x2_C/name/Outer+Corner+Extension+%282+m%29"
+  },
+  "Build_QuarterPipeMiddleOutCorner_Grip_4x4_C": {
+    "file": "Build_QuarterPipeMiddleOutCorner_Grip_4x4_C.png",
+    "icon_texture": "IconDesc_QP_Grip_MidOutCorner_8x4_512",
+    "name": "Outer Corner Extension (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleOutCorner_Grip_4x4_C/name/Outer+Corner+Extension+%284+m%29"
+  },
+  "Build_QuarterPipeMiddleOutCorner_PolishedConcrete_4x1_C": {
+    "file": "Build_QuarterPipeMiddleOutCorner_PolishedConcrete_4x1_C.png",
+    "icon_texture": "IconDesc_QP_PConcrete_MidOutCorner_8x1_512",
+    "name": "Outer Corner Extension (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleOutCorner_PolishedConcrete_4x1_C/name/Outer+Corner+Extension+%281+m%29"
+  },
+  "Build_QuarterPipeMiddleOutCorner_PolishedConcrete_4x2_C": {
+    "file": "Build_QuarterPipeMiddleOutCorner_PolishedConcrete_4x2_C.png",
+    "icon_texture": "IconDesc_QP_PConcrete_MidOutCorner_8x2_512",
+    "name": "Outer Corner Extension (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleOutCorner_PolishedConcrete_4x2_C/name/Outer+Corner+Extension+%282+m%29"
+  },
+  "Build_QuarterPipeMiddleOutCorner_PolishedConcrete_4x4_C": {
+    "file": "Build_QuarterPipeMiddleOutCorner_PolishedConcrete_4x4_C.png",
+    "icon_texture": "IconDesc_QP_PConcrete_MidOutCorner_8x4_512",
+    "name": "Outer Corner Extension (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddleOutCorner_PolishedConcrete_4x4_C/name/Outer+Corner+Extension+%284+m%29"
+  },
+  "Build_QuarterPipeMiddle_Asphalt_8x1_C": {
+    "file": "Build_QuarterPipeMiddle_Asphalt_8x1_C.png",
+    "icon_texture": "IconDesc_QP_Asphalt_Mid_8x1_512",
+    "name": "Half Foundation (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddle_Asphalt_8x1_C/name/Half+Foundation+%281+m%29"
+  },
+  "Build_QuarterPipeMiddle_Asphalt_8x2_C": {
+    "file": "Build_QuarterPipeMiddle_Asphalt_8x2_C.png",
+    "icon_texture": "IconDesc_QP_Asphalt_Mid_8x2_512",
+    "name": "Half Foundation (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddle_Asphalt_8x2_C/name/Half+Foundation+%282+m%29"
+  },
+  "Build_QuarterPipeMiddle_Asphalt_8x4_C": {
+    "file": "Build_QuarterPipeMiddle_Asphalt_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Asphalt_Mid_8x4_512",
+    "name": "Half Foundation (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddle_Asphalt_8x4_C/name/Half+Foundation+%284+m%29"
+  },
+  "Build_QuarterPipeMiddle_Concrete_8x1_C": {
+    "file": "Build_QuarterPipeMiddle_Concrete_8x1_C.png",
+    "icon_texture": "IconDesc_QP_Concrete_Mid_8x1_512",
+    "name": "Half Foundation (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddle_Concrete_8x1_C/name/Half+Foundation+%281+m%29"
+  },
+  "Build_QuarterPipeMiddle_Concrete_8x2_C": {
+    "file": "Build_QuarterPipeMiddle_Concrete_8x2_C.png",
+    "icon_texture": "IconDesc_QP_Concrete_Mid_8x2_512",
+    "name": "Half Foundation (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddle_Concrete_8x2_C/name/Half+Foundation+%282+m%29"
+  },
+  "Build_QuarterPipeMiddle_Concrete_8x4_C": {
+    "file": "Build_QuarterPipeMiddle_Concrete_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Concrete_Mid_8x4_512",
+    "name": "Half Foundation (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddle_Concrete_8x4_C/name/Half+Foundation+%284+m%29"
+  },
+  "Build_QuarterPipeMiddle_Ficsit_8x1_C": {
+    "file": "Build_QuarterPipeMiddle_Ficsit_8x1_C.png",
+    "icon_texture": null,
+    "name": "Half Foundation (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddle_Ficsit_8x1_C/name/Half+Foundation+%281+m%29"
+  },
+  "Build_QuarterPipeMiddle_Ficsit_8x2_C": {
+    "file": "Build_QuarterPipeMiddle_Ficsit_8x2_C.png",
+    "icon_texture": null,
+    "name": "Half Foundation (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddle_Ficsit_8x2_C/name/Half+Foundation+%282+m%29"
+  },
+  "Build_QuarterPipeMiddle_Ficsit_8x4_C": {
+    "file": "Build_QuarterPipeMiddle_Ficsit_8x4_C.png",
+    "icon_texture": null,
+    "name": "Half Foundation (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddle_Ficsit_8x4_C/name/Half+Foundation+%284+m%29"
+  },
+  "Build_QuarterPipeMiddle_Grip_8x1_C": {
+    "file": "Build_QuarterPipeMiddle_Grip_8x1_C.png",
+    "icon_texture": "IconDesc_QP_Grip_Mid_8x1_512",
+    "name": "Half Foundation (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddle_Grip_8x1_C/name/Half+Foundation+%281+m%29"
+  },
+  "Build_QuarterPipeMiddle_Grip_8x2_C": {
+    "file": "Build_QuarterPipeMiddle_Grip_8x2_C.png",
+    "icon_texture": "IconDesc_QP_Grip_Mid_8x2_512",
+    "name": "Half Foundation (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddle_Grip_8x2_C/name/Half+Foundation+%282+m%29"
+  },
+  "Build_QuarterPipeMiddle_Grip_8x4_C": {
+    "file": "Build_QuarterPipeMiddle_Grip_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Grip_Mid_8x4_512",
+    "name": "Half Foundation (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddle_Grip_8x4_C/name/Half+Foundation+%284+m%29"
+  },
+  "Build_QuarterPipeMiddle_PolishedConcrete_8x1_C": {
+    "file": "Build_QuarterPipeMiddle_PolishedConcrete_8x1_C.png",
+    "icon_texture": "IconDesc_QP_PConcrete_Mid_8x1_512",
+    "name": "Half Foundation (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddle_PolishedConcrete_8x1_C/name/Half+Foundation+%281+m%29"
+  },
+  "Build_QuarterPipeMiddle_PolishedConcrete_8x2_C": {
+    "file": "Build_QuarterPipeMiddle_PolishedConcrete_8x2_C.png",
+    "icon_texture": "IconDesc_QP_PConcrete_Mid_8x2_512",
+    "name": "Half Foundation (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddle_PolishedConcrete_8x2_C/name/Half+Foundation+%282+m%29"
+  },
+  "Build_QuarterPipeMiddle_PolishedConcrete_8x4_C": {
+    "file": "Build_QuarterPipeMiddle_PolishedConcrete_8x4_C.png",
+    "icon_texture": "IconDesc_QP_PConcrete_Mid_8x4_512",
+    "name": "Half Foundation (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeMiddle_PolishedConcrete_8x4_C/name/Half+Foundation+%284+m%29"
+  },
+  "Build_QuarterPipeOutCorner_Asphalt_8x4_C": {
+    "file": "Build_QuarterPipeOutCorner_Asphalt_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Asphalt_Out_8x4_512",
+    "name": "Outer Corner Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeOutCorner_Asphalt_8x4_C/name/Outer+Corner+Quarter+Pipe"
+  },
+  "Build_QuarterPipeOutCorner_ConcretePolished_8x4_C": {
+    "file": "Build_QuarterPipeOutCorner_ConcretePolished_8x4_C.png",
+    "icon_texture": "IconDesc_QP_PConcrete_Out_8x4_512",
+    "name": "Outer Corner Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeOutCorner_ConcretePolished_8x4_C/name/Outer+Corner+Quarter+Pipe"
+  },
+  "Build_QuarterPipeOutCorner_Concrete_8x4_C": {
+    "file": "Build_QuarterPipeOutCorner_Concrete_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Concrete_Out_8x4_512",
+    "name": "Outer Corner Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeOutCorner_Concrete_8x4_C/name/Outer+Corner+Quarter+Pipe"
+  },
+  "Build_QuarterPipeOutCorner_Grip_8x4_C": {
+    "file": "Build_QuarterPipeOutCorner_Grip_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Grip_Out_8x4_512",
+    "name": "Outer Corner Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipeOutCorner_Grip_8x4_C/name/Outer+Corner+Quarter+Pipe"
+  },
+  "Build_QuarterPipe_02_C": {
+    "file": "Build_QuarterPipe_02_C.png",
+    "icon_texture": "QuarterPipe_02_512",
+    "name": "Inverted Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipe_02_C/name/Inverted+Quarter+Pipe"
+  },
+  "Build_QuarterPipe_Asphalt_8x4_C": {
+    "file": "Build_QuarterPipe_Asphalt_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Asphalt_8x4_512",
+    "name": "Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipe_Asphalt_8x4_C/name/Quarter+Pipe"
+  },
+  "Build_QuarterPipe_C": {
+    "file": "Build_QuarterPipe_C.png",
+    "icon_texture": "QuarterPipe_01_512",
+    "name": "Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipe_C/name/Quarter+Pipe"
+  },
+  "Build_QuarterPipe_ConcretePolished_8x4_C": {
+    "file": "Build_QuarterPipe_ConcretePolished_8x4_C.png",
+    "icon_texture": "IconDesc_QP_PConcrete_8x4_512",
+    "name": "Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipe_ConcretePolished_8x4_C/name/Quarter+Pipe"
+  },
+  "Build_QuarterPipe_Concrete_8x4_C": {
+    "file": "Build_QuarterPipe_Concrete_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Concrete_8x4_512",
+    "name": "Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipe_Concrete_8x4_C/name/Quarter+Pipe"
+  },
+  "Build_QuarterPipe_Grip_8x4_C": {
+    "file": "Build_QuarterPipe_Grip_8x4_C.png",
+    "icon_texture": "IconDesc_QP_Grip_8x4_512",
+    "name": "Quarter Pipe",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_QuarterPipe_Grip_8x4_C/name/Quarter+Pipe"
+  },
+  "Build_Railing_01_C": {
+    "file": "Build_Railing_01_C.png",
+    "icon_texture": "IconDesc_Railing_512",
+    "name": "Modern Railing",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Railing_01_C/name/Modern+Railing"
+  },
+  "Build_RampDouble_8x1_C": {
+    "file": "Build_RampDouble_8x1_C.png",
+    "icon_texture": "IconDesc_FicsitDoubleRamp1m_512",
+    "name": "Double Ramp (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampDouble_8x1_C/name/Double+Ramp+%282+m%29"
+  },
+  "Build_RampDouble_Asphalt_8x1_C": {
+    "file": "Build_RampDouble_Asphalt_8x1_C.png",
+    "icon_texture": "IconDesc_AsphaltDouble8x1_512",
+    "name": "Double Ramp (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampDouble_Asphalt_8x1_C/name/Double+Ramp+%282+m%29"
+  },
+  "Build_RampDouble_Asphalt_8x2_C": {
+    "file": "Build_RampDouble_Asphalt_8x2_C.png",
+    "icon_texture": "IconDesc_AsphaltDouble8x2_512",
+    "name": "Double Ramp (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampDouble_Asphalt_8x2_C/name/Double+Ramp+%284+m%29"
+  },
+  "Build_RampDouble_Asphalt_8x4_C": {
+    "file": "Build_RampDouble_Asphalt_8x4_C.png",
+    "icon_texture": "IconDesc_AsphaltDouble8x4_512",
+    "name": "Double Ramp (8 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampDouble_Asphalt_8x4_C/name/Double+Ramp+%288+m%29"
+  },
+  "Build_RampDouble_C": {
+    "file": "Build_RampDouble_C.png",
+    "icon_texture": "IconDesc_FicsitDoubleRamp2m_512",
+    "name": "Double Ramp (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampDouble_C/name/Double+Ramp+%284+m%29"
+  },
+  "Build_RampDouble_Concrete_8x1_C": {
+    "file": "Build_RampDouble_Concrete_8x1_C.png",
+    "icon_texture": "IconDesc_ConcDoubleRamp1m_512",
+    "name": "Double Ramp (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampDouble_Concrete_8x1_C/name/Double+Ramp+%282+m%29"
+  },
+  "Build_RampDouble_Concrete_8x2_C": {
+    "file": "Build_RampDouble_Concrete_8x2_C.png",
+    "icon_texture": "IconDesc_ConcDoubleRamp2m_512",
+    "name": "Double Ramp (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampDouble_Concrete_8x2_C/name/Double+Ramp+%284+m%29"
+  },
+  "Build_RampDouble_Concrete_8x4_C": {
+    "file": "Build_RampDouble_Concrete_8x4_C.png",
+    "icon_texture": "IconDesc_ConcDoubleRamp4m_512",
+    "name": "Double Ramp (8 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampDouble_Concrete_8x4_C/name/Double+Ramp+%288+m%29"
+  },
+  "Build_RampDouble_Metal_8x1_C": {
+    "file": "Build_RampDouble_Metal_8x1_C.png",
+    "icon_texture": "IconDesc_MetalDoubleRamp1m_512",
+    "name": "Double Ramp (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampDouble_Metal_8x1_C/name/Double+Ramp+%282+m%29"
+  },
+  "Build_RampDouble_Metal_8x2_C": {
+    "file": "Build_RampDouble_Metal_8x2_C.png",
+    "icon_texture": "IconDesc_MetalDoubleRamp2m_512",
+    "name": "Double Ramp (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampDouble_Metal_8x2_C/name/Double+Ramp+%284+m%29"
+  },
+  "Build_RampDouble_Metal_8x4_C": {
+    "file": "Build_RampDouble_Metal_8x4_C.png",
+    "icon_texture": "IconDesc_MetalDoubleRamp4m_512",
+    "name": "Double Ramp (8 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampDouble_Metal_8x4_C/name/Double+Ramp+%288+m%29"
+  },
+  "Build_RampDouble_Polished_8x1_C": {
+    "file": "Build_RampDouble_Polished_8x1_C.png",
+    "icon_texture": "IconDesc_PolishDoubleRamp1m_512",
+    "name": "Double Ramp (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampDouble_Polished_8x1_C/name/Double+Ramp+%282+m%29"
+  },
+  "Build_RampDouble_Polished_8x2_C": {
+    "file": "Build_RampDouble_Polished_8x2_C.png",
+    "icon_texture": "IconDesc_PolishDoubleRamp2m_512",
+    "name": "Double Ramp (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampDouble_Polished_8x2_C/name/Double+Ramp+%284+m%29"
+  },
+  "Build_RampDouble_Polished_8x4_C": {
+    "file": "Build_RampDouble_Polished_8x4_C.png",
+    "icon_texture": "IconDesc_PolishDoubleRamp4m_512",
+    "name": "Double Ramp (8 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampDouble_Polished_8x4_C/name/Double+Ramp+%288+m%29"
+  },
+  "Build_RampInverted_8x1_C": {
+    "file": "Build_RampInverted_8x1_C.png",
+    "icon_texture": "IconDesc_FicsitInvertRamp1m_512",
+    "name": "Inverted Ramp (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampInverted_8x1_C/name/Inverted+Ramp+%281+m%29"
+  },
+  "Build_RampInverted_8x1_Corner_01_C": {
+    "file": "Build_RampInverted_8x1_Corner_01_C.png",
+    "icon_texture": "IconDesc_FicsitInvURamp1m_512",
+    "name": "Inverted Up Corner (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampInverted_8x1_Corner_01_C/name/Inverted+Up+Corner+%281+m%29"
+  },
+  "Build_RampInverted_8x1_Corner_02_C": {
+    "file": "Build_RampInverted_8x1_Corner_02_C.png",
+    "icon_texture": "IconDesc_FicsitInvDRamp1m_512",
+    "name": "Inverted Down Corner (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampInverted_8x1_Corner_02_C/name/Inverted+Down+Corner+%281+m%29"
+  },
+  "Build_RampInverted_8x2_01_C": {
+    "file": "Build_RampInverted_8x2_01_C.png",
+    "icon_texture": "IconDesc_FicsitInvertRamp2m_512",
+    "name": "Inverted Ramp (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampInverted_8x2_01_C/name/Inverted+Ramp+%282+m%29"
+  },
+  "Build_RampInverted_8x2_Corner_01_C": {
+    "file": "Build_RampInverted_8x2_Corner_01_C.png",
+    "icon_texture": "IconDesc_FicsitInvURamp2m_512",
+    "name": "Inverted Up Corner (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampInverted_8x2_Corner_01_C/name/Inverted+Up+Corner+%282+m%29"
+  },
+  "Build_RampInverted_8x2_Corner_02_C": {
+    "file": "Build_RampInverted_8x2_Corner_02_C.png",
+    "icon_texture": "IconDesc_FicsitInvDRamp2m_512",
+    "name": "Inverted Down Corner (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampInverted_8x2_Corner_02_C/name/Inverted+Down+Corner+%282+m%29"
+  },
+  "Build_RampInverted_8x4_Corner_01_C": {
+    "file": "Build_RampInverted_8x4_Corner_01_C.png",
+    "icon_texture": "IconDesc_FicsitInvURamp4m_512",
+    "name": "Inverted Up Corner (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampInverted_8x4_Corner_01_C/name/Inverted+Up+Corner+%284+m%29"
+  },
+  "Build_RampInverted_8x4_Corner_02_C": {
+    "file": "Build_RampInverted_8x4_Corner_02_C.png",
+    "icon_texture": "IconDesc_FicsitInvDRamp4m_512",
+    "name": "Inverted Down Corner (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_RampInverted_8x4_Corner_02_C/name/Inverted+Down+Corner+%284+m%29"
+  },
+  "Build_Ramp_8x1_01_C": {
+    "file": "Build_Ramp_8x1_01_C.png",
+    "icon_texture": "IconDesc_FicsitRamp1m_512",
+    "name": "Ramp (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_8x1_01_C/name/Ramp+%281+m%29"
+  },
+  "Build_Ramp_8x2_01_C": {
+    "file": "Build_Ramp_8x2_01_C.png",
+    "icon_texture": "IconDesc_FicsitRamp2m_512",
+    "name": "Ramp (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_8x2_01_C/name/Ramp+%282+m%29"
+  },
+  "Build_Ramp_8x4_01_C": {
+    "file": "Build_Ramp_8x4_01_C.png",
+    "icon_texture": "IconDesc_FicsitRamp4m_512",
+    "name": "Ramp (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_8x4_01_C/name/Ramp+%284+m%29"
+  },
+  "Build_Ramp_8x4_Inverted_01_C": {
+    "file": "Build_Ramp_8x4_Inverted_01_C.png",
+    "icon_texture": "IconDesc_FicsitInvertRamp4m_512",
+    "name": "Inverted Ramp (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_8x4_Inverted_01_C/name/Inverted+Ramp+%284+m%29"
+  },
+  "Build_Ramp_8x8x8_C": {
+    "file": "Build_Ramp_8x8x8_C.png",
+    "icon_texture": "IconDesc_FicsitDoubleRamp4m_512",
+    "name": "Double Ramp (8 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_8x8x8_C/name/Double+Ramp+%288+m%29"
+  },
+  "Build_Ramp_Asphalt_8x1_C": {
+    "file": "Build_Ramp_Asphalt_8x1_C.png",
+    "icon_texture": "IconDesc_AsphaltRamp8x2_256",
+    "name": "Ramp (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_Asphalt_8x1_C/name/Ramp+%281+m%29"
+  },
+  "Build_Ramp_Asphalt_8x2_C": {
+    "file": "Build_Ramp_Asphalt_8x2_C.png",
+    "icon_texture": "IconDesc_AsphaltRamp8x2_512",
+    "name": "Ramp (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_Asphalt_8x2_C/name/Ramp+%282+m%29"
+  },
+  "Build_Ramp_Asphalt_8x4_C": {
+    "file": "Build_Ramp_Asphalt_8x4_C.png",
+    "icon_texture": "IconDesc_AsphaltRamp8x4_512",
+    "name": "Ramp (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_Asphalt_8x4_C/name/Ramp+%284+m%29"
+  },
+  "Build_Ramp_Concrete_8x1_C": {
+    "file": "Build_Ramp_Concrete_8x1_C.png",
+    "icon_texture": "IconDesc_ConcRamp1m_512",
+    "name": "Ramp (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_Concrete_8x1_C/name/Ramp+%281+m%29"
+  },
+  "Build_Ramp_Concrete_8x2_C": {
+    "file": "Build_Ramp_Concrete_8x2_C.png",
+    "icon_texture": "IconDesc_ConcRamp2m_512",
+    "name": "Ramp (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_Concrete_8x2_C/name/Ramp+%282+m%29"
+  },
+  "Build_Ramp_Concrete_8x4_C": {
+    "file": "Build_Ramp_Concrete_8x4_C.png",
+    "icon_texture": "IconDesc_ConcRamp4m_512",
+    "name": "Ramp (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_Concrete_8x4_C/name/Ramp+%284+m%29"
+  },
+  "Build_Ramp_Diagonal_8x1_01_C": {
+    "file": "Build_Ramp_Diagonal_8x1_01_C.png",
+    "icon_texture": "IconDesc_FicsitRampDown1m_512",
+    "name": "Down Corner Ramp (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_Diagonal_8x1_01_C/name/Down+Corner+Ramp+%281+m%29"
+  },
+  "Build_Ramp_Diagonal_8x1_02_C": {
+    "file": "Build_Ramp_Diagonal_8x1_02_C.png",
+    "icon_texture": "IconDesc_FicsitRampUp1m_512",
+    "name": "Up Corner Ramp (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_Diagonal_8x1_02_C/name/Up+Corner+Ramp+%281+m%29"
+  },
+  "Build_Ramp_Diagonal_8x2_01_C": {
+    "file": "Build_Ramp_Diagonal_8x2_01_C.png",
+    "icon_texture": "IconDesc_FicsitRampDown2m_512",
+    "name": "Down Corner Ramp (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_Diagonal_8x2_01_C/name/Down+Corner+Ramp+%282+m%29"
+  },
+  "Build_Ramp_Diagonal_8x2_02_C": {
+    "file": "Build_Ramp_Diagonal_8x2_02_C.png",
+    "icon_texture": "IconDesc_FicsitRampUp2m_512",
+    "name": "Up Corner Ramp (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_Diagonal_8x2_02_C/name/Up+Corner+Ramp+%282+m%29"
+  },
+  "Build_Ramp_Diagonal_8x4_01_C": {
+    "file": "Build_Ramp_Diagonal_8x4_01_C.png",
+    "icon_texture": "IconDesc_FicsitRampDown4m_512",
+    "name": "Down Corner Ramp (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_Diagonal_8x4_01_C/name/Down+Corner+Ramp+%284+m%29"
+  },
+  "Build_Ramp_Diagonal_8x4_02_C": {
+    "file": "Build_Ramp_Diagonal_8x4_02_C.png",
+    "icon_texture": "IconDesc_FicsitRampUp4m_512",
+    "name": "Up Corner Ramp (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_Diagonal_8x4_02_C/name/Up+Corner+Ramp+%284+m%29"
+  },
+  "Build_Ramp_DownCorner_Asphalt_8x1_C": {
+    "file": "Build_Ramp_DownCorner_Asphalt_8x1_C.png",
+    "icon_texture": "IconDesc_Aspha_tRamp8x1_512",
+    "name": "Down Corner Ramp (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_DownCorner_Asphalt_8x1_C/name/Down+Corner+Ramp+%281+m%29"
+  },
+  "Build_Ramp_DownCorner_Asphalt_8x2_C": {
+    "file": "Build_Ramp_DownCorner_Asphalt_8x2_C.png",
+    "icon_texture": "IconDesc_AsphaltRampD8x2_512",
+    "name": "Down Corner Ramp (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_DownCorner_Asphalt_8x2_C/name/Down+Corner+Ramp+%282+m%29"
+  },
+  "Build_Ramp_DownCorner_Asphalt_8x4_C": {
+    "file": "Build_Ramp_DownCorner_Asphalt_8x4_C.png",
+    "icon_texture": "IconDesc_AsphaltRampD8x4_512",
+    "name": "Down Corner Ramp (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_DownCorner_Asphalt_8x4_C/name/Down+Corner+Ramp+%284+m%29"
+  },
+  "Build_Ramp_DownCorner_Concrete_8x1_C": {
+    "file": "Build_Ramp_DownCorner_Concrete_8x1_C.png",
+    "icon_texture": "IconDesc_ConcRampDown1m_512",
+    "name": "Down Corner Ramp (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_DownCorner_Concrete_8x1_C/name/Down+Corner+Ramp+%281+m%29"
+  },
+  "Build_Ramp_DownCorner_Concrete_8x2_C": {
+    "file": "Build_Ramp_DownCorner_Concrete_8x2_C.png",
+    "icon_texture": "IconDesc_ConcRampDown2m_512",
+    "name": "Down Corner Ramp (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_DownCorner_Concrete_8x2_C/name/Down+Corner+Ramp+%282+m%29"
+  },
+  "Build_Ramp_DownCorner_Concrete_8x4_C": {
+    "file": "Build_Ramp_DownCorner_Concrete_8x4_C.png",
+    "icon_texture": "IconDesc_ConcRampDown4m_512",
+    "name": "Down Corner Ramp (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_DownCorner_Concrete_8x4_C/name/Down+Corner+Ramp+%284+m%29"
+  },
+  "Build_Ramp_DownCorner_Metal_8x1_C": {
+    "file": "Build_Ramp_DownCorner_Metal_8x1_C.png",
+    "icon_texture": "IconDesc_SteelRampDown1m_512",
+    "name": "Down Corner Ramp (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_DownCorner_Metal_8x1_C/name/Down+Corner+Ramp+%281+m%29"
+  },
+  "Build_Ramp_DownCorner_Metal_8x2_C": {
+    "file": "Build_Ramp_DownCorner_Metal_8x2_C.png",
+    "icon_texture": "IconDesc_SteelRampDown2m_512",
+    "name": "Down Corner Ramp (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_DownCorner_Metal_8x2_C/name/Down+Corner+Ramp+%282+m%29"
+  },
+  "Build_Ramp_DownCorner_Metal_8x4_C": {
+    "file": "Build_Ramp_DownCorner_Metal_8x4_C.png",
+    "icon_texture": "IconDesc_SteelRampDown4m_512",
+    "name": "Down Corner Ramp (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_DownCorner_Metal_8x4_C/name/Down+Corner+Ramp+%284+m%29"
+  },
+  "Build_Ramp_DownCorner_Polished_8x1_C": {
+    "file": "Build_Ramp_DownCorner_Polished_8x1_C.png",
+    "icon_texture": "IconDesc_PolishRampDown1m_512",
+    "name": "Down Corner Ramp (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_DownCorner_Polished_8x1_C/name/Down+Corner+Ramp+%281+m%29"
+  },
+  "Build_Ramp_DownCorner_Polished_8x2_C": {
+    "file": "Build_Ramp_DownCorner_Polished_8x2_C.png",
+    "icon_texture": "IconDesc_PolishRampDown2m_512",
+    "name": "Down Corner Ramp (2 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_DownCorner_Polished_8x2_C/name/Down+Corner+Ramp+%282+m%29"
+  },
+  "Build_Ramp_DownCorner_Polished_8x4_C": {
+    "file": "Build_Ramp_DownCorner_Polished_8x4_C.png",
+    "icon_texture": "IconDesc_PolishRampDown4m_512",
+    "name": "Down Corner Ramp (4 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_DownCorner_Polished_8x4_C/name/Down+Corner+Ramp+%284+m%29"
+  },
+  "Build_Ramp_Frame_01_C": {
+    "file": "Build_Ramp_Frame_01_C.png",
+    "icon_texture": "IconDesc_RampFrame_512",
+    "name": "Frame Ramp",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_Frame_01_C/name/Frame+Ramp"
+  },
+  "Build_Ramp_Frame_Inverted_01_C": {
+    "file": "Build_Ramp_Frame_Inverted_01_C.png",
+    "icon_texture": "IconDesc_RampFrameInverted_512",
+    "name": "Inverted Frame Ramp",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_Frame_Inverted_01_C/name/Inverted+Frame+Ramp"
+  },
+  "Build_Ramp_Metal_8x1_C": {
+    "file": "Build_Ramp_Metal_8x1_C.png",
+    "icon_texture": "IconDesc_SteelRamp1m_512",
+    "name": "Ramp (1 m)",
+    "category": "architecture",
+    "site_url": "https://satisfactory-calculator.com/en/architecture/detail/id/Build_Ramp_Metal_8x1_C/name/Ramp+%281+m%29"
+  }
+}

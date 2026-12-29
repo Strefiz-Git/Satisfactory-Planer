@@ -1,0 +1,533 @@
+{
+  "BP_EqDescZipLine_C": {
+    "name": "Zipline",
+    "description": "Provides faster traversal of factories by allowing pioneers to zip along Power lines. Activate the Zipline and aim at a nearby Power Line to connect to it.",
+    "native_class": "FGEquipmentDescriptor",
+    "stack_size": 1,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 5284,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_Zipline_256",
+    "image": "BP_EqDescZipLine_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EqDescZipLine_C/name/Zipline",
+    "site_category": "tools",
+    "recipes_produced_by": [
+      "Recipe_ZipLine_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "BP_EquipmentDescriptorGasmask_C": {
+    "name": "Gas Mask",
+    "description": "Allows pioneers to breathe normally in toxic gas-filled areas. Consumes Gas Filters from the pioneer's inventory when in use.",
+    "native_class": "FGEquipmentDescriptor",
+    "stack_size": 1,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 14960,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "GasMask_256",
+    "image": "BP_EquipmentDescriptorGasmask_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorGasmask_C/name/Gas+Mask",
+    "site_category": "tools",
+    "recipes_produced_by": [
+      "Recipe_Gasmask_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "BP_EquipmentDescriptorHazmatSuit_C": {
+    "name": "Hazmat Suit",
+    "description": "Shields pioneers from the adverse effects of radiation. Consumes Iodine-Infused Filters from the pioneer's inventory when worn in radioactive areas.",
+    "native_class": "FGEquipmentDescriptor",
+    "stack_size": 1,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 54100,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_HazmatSuit_256",
+    "image": "BP_EquipmentDescriptorHazmatSuit_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorHazmatSuit_C/name/Hazmat+Suit",
+    "site_category": "tools",
+    "recipes_produced_by": [
+      "Recipe_HazmatSuit_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "BP_EquipmentDescriptorHoverPack_C": {
+    "name": "Hoverpack",
+    "description": "Power Consumption: 100 MW Allows pioneers to move vertically and hover in mid-air to improve building efficiency and factory traversal. Wirelessly connects to nearby power connections, such as Power Poles and Buildings, for power consumption. Slow-Fall: Hold {PlayerMovement_Jump} after losing connection mid-air. Disable Hoverpack: Double tap {PlayerMovement_Crouch} while hovering.",
+    "native_class": "FGEquipmentDescriptor",
+    "stack_size": 1,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 265632,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_Hoverpack_256",
+    "image": "BP_EquipmentDescriptorHoverPack_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorHoverPack_C/name/Hoverpack",
+    "site_category": "tools",
+    "recipes_produced_by": [
+      "Recipe_Hoverpack_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "BP_EquipmentDescriptorJetPack_C": {
+    "name": "Jetpack",
+    "description": "Allows pioneers to travel through the air with increased control. Fuel is automatically consumed from the pioneer's inventory to refill the Jetpack while on the ground. Different fuel types can be used and provide different levels of Jetpack efficiency. The preferred fuel type will be used if available, and can be set in the equipment inventory.",
+    "native_class": "FGEquipmentDescriptor",
+    "stack_size": 1,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 16580,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "Jetpack_256",
+    "image": "BP_EquipmentDescriptorJetPack_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorJetPack_C/name/Jetpack",
+    "site_category": "tools",
+    "recipes_produced_by": [
+      "Recipe_JetPack_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "BP_EquipmentDescriptorJumpingStilts_C": {
+    "name": "Blade Runners",
+    "description": "An exoskeleton for the lower legs that assists movement, allowing pioneers to sprint faster and jump higher. Also dampens the impact of landing.",
+    "native_class": "FGEquipmentDescriptor",
+    "stack_size": 1,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 4088,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_SprintingStilts_256",
+    "image": "BP_EquipmentDescriptorJumpingStilts_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorJumpingStilts_C/name/Blade+Runners",
+    "site_category": "tools",
+    "recipes_produced_by": [
+      "Recipe_BladeRunners_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "BP_EquipmentDescriptorNobeliskDetonator_C": {
+    "name": "Nobelisk Detonator",
+    "description": "A remote-control device used to handle and detonate Nobelisks.",
+    "native_class": "FGEquipmentDescriptor",
+    "stack_size": 1,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 6480,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "Detonator_256",
+    "image": "BP_EquipmentDescriptorNobeliskDetonator_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorNobeliskDetonator_C/name/Nobelisk+Detonator",
+    "site_category": "tools",
+    "recipes_produced_by": [
+      "Recipe_NobeliskDetonator_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "BP_EquipmentDescriptorObjectScanner_C": {
+    "name": "Object Scanner",
+    "description": "Scans the area for a selected item. Beeps at a rate proportional to proximity and direction.",
+    "native_class": "FGEquipmentDescriptor",
+    "stack_size": 1,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 1400,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "ObjectScanner_256",
+    "image": "BP_EquipmentDescriptorObjectScanner_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorObjectScanner_C/name/Object+Scanner",
+    "site_category": "tools",
+    "recipes_produced_by": [
+      "Recipe_ObjectScanner_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_NobeliskDetonator_C"
+    ]
+  },
+  "BP_EquipmentDescriptorRifle_C": {
+    "name": "Rifle",
+    "description": "A long-range, rapid-fire weapon. Specifically designed to deliver adequate performance within the designated work area.",
+    "native_class": "FGEquipmentDescriptor",
+    "stack_size": 1,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 9480,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "RifleMk1_256",
+    "image": "BP_EquipmentDescriptorRifle_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorRifle_C/name/Rifle",
+    "site_category": "tools",
+    "recipes_produced_by": [
+      "Recipe_SpaceRifleMk1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "BP_EquipmentDescriptorShockShank_C": {
+    "name": "Xeno-Zapper",
+    "description": "A standard issue self-defense electroshock melee weapon.",
+    "native_class": "FGEquipmentDescriptor",
+    "stack_size": 1,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 1880,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_XenoZapper_256",
+    "image": "BP_EquipmentDescriptorShockShank_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorShockShank_C/name/Xeno-Zapper",
+    "site_category": "tools",
+    "recipes_produced_by": [
+      "Recipe_XenoZapper_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_CandyCaneBasher_C",
+      "Recipe_ZipLine_C",
+      "Recipe_XenoBasher_C"
+    ]
+  },
+  "BP_EquipmentDescriptorStunSpear_C": {
+    "name": "Xeno-Basher",
+    "description": "A heavy self-defense electroshock melee weapon.",
+    "native_class": "FGEquipmentDescriptor",
+    "stack_size": 1,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 17800,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_XenoBasher_256",
+    "image": "BP_EquipmentDescriptorStunSpear_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_EquipmentDescriptorStunSpear_C/name/Xeno-Basher",
+    "site_category": "tools",
+    "recipes_produced_by": [
+      "Recipe_XenoBasher_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "BP_ItemDescriptorPortableMiner_C": {
+    "name": "Portable Miner",
+    "description": "Automatically extracts a resource when placed on a resource node. Note: Has limited storage space.",
+    "native_class": "FGEquipmentDescriptor",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 56,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_PortableMiner_256",
+    "image": "BP_ItemDescriptorPortableMiner_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/BP_ItemDescriptorPortableMiner_C/name/Portable+Miner",
+    "site_category": "tools",
+    "recipes_produced_by": [
+      "Recipe_PortableMiner_C",
+      "Recipe_Alternate_AutomatedMiner_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_MinerMk1_C",
+      "Recipe_MinerMk2_C",
+      "Recipe_MinerMk3_C",
+      "Recipe_DroneTransport_C"
+    ]
+  },
+  "Desc_Berry_C": {
+    "name": "Paleberry",
+    "description": "Consumable Eat to restore 1 health segment.",
+    "native_class": "FGConsumableDescriptor",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_Berry_256",
+    "image": "Desc_Berry_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_Berry_C/name/Paleberry",
+    "site_category": "tools",
+    "recipes_produced_by": [],
+    "recipes_consumed_by": [
+      "Recipe_MedicinalInhaler_C",
+      "Recipe_NutritionalInhaler_C"
+    ]
+  },
+  "Desc_Chainsaw_C": {
+    "name": "Chainsaw",
+    "description": "Clears an area of flora that is too difficult to remove by hand. Fuel: Biofuel",
+    "native_class": "FGEquipmentDescriptor",
+    "stack_size": 1,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 2760,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_Chainsaw_256",
+    "image": "Desc_Chainsaw_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_Chainsaw_C/name/Chainsaw",
+    "site_category": "tools",
+    "recipes_produced_by": [
+      "Recipe_Chainsaw_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_GolfCartGold_C": {
+    "name": "Golden Factory Cart™",
+    "description": "The one and only Golden FICSIT Factory Cart™ You have now officially ascended. Go forth now, Master of Spaghetti, God of the Factory, Sinker of Cups, Employee of the Planet... travel in STYLE!",
+    "native_class": "FGEquipmentDescriptor",
+    "stack_size": 1,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 1852,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_GolfCartGold_256",
+    "image": "Desc_GolfCartGold_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_GolfCartGold_C/name/Golden+Factory+Cart%E2%84%A2",
+    "site_category": "tools",
+    "recipes_produced_by": [
+      "Recipe_GoldenCart_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_GolfCart_C": {
+    "name": "Factory Cart™",
+    "description": "The one and only FICSIT Factory Cart™. Now with special FICSIT-Foundation-only Grip Wheels, for an even smoother and faster factory floor experience!",
+    "native_class": "FGEquipmentDescriptor",
+    "stack_size": 1,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 1552,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_GolfCart_256",
+    "image": "Desc_GolfCart_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_GolfCart_C/name/Factory+Cart%E2%84%A2",
+    "site_category": "tools",
+    "recipes_produced_by": [
+      "Recipe_FactoryCart_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_HatcherParts_C": {
+    "name": "Hatcher Remains",
+    "description": "The shell-like remains of an alien... thing. Used for MAM research.",
+    "native_class": "FGItemDescriptorBiomass",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_HatcherPart_256",
+    "image": "Desc_HatcherParts_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_HatcherParts_C/name/Hatcher+Remains",
+    "site_category": "tools",
+    "recipes_produced_by": [],
+    "recipes_consumed_by": [
+      "Recipe_Protein_Crab_C"
+    ]
+  },
+  "Desc_HogParts_C": {
+    "name": "Hog Remains",
+    "description": "The carapace of an alien Hog creature. Used for MAM research.",
+    "native_class": "FGItemDescriptorBiomass",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_HogPart_256",
+    "image": "Desc_HogParts_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_HogParts_C/name/Hog+Remains",
+    "site_category": "tools",
+    "recipes_produced_by": [],
+    "recipes_consumed_by": [
+      "Recipe_Protein_Hog_C"
+    ]
+  },
+  "Desc_Medkit_C": {
+    "name": "Medicinal Inhaler",
+    "description": "Fully restores health when used. The FICSIT Medicinal Inhaler can be produced from a variety of different ingredients.",
+    "native_class": "FGConsumableDescriptor",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 125,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "Inhaler_256",
+    "image": "Desc_Medkit_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_Medkit_C/name/Medicinal+Inhaler",
+    "site_category": "tools",
+    "recipes_produced_by": [
+      "Recipe_MedicinalInhaler_C",
+      "Recipe_MedicinalInhalerAlienOrgans_C",
+      "Recipe_NutritionalInhaler_C",
+      "Recipe_TherapeuticInhaler_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Nut_C": {
+    "name": "Beryl Nut",
+    "description": "Consumable Eat to restore half a health segment.",
+    "native_class": "FGConsumableDescriptor",
+    "stack_size": 100,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "Nut_256_New",
+    "image": "Desc_Nut_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_Nut_C/name/Beryl+Nut",
+    "site_category": "tools",
+    "recipes_produced_by": [],
+    "recipes_consumed_by": [
+      "Recipe_MedicinalInhalerAlienOrgans_C",
+      "Recipe_NutritionalInhaler_C"
+    ]
+  },
+  "Desc_Parachute_C": {
+    "name": "Parachute",
+    "description": "Slows down your fall when activated in mid-air.",
+    "native_class": "FGConsumableDescriptor",
+    "stack_size": 1,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 6080,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "Parachute_256",
+    "image": "Desc_Parachute_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_Parachute_C/name/Parachute",
+    "site_category": "tools",
+    "recipes_produced_by": [
+      "Recipe_Parachute_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_RebarGunProjectile_C": {
+    "name": "Rebar Gun",
+    "description": "An improvised ranged weapon for self-defense. Has to be reloaded after each use.",
+    "native_class": "FGEquipmentDescriptor",
+    "stack_size": 1,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 1968,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_RebarGun_256",
+    "image": "Desc_RebarGunProjectile_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_RebarGunProjectile_C/name/Rebar+Gun",
+    "site_category": "tools",
+    "recipes_produced_by": [
+      "Recipe_RebarGun_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Shroom_C": {
+    "name": "Bacon Agaric",
+    "description": "Consumable Eat to restore 2 health segments.",
+    "native_class": "FGConsumableDescriptor",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "Mushroom_256",
+    "image": "Desc_Shroom_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_Shroom_C/name/Bacon+Agaric",
+    "site_category": "tools",
+    "recipes_produced_by": [],
+    "recipes_consumed_by": [
+      "Recipe_NutritionalInhaler_C",
+      "Recipe_TherapeuticInhaler_C"
+    ]
+  },
+  "Desc_SpitterParts_C": {
+    "name": "Spitter Remains",
+    "description": "The remains of a plasma-spitting alien creature. Used for MAM research.",
+    "native_class": "FGItemDescriptorBiomass",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_SpitterPart_256",
+    "image": "Desc_SpitterParts_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_SpitterParts_C/name/Spitter+Remains",
+    "site_category": "tools",
+    "recipes_produced_by": [],
+    "recipes_consumed_by": [
+      "Recipe_Protein_Spitter_C"
+    ]
+  },
+  "Desc_StingerParts_C": {
+    "name": "Stinger Remains",
+    "description": "The remains of whatever that creepy thing was. Used for MAM research.",
+    "native_class": "FGItemDescriptorBiomass",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_StingerPart_256",
+    "image": "Desc_StingerParts_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_StingerParts_C/name/Stinger+Remains",
+    "site_category": "tools",
+    "recipes_produced_by": [],
+    "recipes_consumed_by": [
+      "Recipe_Protein_Stinger_C"
+    ]
+  },
+  "Desc_WAT1_C": {
+    "name": "Somersloop",
+    "description": "An odd alien object with a mind-bending, yet somehow familiar shape. It emits an unsettling energy.",
+    "native_class": "FGPowerShardDescriptor",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "Wat_1_256",
+    "image": "Desc_WAT1_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_WAT1_C/name/Somersloop",
+    "site_category": "tools",
+    "recipes_produced_by": [],
+    "recipes_consumed_by": [
+      "Recipe_AlienPowerBuilding_C"
+    ]
+  },
+  "Desc_WAT2_C": {
+    "name": "Mercer Sphere",
+    "description": "A weird alien phenomenon. While the sphere appears liquid, it behaves like a solid and does not have any detectable mass. It seems to somehow interact with and have awareness of its environment.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "Wat_2_256",
+    "image": "Desc_WAT2_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/tools/detail/id/Desc_WAT2_C/name/Mercer+Sphere",
+    "site_category": "tools",
+    "recipes_produced_by": [],
+    "recipes_consumed_by": [
+      "Recipe_CentralStorage_C"
+    ]
+  }
+}

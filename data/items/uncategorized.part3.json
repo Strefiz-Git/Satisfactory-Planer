@@ -1,0 +1,1802 @@
+{
+  "Desc_PipeHyper_C": {
+    "name": "",
+    "description": "Transports FICSIT employees. A Hypertube system cannot be powered up or used until a Hypertube Entrance is attached.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "HyperTube_512",
+    "image": "Desc_PipeHyper_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PipeHyper_C",
+    "recipes_produced_by": [
+      "Recipe_PipeHyper_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PipeStorageTank_C": {
+    "name": "",
+    "description": "Holds up to 400 m³ of fluid. Has Pipeline input and output ports.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FluidStorage_512",
+    "image": "Desc_PipeStorageTank_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PipeStorageTank_C",
+    "recipes_produced_by": [
+      "Recipe_PipeStorageTank_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PipeSupportStackable_C": {
+    "name": "",
+    "description": "Supports Pipelines. Can be stacked on other stackable supports.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "PipePole_Stackable_512",
+    "image": "Desc_PipeSupportStackable_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PipeSupportStackable_C",
+    "recipes_produced_by": [
+      "Recipe_PipeSupportStackable_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PipelineJunction_Cross_C": {
+    "name": "",
+    "description": "Attaches to a Pipeline, allowing it to be split up to 4 ways.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "PipelineJunction_512",
+    "image": "Desc_PipelineJunction_Cross_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PipelineJunction_Cross_C",
+    "recipes_produced_by": [
+      "Recipe_PipelineJunction_Cross_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PipelineJunction_T_C": {
+    "name": "",
+    "description": "Attaches to a Pipeline, allowing it to be split up to 3 ways.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PipelineTJunction_512",
+    "image": "Desc_PipelineJunction_T_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PipelineJunction_T_C",
+    "recipes_produced_by": [
+      "Recipe_PipelineJunction_T_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PipelineMK2_C": {
+    "name": "",
+    "description": "Transports fluids. External indicators show flow rate, direction, and volume. Capacity: 600 m³ of fluid per minute.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PipeMK2Indicator_512",
+    "image": "Desc_PipelineMK2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PipelineMK2_C",
+    "recipes_produced_by": [
+      "Recipe_PipelineMK2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PipelineMK2_NoIndicator_C": {
+    "name": "",
+    "description": "Transports fluids. Capacity: 600 m³ of fluid per minute. Caution: This version of the Pipeline does not feature an external indicator.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PipeMK2_512",
+    "image": "Desc_PipelineMK2_NoIndicator_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PipelineMK2_NoIndicator_C",
+    "recipes_produced_by": [
+      "Recipe_PipelineMK2_NoIndicator_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PipelinePumpMk2_C": {
+    "name": "",
+    "description": "Can be attached to a Pipeline to apply Head Lift. Maximum Head Lift: 50 m (Allows fluids to be transported 50 meters upwards.) NOTE: Arrows and holograms when building indicate Head Lift direction. NOTE: Head Lift does not stack, so space between Pumps is recommended.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PipePumpMK2_512",
+    "image": "Desc_PipelinePumpMk2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PipelinePumpMk2_C",
+    "recipes_produced_by": [
+      "Recipe_PipelinePumpMK2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PipelinePump_C": {
+    "name": "",
+    "description": "Can be attached to a Pipeline to apply Head Lift. Maximum Head Lift: 20 m (Allows fluids to be transported 20 meters upwards.) NOTE: Arrows and holograms when building indicate Head Lift direction. NOTE: Head Lift does not stack, so space between Pumps is recommended.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "PipePump_512",
+    "image": "Desc_PipelinePump_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PipelinePump_C",
+    "recipes_produced_by": [
+      "Recipe_PipelinePump_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PipelineSupportWallHole_C": {
+    "name": "",
+    "description": "Attaches to Walls, allowing Pipelines to pass through.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "PipeSupportWallHole_512",
+    "image": "Desc_PipelineSupportWallHole_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PipelineSupportWallHole_C",
+    "recipes_produced_by": [
+      "Recipe_PipeSupportWallHole_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PipelineSupportWall_C": {
+    "name": "",
+    "description": "Attaches to Walls. Used to connect Pipelines over longer distances.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "PipeSupportWall_512",
+    "image": "Desc_PipelineSupportWall_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PipelineSupportWall_C",
+    "recipes_produced_by": [
+      "Recipe_PipeSupportWall_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PipelineSupport_C": {
+    "name": "",
+    "description": "Connects Pipeline segments. Support height can be adjusted. Useful for routing Pipelines more precisely and across long distances.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "PipePole_512",
+    "image": "Desc_PipelineSupport_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PipelineSupport_C",
+    "recipes_produced_by": [
+      "Recipe_PipeSupport_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Pipeline_C": {
+    "name": "",
+    "description": "Transports fluids. External indicators show flow rate, direction, and volume. Capacity: 300 m³ of fluid per minute.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PipeMK1Indicator_512",
+    "image": "Desc_Pipeline_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Pipeline_C",
+    "recipes_produced_by": [
+      "Recipe_Pipeline_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Pipeline_NoIndicator_C": {
+    "name": "",
+    "description": "Transports fluids. Capacity: 300 m³ of fluid per minute. Caution: This version of the Pipeline does not feature an external indicator.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_Pipes_512",
+    "image": "Desc_Pipeline_NoIndicator_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Pipeline_NoIndicator_C",
+    "recipes_produced_by": [
+      "Recipe_Pipeline_NoIndicator_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PortalPotty_C": {
+    "name": "",
+    "description": "The SAM-based Portable Waste Network can be placed down and used to set an alternative respawn point from the HUB. Upon fatal accidents, pioneers will respawn at their closest respawn point.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PortableToilet_512",
+    "image": "Desc_PortalPotty_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PortalPotty_C",
+    "recipes_produced_by": [
+      "Recipe_PortalPotty_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PortalSatellite_C": {
+    "name": "",
+    "description": "Enables pioneer teleportation between two linked Portals. Each Portal can only have a single link. A link can only be made between a Main and Satellite Portal. Singularity Cells need to be supplied to the Main Portal and will be consumed to establish and maintain the Portal link. WARNINGS: - Massive power draw will occur during start-up and usage. - Power draw on use increases with travel distance. - Link start-up will take time. Letting the connection expire is not recommended. - Failure to deliver sufficient Singularity Cells will cause the link to expire. - FICSIT does not condone the use of wormhole technology. Any usage of wormhole technology is at the user's own risk.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PortalSatellite_512",
+    "image": "Desc_PortalSatellite_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PortalSatellite_C",
+    "recipes_produced_by": [
+      "Recipe_PortalSatellite_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Portal_C": {
+    "name": "",
+    "description": "Enables pioneer teleportation between two linked Portals. Each Portal can only have a single link. A link can only be made between a Main and Satellite Portal. Singularity Cells need to be supplied to the Main Portal and will be consumed to establish and maintain the Portal link. WARNINGS: - Massive power draw will occur during start-up and usage. - Power draw on use increases with travel distance. - Link start-up will take time. Letting the connection expire is not recommended. - Failure to deliver sufficient Singularity Cells will cause the link to expire. - FICSIT does not condone the use of wormhole technology. Any usage of wormhole technology is at the user's own risk.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_Portal_512",
+    "image": "Desc_Portal_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Portal_C",
+    "recipes_produced_by": [
+      "Recipe_Portal_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PowerLine_C": {
+    "name": "",
+    "description": "Connects Power Poles, Power Generators, and factory buildings.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "Powerline_256",
+    "image": "Desc_PowerLine_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PowerLine_C",
+    "recipes_produced_by": [
+      "Recipe_PowerLine_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PowerPoleMk1_C": {
+    "name": "",
+    "description": "Allows for up to 4 Power Line connections. Connect Power Poles, Power Generators, and factory buildings with Power Lines to create a power grid. The power grid supplies all connected buildings with power.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "PowerPoleMk1_512",
+    "image": "Desc_PowerPoleMk1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PowerPoleMk1_C",
+    "recipes_produced_by": [
+      "Recipe_PowerPoleMk1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PowerPoleMk2_C": {
+    "name": "",
+    "description": "Allows for up to 7 Power Line connections. Connect Power Poles, Power Generators, and factory buildings with Power Lines to create a power grid. The power grid supplies all connected buildings with power.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "PowerPoleMk2_512",
+    "image": "Desc_PowerPoleMk2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PowerPoleMk2_C",
+    "recipes_produced_by": [
+      "Recipe_PowerPoleMk2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PowerPoleMk3_C": {
+    "name": "",
+    "description": "Allows for up to 10 Power Line connections. Connect Power Poles, Power Generators, and factory buildings with Power Lines to create a power grid. The power grid supplies all connected buildings with power.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "PowerPoleMk3_512",
+    "image": "Desc_PowerPoleMk3_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PowerPoleMk3_C",
+    "recipes_produced_by": [
+      "Recipe_PowerPoleMk3_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PowerPoleWallDoubleMk2_C": {
+    "name": "",
+    "description": "",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "PowerPoleWallDouble_MK2_512",
+    "image": "Desc_PowerPoleWallDoubleMk2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": null,
+    "recipes_produced_by": [
+      "Recipe_PowerPoleWallDoubleMk2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PowerPoleWallDoubleMk3_C": {
+    "name": "",
+    "description": "",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "PowerPoleWallDouble_MK3_512",
+    "image": "Desc_PowerPoleWallDoubleMk3_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": null,
+    "recipes_produced_by": [
+      "Recipe_PowerPoleWallDoubleMk3_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PowerPoleWallDouble_C": {
+    "name": "",
+    "description": "Functions like a Power Pole, but attaches to a wall. Has one connector on each side of the wall. Allows for up to 4 Power Line connections per side. Connect Power Poles, Power Generators and factory buildings with Power Lines to create a power grid. The power grid supplies all connected buildings with power.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "PowerPoleWallDouble_MK1_512",
+    "image": "Desc_PowerPoleWallDouble_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PowerPoleWallDouble_C",
+    "recipes_produced_by": [
+      "Recipe_PowerPoleWallDouble_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PowerPoleWallMk2_C": {
+    "name": "",
+    "description": "",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "PowerPoleWall_MK2_512",
+    "image": "Desc_PowerPoleWallMk2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": null,
+    "recipes_produced_by": [
+      "Recipe_PowerPoleWallMk2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PowerPoleWallMk3_C": {
+    "name": "",
+    "description": "",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "PowerPoleWall_MK3_512",
+    "image": "Desc_PowerPoleWallMk3_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": null,
+    "recipes_produced_by": [
+      "Recipe_PowerPoleWallMk3_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PowerPoleWall_C": {
+    "name": "",
+    "description": "Functions like a Power Pole, but attaches to a wall. Allows for up to 4 Power Line connections. Connect Power Poles, Power Generators and factory buildings with Power Lines to create a power grid. The power grid supplies all connected buildings with power.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "PowerPoleWall_MK1_512",
+    "image": "Desc_PowerPoleWall_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PowerPoleWall_C",
+    "recipes_produced_by": [
+      "Recipe_PowerPoleWall_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PowerStorageMk1_C": {
+    "name": "",
+    "description": "Connects to a power grid to store excess power produced. The stored power can be harnessed if power grid consumption exceeds production. Storage Capacity: 100 MWh (100 MW for 1 hour) Maximum Charge Rate: 100 MW Maximum Discharge Rate: Unlimited",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PowerStorage_512",
+    "image": "Desc_PowerStorageMk1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PowerStorageMk1_C",
+    "recipes_produced_by": [
+      "Recipe_PowerStorageMk1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PowerSwitch_C": {
+    "name": "",
+    "description": "Enables/disables the connection between 2 power grids when switched ON/OFF. Note the A and B connector labels.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PowerSwitch_512",
+    "image": "Desc_PowerSwitch_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PowerSwitch_C",
+    "recipes_produced_by": [
+      "Recipe_PowerSwitch_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PowerTowerPlatform_C": {
+    "name": "",
+    "description": "Helps span Power Lines across greater distances. There is an additional power connector at the bottom of the Power Tower to connect it to other buildings, such as Power Poles. Note: This Power Tower variant includes a ladder and platform for improved utility.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PowerTowerPlatform_512",
+    "image": "Desc_PowerTowerPlatform_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PowerTowerPlatform_C",
+    "recipes_produced_by": [
+      "Recipe_PowerTowerPlatform_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PowerTower_C": {
+    "name": "",
+    "description": "Helps span Power Lines across greater distances. There is an additional power connector at the bottom of the Power Tower to connect it to other buildings, such as Power Poles.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PowerTower_512",
+    "image": "Desc_PowerTower_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PowerTower_C",
+    "recipes_produced_by": [
+      "Recipe_PowerTower_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PriorityPowerSwitch_C": {
+    "name": "",
+    "description": "Priority Power Switches can be ranked by priority. When power production is too low, Switches will start turning off automatically until the power stabilizes, starting with Priority Group 8.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SmartSwitch_512",
+    "image": "Desc_PriorityPowerSwitch_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PriorityPowerSwitch_C",
+    "recipes_produced_by": [
+      "Recipe_PriorityPowerSwitch_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuantumEncoder_C": {
+    "name": "",
+    "description": "The Quantum Encoder uses Excited Photonic Matter to produce the most complex of parts, controlling development up to the quantum level. Warning: Power usage is extremely high and unstable.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QuantumEncoder_512",
+    "image": "Desc_QuantumEncoder_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuantumEncoder_C",
+    "recipes_produced_by": [
+      "Recipe_QuantumEncoder_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeCorner_01_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "QuarterPipe_Corner_01_512",
+    "image": "Desc_QuarterPipeCorner_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeCorner_01_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeCorner_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeCorner_02_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "QuarterPipe_Corner_02_512",
+    "image": "Desc_QuarterPipeCorner_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeCorner_02_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeCorner_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeCorner_03_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_Cnr_QuarterPipe_03_512",
+    "image": "Desc_QuarterPipeCorner_03_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeCorner_03_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeCorner_03_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeCorner_04_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Ficsit_DownOutCorner_8x4_512",
+    "image": "Desc_QuarterPipeCorner_04_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeCorner_04_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeCorner_04_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeInCorner_Asphalt_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Asphalt_InCorner_8x4_512",
+    "image": "Desc_QuarterPipeInCorner_Asphalt_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeInCorner_Asphalt_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeInCorner_Asphalt_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeInCorner_ConcretePolished_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_PConcrete_InCorner_8x4_512",
+    "image": "Desc_QuarterPipeInCorner_ConcretePolished_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeInCorner_ConcretePolished_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeInCorner_ConcretePolished_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeInCorner_Concrete_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Concrete_InCorner_8x4_512",
+    "image": "Desc_QuarterPipeInCorner_Concrete_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeInCorner_Concrete_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeInCorner_Concrete_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeInCorner_Grip_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Grip_InCorner_8x4_512",
+    "image": "Desc_QuarterPipeInCorner_Grip_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeInCorner_Grip_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeInCorner_Grip_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleInCorner_Asphalt_8x1_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Asphalt_Mid_InCorner_8x1_512",
+    "image": "Desc_QuarterPipeMiddleInCorner_Asphalt_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleInCorner_Asphalt_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleInCorner_Asphalt_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleInCorner_Asphalt_8x2_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Asphalt_Mid_InCorner_8x2_512",
+    "image": "Desc_QuarterPipeMiddleInCorner_Asphalt_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleInCorner_Asphalt_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleInCorner_Asphalt_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleInCorner_Asphalt_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Asphalt_Mid_InCorner_8x4_512",
+    "image": "Desc_QuarterPipeMiddleInCorner_Asphalt_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleInCorner_Asphalt_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleInCorner_Asphalt_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleInCorner_Concrete_8x1_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Concrete_Mid_InCorner_8x1_512",
+    "image": "Desc_QuarterPipeMiddleInCorner_Concrete_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleInCorner_Concrete_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleInCorner_Concrete_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleInCorner_Concrete_8x2_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Concrete_Mid_InCorner_8x2_512",
+    "image": "Desc_QuarterPipeMiddleInCorner_Concrete_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleInCorner_Concrete_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleInCorner_Concrete_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleInCorner_Concrete_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Concrete_Mid_InCorner_8x4_512",
+    "image": "Desc_QuarterPipeMiddleInCorner_Concrete_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleInCorner_Concrete_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleInCorner_Concrete_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleInCorner_Ficsit_8x1_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Ficsit_MidInCorner_8x1_512",
+    "image": "Desc_QuarterPipeMiddleInCorner_Ficsit_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleInCorner_Ficsit_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleInCorner_Ficsit_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleInCorner_Ficsit_8x2_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Ficsit_MidInCorner_8x2_512",
+    "image": "Desc_QuarterPipeMiddleInCorner_Ficsit_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleInCorner_Ficsit_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleInCorner_Ficsit_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleInCorner_Ficsit_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Ficsit_MidInCorner_8x4_512",
+    "image": "Desc_QuarterPipeMiddleInCorner_Ficsit_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleInCorner_Ficsit_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleInCorner_Ficsit_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleInCorner_Grip_8x1_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Grip_MidInCorner_8x1_512",
+    "image": "Desc_QuarterPipeMiddleInCorner_Grip_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleInCorner_Grip_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleInCorner_Grip_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleInCorner_Grip_8x2_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Grip_MidInCorner_8x2_512",
+    "image": "Desc_QuarterPipeMiddleInCorner_Grip_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleInCorner_Grip_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleInCorner_Grip_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleInCorner_Grip_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Grip_MidInCorner_8x4_512",
+    "image": "Desc_QuarterPipeMiddleInCorner_Grip_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleInCorner_Grip_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleInCorner_Grip_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x1_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_PConcrete_MidInCorner_8x1_512",
+    "image": "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleInCorner_PolishedConcrete_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleInCorner_PolishedConcrete_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x2_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_PConcrete_MidInCorner_8x2_512",
+    "image": "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleInCorner_PolishedConcrete_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleInCorner_PolishedConcrete_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_PConcrete_MidInCorner_8x4_512",
+    "image": "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleInCorner_PolishedConcrete_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleInCorner_PolishedConcrete_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x1_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 4 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Asphalt_Mid_OutCorner_8x1_512",
+    "image": "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleOutCorner_Asphalt_4x1_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleOutCorner_Asphalt_4x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x2_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 4 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Asphalt_Mid_OutCorner_8x2_512",
+    "image": "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleOutCorner_Asphalt_4x2_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleOutCorner_Asphalt_4x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 4 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Asphalt_Mid_OutCorner_8x4_512",
+    "image": "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleOutCorner_Asphalt_4x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleOutCorner_Asphalt_4x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Concrete_4x1_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 4 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Concrete_Mid_OutCorner_8x1_512",
+    "image": "Desc_QuarterPipeMiddleOutCorner_Concrete_4x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleOutCorner_Concrete_4x1_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleOutCorner_Concrete_4x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Concrete_4x2_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 4 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Concrete_Mid_OutCorner_8x2_512",
+    "image": "Desc_QuarterPipeMiddleOutCorner_Concrete_4x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleOutCorner_Concrete_4x2_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleOutCorner_Concrete_4x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Concrete_4x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 4 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Concrete_Mid_OutCorner_8x4_512",
+    "image": "Desc_QuarterPipeMiddleOutCorner_Concrete_4x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleOutCorner_Concrete_4x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleOutCorner_Concrete_4x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x1_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 4 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Ficsit_MidOutCorner_8x1_512",
+    "image": "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleOutCorner_Ficsit_4x1_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleOutCorner_Ficsit_4x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x2_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 4 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Ficsit_MidOutCorner_8x2_512",
+    "image": "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleOutCorner_Ficsit_4x2_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleOutCorner_Ficsit_4x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 4 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Ficsit_MidOutCorner_8x4_512",
+    "image": "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleOutCorner_Ficsit_4x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleOutCorner_Ficsit_4x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Grip_4x1_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 4 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Grip_MidOutCorner_8x1_512",
+    "image": "Desc_QuarterPipeMiddleOutCorner_Grip_4x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleOutCorner_Grip_4x1_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleOutCorner_Grip_4x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Grip_4x2_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 4 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Grip_MidOutCorner_8x2_512",
+    "image": "Desc_QuarterPipeMiddleOutCorner_Grip_4x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleOutCorner_Grip_4x2_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleOutCorner_Grip_4x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Grip_4x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 4 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Grip_MidOutCorner_8x4_512",
+    "image": "Desc_QuarterPipeMiddleOutCorner_Grip_4x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleOutCorner_Grip_4x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleOutCorner_Grip_4x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x1_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 4 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_PConcrete_MidOutCorner_8x1_512",
+    "image": "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleOutCorner_PolishedConcrete_4x1_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleOutCorner_PolishedConcrete_4x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x2_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 4 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_PConcrete_MidOutCorner_8x2_512",
+    "image": "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleOutCorner_PolishedConcrete_4x2_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleOutCorner_PolishedConcrete_4x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 4 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_PConcrete_MidOutCorner_8x4_512",
+    "image": "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddleOutCorner_PolishedConcrete_4x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddleOutCorner_PolishedConcrete_4x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddle_Asphalt_8x1_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Asphalt_Mid_8x1_512",
+    "image": "Desc_QuarterPipeMiddle_Asphalt_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddle_Asphalt_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddle_Asphalt_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddle_Asphalt_8x2_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Asphalt_Mid_8x2_512",
+    "image": "Desc_QuarterPipeMiddle_Asphalt_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddle_Asphalt_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddle_Asphalt_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddle_Asphalt_8x4_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Asphalt_Mid_8x4_512",
+    "image": "Desc_QuarterPipeMiddle_Asphalt_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddle_Asphalt_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddle_Asphalt_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddle_Concrete_8x1_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Concrete_Mid_8x1_512",
+    "image": "Desc_QuarterPipeMiddle_Concrete_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddle_Concrete_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddle_Concrete_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddle_Concrete_8x2_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Concrete_Mid_8x2_512",
+    "image": "Desc_QuarterPipeMiddle_Concrete_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddle_Concrete_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddle_Concrete_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddle_Concrete_8x4_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Concrete_Mid_8x4_512",
+    "image": "Desc_QuarterPipeMiddle_Concrete_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddle_Concrete_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddle_Concrete_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddle_Ficsit_4x1_C": {
+    "name": "",
+    "description": "",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Ficsit_Mid_8x1_512",
+    "image": "Desc_QuarterPipeMiddle_Ficsit_4x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": null,
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddle_Ficsit_4x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddle_Ficsit_4x2_C": {
+    "name": "",
+    "description": "",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Ficsit_Mid_8x2_512",
+    "image": "Desc_QuarterPipeMiddle_Ficsit_4x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": null,
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddle_Ficsit_4x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddle_Ficsit_4x4_C": {
+    "name": "",
+    "description": "",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Ficsit_Mid_8x4_512",
+    "image": "Desc_QuarterPipeMiddle_Ficsit_4x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": null,
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddle_Ficsit_4x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddle_Grip_8x1_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Grip_Mid_8x1_512",
+    "image": "Desc_QuarterPipeMiddle_Grip_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddle_Grip_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddle_Grip_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddle_Grip_8x2_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Grip_Mid_8x2_512",
+    "image": "Desc_QuarterPipeMiddle_Grip_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddle_Grip_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddle_Grip_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddle_Grip_8x4_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Grip_Mid_8x4_512",
+    "image": "Desc_QuarterPipeMiddle_Grip_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddle_Grip_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddle_Grip_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddle_PolishedConcrete_8x1_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_PConcrete_Mid_8x1_512",
+    "image": "Desc_QuarterPipeMiddle_PolishedConcrete_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddle_PolishedConcrete_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddle_PolishedConcrete_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddle_PolishedConcrete_8x2_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_PConcrete_Mid_8x2_512",
+    "image": "Desc_QuarterPipeMiddle_PolishedConcrete_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddle_PolishedConcrete_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddle_PolishedConcrete_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeMiddle_PolishedConcrete_8x4_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_PConcrete_Mid_8x4_512",
+    "image": "Desc_QuarterPipeMiddle_PolishedConcrete_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeMiddle_PolishedConcrete_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeMiddle_PolishedConcrete_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeOutCorner_Asphalt_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Asphalt_Out_8x4_512",
+    "image": "Desc_QuarterPipeOutCorner_Asphalt_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeOutCorner_Asphalt_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeOutCorner_Asphalt_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeOutCorner_ConcretePolished_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_PConcrete_Out_8x4_512",
+    "image": "Desc_QuarterPipeOutCorner_ConcretePolished_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeOutCorner_ConcretePolished_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeOutCorner_ConcretePolished_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeOutCorner_Concrete_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Concrete_Out_8x4_512",
+    "image": "Desc_QuarterPipeOutCorner_Concrete_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeOutCorner_Concrete_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeOutCorner_Concrete_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_QuarterPipeOutCorner_Grip_8x4_C": {
+    "name": "",
+    "description": "Provides an optional factory look that is smoother and offers possibilities for recreational activities. Still utilizes the standard Foundation building grid for improved building placement. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_QP_Grip_Out_8x4_512",
+    "image": "Desc_QuarterPipeOutCorner_Grip_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_QuarterPipeOutCorner_Grip_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_QuarterPipeOutCorner_Grip_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "Desc_Wall_Window_8x4_07_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walls. The windows allow pioneers to see through a wall. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ThreeWindow_512",
+    "image": "Desc_Wall_Window_8x4_07_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Wall_Window_8x4_07_C",
+    "recipes_produced_by": [
+      "Recipe_Wall_Window_8x4_07_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Wall_Window_Thin_8x4_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walls. The windows allow pioneers to see through a wall. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FullWindow_512",
+    "image": "Desc_Wall_Window_Thin_8x4_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Wall_Window_Thin_8x4_01_C",
+    "recipes_produced_by": [
+      "Recipe_Wall_Window_Thin_8x4_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Wall_Window_Thin_8x4_02_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walls. The windows allow pioneers to see through a wall. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_HexagonWindow_512",
+    "image": "Desc_Wall_Window_Thin_8x4_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Wall_Window_Thin_8x4_02_C",
+    "recipes_produced_by": [
+      "Recipe_Wall_Window_Thin_8x4_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_WaterPump_C": {
+    "name": "",
+    "description": "Extracts water from the body of water it is built on. Note: the water needs to be sufficiently deep, and rivers are generally not deep enough. Default Extraction Rate: 120 m³ of water per minute. Head Lift: 10 m (Allows fluids to be transported 10 meters upwards.)",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "Waterpump_512",
+    "image": "Desc_WaterPump_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_WaterPump_C",
+    "recipes_produced_by": [
+      "Recipe_WaterPump_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_WorkBench_C": {
+    "name": "",
+    "description": "Allows you to manually craft a wide range of different parts. These parts can then be used to construct various factory buildings, vehicles, and equipment.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "Workbench_512",
+    "image": "Desc_WorkBench_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_WorkBench_C",
+    "recipes_produced_by": [
+      "Recipe_WorkBench_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Workshop_C": {
+    "name": "",
+    "description": "Used to manually craft equipment.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "Workshop_512",
+    "image": "Desc_Workshop_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Workshop_C",
+    "recipes_produced_by": [
+      "Recipe_Workshop_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_WreathDecor_C": {
+    "name": "",
+    "description": "A wreath woven from dead plants to bring that holiday spirit to your Walls.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_Wreath_256",
+    "image": "Desc_WreathDecor_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_WreathDecor_C",
+    "recipes_produced_by": [
+      "Recipe_WreathDecor_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_XMassTree_C": {
+    "name": "",
+    "description": "",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 1,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ChristmasTreeBare_512",
+    "image": "Desc_XMassTree_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": null,
+    "recipes_produced_by": [
+      "Recipe_XMassTree_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_xmassLights_C": {
+    "name": "",
+    "description": "",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_XmasLights_512",
+    "image": "Desc_xmassLights_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": null,
+    "recipes_produced_by": [
+      "Recipe_xmassLights_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Foundation_ConcretePolished_8x2_C": {
+    "name": "",
+    "description": "",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishFoundation2m_512",
+    "image": "Foundation_ConcretePolished_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": null,
+    "recipes_produced_by": [
+      "Recipe_Foundation_ConcretePolished_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Foundation_ConcretePolished_8x4_C": {
+    "name": "",
+    "description": "",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishFoundation4m_512",
+    "image": "Foundation_ConcretePolished_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": null,
+    "recipes_produced_by": [
+      "Recipe_Foundation_ConcretePolished_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  }
+}

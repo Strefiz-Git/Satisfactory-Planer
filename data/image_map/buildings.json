@@ -1,0 +1,366 @@
+{
+  "Build_AlienPowerBuilding_C": {
+    "file": "Build_AlienPowerBuilding_C.png",
+    "icon_texture": "IconDesc_AlienPowerAugmenter_512",
+    "name": "Alien Power Augmenter",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_AlienPowerBuilding_C/name/Alien+Power+Augmenter"
+  },
+  "Build_AssemblerMk1_C": {
+    "file": "Build_AssemblerMk1_C.png",
+    "icon_texture": "IconDesc_AssemblerMk1_512",
+    "name": "Assembler",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_AssemblerMk1_C/name/Assembler"
+  },
+  "Build_Blender_C": {
+    "file": "Build_Blender_C.png",
+    "icon_texture": "IconDesc_Blender_512",
+    "name": "Blender",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_Blender_C/name/Blender"
+  },
+  "Build_BlueprintDesigner_C": {
+    "file": "Build_BlueprintDesigner_C.png",
+    "icon_texture": "IconDesc_BlueprintDesigner_512",
+    "name": "Blueprint Designer Mk.1",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_BlueprintDesigner_C/name/Blueprint+Designer+Mk.1"
+  },
+  "Build_BlueprintDesigner_MK2_C": {
+    "file": "Build_BlueprintDesigner_MK2_C.png",
+    "icon_texture": "IconDesc_BlueprintDesignerMK2_512",
+    "name": "Blueprint Designer Mk.2",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_BlueprintDesigner_MK2_C/name/Blueprint+Designer+Mk.2"
+  },
+  "Build_BlueprintDesigner_Mk3_C": {
+    "file": "Build_BlueprintDesigner_Mk3_C.png",
+    "icon_texture": null,
+    "name": "Blueprint Designer Mk.3",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_BlueprintDesigner_Mk3_C/name/Blueprint+Designer+Mk.3"
+  },
+  "Build_CentralStorage_C": {
+    "file": "Build_CentralStorage_C.png",
+    "icon_texture": "IconDesc_CentralStorage_512",
+    "name": "Dimensional Depot Uploader",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_CentralStorage_C/name/Dimensional+Depot+Uploader"
+  },
+  "Build_ConstructorMk1_C": {
+    "file": "Build_ConstructorMk1_C.png",
+    "icon_texture": "IconDesc_ConstructorMk1_512",
+    "name": "Constructor",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_ConstructorMk1_C/name/Constructor"
+  },
+  "Build_Converter_C": {
+    "file": "Build_Converter_C.png",
+    "icon_texture": "IconDesc_Converter_512",
+    "name": "Converter",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_Converter_C/name/Converter"
+  },
+  "Build_DroneStation_C": {
+    "file": "Build_DroneStation_C.png",
+    "icon_texture": "IconDesc_DronePort_512",
+    "name": "Drone Port",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_DroneStation_C/name/Drone+Port"
+  },
+  "Build_FluidTruckStation_C": {
+    "file": "Build_FluidTruckStation_C.png",
+    "icon_texture": "IconDesc_TruckStation_Fluid_512",
+    "name": "Fluid Truck Station",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_FluidTruckStation_C/name/Fluid+Truck+Station"
+  },
+  "Build_FoundryMk1_C": {
+    "file": "Build_FoundryMk1_C.png",
+    "icon_texture": "IconDesc_Foundry_512",
+    "name": "Foundry",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_FoundryMk1_C/name/Foundry"
+  },
+  "Build_FrackingExtractor_C": {
+    "file": "Build_FrackingExtractor_C.png",
+    "icon_texture": "IconDesc_Extractor_512",
+    "name": "Resource Well Extractor",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_FrackingExtractor_C/name/Resource+Well+Extractor"
+  },
+  "Build_FrackingSmasher_C": {
+    "file": "Build_FrackingSmasher_C.png",
+    "icon_texture": "IconDesc_Smasher_512",
+    "name": "Resource Well Pressurizer",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_FrackingSmasher_C/name/Resource+Well+Pressurizer"
+  },
+  "Build_GeneratorBiomass_Automated_C": {
+    "file": "Build_GeneratorBiomass_Automated_C.png",
+    "icon_texture": "BiomassGenerator_512",
+    "name": "Biomass Burner",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_GeneratorBiomass_Automated_C/name/Biomass+Burner"
+  },
+  "Build_GeneratorCoal_C": {
+    "file": "Build_GeneratorCoal_C.png",
+    "icon_texture": "IconDesc_CoalGenerator_512",
+    "name": "Coal-Powered Generator",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_GeneratorCoal_C/name/Coal-Powered+Generator"
+  },
+  "Build_GeneratorFuel_C": {
+    "file": "Build_GeneratorFuel_C.png",
+    "icon_texture": "FuelGenerator_512",
+    "name": "Fuel-Powered Generator",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_GeneratorFuel_C/name/Fuel-Powered+Generator"
+  },
+  "Build_GeneratorGeoThermal_C": {
+    "file": "Build_GeneratorGeoThermal_C.png",
+    "icon_texture": "GeoThermalPowerGenerator_512",
+    "name": "Geothermal Generator",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_GeneratorGeoThermal_C/name/Geothermal+Generator"
+  },
+  "Build_GeneratorNuclear_C": {
+    "file": "Build_GeneratorNuclear_C.png",
+    "icon_texture": "NuclearPowerplant_512",
+    "name": "Nuclear Power Plant",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_GeneratorNuclear_C/name/Nuclear+Power+Plant"
+  },
+  "Build_HadronCollider_C": {
+    "file": "Build_HadronCollider_C.png",
+    "icon_texture": "IconDesc_HadronCollider_512",
+    "name": "Particle Accelerator",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_HadronCollider_C/name/Particle+Accelerator"
+  },
+  "Build_IndustrialTank_C": {
+    "file": "Build_IndustrialTank_C.png",
+    "icon_texture": "FluidStorageIndustrial_512",
+    "name": "Industrial Fluid Buffer",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_IndustrialTank_C/name/Industrial+Fluid+Buffer"
+  },
+  "Build_LookoutTower_C": {
+    "file": "Build_LookoutTower_C.png",
+    "icon_texture": "LookOutTower_512",
+    "name": "Lookout Tower",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_LookoutTower_C/name/Lookout+Tower"
+  },
+  "Build_Mam_C": {
+    "file": "Build_Mam_C.png",
+    "icon_texture": "MAM_512",
+    "name": "MAM",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_Mam_C/name/MAM"
+  },
+  "Build_ManufacturerMk1_C": {
+    "file": "Build_ManufacturerMk1_C.png",
+    "icon_texture": "IconDesc_Manufacturer_512",
+    "name": "Manufacturer",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_ManufacturerMk1_C/name/Manufacturer"
+  },
+  "Build_MinerMk1_C": {
+    "file": "Build_MinerMk1_C.png",
+    "icon_texture": "IconDesc_MinerMk1_512",
+    "name": "Miner Mk.1",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_MinerMk1_C/name/Miner+Mk.1"
+  },
+  "Build_MinerMk2_C": {
+    "file": "Build_MinerMk2_C.png",
+    "icon_texture": "IconDesc_MinerMk2_512",
+    "name": "Miner Mk.2",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_MinerMk2_C/name/Miner+Mk.2"
+  },
+  "Build_MinerMk3_C": {
+    "file": "Build_MinerMk3_C.png",
+    "icon_texture": "IconDesc_MinerMk3_512",
+    "name": "Miner Mk.3",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_MinerMk3_C/name/Miner+Mk.3"
+  },
+  "Build_OilPump_C": {
+    "file": "Build_OilPump_C.png",
+    "icon_texture": "OilPump_512",
+    "name": "Oil Extractor",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_OilPump_C/name/Oil+Extractor"
+  },
+  "Build_OilRefinery_C": {
+    "file": "Build_OilRefinery_C.png",
+    "icon_texture": "IconDesc_OilRefinery_512",
+    "name": "Refinery",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_OilRefinery_C/name/Refinery"
+  },
+  "Build_Packager_C": {
+    "file": "Build_Packager_C.png",
+    "icon_texture": "IconDesc_Packager_512",
+    "name": "Packager",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_Packager_C/name/Packager"
+  },
+  "Build_PipeStorageTank_C": {
+    "file": "Build_PipeStorageTank_C.png",
+    "icon_texture": "IconDesc_FluidStorage_512",
+    "name": "Fluid Buffer",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_PipeStorageTank_C/name/Fluid+Buffer"
+  },
+  "Build_PortalPotty_C": {
+    "file": "Build_PortalPotty_C.png",
+    "icon_texture": "IconDesc_PortableToilet_512",
+    "name": "SPWN",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_PortalPotty_C/name/SPWN"
+  },
+  "Build_PowerStorageMk1_C": {
+    "file": "Build_PowerStorageMk1_C.png",
+    "icon_texture": "IconDesc_PowerStorage_512",
+    "name": "Power Storage",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_PowerStorageMk1_C/name/Power+Storage"
+  },
+  "Build_QuantumEncoder_C": {
+    "file": "Build_QuantumEncoder_C.png",
+    "icon_texture": "IconDesc_QuantumEncoder_512",
+    "name": "Quantum Encoder",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_QuantumEncoder_C/name/Quantum+Encoder"
+  },
+  "Build_RadarTower_C": {
+    "file": "Build_RadarTower_C.png",
+    "icon_texture": "RadarTower_512",
+    "name": "Radar Tower",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_RadarTower_C/name/Radar+Tower"
+  },
+  "Build_ResourceSinkShop_C": {
+    "file": "Build_ResourceSinkShop_C.png",
+    "icon_texture": "ResourceSinkShop_512",
+    "name": "AWESOME Shop",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_ResourceSinkShop_C/name/AWESOME+Shop"
+  },
+  "Build_ResourceSink_C": {
+    "file": "Build_ResourceSink_C.png",
+    "icon_texture": "ResourceSink_512",
+    "name": "AWESOME Sink",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_ResourceSink_C/name/AWESOME+Sink"
+  },
+  "Build_SmelterMk1_C": {
+    "file": "Build_SmelterMk1_C.png",
+    "icon_texture": "IconDesc_SmelterMk1_512",
+    "name": "Smelter",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_SmelterMk1_C/name/Smelter"
+  },
+  "Build_SpaceElevator_C": {
+    "file": "Build_SpaceElevator_C.png",
+    "icon_texture": "SpaceElevator_512",
+    "name": "Space Elevator",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_SpaceElevator_C/name/Space+Elevator"
+  },
+  "Build_StackableShelf_C": {
+    "file": "Build_StackableShelf_C.png",
+    "icon_texture": "IconDesc_StackableShelf_512",
+    "name": "Basic Shelf Unit",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_StackableShelf_C/name/Basic+Shelf+Unit"
+  },
+  "Build_StorageContainerMk1_C": {
+    "file": "Build_StorageContainerMk1_C.png",
+    "icon_texture": "IconDesc_StorageContainer_512",
+    "name": "Storage Container",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_StorageContainerMk1_C/name/Storage+Container"
+  },
+  "Build_StorageContainerMk2_C": {
+    "file": "Build_StorageContainerMk2_C.png",
+    "icon_texture": "IconDesc_StorageContainerMk2_512",
+    "name": "Industrial Storage Container",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_StorageContainerMk2_C/name/Industrial+Storage+Container"
+  },
+  "Build_StorageHazard_C": {
+    "file": "Build_StorageHazard_C.png",
+    "icon_texture": "IconDesc_StorageHazard_512",
+    "name": "Hazard Storage Box",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_StorageHazard_C/name/Hazard+Storage+Box"
+  },
+  "Build_StorageMedkit_C": {
+    "file": "Build_StorageMedkit_C.png",
+    "icon_texture": "IconDesc_StorageMedkit_512",
+    "name": "Medical Storage Box",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_StorageMedkit_C/name/Medical+Storage+Box"
+  },
+  "Build_StoragePlayer_C": {
+    "file": "Build_StoragePlayer_C.png",
+    "icon_texture": "PlayerStorage_512",
+    "name": "Personal Storage Box",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_StoragePlayer_C/name/Personal+Storage+Box"
+  },
+  "Build_TradingPost_C": {
+    "file": "Build_TradingPost_C.png",
+    "icon_texture": "Hub_512",
+    "name": "The HUB",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_TradingPost_C/name/The+HUB"
+  },
+  "Build_TrainDockingStationLiquid_C": {
+    "file": "Build_TrainDockingStationLiquid_C.png",
+    "icon_texture": "IconDesc_TrainDockingFluid_512",
+    "name": "Fluid Freight Platform",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_TrainDockingStationLiquid_C/name/Fluid+Freight+Platform"
+  },
+  "Build_TrainDockingStation_C": {
+    "file": "Build_TrainDockingStation_C.png",
+    "icon_texture": "IconDesc_DockingStation_512",
+    "name": "Freight Platform",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_TrainDockingStation_C/name/Freight+Platform"
+  },
+  "Build_TruckStation_C": {
+    "file": "Build_TruckStation_C.png",
+    "icon_texture": "IconDesc_TruckStation_512",
+    "name": "Truck Station",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_TruckStation_C/name/Truck+Station"
+  },
+  "Build_WaterPump_C": {
+    "file": "Build_WaterPump_C.png",
+    "icon_texture": "Waterpump_512",
+    "name": "Water Extractor",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_WaterPump_C/name/Water+Extractor"
+  },
+  "Build_WorkBench_C": {
+    "file": "Build_WorkBench_C.png",
+    "icon_texture": "Workbench_512",
+    "name": "Crafting Bench",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_WorkBench_C/name/Crafting+Bench"
+  },
+  "Build_Workshop_C": {
+    "file": "Build_Workshop_C.png",
+    "icon_texture": "Workshop_512",
+    "name": "Equipment Workshop",
+    "category": "buildings",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_Workshop_C/name/Equipment+Workshop"
+  }
+}

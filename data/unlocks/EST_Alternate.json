@@ -1,0 +1,1310 @@
+{
+  "Schematic_Alternate_AILimiter_Plastic_C": {
+    "name": "Alternate: Plastic AI Limiter",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_AILimiter_Plastic_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_AdheredIronPlate_C": {
+    "name": "Alternate: Adhered Iron Plate",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_AdheredIronPlate_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_AlcladCasing_C": {
+    "name": "Alternate: Alclad Casing",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_AlcladCasing_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_AluminumRod_C": {
+    "name": "Alternate: Aluminum Rod",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_AluminumRod_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_AutomatedMiner_C": {
+    "name": "Alternate: Automated Miner",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_AutomatedMiner_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_BoltedFrame_C": {
+    "name": "Alternate: Bolted Frame",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_BoltedFrame_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Cable1_C": {
+    "name": "Alternate: Insulated Cable",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 5,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Cable_1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Cable2_C": {
+    "name": "Alternate: Quickwire Cable",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 5,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Cable_2_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_CateriumIngot_Leached_C": {
+    "name": "Alternate: Leached Caterium Ingot",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_CateriumIngot_Leached_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_CateriumIngot_Tempered_C": {
+    "name": "Alternate: Tempered Caterium Ingot",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_CateriumIngot_Tempered_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_CircuitBoard1_C": {
+    "name": "Alternate: Silicon Circuit Board",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 5,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_CircuitBoard_1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_CircuitBoard2_C": {
+    "name": "Alternate: Caterium Circuit Board",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 5,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_CircuitBoard_2_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_ClassicBattery_C": {
+    "name": "Alternate: Classic Battery",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_ClassicBattery_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Coal1_C": {
+    "name": "Alternate: Charcoal",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 3,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Coal_1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Coal2_C": {
+    "name": "Alternate: Biocoal",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 3,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Coal_2_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_CoatedCable_C": {
+    "name": "Alternate: Coated Cable",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_CoatedCable_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_CoatedIronCanister_C": {
+    "name": "Alternate: Coated Iron Canister",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_CoatedIronCanister_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_CoatedIronPlate_C": {
+    "name": "Alternate: Coated Iron Plate",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_CoatedIronPlate_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_CokeSteelIngot_C": {
+    "name": "Alternate: Coke Steel Ingot",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_CokeSteelIngot_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Computer1_C": {
+    "name": "Alternate: Caterium Computer",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 5,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Computer_1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Computer2_C": {
+    "name": "Alternate: Crystal Computer",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 5,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Computer_2_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Concrete_C": {
+    "name": "Alternate: Fine Concrete",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 4,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Concrete_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_CoolingDevice_C": {
+    "name": "Alternate: Cooling Device",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_CoolingDevice_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_CopperAlloyIngot_C": {
+    "name": "Alternate: Copper Alloy Ingot",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_CopperAlloyIngot_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_CopperIngot_Leached_C": {
+    "name": "Alternate: Leached Copper Ingot",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_CopperIngot_Leached_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_CopperIngot_Tempered_C": {
+    "name": "Alternate: Tempered Copper Ingot",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_CopperIngot_Tempered_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_CopperRotor_C": {
+    "name": "Alternate: Copper Rotor",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_CopperRotor_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_CrystalOscillator_C": {
+    "name": "Alternate: Insulated Crystal Oscillator",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 5,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_CrystalOscillator_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_DarkMatter_Crystallization_C": {
+    "name": "Alternate: Dark Matter Crystallization",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_DarkMatter_Crystallization_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_DarkMatter_Trap_C": {
+    "name": "Alternate: Dark Matter Trap",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_DarkMatter_Trap_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Diamond_Cloudy_C": {
+    "name": "Alternate: Cloudy Diamonds",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Diamond_Cloudy_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Diamond_OilBased_C": {
+    "name": "Alternate: Oil-Based Diamonds",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Diamond_OilBased_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Diamond_Petroleum_C": {
+    "name": "Alternate: Petroleum Diamonds",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Diamond_Petroleum_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Diamond_Pink_C": {
+    "name": "Alternate: Pink Diamonds",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Diamond_Pink_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Diamond_Turbo_C": {
+    "name": "Alternate: Turbo Diamonds",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Diamond_Turbo_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_DilutedFuel_C": {
+    "name": "Alternate: Diluted Fuel",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_DilutedFuel_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_DilutedPackagedFuel_C": {
+    "name": "Alternate: Diluted Packaged Fuel",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_DilutedPackagedFuel_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_ElectricMotor_C": {
+    "name": "Alternate: Electric Motor",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_ElectricMotor_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_ElectroAluminumScrap_C": {
+    "name": "Alternate: Electrode Aluminum Scrap",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_ElectroAluminumScrap_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_ElectrodeCircuitBoard_C": {
+    "name": "Alternate: Electrode Circuit Board",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_ElectrodeCircuitBoard_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_ElectromagneticControlRod1_C": {
+    "name": "Alternate: Electromagnetic Connection Rod",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 7,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_ElectromagneticControlRod_1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_FertileUranium_C": {
+    "name": "Alternate: Fertile Uranium",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_FertileUranium_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_FlexibleFramework_C": {
+    "name": "Alternate: Flexible Framework",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_FlexibleFramework_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_FusedWire_C": {
+    "name": "Alternate: Fused Wire",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_FusedWire_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Gunpowder1_C": {
+    "name": "Alternate: Fine Black Powder",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 4,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Gunpowder_1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_HeatFusedFrame_C": {
+    "name": "Alternate: Heat-Fused Frame",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_HeatFusedFrame_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_HeatSink1_C": {
+    "name": "Alternate: Heat Exchanger",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 7,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_HeatSink_1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_HeavyFlexibleFrame_C": {
+    "name": "Alternate: Heavy Flexible Frame",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_HeavyFlexibleFrame_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_HeavyModularFrame_C": {
+    "name": "Alternate: Heavy Encased Frame",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 4,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_ModularFrameHeavy_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_HeavyOilResidue_C": {
+    "name": "Alternate: Heavy Oil Residue",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_HeavyOilResidue_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_HighSpeedConnector_C": {
+    "name": "Alternate: Silicon High-Speed Connector",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 5,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_HighSpeedConnector_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_HighSpeedWiring_C": {
+    "name": "Alternate: Automated Speed Wiring",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_HighSpeedWiring_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_IngotIron_C": {
+    "name": "Alternate: Iron Alloy Ingot",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 1,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_IngotIron_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_IngotSteel1_C": {
+    "name": "Alternate: Solid Steel Ingot",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 4,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_IngotSteel_1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_IngotSteel2_C": {
+    "name": "Alternate: Compacted Steel Ingot",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 4,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_IngotSteel_2_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_InstantPlutoniumCell_C": {
+    "name": "Alternate: Instant Plutonium Cell",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_InstantPlutoniumCell_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_InstantScrap_C": {
+    "name": "Alternate: Instant Scrap",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_InstantScrap_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_InventorySlots1_C": {
+    "name": "Inflated Pocket Dimension",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 2,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_InventorySlots2_C": {
+    "name": "Inflated Pocket Dimension",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 5,
+    "cost": [],
+    "unlocked_recipes": [],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_IonizedFuel_Dark_C": {
+    "name": "Alternate: Dark-Ion Fuel",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_IonizedFuel_Dark_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_IronIngot_Basic_C": {
+    "name": "Alternate: Basic Iron Ingot",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_IronIngot_Basic_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_IronIngot_Leached_C": {
+    "name": "Alternate: Leached Iron Ingot",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_IronIngot_Leached_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_ModularFrame_C": {
+    "name": "Alternate: Steeled Frame",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 4,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_ModularFrame_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Motor1_C": {
+    "name": "Alternate: Rigor Motor",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 4,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Motor_1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_NuclearFuelRod1_C": {
+    "name": "Alternate: Uranium Fuel Unit",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 7,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_NuclearFuelRod_1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_OCSupercomputer_C": {
+    "name": "Alternate: OC Supercomputer",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_OCSupercomputer_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Plastic1_C": {
+    "name": "Alternate: Recycled Plastic",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 5,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Plastic_1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_PlasticSmartPlating_C": {
+    "name": "Alternate: Plastic Smart Plating",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_PlasticSmartPlating_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_PlutoniumFuelUnit_C": {
+    "name": "Alternate: Plutonium Fuel Unit",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_PlutoniumFuelUnit_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_PolymerResin_C": {
+    "name": "Alternate: Polymer Resin",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_PolymerResin_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_PureAluminumIngot_C": {
+    "name": "Alternate: Pure Aluminum Ingot",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_PureAluminumIngot_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_PureCateriumIngot_C": {
+    "name": "Alternate: Pure Caterium Ingot",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_PureCateriumIngot_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_PureCopperIngot_C": {
+    "name": "Alternate: Pure Copper Ingot",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_PureCopperIngot_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_PureIronIngot_C": {
+    "name": "Alternate: Pure Iron Ingot",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_PureIronIngot_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_PureQuartzCrystal_C": {
+    "name": "Alternate: Pure Quartz Crystal",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_PureQuartzCrystal_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Quartz_Fused_C": {
+    "name": "Alternate: Fused Quartz Crystal",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Quartz_Fused_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Quartz_Purified_C": {
+    "name": "Alternate: Quartz Purification",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Quartz_Purified_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Quickwire_C": {
+    "name": "Alternate: Fused Quickwire",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 3,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Quickwire_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_RadioControlSystem_C": {
+    "name": "Alternate: Radio Control System",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_RadioControlSystem_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_RadioControlUnit1_C": {
+    "name": "Alternate: Radio Connection Unit",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 7,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_RadioControlUnit_1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_RecycledRubber_C": {
+    "name": "Alternate: Recycled Rubber",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_RecycledRubber_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_ReinforcedIronPlate1_C": {
+    "name": "Alternate: Bolted Iron Plate",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 2,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_ReinforcedIronPlate_1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_ReinforcedIronPlate2_C": {
+    "name": "Alternate: Stitched Iron Plate",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 2,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_ReinforcedIronPlate_2_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_ReinforcedSteelPlate_C": {
+    "name": "Alternate: Encased Industrial Pipe",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 4,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_EncasedIndustrialBeam_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_RocketFuel_Nitro_C": {
+    "name": "Alternate: Nitro Rocket Fuel",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_RocketFuel_Nitro_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Rotor_C": {
+    "name": "Alternate: Steel Rotor",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 4,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Rotor_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_RubberConcrete_C": {
+    "name": "Alternate: Rubber Concrete",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_RubberConcrete_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Screw2_C": {
+    "name": "Alternate: Steel Screws",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 4,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Screw_2_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Screw_C": {
+    "name": "Alternate: Cast Screws",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 1,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Screw_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Silica_C": {
+    "name": "Alternate: Cheap Silica",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 4,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Silica_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_SloppyAlumina_C": {
+    "name": "Alternate: Sloppy Alumina",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_SloppyAlumina_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Stator_C": {
+    "name": "Alternate: Quickwire Stator",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 4,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Stator_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_SteamedCopperSheet_C": {
+    "name": "Alternate: Steamed Copper Sheet",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_SteamedCopperSheet_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_SteelBeam_Aluminum_C": {
+    "name": "Alternate: Aluminum Beam",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_SteelBeam_Aluminum_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_SteelBeam_Molded_C": {
+    "name": "Alternate: Molded Beam",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_SteelBeam_Molded_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_SteelCanister_C": {
+    "name": "Alternate: Steel Canister",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_SteelCanister_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_SteelCastedPlate_C": {
+    "name": "Alternate: Steel Cast Plate",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_SteelCastedPlate_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_SteelPipe_Iron_C": {
+    "name": "Alternate: Iron Pipe",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_SteelPipe_Iron_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_SteelPipe_Molded_C": {
+    "name": "Alternate: Molded Steel Pipe",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_SteelPipe_Molded_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_SteelRod_C": {
+    "name": "Alternate: Steel Rod",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_SteelRod_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_SuperStateComputer_C": {
+    "name": "Alternate: Super-State Computer",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_SuperStateComputer_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_TurboBlendFuel_C": {
+    "name": "Alternate: Turbo Blend Fuel",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_TurboBlendFuel_C",
+      "Recipe_PackagedTurboFuel_C",
+      "Recipe_UnpackageTurboFuel_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_TurboHeavyFuel_C": {
+    "name": "Alternate: Turbo Heavy Fuel",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_TurboHeavyFuel_C",
+      "Recipe_PackagedTurboFuel_C",
+      "Recipe_UnpackageTurboFuel_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_TurboMotor1_C": {
+    "name": "Alternate: Turbo Electric Motor",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 7,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_TurboMotor_1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_TurboPressureMotor_C": {
+    "name": "Alternate: Turbo Pressure Motor",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_TurboPressureMotor_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_UraniumCell1_C": {
+    "name": "Alternate: Infused Uranium Cell",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 7,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_UraniumCell_1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_WetConcrete_C": {
+    "name": "Alternate: Wet Concrete",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 0,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_WetConcrete_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Wire1_C": {
+    "name": "Alternate: Iron Wire",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 1,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Wire_1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Alternate_Wire2_C": {
+    "name": "Alternate: Caterium Wire",
+    "description": "",
+    "type": "EST_Alternate",
+    "tier": 3,
+    "cost": [],
+    "unlocked_recipes": [
+      "Recipe_Alternate_Wire_2_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  }
+}

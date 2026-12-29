@@ -1,0 +1,158 @@
+{
+  "Schematic_Tutorial1_5_C": {
+    "name": "HUB Upgrade 2",
+    "description": "",
+    "type": "EST_Tutorial",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 10
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_SmelterBasicMk1_C",
+      "Recipe_PowerLine_C",
+      "Recipe_IngotCopper_C",
+      "Recipe_Wire_C",
+      "Recipe_Cable_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Tutorial1_C": {
+    "name": "HUB Upgrade 1",
+    "description": "",
+    "type": "EST_Tutorial",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 10
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_Workshop_C",
+      "Recipe_PortableMiner_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Tutorial2_C": {
+    "name": "HUB Upgrade 3",
+    "description": "",
+    "type": "EST_Tutorial",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 20
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_ConstructorMk1_C",
+      "Recipe_PowerPoleMk1_C",
+      "Recipe_Concrete_C",
+      "Recipe_Screw_C",
+      "Recipe_IronPlateReinforced_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Tutorial3_C": {
+    "name": "HUB Upgrade 4",
+    "description": "",
+    "type": "EST_Tutorial",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 75
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 10
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_ConveyorPole_C",
+      "Recipe_ConveyorBeltMk1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Tutorial4_C": {
+    "name": "HUB Upgrade 5",
+    "description": "",
+    "type": "EST_Tutorial",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 75
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 20
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_MinerMk1_C",
+      "Recipe_StorageContainerMk1_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  },
+  "Schematic_Tutorial5_C": {
+    "name": "HUB Upgrade 6",
+    "description": "",
+    "type": "EST_Tutorial",
+    "tier": 0,
+    "cost": [
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 100
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 50
+      }
+    ],
+    "unlocked_recipes": [
+      "Recipe_SpaceElevator_C",
+      "Recipe_Biomass_Wood_C",
+      "Recipe_Biomass_Leaves_C",
+      "Recipe_GeneratorBiomass_Automated_C"
+    ],
+    "unlocked_buildings": [],
+    "unlocked_items": []
+  }
+}

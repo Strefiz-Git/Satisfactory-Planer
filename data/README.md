@@ -3,37 +3,62 @@
 Ficheiros gerados automaticamente por `scripts/satisfactory_data.py` a partir de:
 
 1. `CommunityResources/Docs/en-US.json` da instalacao local de Satisfactory (fonte primaria, versao em `meta.json`).
-2. `https://satisfactory-calculator.com` (complemento: imagens PNG, dimensoes, nº de portas, custo de construcao).
+2. `https://satisfactory-calculator.com` (complemento: dimensoes, nº de portas, custo de construcao; **sem download de imagens**).
 
-Todos os ficheiros estao em UTF-8, com `ensure_ascii=False`, e usam **o nome da classe do jogo como chave**.
+Todos os ficheiros estao em UTF-8 (`ensure_ascii=False`), usam **o nome da classe do jogo como chave** e tem no maximo ~2000 linhas. Nenhuma entrada e duplicada entre ficheiros.
 
-| Ficheiro | Chave | Conteudo |
+## Estrutura fragmentada
+
+`data/index.json` e o ponto de entrada global (contagens e lista de colecoes). Cada colecao tem `index.json` com `total`, `files` e `key_to_file` (classe -> ficheiro relativo), para a app carregar so o que precisa.
+
+| Colecao | Divisao | Conteudo |
 |---|---|---|
-| `meta.json` | - | versao do jogo, build, datas, contagens, notas |
-| `items.json` | `Desc_*_C` | nome, descricao, stack, forma, energia, sink points, cor de fluido, `icon_texture`, `image`, `site_category`, `recipes_produced_by`, `recipes_consumed_by`; descritores de edificios incluem `building` |
-| `recipes.json` | `Recipe_*_C` | nome, `alternate`, `duration_s`, `ingredients` e `products` (`item`, `amount`, `per_min` a 100% de clock), `produced_in` (maquinas `Build_*_C`), `crafted_in` (todas as bancadas), potencia variavel, `unlocked_by` |
-| `buildings.json` | `Build_*_C` | nome, descricao, `native_class`, `descriptor`, potencia e expoente, `manufacturing_speed`, `belt_speed_cm_s`, `flow_limit_m3_min`, `extract_cycle_time_s`, `shard_slots`, `size` (m), `ports`, `build_cost`, `image` |
-| `unlocks.json` | `Schematic_*_C` / `Research_*_C` | nome, `tier`, `cost`, `unlocked_recipes`, `unlocked_buildings`, `unlocked_items` |
-| `site_catalog.json` | classe do site | catalogo bruto do satisfactory-calculator (URLs, categorias, tamanhos, portas) |
-| `image_map.json` | classe do jogo | `file`, `url`, `category`, `name`; `_meta` com contagens |
-| `images_missing.json` | lista | classes sem imagem mapeada (a app deve mostrar icone com o nome) |
-| `image_dead_urls.json` | lista | classes cujo URL PNG do site devolveu 404 (legado 1.0); ignoradas no mapeamento |
+| `data/items/` | por `site_category` (`items`, `architecture`, `tools`, `ficsmas`, `vehicles`, `structures`, `buildings`, `uncategorized`) | nome, descricao, stack, forma, energia, sink points, cor de fluido, `icon_texture`, `image`, `site_url`, `recipes_produced_by`, `recipes_consumed_by`; descritores ligam-se ao edificio por `building` |
+| `data/recipes/` | **um ficheiro por maquina de producao** (`Build_AssemblerMk1_C.json`, ...), alternativas em `alternate/`, resto em `other.json` | nome, `alternate`, `duration_s`, `ingredients`/`products` (`item`, `amount`, `per_min` a 100% de clock), `produced_in`, `crafted_in`, potencia variavel, `unlocked_by` |
+| `data/buildings/` | por `site_category` | nome, descricao, `native_class`, `descriptor`, potencia e expoente, `manufacturing_speed`, `belt_speed_cm_s`, `flow_limit_m3_min`, `extract_cycle_time_s`, `shard_slots`, `size` (m), `ports`, `build_cost`, `icon_texture`, `image` |
+| `data/unlocks/` | por `type` (`EST_MAM`, `EST_Milestone`, `EST_Alternate`, `EST_ResourceSink`, `EST_Custom`, `EST_Customization`, `EST_Tutorial`, `EST_HardDrive`) | nome, `tier`, `cost`, `unlocked_recipes`, `unlocked_buildings`, `unlocked_items` |
+| `data/site_catalog/` | por `category` (9 categorias do site) | catalogo bruto do satisfactory-calculator (URLs, tamanhos, portas, custos) |
+| `data/image_map/` | por `category` | classe -> `file` (`images/<ClasseDoJogo>.png`), `icon_texture` (textura no Docs.json), `name`, `category`; `index.json` contem `_meta` |
 
-`images/<ClasseDoJogo>.png` contem os PNG 256x256 (uma descarga por classe, com resume).
-Os icones pertencem a Coffee Stain Studios e sao para uso pessoal.
+Ficheiros na raiz: `meta.json` (versao/build/contagens), `index.json` (indice global), `images_missing.json` (classes sem PNG; a app deve mostrar um icone com o nome).
+
+Se uma divisao ultrapassar ~2000 linhas, e fatiada em `.<nome>.part1.json`, `.part2.json`, ... A atribuicao de uma receita e unica: `alternate/<maquina>` se for alternativa, `<maquina>` se tiver maquina de producao conhecida, caso contrario `other`.
 
 ## Regenerar
 
 ```powershell
-python scripts/satisfactory_data.py all
+python scripts/satisfactory_data.py all       # scrape (cache) + build + preparar mapa de imagens
+python scripts/satisfactory_data.py build     # so regenera os JSON a partir do Docs.json + site_catalog
+python scripts/satisfactory_data.py images    # recalcula images_missing.json e mostra passos FModel
+python scripts/validate_data.py               # valida contagens, indices, duplicados e referencias
 ```
 
-Opcoes uteis: `--docs CAMINHO`, `--delay 4` (respeita Crawl-delay do site),
-`--image-delay 0.1`, `--details-all` (inclui detalhes de arquitetura/estruturas,
-~500 paginas adicionais), `--limit N` para testes.
+Opcoes uteis: `--docs CAMINHO`, `--delay 4` (respeita `Crawl-delay` do site),
+`--details-all` (inclui detalhes de arquitetura/estruturas, ~500 paginas adicionais),
+`--limit N` para testes no scrape.
 
-O script guarda o HTML em `scripts/.cache/` para nao repetir pedidos; pode apagar
-essa pasta para refrescar os dados do site.
+O script guarda HTML em `scripts/.cache/` para nao repetir pedidos; essa pasta esta em `.gitignore`.
+
+## Icones: extracao do jogo com FModel (sem downloads do CDN)
+
+`static.satisfactory-calculator.com/robots.txt` tem `Disallow: /`, pelo que **nao sao feitos downloads de imagens**. Os PNGs descarregados anteriormente foram apagados. Os icones pertencem a Coffee Stain Studios e destinam-se a uso pessoal.
+
+Passos manuais:
+
+1. Instalar **FModel** (https://github.com/Asvaldr/FModel/releases) e abrir.
+2. `Settings` -> `Game Directory`: `D:\SteamLibrary\steamapps\common\Satisfactory`.
+   Se o FModel pedir a chave AES, usar a chave da versao 1.2.6 (gerida/indicada pelo proprio FModel; nao baixar imagens do CDN).
+3. `Load` -> selecionar `FactoryGame` / `Satisfactory` (IoStore UE5: `.ucas`/`.utoc`).
+4. Pesquisar `IconDesc` em `Texture2D` (corresponde aos `icon_texture` registados em `data/image_map/`).
+5. `Select All` -> `Export` -> formato **PNG** para uma pasta local, ex.: `C:\Temp\sf_icons`.
+6. Renomear automaticamente para `images/<ClasseDoJogo>.png`:
+
+```powershell
+python scripts/satisfactory_data.py fmodel C:\Temp\sf_icons
+python scripts/satisfactory_data.py images    # atualiza images_missing.json
+```
+
+O `fmodel` cruza o nome da textura exportada com `icon_texture` / `Desc_*` / `Build_*` de `data/image_map/`, e **nao acede a internet**. Usar `--dry-run` para ver o que seria mapeado antes de copiar.
 
 ## Notas
 

@@ -1,0 +1,1800 @@
+{
+  "Desc_Foundation_Asphalt_8x4_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltFoundation8x4_512",
+    "image": "Desc_Foundation_Asphalt_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Foundation_Asphalt_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_Foundation_Asphalt_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Foundation_ConcretePolished_8x1_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishFoundation1m_512",
+    "image": "Desc_Foundation_ConcretePolished_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Foundation_ConcretePolished_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_Foundation_ConcretePolished_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Foundation_Concrete_8x1_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcFoundation1m_512",
+    "image": "Desc_Foundation_Concrete_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Foundation_Concrete_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_Foundation_Concrete_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Foundation_Concrete_8x2_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcFoundation2m_512",
+    "image": "Desc_Foundation_Concrete_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Foundation_Concrete_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_Foundation_Concrete_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Foundation_Concrete_8x4_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcFoundation4m_512",
+    "image": "Desc_Foundation_Concrete_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Foundation_Concrete_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_Foundation_Concrete_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Foundation_Frame_01_C": {
+    "name": "",
+    "description": "Snaps to other structural buildings. Frames provide a more open factory aesthetic. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FoundationFrame_512",
+    "image": "Desc_Foundation_Frame_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Foundation_Frame_01_C",
+    "recipes_produced_by": [
+      "Recipe_Foundation_Frame_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Foundation_Metal_8x1_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelFoundation1m_512",
+    "image": "Desc_Foundation_Metal_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Foundation_Metal_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_Foundation_Metal_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Foundation_Metal_8x2_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelFoundation2m_512",
+    "image": "Desc_Foundation_Metal_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Foundation_Metal_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_Foundation_Metal_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Foundation_Metal_8x4_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelFoundation4m_512",
+    "image": "Desc_Foundation_Metal_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Foundation_Metal_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_Foundation_Metal_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_FoundryMk1_C": {
+    "name": "",
+    "description": "Smelts 2 resources into alloy ingots. Can be automated by feeding ore in via Conveyor Belts connected to the input ports. The resulting ingots can be automatically extracted by connecting a Conveyor Belt to the output port.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_Foundry_512",
+    "image": "Desc_FoundryMk1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_FoundryMk1_C",
+    "recipes_produced_by": [
+      "Recipe_SmelterMk1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_FrackingExtractor_C": {
+    "name": "",
+    "description": "Collects pressurized resources when placed on the activated sub-nodes of a Resource Well. Does not require power. Default Extraction Rate: 60 m³ of fluid per minute. Head Lift: 10 m (Allows fluids to be transported 10 meters upwards.)",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_Extractor_512",
+    "image": "Desc_FrackingExtractor_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_FrackingExtractor_C",
+    "recipes_produced_by": [
+      "Recipe_FrackingExtractor_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_FrackingSmasher_C": {
+    "name": "",
+    "description": "Activates a Resource Well by pressurizing the underground resource. Must be placed on a Resource Well. Once activated, Resource Well Extractors can be placed on the surrounding sub-nodes to extract the resource. Requires power. Overclocking increases the output potential of the entire Resource Well.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_Smasher_512",
+    "image": "Desc_FrackingSmasher_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_FrackingSmasher_C",
+    "recipes_produced_by": [
+      "Recipe_FrackingSmasher_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Gate_Automated_8x4_C": {
+    "name": "",
+    "description": "Automatically opens when living beings or vehicles approach it. Gate settings can be configured. Snaps to Foundations and Walls. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AutomatedGate_512",
+    "image": "Desc_Gate_Automated_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Gate_Automated_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_Gate_Automated_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_GeneratorBiomass_Automated_C": {
+    "name": "",
+    "description": "Burns various forms of Biomass to generate electricity for the power grid. Has a Conveyor Belt input port that allows the Biomass supply to be automated. Resource consumption will automatically be lowered to meet power demands.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "BiomassGenerator_512",
+    "image": "Desc_GeneratorBiomass_Automated_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_GeneratorBiomass_Automated_C",
+    "recipes_produced_by": [
+      "Recipe_GeneratorBiomass_Automated_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_GeneratorCoal_C": {
+    "name": "",
+    "description": "Burns Coal to boil Water. The steam produced rotates turbines that generate electricity for the power grid. Has Conveyor Belt and Pipeline input ports that allow the Coal and Water supply to be automated. Caution: Always generates power at the set clock speed. Shuts down if fuel requirements are not met.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_CoalGenerator_512",
+    "image": "Desc_GeneratorCoal_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_GeneratorCoal_C",
+    "recipes_produced_by": [
+      "Recipe_GeneratorCoal_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_GeneratorFuel_C": {
+    "name": "",
+    "description": "Consumes Fuel to generate electricity for the power grid. Has a Pipeline input port that allows the Fuel supply to be automated. Caution: Always generates power at the set clock speed. Shuts down if fuel requirements are not met.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "FuelGenerator_512",
+    "image": "Desc_GeneratorFuel_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_GeneratorFuel_C",
+    "recipes_produced_by": [
+      "Recipe_GeneratorFuel_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_GeneratorGeoThermal_C": {
+    "name": "",
+    "description": "Harnesses geothermal energy to generate power. Must be built on a Geyser. Caution: Power production fluctuates. Power Production: Impure Geyser: 50-150 MW (100 MW average) Normal Geyser: 100-300 MW (200 MW average) Pure Geyser: 200-600 MW (400 MW average)",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "GeoThermalPowerGenerator_512",
+    "image": "Desc_GeneratorGeoThermal_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_GeneratorGeoThermal_C",
+    "recipes_produced_by": [
+      "Recipe_GeneratorGeoThermal_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_GeneratorNuclear_C": {
+    "name": "",
+    "description": "Consumes Nuclear Fuel Rods and Water to produce electricity for the power grid. Produces Nuclear Waste, which is extracted via the Conveyor Belt output. Caution: Always generates power at the set clock speed. Shuts down if fuel requirements are not met.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "NuclearPowerplant_512",
+    "image": "Desc_GeneratorNuclear_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_GeneratorNuclear_C",
+    "recipes_produced_by": [
+      "Recipe_GeneratorNuclear_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_HadronCollider_C": {
+    "name": "",
+    "description": "Uses electromagnetic fields to propel particles to very high speeds and energies. The specific design allows for a variety of processes, including matter generation and conversion. Warning: Power usage is extremely high and unstable, and varies per recipe.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_HadronCollider_512",
+    "image": "Desc_HadronCollider_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_HadronCollider_C",
+    "recipes_produced_by": [
+      "Recipe_HadronCollider_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_HardDrive_C": {
+    "name": "Hard Drive",
+    "description": "Virtual currency / research item (nao e um item fisico).",
+    "native_class": "Virtual",
+    "stack_size": 0,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": null,
+    "image": "Desc_HardDrive_C.png",
+    "site_url": null,
+    "site_category": null,
+    "virtual": true,
+    "recipes_produced_by": [],
+    "recipes_consumed_by": []
+  },
+  "Desc_HyperPoleStackable_C": {
+    "name": "",
+    "description": "Supports Hypertubes. Can be stacked on other stackable supports.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_HyperTubeStackable_512",
+    "image": "Desc_HyperPoleStackable_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_HyperPoleStackable_C",
+    "recipes_produced_by": [
+      "Recipe_HyperPoleStackable_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_HyperTubeJunction_C": {
+    "name": "",
+    "description": "A three-way Hypertube Junction that allows travel to and from any of its directions. Can be built on its own or attached to a Hypertube Support or Junction.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_HypertubeJunction_512",
+    "image": "Desc_HyperTubeJunction_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_HyperTubeJunction_C",
+    "recipes_produced_by": [
+      "Recipe_HyperTubeJunction_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_HyperTubeWallHole_C": {
+    "name": "",
+    "description": "Attaches to Walls, allowing Hypertubes to pass through.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_HyperTube_WallHole_512",
+    "image": "Desc_HyperTubeWallHole_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_HyperTubeWallHole_C",
+    "recipes_produced_by": [
+      "Recipe_HyperTubeWallHole_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_HyperTubeWallSupport_C": {
+    "name": "",
+    "description": "Attaches to Walls. Supports Hypertubes, allowing them to stretch over longer distances.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_HyperTube_WallSupport_512",
+    "image": "Desc_HyperTubeWallSupport_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_HyperTubeWallSupport_C",
+    "recipes_produced_by": [
+      "Recipe_HyperTubeWallSupport_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_HypertubeTJunction_C": {
+    "name": "",
+    "description": "A one-way Hypertube Branch that allows another Hypertube to split off from an existing path. The branching Hypertube can only be accessed when entering from the longer side. Can be built on its own, onto an existing Hypertube, or attached to a Hypertube Support or Junction.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_HypertubeBranch_512",
+    "image": "Desc_HypertubeTJunction_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_HypertubeTJunction_C",
+    "recipes_produced_by": [
+      "Recipe_HyperTubeTJunction_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_IndustrialTank_C": {
+    "name": "",
+    "description": "Holds up to 2400 m³ of fluid. Has Pipeline input and output ports.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "FluidStorageIndustrial_512",
+    "image": "Desc_IndustrialTank_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_IndustrialTank_C",
+    "recipes_produced_by": [
+      "Recipe_IndustrialTank_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_Asphalt_8x1_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltInvertR8x1_512",
+    "image": "Desc_InvertedRamp_Asphalt_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_Asphalt_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_Asphalt_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_Asphalt_8x2_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltInvertR8x2_512",
+    "image": "Desc_InvertedRamp_Asphalt_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_Asphalt_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_Asphalt_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_Asphalt_8x4_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltInvertR8x4_512",
+    "image": "Desc_InvertedRamp_Asphalt_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_Asphalt_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_Asphalt_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_Concrete_8x1_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcInvertRamp1m_512",
+    "image": "Desc_InvertedRamp_Concrete_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_Concrete_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_Concrete_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_Concrete_8x2_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcInvertRamp2m_512",
+    "image": "Desc_InvertedRamp_Concrete_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_Concrete_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_Concrete_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_Concrete_8x4_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcInvertRamp4m_512",
+    "image": "Desc_InvertedRamp_Concrete_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_Concrete_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_Concrete_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_DCorner_Asphalt_8x1_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltInvertD8x1_512",
+    "image": "Desc_InvertedRamp_DCorner_Asphalt_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_DCorner_Asphalt_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_DCorner_Asphalt_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_DCorner_Asphalt_8x2_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltInvertD8x2_512",
+    "image": "Desc_InvertedRamp_DCorner_Asphalt_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_DCorner_Asphalt_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_DCorner_Asphalt_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_DCorner_Asphalt_8x4_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AspahltInvertD8x4_512",
+    "image": "Desc_InvertedRamp_DCorner_Asphalt_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_DCorner_Asphalt_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_DCorner_Asphalt_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_DCorner_Concrete_8x1_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcInvDRamp1m_512",
+    "image": "Desc_InvertedRamp_DCorner_Concrete_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_DCorner_Concrete_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_DCorner_Concrete_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_DCorner_Concrete_8x2_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcInvDRamp2m_512",
+    "image": "Desc_InvertedRamp_DCorner_Concrete_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_DCorner_Concrete_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_DCorner_Concrete_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_DCorner_Concrete_8x4_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcInvDRamp4m_512",
+    "image": "Desc_InvertedRamp_DCorner_Concrete_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_DCorner_Concrete_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_DCorner_Concrete_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_DCorner_Metal_8x1_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelInvDRamp1m_512",
+    "image": "Desc_InvertedRamp_DCorner_Metal_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_DCorner_Metal_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_DCorner_Metal_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_DCorner_Metal_8x2_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelInvDRamp2m_512",
+    "image": "Desc_InvertedRamp_DCorner_Metal_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_DCorner_Metal_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_DCorner_Metal_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_DCorner_Metal_8x4_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelInvDRamp4m_512",
+    "image": "Desc_InvertedRamp_DCorner_Metal_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_DCorner_Metal_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_DCorner_Metal_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_DCorner_Polished_8x1_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishInvDRamp1m_512",
+    "image": "Desc_InvertedRamp_DCorner_Polished_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_DCorner_Polished_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_DCorner_Polished_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_DCorner_Polished_8x2_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishInvDRamp2m_512",
+    "image": "Desc_InvertedRamp_DCorner_Polished_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_DCorner_Polished_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_DCorner_Polished_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_DCorner_Polished_8x4_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishInvDRamp4m_512",
+    "image": "Desc_InvertedRamp_DCorner_Polished_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_DCorner_Polished_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_DCorner_Polished_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_Metal_8x1_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelInvertRamp2m_512",
+    "image": "Desc_InvertedRamp_Metal_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_Metal_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_Metal_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_Metal_8x2_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelInvertRamp1m_512_",
+    "image": "Desc_InvertedRamp_Metal_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_Metal_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_Metal_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_Metal_8x4_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelInvertRamp4m_512",
+    "image": "Desc_InvertedRamp_Metal_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_Metal_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_Metal_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_Polished_8x1_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishInvertRamp1m_512",
+    "image": "Desc_InvertedRamp_Polished_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_Polished_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_Polished_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_Polished_8x2_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishInvertRamp2m_512",
+    "image": "Desc_InvertedRamp_Polished_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_Polished_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_Polished_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_Polished_8x4_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishInvertRamp4m_512",
+    "image": "Desc_InvertedRamp_Polished_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_Polished_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_Polished_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_UCorner_Asphalt_8x1_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltInvertU8x1_512",
+    "image": "Desc_InvertedRamp_UCorner_Asphalt_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_UCorner_Asphalt_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_UCorner_Asphalt_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_UCorner_Asphalt_8x2_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltInvertU8x2_512",
+    "image": "Desc_InvertedRamp_UCorner_Asphalt_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_UCorner_Asphalt_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_UCorner_Asphalt_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_UCorner_Asphalt_8x4_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltInvertU8x4_512",
+    "image": "Desc_InvertedRamp_UCorner_Asphalt_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_UCorner_Asphalt_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_UCorner_Asphalt_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_UCorner_Concrete_8x1_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcInvURamp1m_512",
+    "image": "Desc_InvertedRamp_UCorner_Concrete_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_UCorner_Concrete_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_UCorner_Concrete_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_UCorner_Concrete_8x2_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcInvURamp2m_512",
+    "image": "Desc_InvertedRamp_UCorner_Concrete_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_UCorner_Concrete_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_UCorner_Concrete_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_UCorner_Concrete_8x4_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcInvURamp4m_512",
+    "image": "Desc_InvertedRamp_UCorner_Concrete_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_UCorner_Concrete_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_UCorner_Concrete_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_UCorner_Metal_8x1_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelInvURamp1m_512",
+    "image": "Desc_InvertedRamp_UCorner_Metal_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_UCorner_Metal_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_UCorner_Metal_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_UCorner_Metal_8x2_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelInvUramp2m_512",
+    "image": "Desc_InvertedRamp_UCorner_Metal_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_UCorner_Metal_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_UCorner_Metal_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_UCorner_Metal_8x4_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelInvURamp4m_512",
+    "image": "Desc_InvertedRamp_UCorner_Metal_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_UCorner_Metal_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_UCorner_Metal_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_UCorner_Polished_8x1_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishInvURamp1m_512",
+    "image": "Desc_InvertedRamp_UCorner_Polished_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_UCorner_Polished_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_UCorner_Polished_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_UCorner_Polished_8x2_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishInvURamp2m_512",
+    "image": "Desc_InvertedRamp_UCorner_Polished_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_UCorner_Polished_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_UCorner_Polished_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_InvertedRamp_UCorner_Polished_8x4_C": {
+    "name": "",
+    "description": "Provides a flat floor to build your factory on. Buildings on top of the Foundation snap to a grid, making it easier to line them up with each other. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PolishInvURamp4m_512",
+    "image": "Desc_InvertedRamp_UCorner_Polished_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_InvertedRamp_UCorner_Polished_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_InvertedRamp_UCorner_Polished_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_JumpPadAdjustable_C": {
+    "name": "",
+    "description": "Launches pioneers for quick, vertical traversal. The launch angle can be adjusted while building. Caution: Be sure to land safely!",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_JumpPad_512",
+    "image": "Desc_JumpPadAdjustable_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_JumpPadAdjustable_C",
+    "recipes_produced_by": [
+      "Recipe_JumpPadAdjustable_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_JumpPadTilted_C": {
+    "name": "",
+    "description": "Propels you forwards through the air. Make sure you land softly.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_JumpPad_512",
+    "image": "Desc_JumpPadTilted_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_JumpPadTilted_C",
+    "recipes_produced_by": [
+      "Recipe_JumpPadTilted_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_JumpPad_C": {
+    "name": "",
+    "description": "Propels you upwards through the air. Make sure you land softly.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_JumpPad_512",
+    "image": "Desc_JumpPad_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_JumpPad_C",
+    "recipes_produced_by": [
+      "Recipe_JumpPad_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Ladder_C": {
+    "name": "",
+    "description": "Snaps to Walls and Foundations. Default height is 2 m, but it can be extended while building.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_Ladder_512",
+    "image": "Desc_Ladder_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Ladder_C",
+    "recipes_produced_by": [
+      "Recipe_Ladder_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_LandingPad_C": {
+    "name": "",
+    "description": "Generates a speed-dampening jelly. Guarantees a safe landing.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "LandingPad_512",
+    "image": "Desc_LandingPad_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_LandingPad_C",
+    "recipes_produced_by": [
+      "Recipe_UJellyLandingPad_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_LargeFan_C": {
+    "name": "",
+    "description": "Attaches to Foundations and Walls. While standard FICSIT factories circumvent the need to follow common airflow regulations, this building piece still adds to the factory ambience.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_Fan_512",
+    "image": "Desc_LargeFan_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_LargeFan_C",
+    "recipes_produced_by": [
+      "Recipe_LargeFan_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_LargeVent_C": {
+    "name": "",
+    "description": "Attaches to Foundations and Walls. While standard FICSIT factories circumvent the need to follow common airflow regulations, this building piece still adds to the factory ambience.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_Vent_512",
+    "image": "Desc_LargeVent_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_LargeVent_C",
+    "recipes_produced_by": [
+      "Recipe_LargeVent_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_LightsControlPanel_C": {
+    "name": "",
+    "description": "Sections off a series of lights, allowing them to be adjusted as a group. Controls all lights connected to the power grid via the Light Connector (yellow label). Note: Other Control Panels and Power Switches interrupt the connection.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_LightsControlPanel_512",
+    "image": "Desc_LightsControlPanel_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_LightsControlPanel_C",
+    "recipes_produced_by": [
+      "Recipe_LightsControlPanel_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_LookoutTower_C": {
+    "name": "",
+    "description": "Provides a good vantage point to facilitate factory construction.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "LookOutTower_512",
+    "image": "Desc_LookoutTower_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_LookoutTower_C",
+    "recipes_produced_by": [
+      "Recipe_LookoutTower_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Mam_C": {
+    "name": "",
+    "description": "The Molecular Analysis Machine is used to analyze new and exotic materials found on alien planets. Through the MAM, R&D will assist pioneers in turning any valuable data into usable research options and new technologies.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "MAM_512",
+    "image": "Desc_Mam_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Mam_C",
+    "recipes_produced_by": [
+      "Recipe_Mam_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_ManufacturerMk1_C": {
+    "name": "",
+    "description": "Crafts 3 or 4 parts into another part. Can be automated by feeding component parts in via Conveyor Belts connected to the input ports. The resulting parts can be automatically extracted by connecting a Conveyor Belt to the output port.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_Manufacturer_512",
+    "image": "Desc_ManufacturerMk1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_ManufacturerMk1_C",
+    "recipes_produced_by": [
+      "Recipe_ManufacturerMk1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_MinerMk1_C": {
+    "name": "",
+    "description": "Extracts solid resources from the resource node it is built on. Default extraction rate is 60 resources per minute. Extraction rate varies based on resource node purity. Outputs all extracted resources onto connected Conveyor Belts.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_MinerMk1_512",
+    "image": "Desc_MinerMk1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_MinerMk1_C",
+    "recipes_produced_by": [
+      "Recipe_MinerMk1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_MinerMk2_C": {
+    "name": "",
+    "description": "Extracts solid resources from the resource node it is built on. Default extraction rate is 120 resources per minute. Extraction rate varies based on resource node purity. Outputs all extracted resources onto connected Conveyor Belts.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_MinerMk2_512",
+    "image": "Desc_MinerMk2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_MinerMk2_C",
+    "recipes_produced_by": [
+      "Recipe_MinerMk2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_MinerMk3_C": {
+    "name": "",
+    "description": "Extracts solid resources from the resource node it is built on. Default extraction rate is 240 resources per minute. Extraction rate varies based on resource node purity. Outputs all extracted resources onto connected Conveyor Belts.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_MinerMk3_512",
+    "image": "Desc_MinerMk3_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_MinerMk3_C",
+    "recipes_produced_by": [
+      "Recipe_MinerMk3_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_OilPump_C": {
+    "name": "",
+    "description": "Extracts Crude Oil when built on an oil node. Extraction rates vary based on node purity. Default Extraction Rate: 120 m³ of oil per minute. Head Lift: 10 m (Allows fluids to be transported 10 meters upwards.)",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "OilPump_512",
+    "image": "Desc_OilPump_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_OilPump_C",
+    "recipes_produced_by": [
+      "Recipe_OilPump_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_OilRefinery_C": {
+    "name": "",
+    "description": "Refines fluid and/or solid parts into other parts. Head Lift: 10 m (Allows fluids to be transported 10 meters upwards.) Has both Conveyor Belt and Pipeline input and output ports so that a wide range of recipes can be automated.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_OilRefinery_512",
+    "image": "Desc_OilRefinery_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_OilRefinery_C",
+    "recipes_produced_by": [
+      "Recipe_OilRefinery_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Packager_C": {
+    "name": "",
+    "description": "Packages and unpackages fluids. Head Lift: 10 m (Allows fluids to be transported 10 meters upwards.) Has both Conveyor Belt and Pipeline input and output ports so that a wide range of recipes can be automated.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_Packager_512",
+    "image": "Desc_Packager_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Packager_C",
+    "recipes_produced_by": [
+      "Recipe_Packager_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PillarBase_C": {
+    "name": "",
+    "description": "Snaps to Pillars. Can be placed on surfaces like Foundations and Walls.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "Pillar_Bottom_512",
+    "image": "Desc_PillarBase_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PillarBase_C",
+    "recipes_produced_by": [
+      "Recipe_PillarBase_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PillarBase_Small_C": {
+    "name": "",
+    "description": "Snaps to Pillars. Can be placed on surfaces like Foundations and Walls.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PillarBaseSmall_512",
+    "image": "Desc_PillarBase_Small_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PillarBase_Small_C",
+    "recipes_produced_by": [
+      "Recipe_PillarBase_Small_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PillarMiddle_C": {
+    "name": "",
+    "description": "Snaps to other Pillars. Can be placed on surfaces like Foundations and Walls. Size: 4 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "Pillar_Middle_512",
+    "image": "Desc_PillarMiddle_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PillarMiddle_C",
+    "recipes_produced_by": [
+      "Recipe_PillarMiddle_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PillarMiddle_Concrete_C": {
+    "name": "",
+    "description": "Snaps to other Pillars. Can be placed on surfaces like Foundations and Walls. Size: 4 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PillarConcBig_512",
+    "image": "Desc_PillarMiddle_Concrete_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PillarMiddle_Concrete_C",
+    "recipes_produced_by": [
+      "Recipe_PillarMiddle_Concrete_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PillarMiddle_Frame_C": {
+    "name": "",
+    "description": "Snaps to other Pillars. Can be placed on surfaces like Foundations and Walls. Size: 4 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PillarFrameBig_512",
+    "image": "Desc_PillarMiddle_Frame_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PillarMiddle_Frame_C",
+    "recipes_produced_by": [
+      "Recipe_PillarMiddle_Frame_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PillarTop_C": {
+    "name": "",
+    "description": "Pillar Top",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": null,
+    "image": "Desc_PillarTop_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PillarTop_C",
+    "recipes_produced_by": [
+      "Recipe_PillarTop_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Pillar_Small_Concrete_C": {
+    "name": "",
+    "description": "Snaps to other Pillars. Can be placed on surfaces like Foundations and Walls. Size: 2 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PillarConcSmall_512",
+    "image": "Desc_Pillar_Small_Concrete_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Pillar_Small_Concrete_C",
+    "recipes_produced_by": [
+      "Recipe_Pillar_Small_Concrete_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Pillar_Small_Frame_C": {
+    "name": "",
+    "description": "Snaps to other Pillars. Can be placed on surfaces like Foundations and Walls. Size: 2 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PillarFrameSmall_512",
+    "image": "Desc_Pillar_Small_Frame_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Pillar_Small_Frame_C",
+    "recipes_produced_by": [
+      "Recipe_Pillar_Small_Frame_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Pillar_Small_Metal_C": {
+    "name": "",
+    "description": "Snaps to other Pillars. Can be placed on surfaces like Foundations and Walls. Size: 2 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PillarMetalSmall_512",
+    "image": "Desc_Pillar_Small_Metal_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Pillar_Small_Metal_C",
+    "recipes_produced_by": [
+      "Recipe_Pillar_Small_Metal_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PipeHyperStart_C": {
+    "name": "",
+    "description": "",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "HyperTubeStart_512",
+    "image": "Desc_PipeHyperStart_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": null,
+    "recipes_produced_by": [
+      "Recipe_PipeHyperStart_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_PipeHyperSupport_C": {
+    "name": "",
+    "description": "Supports Hypertubes, allowing them to stretch over longer distances.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "HyperTubePole_512",
+    "image": "Desc_PipeHyperSupport_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_PipeHyperSupport_C",
+    "recipes_produced_by": [
+      "Recipe_PipeHyperSupport_C"
+    ],
+    "recipes_consumed_by": []
+  }
+}

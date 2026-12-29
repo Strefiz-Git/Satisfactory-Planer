@@ -1,0 +1,793 @@
+{
+  "Desc_SpaceElevatorPart_11_C": {
+    "name": "Ballistic Warp Drive",
+    "description": "Project Part #11. Ship via the Space Elevator to complete phases of Project Assembly. A large amount of force is required for the Warp Drives to activate, so sticking them to rockets was the logical next step. Additionally, results improved immensely when the observers were further removed from the Warp Drives upon activation.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 2895334,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_BallisticWarpDrive_256",
+    "image": "Desc_SpaceElevatorPart_11_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_11_C/name/Ballistic+Warp+Drive",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_SpaceElevatorPart_11_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_SpaceElevatorPart_12_C": {
+    "name": "AI Expansion Server",
+    "description": "Project Part #12. Ship via the Space Elevator to complete phases of Project Assembly. Power Usage: 0-2000 MW (1000 MW average). Growth is the metric by which we measure success.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 597652,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_AIExpension_256",
+    "image": "Desc_SpaceElevatorPart_12_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_12_C/name/AI+Expansion+Server",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_SpaceElevatorPart_12_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_SpaceElevatorPart_1_C": {
+    "name": "Smart Plating",
+    "description": "Project Part #1. Ship via the Space Elevator to complete phases of Project Assembly.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 520,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_SpelevatorPart_1_256",
+    "image": "Desc_SpaceElevatorPart_1_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_1_C/name/Smart+Plating",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_SpaceElevatorPart_1_C",
+      "Recipe_Alternate_PlasticSmartPlating_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_SpaceElevatorPart_4_C"
+    ]
+  },
+  "Desc_SpaceElevatorPart_2_C": {
+    "name": "Versatile Framework",
+    "description": "Project Part #2. Ship via the Space Elevator to complete phases of Project Assembly.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 1176,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_SpelevatorPart_2_256",
+    "image": "Desc_SpaceElevatorPart_2_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_2_C/name/Versatile+Framework",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_SpaceElevatorPart_2_C",
+      "Recipe_Alternate_FlexibleFramework_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_SpaceElevatorPart_6_C"
+    ]
+  },
+  "Desc_SpaceElevatorPart_3_C": {
+    "name": "Automated Wiring",
+    "description": "Project Part #3. Ship via the Space Elevator to complete phases of Project Assembly.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 1440,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "SpelevatorPart_3_256",
+    "image": "Desc_SpaceElevatorPart_3_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_3_C/name/Automated+Wiring",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_SpaceElevatorPart_3_C",
+      "Recipe_Alternate_HighSpeedWiring_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_SpaceElevatorPart_5_C"
+    ]
+  },
+  "Desc_SpaceElevatorPart_4_C": {
+    "name": "Modular Engine",
+    "description": "Project Part #4. Ship via the Space Elevator to complete phases of Project Assembly.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 9960,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_SpelevatorPart_4_256",
+    "image": "Desc_SpaceElevatorPart_4_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_4_C/name/Modular+Engine",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_SpaceElevatorPart_4_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_SpaceElevatorPart_8_C"
+    ]
+  },
+  "Desc_SpaceElevatorPart_5_C": {
+    "name": "Adaptive Control Unit",
+    "description": "Project Part #5. Ship via the Space Elevator to complete phases of Project Assembly.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 76368,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_SpelevatorPart_5_256",
+    "image": "Desc_SpaceElevatorPart_5_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_5_C/name/Adaptive+Control+Unit",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_SpaceElevatorPart_5_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_SpaceElevatorPart_7_C"
+    ]
+  },
+  "Desc_SpaceElevatorPart_6_C": {
+    "name": "Magnetic Field Generator",
+    "description": "Project Part #7. Ship via the Space Elevator to complete phases of Project Assembly. These modular generators use superconducting magnets and vast amounts of electricity to produce a powerful and easily expandable magnetic field.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 11000,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_MagneticFieldGenerator_256",
+    "image": "Desc_SpaceElevatorPart_6_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_6_C/name/Magnetic+Field+Generator",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_SpaceElevatorPart_6_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_SpaceElevatorPart_12_C"
+    ]
+  },
+  "Desc_SpaceElevatorPart_7_C": {
+    "name": "Assembly Director System",
+    "description": "Project Part #6. Ship via the Space Elevator to complete phases of Project Assembly. This extremely fast and precise computing system is specifically designed to direct the Project Assembly: Assembly Phase.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 500176,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_AssemblyDirectorSystem_256",
+    "image": "Desc_SpaceElevatorPart_7_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_7_C/name/Assembly+Director+System",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_SpaceElevatorPart_7_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_SpaceElevatorPart_10_C"
+    ]
+  },
+  "Desc_SpaceElevatorPart_8_C": {
+    "name": "Thermal Propulsion Rocket",
+    "description": "Project Part #8. Ship via the Space Elevator to complete phases of Project Assembly. Uses extreme heat to produce the high-pressure plasma required to get Project Assembly into motion.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 728508,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_ThermalPropulsionRocket_256",
+    "image": "Desc_SpaceElevatorPart_8_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_8_C/name/Thermal+Propulsion+Rocket",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_SpaceElevatorPart_8_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_SpaceElevatorPart_11_C"
+    ]
+  },
+  "Desc_SpaceElevatorPart_9_C": {
+    "name": "Nuclear Pasta",
+    "description": "Project Part #9. Ship via the Space Elevator to complete phases of Project Assembly. Power Usage: 500-1500 MW (1000 MW average). Nuclear Pasta is extremely dense degenerate matter, formed when extreme pressure forces protons and electrons together into neutrons. It is theorized to exist naturally within the crust of neutron stars.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 538976,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_NuclearPasta_256",
+    "image": "Desc_SpaceElevatorPart_9_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpaceElevatorPart_9_C/name/Nuclear+Pasta",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_SpaceElevatorPart_9_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_SingularityCell_C"
+    ]
+  },
+  "Desc_SpikedRebar_C": {
+    "name": "Iron Rebar",
+    "description": "Can be shot using the Rebar Gun for self-defense purposes.",
+    "native_class": "FGAmmoTypeProjectile",
+    "stack_size": 100,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 8,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_Rebar_256",
+    "image": "Desc_SpikedRebar_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SpikedRebar_C/name/Iron+Rebar",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_SpikedRebar_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_Rebar_Stunshot_C",
+      "Recipe_Rebar_Spreadshot_C",
+      "Recipe_Rebar_Explosive_C"
+    ]
+  },
+  "Desc_Stator_C": {
+    "name": "Stator",
+    "description": "Used for crafting. The static parts of a motor.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 100,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 240,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_Stator_256",
+    "image": "Desc_Stator_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Stator_C/name/Stator",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_Stator_C",
+      "Recipe_Alternate_Stator_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_Motor_C",
+      "Recipe_SpaceElevatorPart_3_C",
+      "Recipe_ElectromagneticControlRod_C",
+      "Recipe_FluidTruckStation_C",
+      "Recipe_Alternate_Motor_1_C",
+      "Recipe_Alternate_ElectromagneticControlRod_1_C",
+      "Recipe_Alternate_TurboPressureMotor_C",
+      "Recipe_Alternate_HighSpeedWiring_C"
+    ]
+  },
+  "Desc_SteelIngot_C": {
+    "name": "Steel Ingot",
+    "description": "Smelted from a combination of Iron Ore and Coal. Can be made into several parts used in building construction.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 100,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 8,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_SteelIngot_256",
+    "image": "Desc_SteelIngot_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SteelIngot_C/name/Steel+Ingot",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_IngotSteel_C",
+      "Recipe_Alternate_IngotSteel_2_C",
+      "Recipe_Alternate_IngotSteel_1_C",
+      "Recipe_Alternate_CokeSteelIngot_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_SteelBeam_C",
+      "Recipe_SteelPipe_C",
+      "Recipe_Alternate_SteelPipe_Molded_C",
+      "Recipe_Alternate_SteelCastedPlate_C",
+      "Recipe_Alternate_SteelBeam_Molded_C",
+      "Recipe_Alternate_SteelRod_C",
+      "Recipe_Alternate_SteelCanister_C"
+    ]
+  },
+  "Desc_SteelPipe_C": {
+    "name": "Steel Pipe",
+    "description": "Primarily used when constructing slightly more advanced buildings.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 200,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 24,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_SteelPipe_256",
+    "image": "Desc_SteelPipe_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SteelPipe_C/name/Steel+Pipe",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_SteelPipe_C",
+      "Recipe_Alternate_SteelPipe_Molded_C",
+      "Recipe_Alternate_SteelPipe_Iron_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_OilRefinery_C",
+      "Recipe_PowerPoleWallDoubleMk3_C",
+      "Recipe_PowerPoleWallMk3_C",
+      "Recipe_PipeHyperStart_C",
+      "Recipe_HyperTubeTJunction_C",
+      "Recipe_PipeHyper_C",
+      "Recipe_PowerPoleMk3_C",
+      "Recipe_Stator_C",
+      "Recipe_MinerMk2_C",
+      "Recipe_Nobelisk_C",
+      "Recipe_SAMFluctuator_C",
+      "Recipe_MinerMk3_C",
+      "Recipe_ModularFrameHeavy_C",
+      "Recipe_Rebar_Explosive_C",
+      "Recipe_Gasmask_C",
+      "Recipe_SpaceRifleMk1_C",
+      "Recipe_Explorer_C",
+      "Recipe_PortalPotty_C",
+      "Recipe_RailroadPathSignal_C",
+      "Recipe_RailroadBlockSignal_C",
+      "Recipe_RailroadTrack_C",
+      "Recipe_RailroadEndStop_C",
+      "Recipe_FreightWagon_C",
+      "Recipe_Locomotive_C",
+      "Recipe_JetPack_C",
+      "Recipe_StorageContainerMk2_C",
+      "Recipe_Alternate_Stator_C",
+      "Recipe_Alternate_Rotor_C",
+      "Recipe_Alternate_EncasedIndustrialBeam_C",
+      "Recipe_Alternate_ModularFrame_C",
+      "Recipe_Alternate_ModularFrameHeavy_C",
+      "Recipe_Alternate_AutomatedMiner_C"
+    ]
+  },
+  "Desc_SteelPlateReinforced_C": {
+    "name": "Encased Industrial Beam",
+    "description": "Simultaneously utilizes the compressive strength of concrete and the tensile strength of steel. Mostly used as a stable base for constructing buildings.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 100,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 528,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_EncasedSteelBeam_256",
+    "image": "Desc_SteelPlateReinforced_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SteelPlateReinforced_C/name/Encased+Industrial+Beam",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_EncasedIndustrialBeam_C",
+      "Recipe_Alternate_EncasedIndustrialBeam_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_OilRefinery_C",
+      "Recipe_OilPump_C",
+      "Recipe_PipeHyperStart_C",
+      "Recipe_HyperTubeJunction_C",
+      "Recipe_HyperTubeTJunction_C",
+      "Recipe_MinerMk2_C",
+      "Recipe_FloodlightPole_C",
+      "Recipe_FloodlightWall_C",
+      "Recipe_StandaloneWidgetSign_Huge_C",
+      "Recipe_StandaloneWidgetSign_Large_C",
+      "Recipe_NuclearFuelRod_C",
+      "Recipe_ModularFrameHeavy_C",
+      "Recipe_AlienPowerBuilding_C",
+      "Recipe_RailroadEndStop_C",
+      "Recipe_TrainStation_C",
+      "Recipe_TrainDockingStation_C",
+      "Recipe_TrainDockingStationLiquid_C",
+      "Recipe_TrainPlatformEmpty_C",
+      "Recipe_TrainPlatformEmpty_02_C",
+      "Recipe_FluidTruck_C",
+      "Recipe_Truck_C",
+      "Recipe_ConveyorLiftMk4_C",
+      "Recipe_ConveyorBeltMk4_C",
+      "Recipe_GeneratorFuel_C",
+      "Recipe_IndustrialTank_C",
+      "Recipe_PowerStorageMk1_C",
+      "Recipe_Alternate_ModularFrameHeavy_C",
+      "Recipe_Alternate_HeavyFlexibleFrame_C"
+    ]
+  },
+  "Desc_SteelPlate_C": {
+    "name": "Steel Beam",
+    "description": "Primarily used when constructing slightly more advanced buildings.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 200,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 64,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_SteelBeam_256",
+    "image": "Desc_SteelPlate_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SteelPlate_C/name/Steel+Beam",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_SteelBeam_C",
+      "Recipe_Alternate_SteelBeam_Molded_C",
+      "Recipe_Alternate_SteelBeam_Aluminum_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_SpaceElevatorPart_2_C",
+      "Recipe_BigGarageDoor_16x8_Steel_C",
+      "Recipe_Flat_Frame_01_C",
+      "Recipe_Foundation_Frame_01_C",
+      "Recipe_FoundationGlass_01_C",
+      "Recipe_Ramp_Frame_01_C",
+      "Recipe_Ramp_Frame_Inverted_01_C",
+      "Recipe_Wall_Frame_01_C",
+      "Recipe_Valve_C",
+      "Recipe_HyperTubeJunction_C",
+      "Recipe_EncasedIndustrialBeam_C",
+      "Recipe_CeilingLight_C",
+      "Recipe_ElevatorFloorStop_C",
+      "Recipe_Elevator_C",
+      "Recipe_Wall_Window_Thin_8x4_01_C",
+      "Recipe_Wall_Window_Thin_8x4_02_C",
+      "Recipe_Wall_Window_8x4_05_C",
+      "Recipe_Wall_Window_8x4_06_C",
+      "Recipe_Wall_Window_8x4_07_C",
+      "Recipe_Pillar_Small_Frame_C",
+      "Recipe_PillarMiddle_Frame_C",
+      "Recipe_Beam_Cable_C",
+      "Recipe_Beam_Cable_Cluster_C",
+      "Recipe_Beam_Cross_C",
+      "Recipe_Beam_H_C",
+      "Recipe_Beam_Shelf_C",
+      "Recipe_Beam_C",
+      "Recipe_Beam_Painted_C",
+      "Recipe_PlutoniumFuelRod_C",
+      "Recipe_FrackingExtractor_C",
+      "Recipe_Packager_C",
+      "Recipe_NobeliskDetonator_C",
+      "Recipe_PriorityPowerSwitch_C",
+      "Recipe_PowerSwitch_C",
+      "Recipe_RailroadTrack_C",
+      "Recipe_FreightWagon_C",
+      "Recipe_ConveyorLiftMk3_C",
+      "Recipe_StorageContainerMk2_C",
+      "Recipe_ConveyorBeltMk3_C",
+      "Recipe_BlueprintDesigner_C",
+      "Recipe_PowerTower_C",
+      "Recipe_PowerTowerPlatform_C",
+      "Recipe_Alternate_Screw_2_C",
+      "Recipe_Alternate_FlexibleFramework_C"
+    ]
+  },
+  "Desc_Stone_C": {
+    "name": "Limestone",
+    "description": "Used for crafting. A basic resource primarily used for stable Foundations.",
+    "native_class": "FGResourceDescriptor",
+    "stack_size": 100,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 2,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "Stone_256",
+    "image": "Desc_Stone_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Stone_C/name/Limestone",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_Limestone_Sulfur_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_Concrete_C",
+      "Recipe_Coal_Limestone_C",
+      "Recipe_Iron_Limestone_C",
+      "Recipe_Alternate_Silica_C",
+      "Recipe_Alternate_Concrete_C",
+      "Recipe_Alternate_Silica_Distilled_C",
+      "Recipe_Alternate_IronIngot_Basic_C",
+      "Recipe_Alternate_WetConcrete_C",
+      "Recipe_Alternate_RubberConcrete_C",
+      "Recipe_Alternate_Diamond_Cloudy_C"
+    ]
+  },
+  "Desc_Sulfur_C": {
+    "name": "Sulfur",
+    "description": "Primarily used to produce Black Powder.",
+    "native_class": "FGResourceDescriptor",
+    "stack_size": 100,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 11,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "Sulfur_256",
+    "image": "Desc_Sulfur_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Sulfur_C/name/Sulfur",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_Sulfur_Coal_C",
+      "Recipe_Sulfur_Iron_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_Copper_Sulfur_C",
+      "Recipe_Limestone_Sulfur_C",
+      "Recipe_Alternate_EnrichedCoal_C",
+      "Recipe_Gunpowder_C",
+      "Recipe_SulfuricAcid_C",
+      "Recipe_Alternate_UraniumCell_1_C",
+      "Recipe_Alternate_Gunpowder_1_C",
+      "Recipe_Alternate_TurboBlendFuel_C",
+      "Recipe_Alternate_ClassicBattery_C",
+      "Recipe_Alternate_RocketFuel_Nitro_C"
+    ]
+  },
+  "Desc_SulfuricAcid_C": {
+    "name": "Sulfuric Acid",
+    "description": "Produced by combining Sulfur and Water in a complex reaction. Primarily used in refinement processes and Battery production.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 50000,
+    "form": "RF_LIQUID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 16,
+    "fluid_color": "(B=0,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_LiquidSulfuricAcid_Pipe_256",
+    "image": "Desc_SulfuricAcid_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_SulfuricAcid_C/name/Sulfuric+Acid",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_UraniumCell_C",
+      "Recipe_SulfuricAcid_C",
+      "Recipe_UnpackageSulfuricAcid_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_NonFissileUranium_C",
+      "Recipe_UraniumCell_C",
+      "Recipe_Battery_C",
+      "Recipe_PackagedSulfuricAcid_C",
+      "Recipe_Alternate_IronIngot_Leached_C",
+      "Recipe_Alternate_CopperIngot_Leached_C",
+      "Recipe_Alternate_CateriumIngot_Leached_C",
+      "Recipe_Alternate_InstantScrap_C",
+      "Recipe_Alternate_FertileUranium_C"
+    ]
+  },
+  "Desc_TemporalProcessor_C": {
+    "name": "Neural-Quantum Processor",
+    "description": "The Neural-Quantum Processor utilizes a combination of neural network architecture and quantum computing techniques to achieve unprecedented performance. This technology has enabled some of FICSIT's biggest advancements in artificial intelligence and relativistic engineering.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 100,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 248034,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_TemporalProcessor_256",
+    "image": "Desc_TemporalProcessor_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_TemporalProcessor_C/name/Neural-Quantum+Processor",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_TemporalProcessor_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_SpaceElevatorPart_12_C",
+      "Recipe_BlueprintDesigner_Mk3_C"
+    ]
+  },
+  "Desc_TimeCrystal_C": {
+    "name": "Time Crystal",
+    "description": "Time Crystals are Diamonds that have been reconfigured on a sub-atomic level in the Converter to retain a time-periodic self-organizing structure. This allows them to be used in the development of quantum processing and storage technologies.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 200,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 960,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_ExoticMatter_256",
+    "image": "Desc_TimeCrystal_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_TimeCrystal_C/name/Time+Crystal",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_TimeCrystal_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_SyntheticPowerShard_C",
+      "Recipe_TemporalProcessor_C",
+      "Recipe_QuantumEncoder_C",
+      "Recipe_ConveyorLiftMk6_C",
+      "Recipe_ConveyorBeltMk6_C",
+      "Recipe_BlueprintDesigner_Mk3_C",
+      "Recipe_Alternate_DarkMatter_Trap_C"
+    ]
+  },
+  "Desc_TurboFuel_C": {
+    "name": "Packaged Turbofuel",
+    "description": "Turbofuel, packaged for alternative transport. Can be used as fuel for vehicles and the Jetpack.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 100,
+    "form": "RF_SOLID",
+    "energy_value": 2000,
+    "radioactive_decay": 0,
+    "sink_points": 570,
+    "fluid_color": "(B=46,G=41,R=212,A=255)",
+    "icon_texture": "IconDesc_TurboFuel_256",
+    "image": "Desc_TurboFuel_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_TurboFuel_C/name/Packaged+Turbofuel",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_PackagedTurboFuel_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_UnpackageTurboFuel_C",
+      "Recipe_CartridgeChaos_Packaged_C",
+      "Recipe_Alternate_Diamond_Turbo_C"
+    ]
+  },
+  "Desc_UraniumCell_C": {
+    "name": "Encased Uranium Cell",
+    "description": "Used to produce Uranium Fuel Rods for Nuclear Power production. Made from Uranium Ore. Caution: Mildly Radioactive.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 200,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0.5,
+    "sink_points": 147,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_NuclearCell_256",
+    "image": "Desc_UraniumCell_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_UraniumCell_C/name/Encased+Uranium+Cell",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_UraniumCell_C",
+      "Recipe_Alternate_UraniumCell_1_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_NuclearFuelRod_C",
+      "Recipe_NobeliskNuke_C",
+      "Recipe_Alternate_NuclearFuelRod_1_C"
+    ]
+  },
+  "Desc_Water_C": {
+    "name": "Water",
+    "description": "It's water.",
+    "native_class": "FGResourceDescriptor",
+    "stack_size": 50000,
+    "form": "RF_LIQUID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 5,
+    "fluid_color": "(B=212,G=176,R=122,A=0)",
+    "icon_texture": "LiquidWater_Pipe_256",
+    "image": "Desc_Water_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Water_C/name/Water",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_NonFissileUranium_C",
+      "Recipe_AluminumScrap_C",
+      "Recipe_UnpackageWater_C",
+      "Recipe_Battery_C",
+      "Recipe_Alternate_Silica_Distilled_C",
+      "Recipe_Alternate_InstantScrap_C",
+      "Recipe_Alternate_FertileUranium_C",
+      "Recipe_Alternate_ElectroAluminumScrap_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_ResidualRubber_C",
+      "Recipe_ResidualPlastic_C",
+      "Recipe_NitricAcid_C",
+      "Recipe_SpaceElevatorPart_10_C",
+      "Recipe_CoolingSystem_C",
+      "Recipe_AluminaSolution_C",
+      "Recipe_LiquidBiofuel_C",
+      "Recipe_PackagedWater_C",
+      "Recipe_Alternate_PolyesterFabric_C",
+      "Recipe_SulfuricAcid_C",
+      "Recipe_Alternate_Silica_Distilled_C",
+      "Recipe_Alternate_SloppyAlumina_C",
+      "Recipe_Alternate_InstantScrap_C",
+      "Recipe_Alternate_DilutedFuel_C",
+      "Recipe_Alternate_WetConcrete_C",
+      "Recipe_Alternate_SteamedCopperSheet_C",
+      "Recipe_Alternate_PureQuartzCrystal_C",
+      "Recipe_Alternate_PureIronIngot_C",
+      "Recipe_Alternate_PureCopperIngot_C",
+      "Recipe_Alternate_PureCateriumIngot_C"
+    ]
+  },
+  "Desc_Wire_C": {
+    "name": "Wire",
+    "description": "Used for crafting. One of the most basic parts.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 500,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 6,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_Wire_256",
+    "image": "Desc_Wire_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Wire_C/name/Wire",
+    "site_category": "items",
+    "recipes_produced_by": [
+      "Recipe_Wire_C",
+      "Recipe_Alternate_Wire_2_C",
+      "Recipe_Alternate_Wire_1_C",
+      "Recipe_Alternate_FusedWire_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_XenoZapper_C",
+      "Recipe_PowerPoleWall_C",
+      "Recipe_PowerPoleMk1_C",
+      "Recipe_Cable_C",
+      "Recipe_GeneratorBiomass_Automated_C",
+      "Recipe_SpaceElevator_C",
+      "Recipe_SmelterBasicMk1_C",
+      "Recipe_PowerPoleWallDouble_C",
+      "Recipe_Stator_C",
+      "Recipe_StreetLight_C",
+      "Recipe_CeilingLight_C",
+      "Recipe_SAMFluctuator_C",
+      "Recipe_GeneratorGeoThermal_C",
+      "Recipe_CentralStorage_C",
+      "Recipe_TrainStation_C",
+      "Recipe_TrainDockingStation_C",
+      "Recipe_TrainDockingStationLiquid_C",
+      "Recipe_Locomotive_C",
+      "Recipe_JetPack_C",
+      "Recipe_PowerTower_C",
+      "Recipe_PowerTowerPlatform_C",
+      "Recipe_PowerStorageMk1_C",
+      "Recipe_XenoBasher_C",
+      "Recipe_ObjectScanner_C",
+      "Recipe_Mam_C",
+      "Recipe_Alternate_Rotor_C",
+      "Recipe_Alternate_ReinforcedIronPlate_2_C",
+      "Recipe_Alternate_Cable_1_C",
+      "Recipe_Alternate_SuperStateComputer_C",
+      "Recipe_Alternate_ClassicBattery_C",
+      "Recipe_Alternate_HighSpeedWiring_C",
+      "Recipe_Alternate_CoatedCable_C"
+    ]
+  },
+  "Desc_Wood_C": {
+    "name": "Wood",
+    "description": "Primarily used as fuel. Biomass Burners and vehicles can use Wood for power.",
+    "native_class": "FGItemDescriptorBiomass",
+    "stack_size": 200,
+    "form": "RF_SOLID",
+    "energy_value": 100,
+    "radioactive_decay": 0,
+    "sink_points": 30,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_Wood_256",
+    "image": "Desc_Wood_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/items/detail/id/Desc_Wood_C/name/Wood",
+    "site_category": "items",
+    "recipes_produced_by": [],
+    "recipes_consumed_by": [
+      "Recipe_Biomass_Wood_C",
+      "Recipe_Alternate_Coal_1_C"
+    ]
+  }
+}

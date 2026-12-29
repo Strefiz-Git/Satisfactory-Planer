@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T12:20:08",
+  "generated_at": "2026-12-29T12:25:30",
   "game_version": "1.2.6",
   "game_build": "++FactoryGame+rel-main-1.2.6-CL-588266",
   "docs_source": "D:\\SteamLibrary\\steamapps\\common\\Satisfactory\\CommunityResources\\Docs\\en-US.json",
@@ -12,11 +12,12 @@
     "buildings": 540,
     "schematics": 574,
     "site_entries": 783,
-    "mapped_images": 781,
-    "missing_images": 556
+    "mapped_images": 1290,
+    "missing_images": 1290
   },
   "notes": [
     "per_min calculado a 100% de clock e velocidade base da maquina; overclock, somersloops e potencia variavel nao estao incluidos.",
-    "size e ports vem de satisfactory-calculator.com quando disponivel; Docs.json nao contem dimensoes nem posicoes das portas."
+    "size e ports vem de satisfactory-calculator.com quando disponivel; Docs.json nao contem dimensoes nem posicoes das portas.",
+    "Dados fragmentados: ver data/index.json e <colecao>/index.json; icones obtidos por extracao do jogo com FModel (sem downloads do CDN)."
   ]
 }

@@ -1,0 +1,511 @@
+{
+  "Build_CandyCaneDecor_C": {
+    "name": "FICSMAS Candy Cane",
+    "description": "",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": null,
+    "image": "Build_CandyCaneDecor_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-building/id/Build_CandyCaneDecor_C/name/FICSMAS+Candy+Cane",
+    "site_category": "ficsmas",
+    "building": null,
+    "recipes_produced_by": [],
+    "recipes_consumed_by": []
+  },
+  "Build_Snowman_C": {
+    "name": "FICSMAS Snowman",
+    "description": "",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": null,
+    "image": "Build_Snowman_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-building/id/Build_Snowman_C/name/FICSMAS+Snowman",
+    "site_category": "ficsmas",
+    "building": null,
+    "recipes_produced_by": [],
+    "recipes_consumed_by": []
+  },
+  "Build_WreathDecor_C": {
+    "name": "FICSMAS Decoration",
+    "description": "",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": null,
+    "image": "Build_WreathDecor_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-building/id/Build_WreathDecor_C/name/FICSMAS+Decoration",
+    "site_category": "ficsmas",
+    "building": null,
+    "recipes_produced_by": [],
+    "recipes_consumed_by": []
+  },
+  "Build_XmassTree_C": {
+    "name": "Giant FICSMAS Tree",
+    "description": "",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": null,
+    "image": "Build_XmassTree_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-building/id/Build_XmassTree_C/name/Giant+FICSMAS+Tree",
+    "site_category": "ficsmas",
+    "building": null,
+    "recipes_produced_by": [],
+    "recipes_consumed_by": []
+  },
+  "Desc_CandyCane_C": {
+    "name": "Candy Cane",
+    "description": "A delicious Candy Cane to be enjoyed during the FICSMAS Holidays. *Disclaimer: Not for human consumption...",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 100,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 6,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_CanePart_256",
+    "image": "Desc_CandyCane_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_CandyCane_C/name/Candy+Cane",
+    "site_category": "ficsmas",
+    "recipes_produced_by": [
+      "Recipe_CandyCane_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_XmasStar_C",
+      "Recipe_SnowDispenser_C",
+      "Recipe_Snowman_C",
+      "Recipe_CandyCaneDecor_C",
+      "Recipe_CandyCaneBasher_C",
+      "Recipe_Fireworks_01_C"
+    ]
+  },
+  "Desc_Fireworks_Projectile_01_C": {
+    "name": "Sweet Fireworks",
+    "description": "Has the minimum safety requirements.",
+    "native_class": "FGAmmoTypeProjectile",
+    "stack_size": 100,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 60,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_Fireworks_01_512",
+    "image": "Desc_Fireworks_Projectile_01_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_Fireworks_Projectile_01_C/name/Sweet+Fireworks",
+    "site_category": "ficsmas",
+    "recipes_produced_by": [
+      "Recipe_Fireworks_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Fireworks_Projectile_02_C": {
+    "name": "Fancy Fireworks",
+    "description": "Poses acceptable amount of risk to pioneers.",
+    "native_class": "FGAmmoTypeProjectile",
+    "stack_size": 100,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 40,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_Fireworks_02_512",
+    "image": "Desc_Fireworks_Projectile_02_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_Fireworks_Projectile_02_C/name/Fancy+Fireworks",
+    "site_category": "ficsmas",
+    "recipes_produced_by": [
+      "Recipe_Fireworks_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Fireworks_Projectile_03_C": {
+    "name": "Sparkly Fireworks",
+    "description": "Keep away from easily distracted pioneers.",
+    "native_class": "FGAmmoTypeProjectile",
+    "stack_size": 100,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 32,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_Fireworks_03_512",
+    "image": "Desc_Fireworks_Projectile_03_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_Fireworks_Projectile_03_C/name/Sparkly+Fireworks",
+    "site_category": "ficsmas",
+    "recipes_produced_by": [
+      "Recipe_Fireworks_03_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Gift_C": {
+    "name": "FICSMAS Gift",
+    "description": "Gifts that have inexplicably fallen from the sky or spawned from a FICSMAS Gift Tree. Don’t question it—they’re used to produce FICSMAS buildings and parts. These Gifts are part of the FICSMAS Event, like the calendar in the HUB.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 200,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 1,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_Gift_256",
+    "image": "Desc_Gift_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_Gift_C/name/FICSMAS+Gift",
+    "site_category": "ficsmas",
+    "recipes_produced_by": [],
+    "recipes_consumed_by": [
+      "Recipe_XmasDataCartridge4_C",
+      "Recipe_XmasDataCartridge3_C",
+      "Recipe_XmasBall1_C",
+      "Recipe_XmasBall2_C",
+      "Recipe_XmasDataCartridge2_C",
+      "Recipe_TreeGiftProducer_C",
+      "Recipe_Snow_C",
+      "Recipe_XmasBranch_C",
+      "Recipe_XmasDataCartridge1_C",
+      "Recipe_XmasBow_C",
+      "Recipe_CandyCane_C",
+      "Recipe_CandyCaneBasher_C"
+    ]
+  },
+  "Desc_Snow_C": {
+    "name": "FICSMAS Actual Snow",
+    "description": "This Actual Snow is made from several chemical elements and experiences 100% like naturally occuring snow after extensive user testing.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 500,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 5,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_Snow_256",
+    "image": "Desc_Snow_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_Snow_C/name/FICSMAS+Actual+Snow",
+    "site_category": "ficsmas",
+    "recipes_produced_by": [
+      "Recipe_Snow_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_Snowball_C",
+      "Recipe_SnowDispenser_C",
+      "Recipe_SnowCannon_C",
+      "Recipe_Snowman_C",
+      "Recipe_Fireworks_03_C"
+    ]
+  },
+  "Desc_SnowballProjectile_C": {
+    "name": "Snowball",
+    "description": "Compressed dihydrogen monoxide crystals for weaponized fun!",
+    "native_class": "FGAmmoTypeProjectile",
+    "stack_size": 100,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 30,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_SnowballProjectile_256",
+    "image": "Desc_SnowballProjectile_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_SnowballProjectile_C/name/Snowball",
+    "site_category": "ficsmas",
+    "recipes_produced_by": [
+      "Recipe_Snowball_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_XmasBall1_C": {
+    "name": "Red FICSMAS Ornament",
+    "description": "An ornament for making FICSMAS Decorations. An acceptable red.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 200,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 2,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_XmasBall_Red_256",
+    "image": "Desc_XmasBall1_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasBall1_C/name/Red+FICSMAS+Ornament",
+    "site_category": "ficsmas",
+    "recipes_produced_by": [
+      "Recipe_XmasBall1_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_XmasBall3_C",
+      "Recipe_TreeGiftProducer_C",
+      "Recipe_Snowman_C"
+    ]
+  },
+  "Desc_XmasBall2_C": {
+    "name": "Blue FICSMAS Ornament",
+    "description": "An ornament for making FICSMAS Decorations. A mildly pleasing blue.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 200,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 1,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_XmasBall_Blue_256",
+    "image": "Desc_XmasBall2_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasBall2_C/name/Blue+FICSMAS+Ornament",
+    "site_category": "ficsmas",
+    "recipes_produced_by": [
+      "Recipe_XmasBall2_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_XmasBall4_C",
+      "Recipe_TreeGiftProducer_C",
+      "Recipe_Snowman_C"
+    ]
+  },
+  "Desc_XmasBall3_C": {
+    "name": "Copper FICSMAS Ornament",
+    "description": "An ornament for making FICSMAS Decorations. A slightly dignified copper.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 100,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 32,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_XmasBall_Yellow_256",
+    "image": "Desc_XmasBall3_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasBall3_C/name/Copper+FICSMAS+Ornament",
+    "site_category": "ficsmas",
+    "recipes_produced_by": [
+      "Recipe_XmasBall3_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_SnowCannon_C",
+      "Recipe_XmasBallCluster_C"
+    ]
+  },
+  "Desc_XmasBall4_C": {
+    "name": "Iron FICSMAS Ornament",
+    "description": "An ornament for making FICSMAS Decorations. An okay iron.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 100,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 18,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_XmasBall_Silver_256",
+    "image": "Desc_XmasBall4_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasBall4_C/name/Iron+FICSMAS+Ornament",
+    "site_category": "ficsmas",
+    "recipes_produced_by": [
+      "Recipe_XmasBall4_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_SnowDispenser_C",
+      "Recipe_XmasBallCluster_C"
+    ]
+  },
+  "Desc_XmasBallCluster_C": {
+    "name": "FICSMAS Ornament Bundle",
+    "description": "A collection of FICSMAS ornaments and also an eyesore.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 100,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 100,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_Balls_256",
+    "image": "Desc_XmasBallCluster_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasBallCluster_C/name/FICSMAS+Ornament+Bundle",
+    "site_category": "ficsmas",
+    "recipes_produced_by": [
+      "Recipe_XmasBallCluster_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_XmasWreath_C",
+      "Recipe_xmassLights_C"
+    ]
+  },
+  "Desc_XmasBow_C": {
+    "name": "FICSMAS Bow",
+    "description": "A fancy bow. Not for wearing, eating, admiring, Lizard Doggos, humans, aliens, or anything not related to FICSMAS factory production.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 100,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 4,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_Bow_256",
+    "image": "Desc_XmasBow_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasBow_C/name/FICSMAS+Bow",
+    "site_category": "ficsmas",
+    "recipes_produced_by": [
+      "Recipe_XmasBow_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_WreathDecor_C",
+      "Recipe_SnowCannon_C",
+      "Recipe_Snowman_C",
+      "Recipe_CandyCaneDecor_C",
+      "Recipe_Fireworks_02_C"
+    ]
+  },
+  "Desc_XmasBranch_C": {
+    "name": "FICSMAS Tree Branch",
+    "description": "This FICSMAS Tree Branch is very different from regular tree branches: it's used to produce parts and buildings during the FICSMAS event, rather than for combustion.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 500,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 2,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_Branch_256",
+    "image": "Desc_XmasBranch_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasBranch_C/name/FICSMAS+Tree+Branch",
+    "site_category": "ficsmas",
+    "recipes_produced_by": [
+      "Recipe_XmasBranch_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_XmasWreath_C",
+      "Recipe_TreeGiftProducer_C",
+      "Recipe_XMassTree_C",
+      "Recipe_Fireworks_01_C",
+      "Recipe_Fireworks_02_C",
+      "Recipe_Fireworks_03_C"
+    ]
+  },
+  "Desc_XmasDataCartridge1_C": {
+    "name": "FICSMAS Data Cartridge Day 1",
+    "description": "FICSMAS Data Cartridge Day 1, used to progress FICSMAS MAM research.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 1,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_FICSMAS_Cartridge_256",
+    "image": "Desc_XmasDataCartridge1_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasDataCartridge1_C/name/FICSMAS+Data+Cartridge+Day+1",
+    "site_category": "ficsmas",
+    "recipes_produced_by": [
+      "Recipe_XmasDataCartridge1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_XmasDataCartridge2_C": {
+    "name": "FICSMAS Data Cartridge Day 4",
+    "description": "FICSMAS Data Cartridge Day 4, used to progress FICSMAS MAM research.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 1,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_FICSMAS_Cartridge_256",
+    "image": "Desc_XmasDataCartridge2_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasDataCartridge2_C/name/FICSMAS+Data+Cartridge+Day+4",
+    "site_category": "ficsmas",
+    "recipes_produced_by": [
+      "Recipe_XmasDataCartridge2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_XmasDataCartridge3_C": {
+    "name": "FICSMAS Data Cartridge Day 8",
+    "description": "FICSMAS Data Cartridge Day 8, used to progress FICSMAS MAM research.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 1,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_FICSMAS_Cartridge_256",
+    "image": "Desc_XmasDataCartridge3_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasDataCartridge3_C/name/FICSMAS+Data+Cartridge+Day+8",
+    "site_category": "ficsmas",
+    "recipes_produced_by": [
+      "Recipe_XmasDataCartridge3_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_XmasDataCartridge4_C": {
+    "name": "FICSMAS Data Cartridge Day 14",
+    "description": "FICSMAS Data Cartridge Day 14, used to progress FICSMAS MAM research.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 1,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_FICSMAS_Cartridge_256",
+    "image": "Desc_XmasDataCartridge4_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasDataCartridge4_C/name/FICSMAS+Data+Cartridge+Day+14",
+    "site_category": "ficsmas",
+    "recipes_produced_by": [
+      "Recipe_XmasDataCartridge4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_XmasStar_C": {
+    "name": "FICSMAS Wonder Star",
+    "description": "A symbol of appreciation for all the hard work FICSIT has done for its employees. It seems to have an aura of gratitude. Seeing this also means the seasonal event is nearly done, and we can finally get back to Saving The Day.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 6540,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_Star_256",
+    "image": "Desc_XmasStar_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasStar_C/name/FICSMAS+Wonder+Star",
+    "site_category": "ficsmas",
+    "recipes_produced_by": [
+      "Recipe_XmasStar_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_XmasWreath_C": {
+    "name": "FICSMAS Wreath",
+    "description": "FICSIT's newest holiday innovation: decorations that can be turned into decorations! Efficiency and waste-conscious design at its best.",
+    "native_class": "FGItemDescriptor",
+    "stack_size": 50,
+    "form": "RF_SOLID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 630,
+    "fluid_color": "(B=255,G=255,R=255,A=0)",
+    "icon_texture": "IconDesc_WreathNoBow_256",
+    "image": "Desc_XmasWreath_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/ficsmas/detail-item/id/Desc_XmasWreath_C/name/FICSMAS+Wreath",
+    "site_category": "ficsmas",
+    "recipes_produced_by": [
+      "Recipe_XmasWreath_C"
+    ],
+    "recipes_consumed_by": [
+      "Recipe_XmasStar_C",
+      "Recipe_WreathDecor_C"
+    ]
+  }
+}

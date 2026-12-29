@@ -1,0 +1,1802 @@
+{
+  "Desc_Roof_Metal_InCorner_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoofMetalIn_01_512",
+    "image": "Desc_Roof_Metal_InCorner_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Metal_InCorner_01_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Metal_InCorner_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Metal_InCorner_02_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoofMetalIn_02_512",
+    "image": "Desc_Roof_Metal_InCorner_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Metal_InCorner_02_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Metal_InCorner_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Metal_InCorner_03_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoofMetalIn_03_512",
+    "image": "Desc_Roof_Metal_InCorner_03_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Metal_InCorner_03_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Metal_InCorner_03_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Metal_OutCorner_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoofMetalOut_01_512",
+    "image": "Desc_Roof_Metal_OutCorner_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Metal_OutCorner_01_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Metal_OutCorner_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Metal_OutCorner_02_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoofMetalOut_02_512",
+    "image": "Desc_Roof_Metal_OutCorner_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Metal_OutCorner_02_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Metal_OutCorner_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Metal_OutCorner_03_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoofMetalOut_03_512",
+    "image": "Desc_Roof_Metal_OutCorner_03_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Metal_OutCorner_03_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Metal_OutCorner_03_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Orange_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x flat",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitRoofFlat_512",
+    "image": "Desc_Roof_Orange_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Orange_01_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Orange_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Orange_02_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitRoof1m_512",
+    "image": "Desc_Roof_Orange_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Orange_02_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Orange_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Orange_03_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitRoof2m_512",
+    "image": "Desc_Roof_Orange_03_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Orange_03_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Orange_03_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Orange_04_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitRoof4m_512",
+    "image": "Desc_Roof_Orange_04_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Orange_04_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Orange_04_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Orange_InCorner_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoofFicsitIn_01_512",
+    "image": "Desc_Roof_Orange_InCorner_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Orange_InCorner_01_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Orange_InCorner_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Orange_InCorner_02_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoofFicsitIn_02_512",
+    "image": "Desc_Roof_Orange_InCorner_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Orange_InCorner_02_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Orange_InCorner_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Orange_InCorner_03_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoofFicsitIn_03_512",
+    "image": "Desc_Roof_Orange_InCorner_03_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Orange_InCorner_03_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Orange_InCorner_03_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Orange_OutCorner_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitRoofOut_01_512",
+    "image": "Desc_Roof_Orange_OutCorner_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Orange_OutCorner_01_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Orange_OutCorner_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Orange_OutCorner_02_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitRoofOut_02_512",
+    "image": "Desc_Roof_Orange_OutCorner_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Orange_OutCorner_02_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Orange_OutCorner_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Orange_OutCorner_03_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitRoofOut_03_512",
+    "image": "Desc_Roof_Orange_OutCorner_03_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Orange_OutCorner_03_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Orange_OutCorner_03_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Tar_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x flat",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_TarRoofFlat_512",
+    "image": "Desc_Roof_Tar_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Tar_01_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Tar_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Tar_02_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_TarRoof1m_512",
+    "image": "Desc_Roof_Tar_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Tar_02_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Tar_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Tar_03_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_TarRoof2m_512",
+    "image": "Desc_Roof_Tar_03_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Tar_03_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Tar_03_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Tar_04_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_TarRoof4m_512",
+    "image": "Desc_Roof_Tar_04_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Tar_04_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Tar_04_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Tar_InCorner_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoofTarInCorner_01_512",
+    "image": "Desc_Roof_Tar_InCorner_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Tar_InCorner_01_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Tar_InCorner_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Tar_InCorner_02_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoofTarInCorner_02_512",
+    "image": "Desc_Roof_Tar_InCorner_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Tar_InCorner_02_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Tar_InCorner_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Tar_InCorner_03_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoofTarInCorner_03_512",
+    "image": "Desc_Roof_Tar_InCorner_03_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Tar_InCorner_03_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Tar_InCorner_03_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Tar_OutCorner_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoofTarOutCorner_01_512",
+    "image": "Desc_Roof_Tar_OutCorner_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Tar_OutCorner_01_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Tar_OutCorner_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Tar_OutCorner_02_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoofTarOutCorner_02_512",
+    "image": "Desc_Roof_Tar_OutCorner_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Tar_OutCorner_02_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Tar_OutCorner_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Tar_OutCorner_03_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoofTarOutCorner_03_512",
+    "image": "Desc_Roof_Tar_OutCorner_03_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Tar_OutCorner_03_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Tar_OutCorner_03_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Window_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x flat",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_GlassRoofFlat_512",
+    "image": "Desc_Roof_Window_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Window_01_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Window_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Window_02_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_GlassRoof1m_512",
+    "image": "Desc_Roof_Window_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Window_02_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Window_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Window_03_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_GlassRoof2m_512",
+    "image": "Desc_Roof_Window_03_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Window_03_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Window_03_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Window_04_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_GlassRoof4m_512",
+    "image": "Desc_Roof_Window_04_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Window_04_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Window_04_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Window_InCorner_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoofWindowIn_01_512",
+    "image": "Desc_Roof_Window_InCorner_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Window_InCorner_01_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Window_InCorner_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Window_InCorner_02_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoofWindowIn_02_512",
+    "image": "Desc_Roof_Window_InCorner_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Window_InCorner_02_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Window_InCorner_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Window_InCorner_03_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoofWindowIn_03_512",
+    "image": "Desc_Roof_Window_InCorner_03_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Window_InCorner_03_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Window_InCorner_03_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Window_OutCorner_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoofWindowOut_01_512",
+    "image": "Desc_Roof_Window_OutCorner_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Window_OutCorner_01_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Window_OutCorner_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Window_OutCorner_02_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoofWindowOut_02_512",
+    "image": "Desc_Roof_Window_OutCorner_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Window_OutCorner_02_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Window_OutCorner_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Roof_Window_OutCorner_03_C": {
+    "name": "",
+    "description": "Snaps to Foundations, Walls, and other Roofs. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_RoofWindowOut_03_512",
+    "image": "Desc_Roof_Window_OutCorner_03_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Roof_Window_OutCorner_03_C",
+    "recipes_produced_by": [
+      "Recipe_Roof_Window_OutCorner_03_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_SmelterMk1_C": {
+    "name": "",
+    "description": "Smelts ore into ingots. Can be automated by feeding ore in via a Conveyor Belt connected to the input port. The resulting ingots can be automatically extracted by connecting a Conveyor Belt to the output port.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SmelterMk1_512",
+    "image": "Desc_SmelterMk1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_SmelterMk1_C",
+    "recipes_produced_by": [
+      "Recipe_SmelterBasicMk1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_SnowCannon_C": {
+    "name": "",
+    "description": "For those who want to aggressively celebrate the holidays.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 1,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SnowCannon_512",
+    "image": "Desc_SnowCannon_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_SnowCannon_C",
+    "recipes_produced_by": [
+      "Recipe_SnowCannon_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_SnowDispenser_C": {
+    "name": "",
+    "description": "Dispenses a mixture of water, air, and liquid nitrogen, practically identical to actual snow. Can be attached to Walls and ceilings.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SnowDispenser_512",
+    "image": "Desc_SnowDispenser_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_SnowDispenser_C",
+    "recipes_produced_by": [
+      "Recipe_SnowDispenser_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Snowman_C": {
+    "name": "",
+    "description": "The closest thing you'll get to having a friend.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_Snowman_512",
+    "image": "Desc_Snowman_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Snowman_C",
+    "recipes_produced_by": [
+      "Recipe_Snowman_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_SpaceElevator_C": {
+    "name": "",
+    "description": "Requires deliveries of special Project Parts to complete Project Assembly Phases. Completing these Phases will unlock new Tiers in the HUB Terminal.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "SpaceElevator_512",
+    "image": "Desc_SpaceElevator_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_SpaceElevator_C",
+    "recipes_produced_by": [
+      "Recipe_SpaceElevator_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_StackableShelf_C": {
+    "name": "",
+    "description": "A stackable shelf. Each one can hold two Personal Storage Boxes.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_StackableShelf_512",
+    "image": "Desc_StackableShelf_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_StackableShelf_C",
+    "recipes_produced_by": [
+      "Recipe_StackableShelf_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Stair_Asphalt_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Foundation Stairs are just Ramps with extra steps. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltStair_8x1_512",
+    "image": "Desc_Stair_Asphalt_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Stair_Asphalt_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_Stair_Asphalt_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Stair_Asphalt_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Foundation Stairs are just Ramps with extra steps. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltStair_8x2_512",
+    "image": "Desc_Stair_Asphalt_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Stair_Asphalt_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_Stair_Asphalt_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Stair_Asphalt_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Foundation Stairs are just Ramps with extra steps. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_AsphaltStair_8x4_512",
+    "image": "Desc_Stair_Asphalt_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Stair_Asphalt_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_Stair_Asphalt_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Stair_Concrete_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Foundation Stairs are just Ramps with extra steps. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcreteStair_8x1_512",
+    "image": "Desc_Stair_Concrete_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Stair_Concrete_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_Stair_Concrete_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Stair_Concrete_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Foundation Stairs are just Ramps with extra steps. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcreteStair_8x2_512",
+    "image": "Desc_Stair_Concrete_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Stair_Concrete_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_Stair_Concrete_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Stair_Concrete_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Foundation Stairs are just Ramps with extra steps. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_ConcreteStair_8x4_512",
+    "image": "Desc_Stair_Concrete_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Stair_Concrete_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_Stair_Concrete_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Stair_FicsitSet_8x1_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Foundation Stairs are just Ramps with extra steps. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitStair_8x1_512",
+    "image": "Desc_Stair_FicsitSet_8x1_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Stair_FicsitSet_8x1_01_C",
+    "recipes_produced_by": [
+      "Recipe_Stair_FicsitSet_8x1_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Stair_FicsitSet_8x2_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Foundation Stairs are just Ramps with extra steps. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitStair_8x2_512",
+    "image": "Desc_Stair_FicsitSet_8x2_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Stair_FicsitSet_8x2_01_C",
+    "recipes_produced_by": [
+      "Recipe_Stair_FicsitSet_8x2_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Stair_FicsitSet_8x4_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Foundation Stairs are just Ramps with extra steps. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_FicsitStair_8x4_512",
+    "image": "Desc_Stair_FicsitSet_8x4_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Stair_FicsitSet_8x4_01_C",
+    "recipes_produced_by": [
+      "Recipe_Stair_FicsitSet_8x4_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Stair_GripMetal_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Foundation Stairs are just Ramps with extra steps. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_GripMetalStair_8x1_512",
+    "image": "Desc_Stair_GripMetal_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Stair_GripMetal_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_Stair_GripMetal_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Stair_GripMetal_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Foundation Stairs are just Ramps with extra steps. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_GripMetalStair_8x2_512",
+    "image": "Desc_Stair_GripMetal_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Stair_GripMetal_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_Stair_GripMetal_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Stair_GripMetal_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Foundation Stairs are just Ramps with extra steps. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_GripMetalStair_8x4_512",
+    "image": "Desc_Stair_GripMetal_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Stair_GripMetal_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_Stair_GripMetal_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Stair_PolishedConcrete_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Foundation Stairs are just Ramps with extra steps. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PConcreteStair_8x1_512",
+    "image": "Desc_Stair_PolishedConcrete_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Stair_PolishedConcrete_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_Stair_PolishedConcrete_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Stair_PolishedConcrete_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Foundation Stairs are just Ramps with extra steps. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PConcreteStair_8x2_512",
+    "image": "Desc_Stair_PolishedConcrete_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Stair_PolishedConcrete_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_Stair_PolishedConcrete_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Stair_PolishedConcrete_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and makes it easier to get onto them. Foundation Stairs are just Ramps with extra steps. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_PConcreteStair_8x4_512",
+    "image": "Desc_Stair_PolishedConcrete_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Stair_PolishedConcrete_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_Stair_PolishedConcrete_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Stairs_Left_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations. Simplifies access between floors of your structures.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "StairLeft_512",
+    "image": "Desc_Stairs_Left_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Stairs_Left_01_C",
+    "recipes_produced_by": [
+      "Recipe_Stairs_Left_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_Stairs_Right_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations. Simplifies access between floors of your structures.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "StairRight_512",
+    "image": "Desc_Stairs_Right_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_Stairs_Right_01_C",
+    "recipes_produced_by": [
+      "Recipe_Stairs_Right_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_StandaloneWidgetSign_Huge_C": {
+    "name": "",
+    "description": "Improves factory organization. The colors, icons, background, and text are customizable. Can be freestanding, placed on Walls, or attached to most buildings, including Storage Containers. Size: 16 m x 8 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SignHuge_512",
+    "image": "Desc_StandaloneWidgetSign_Huge_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_StandaloneWidgetSign_Huge_C",
+    "recipes_produced_by": [
+      "Recipe_StandaloneWidgetSign_Huge_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_StandaloneWidgetSign_Large_C": {
+    "name": "",
+    "description": "Improves factory organization. The colors, icons, background, and text are customizable. Can be freestanding, placed on Walls, or attached to most buildings, including Storage Containers. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SignLarge_512",
+    "image": "Desc_StandaloneWidgetSign_Large_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_StandaloneWidgetSign_Large_C",
+    "recipes_produced_by": [
+      "Recipe_StandaloneWidgetSign_Large_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_StandaloneWidgetSign_Medium_C": {
+    "name": "",
+    "description": "Improves factory organization. The colors, icons, background, and text are customizable. Can be freestanding, placed on Walls, or attached to most buildings, including Storage Containers. Size: 2 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SignMedium_512",
+    "image": "Desc_StandaloneWidgetSign_Medium_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_StandaloneWidgetSign_Medium_C",
+    "recipes_produced_by": [
+      "Recipe_StandaloneWidgetSign_Medium_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_StandaloneWidgetSign_Portrait_C": {
+    "name": "",
+    "description": "Improves factory organization. The colors, icons, background, and text are customizable. Can be freestanding, placed on Walls, or attached to most buildings, including Storage Containers. Size: 2 m x 3 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SignPortrait_512",
+    "image": "Desc_StandaloneWidgetSign_Portrait_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_StandaloneWidgetSign_Portrait_C",
+    "recipes_produced_by": [
+      "Recipe_StandaloneWidgetSign_Portrait_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_StandaloneWidgetSign_SmallVeryWide_C": {
+    "name": "",
+    "description": "Improves factory organization. The colors, icons, background, and text are customizable. Can be freestanding, placed on Walls, or attached to most buildings, including Storage Containers. Size: 4 m x 0.5 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SignSmallVeryWide_512",
+    "image": "Desc_StandaloneWidgetSign_SmallVeryWide_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_StandaloneWidgetSign_SmallVeryWide_C",
+    "recipes_produced_by": [
+      "Recipe_StandaloneWidgetSign_SmallVeryWide_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_StandaloneWidgetSign_SmallWide_C": {
+    "name": "",
+    "description": "Improves factory organization. The colors, icons, background, and text are customizable. Can be freestanding, placed on Walls, or attached to most buildings, including Storage Containers. Size: 3 m x 0.5 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SignSmallWide_512",
+    "image": "Desc_StandaloneWidgetSign_SmallWide_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_StandaloneWidgetSign_SmallWide_C",
+    "recipes_produced_by": [
+      "Recipe_StandaloneWidgetSign_SmallWide_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_StandaloneWidgetSign_Small_C": {
+    "name": "",
+    "description": "Improves factory organization. The colors, icons, background, and text are customizable. Can be freestanding, placed on Walls, or attached to most buildings, including Storage Containers. Size: 2 m x 0.5 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SignSmall_512",
+    "image": "Desc_StandaloneWidgetSign_Small_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_StandaloneWidgetSign_Small_C",
+    "recipes_produced_by": [
+      "Recipe_StandaloneWidgetSign_Small_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_StandaloneWidgetSign_Square_C": {
+    "name": "",
+    "description": "Improves factory organization. The colors, icons, background, and text are customizable. Can be freestanding, placed on Walls, or attached to most buildings, including Storage Containers. Size: 2 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SignSquare_512",
+    "image": "Desc_StandaloneWidgetSign_Square_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_StandaloneWidgetSign_Square_C",
+    "recipes_produced_by": [
+      "Recipe_StandaloneWidgetSign_Square_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_StandaloneWidgetSign_Square_Small_C": {
+    "name": "",
+    "description": "Improves factory organization. The colors, icons, background, and text are customizable. Can be freestanding, placed on Walls, or attached to most buildings, including Storage Containers. Size: 1 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SignSquareSmall_512",
+    "image": "Desc_StandaloneWidgetSign_Square_Small_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_StandaloneWidgetSign_Square_Small_C",
+    "recipes_produced_by": [
+      "Recipe_StandaloneWidgetSign_Square_Small_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_StandaloneWidgetSign_Square_Tiny_C": {
+    "name": "",
+    "description": "Improves factory organization. The colors, icons, background, and text are customizable. Can be freestanding, placed on Walls, or attached to most buildings, including Storage Containers. Size: 0.5 m x 0.5 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SignSquareTiny_512",
+    "image": "Desc_StandaloneWidgetSign_Square_Tiny_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_StandaloneWidgetSign_Square_Tiny_C",
+    "recipes_produced_by": [
+      "Recipe_StandaloneWidgetSign_Square_Tiny_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_SteelWall_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walls. Useful for building multi-floor structures. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelWall8x1_512",
+    "image": "Desc_SteelWall_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_SteelWall_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_SteelWall_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_SteelWall_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walls. Useful for building multi-floor structures. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelWall8x4_512",
+    "image": "Desc_SteelWall_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_SteelWall_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_SteelWall_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_SteelWall_8x4_Gate_01_C": {
+    "name": "",
+    "description": "Allows pioneers to pass through a Wall. Snaps to Foundations and other Walls. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelGate_512",
+    "image": "Desc_SteelWall_8x4_Gate_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_SteelWall_8x4_Gate_01_C",
+    "recipes_produced_by": [
+      "Recipe_SteelWall_8x4_Gate_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_SteelWall_8x4_Window_01_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walls. The windows allow pioneers to see through a wall. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelWallWindow01_512",
+    "image": "Desc_SteelWall_8x4_Window_01_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_SteelWall_8x4_Window_01_C",
+    "recipes_produced_by": [
+      "Recipe_SteelWall_8x4_Window_01_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_SteelWall_8x4_Window_02_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walls. The windows allow pioneers to see through a wall. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelWindow02_512",
+    "image": "Desc_SteelWall_8x4_Window_02_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_SteelWall_8x4_Window_02_C",
+    "recipes_produced_by": [
+      "Recipe_SteelWall_8x4_Window_02_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_SteelWall_8x4_Window_03_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walls. The windows allow pioneers to see through a wall. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelWIndow03_512",
+    "image": "Desc_SteelWall_8x4_Window_03_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_SteelWall_8x4_Window_03_C",
+    "recipes_produced_by": [
+      "Recipe_SteelWall_8x4_Window_03_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_SteelWall_8x4_Window_04_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walls. The windows allow pioneers to see through a wall. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelWindow04_512",
+    "image": "Desc_SteelWall_8x4_Window_04_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_SteelWall_8x4_Window_04_C",
+    "recipes_produced_by": [
+      "Recipe_SteelWall_8x4_Window_04_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_SteelWall_FlipTris_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walls. Useful for building multi-floor structures. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelDownDiag1m_512",
+    "image": "Desc_SteelWall_FlipTris_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_SteelWall_FlipTris_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_SteelWall_FlipTris_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_SteelWall_FlipTris_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walls. Useful for building multi-floor structures. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelDownDiag2m_512",
+    "image": "Desc_SteelWall_FlipTris_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_SteelWall_FlipTris_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_SteelWall_FlipTris_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_SteelWall_FlipTris_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walls. Useful for building multi-floor structures. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelDownDiag4m_512",
+    "image": "Desc_SteelWall_FlipTris_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_SteelWall_FlipTris_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_SteelWall_FlipTris_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_SteelWall_FlipTris_8x8_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walls. Useful for building multi-floor structures. Size: 8 m x 8 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelDownDiag8m_512",
+    "image": "Desc_SteelWall_FlipTris_8x8_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_SteelWall_FlipTris_8x8_C",
+    "recipes_produced_by": [
+      "Recipe_SteelWall_FlipTris_8x8_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_SteelWall_Tris_8x1_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walls. Useful for building multi-floor structures. Size: 8 m x 1 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelUpDiag1m_512",
+    "image": "Desc_SteelWall_Tris_8x1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_SteelWall_Tris_8x1_C",
+    "recipes_produced_by": [
+      "Recipe_SteelWall_Tris_8x1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_SteelWall_Tris_8x2_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walls. Useful for building multi-floor structures. Size: 8 m x 2 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelUpDiag2m_512",
+    "image": "Desc_SteelWall_Tris_8x2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_SteelWall_Tris_8x2_C",
+    "recipes_produced_by": [
+      "Recipe_SteelWall_Tris_8x2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_SteelWall_Tris_8x4_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walls. Useful for building multi-floor structures. Size: 8 m x 4 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelUpDiag4m_512",
+    "image": "Desc_SteelWall_Tris_8x4_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_SteelWall_Tris_8x4_C",
+    "recipes_produced_by": [
+      "Recipe_SteelWall_Tris_8x4_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_SteelWall_Tris_8x8_C": {
+    "name": "",
+    "description": "Snaps to Foundations and other Walls. Useful for building multi-floor structures. Size: 8 m x 8 m",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_SteelUpDiag8m_512",
+    "image": "Desc_SteelWall_Tris_8x8_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_SteelWall_Tris_8x8_C",
+    "recipes_produced_by": [
+      "Recipe_SteelWall_Tris_8x8_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_StorageContainerMk1_C": {
+    "name": "",
+    "description": "Contains 24 slots for storing large amounts of items. Has 1 Conveyor Belt input port and 1 Conveyor Belt output port.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_StorageContainer_512",
+    "image": "Desc_StorageContainerMk1_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_StorageContainerMk1_C",
+    "recipes_produced_by": [
+      "Recipe_StorageContainerMk1_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_StorageContainerMk2_C": {
+    "name": "",
+    "description": "Contains 48 slots for storing large amounts of items. Has 2 Conveyor Belt input ports and 2 Conveyor Belt output ports.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_StorageContainerMk2_512",
+    "image": "Desc_StorageContainerMk2_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_StorageContainerMk2_C",
+    "recipes_produced_by": [
+      "Recipe_StorageContainerMk2_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_StorageHazard_C": {
+    "name": "",
+    "description": "Contains 25 slots for storing large amounts of items.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_StorageHazard_512",
+    "image": "Desc_StorageHazard_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_StorageHazard_C",
+    "recipes_produced_by": [
+      "Recipe_StorageHazard_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_StorageMedkit_C": {
+    "name": "",
+    "description": "Contains 25 slots for storing large amounts of items.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_StorageMedkit_512",
+    "image": "Desc_StorageMedkit_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_StorageMedkit_C",
+    "recipes_produced_by": [
+      "Recipe_StorageMedkit_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_StoragePlayer_C": {
+    "name": "",
+    "description": "Contains 25 slots for storing large amounts of items.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "PlayerStorage_512",
+    "image": "Desc_StoragePlayer_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_StoragePlayer_C",
+    "recipes_produced_by": [
+      "Recipe_StoragePlayer_C"
+    ],
+    "recipes_consumed_by": []
+  },
+  "Desc_StreetLight_C": {
+    "name": "",
+    "description": "Lights up factory areas and roads. Light color and intensity can be adjusted. Allows for up to 2 Power Line connections.",
+    "native_class": "FGBuildingDescriptor",
+    "stack_size": 100,
+    "form": "RF_INVALID",
+    "energy_value": 0,
+    "radioactive_decay": 0,
+    "sink_points": 0,
+    "fluid_color": "",
+    "icon_texture": "IconDesc_StreetLight_512",
+    "image": "Desc_StreetLight_C.png",
+    "site_url": null,
+    "site_category": null,
+    "building": "Build_StreetLight_C",
+    "recipes_produced_by": [
+      "Recipe_StreetLight_C"
+    ],
+    "recipes_consumed_by": []
+  }
+}

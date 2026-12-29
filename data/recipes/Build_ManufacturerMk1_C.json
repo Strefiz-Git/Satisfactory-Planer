@@ -1,0 +1,911 @@
+{
+  "Recipe_CartridgeChaos_Packaged_C": {
+    "name": "Turbo Rifle Ammo",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_CartridgeStandard_C",
+        "amount": 25,
+        "per_min": 125.0
+      },
+      {
+        "item": "Desc_AluminumCasing_C",
+        "amount": 3,
+        "per_min": 15.0
+      },
+      {
+        "item": "Desc_TurboFuel_C",
+        "amount": 3,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CartridgeChaos_C",
+        "amount": 50,
+        "per_min": 250.0
+      }
+    ],
+    "produced_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ManufacturerMk1_C",
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 3.333333,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Sulfur_5_2_Hidden_C"
+    ]
+  },
+  "Recipe_ComputerSuper_C": {
+    "name": "Supercomputer",
+    "alternate": false,
+    "duration_s": 32,
+    "ingredients": [
+      {
+        "item": "Desc_Computer_C",
+        "amount": 4,
+        "per_min": 7.5
+      },
+      {
+        "item": "Desc_CircuitBoardHighSpeed_C",
+        "amount": 2,
+        "per_min": 3.75
+      },
+      {
+        "item": "Desc_HighSpeedConnector_C",
+        "amount": 3,
+        "per_min": 5.625
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 28,
+        "per_min": 52.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_ComputerSuper_C",
+        "amount": 1,
+        "per_min": 1.875
+      }
+    ],
+    "produced_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ManufacturerMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1.5,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_7-5_C"
+    ]
+  },
+  "Recipe_Computer_C": {
+    "name": "Computer",
+    "alternate": false,
+    "duration_s": 24,
+    "ingredients": [
+      {
+        "item": "Desc_CircuitBoard_C",
+        "amount": 4,
+        "per_min": 10.0
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 8,
+        "per_min": 20.0
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 16,
+        "per_min": 40.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Computer_C",
+        "amount": 1,
+        "per_min": 2.5
+      }
+    ],
+    "produced_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ManufacturerMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1.5,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-2_C"
+    ]
+  },
+  "Recipe_CrystalOscillator_C": {
+    "name": "Crystal Oscillator",
+    "alternate": false,
+    "duration_s": 120,
+    "ingredients": [
+      {
+        "item": "Desc_QuartzCrystal_C",
+        "amount": 36,
+        "per_min": 18.0
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 28,
+        "per_min": 14.0
+      },
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 5,
+        "per_min": 2.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CrystalOscillator_C",
+        "amount": 2,
+        "per_min": 1.0
+      }
+    ],
+    "produced_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ManufacturerMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 0.3,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Quartz_2_C",
+      "Schematic_7-1-1_C"
+    ]
+  },
+  "Recipe_FilterGasMask_C": {
+    "name": "Gas Filter",
+    "alternate": false,
+    "duration_s": 8,
+    "ingredients": [
+      {
+        "item": "Desc_Fabric_C",
+        "amount": 2,
+        "per_min": 15.0
+      },
+      {
+        "item": "Desc_Coal_C",
+        "amount": 4,
+        "per_min": 30.0
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 2,
+        "per_min": 15.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Filter_C",
+        "amount": 1,
+        "per_min": 7.5
+      }
+    ],
+    "produced_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ManufacturerMk1_C",
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Mycelia_GasMask_C"
+    ]
+  },
+  "Recipe_FilterHazmat_C": {
+    "name": "Iodine-Infused Filter",
+    "alternate": false,
+    "duration_s": 16,
+    "ingredients": [
+      {
+        "item": "Desc_Filter_C",
+        "amount": 1,
+        "per_min": 3.75
+      },
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 8,
+        "per_min": 30.0
+      },
+      {
+        "item": "Desc_AluminumCasing_C",
+        "amount": 1,
+        "per_min": 3.75
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_HazmatFilter_C",
+        "amount": 1,
+        "per_min": 3.75
+      }
+    ],
+    "produced_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ManufacturerMk1_C",
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_7-3_C"
+    ]
+  },
+  "Recipe_HighSpeedConnector_C": {
+    "name": "High-Speed Connector",
+    "alternate": false,
+    "duration_s": 16,
+    "ingredients": [
+      {
+        "item": "Desc_HighSpeedWire_C",
+        "amount": 56,
+        "per_min": 210.0
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 10,
+        "per_min": 37.5
+      },
+      {
+        "item": "Desc_CircuitBoard_C",
+        "amount": 1,
+        "per_min": 3.75
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_HighSpeedConnector_C",
+        "amount": 1,
+        "per_min": 3.75
+      }
+    ],
+    "produced_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ManufacturerMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Caterium_5_C",
+      "Schematic_7-4-1_C"
+    ]
+  },
+  "Recipe_ModularFrameHeavy_C": {
+    "name": "Heavy Modular Frame",
+    "alternate": false,
+    "duration_s": 30,
+    "ingredients": [
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 5,
+        "per_min": 10.0
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 20,
+        "per_min": 40.0
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 5,
+        "per_min": 10.0
+      },
+      {
+        "item": "Desc_IronScrew_C",
+        "amount": 120,
+        "per_min": 240.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 1,
+        "per_min": 2.0
+      }
+    ],
+    "produced_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ManufacturerMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 0.6,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-2_C"
+    ]
+  },
+  "Recipe_MotorTurbo_C": {
+    "name": "Turbo Motor",
+    "alternate": false,
+    "duration_s": 32,
+    "ingredients": [
+      {
+        "item": "Desc_CoolingSystem_C",
+        "amount": 4,
+        "per_min": 7.5
+      },
+      {
+        "item": "Desc_ModularFrameLightweight_C",
+        "amount": 2,
+        "per_min": 3.75
+      },
+      {
+        "item": "Desc_Motor_C",
+        "amount": 4,
+        "per_min": 7.5
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 24,
+        "per_min": 45.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_MotorLightweight_C",
+        "amount": 1,
+        "per_min": 1.875
+      }
+    ],
+    "produced_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ManufacturerMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 2,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_8-4_C"
+    ]
+  },
+  "Recipe_NobeliskNuke_C": {
+    "name": "Nuke Nobelisk",
+    "alternate": false,
+    "duration_s": 120,
+    "ingredients": [
+      {
+        "item": "Desc_NobeliskExplosive_C",
+        "amount": 5,
+        "per_min": 2.5
+      },
+      {
+        "item": "Desc_UraniumCell_C",
+        "amount": 20,
+        "per_min": 10.0
+      },
+      {
+        "item": "Desc_GunpowderMK2_C",
+        "amount": 10,
+        "per_min": 5.0
+      },
+      {
+        "item": "Desc_CircuitBoardHighSpeed_C",
+        "amount": 6,
+        "per_min": 3.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_NobeliskNuke_C",
+        "amount": 1,
+        "per_min": 0.5
+      }
+    ],
+    "produced_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "crafted_in": [
+      "BP_WorkshopComponent_C",
+      "Build_ManufacturerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 0.5,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Sulfur_5_1_C"
+    ]
+  },
+  "Recipe_NuclearFuelRod_C": {
+    "name": "Uranium Fuel Rod",
+    "alternate": false,
+    "duration_s": 150,
+    "ingredients": [
+      {
+        "item": "Desc_UraniumCell_C",
+        "amount": 50,
+        "per_min": 20.0
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 3,
+        "per_min": 1.2
+      },
+      {
+        "item": "Desc_ElectromagneticControlRod_C",
+        "amount": 5,
+        "per_min": 2.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_NuclearFuelRod_C",
+        "amount": 1,
+        "per_min": 0.4
+      }
+    ],
+    "produced_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_8-1_C"
+    ]
+  },
+  "Recipe_PlutoniumFuelRod_C": {
+    "name": "Plutonium Fuel Rod",
+    "alternate": false,
+    "duration_s": 240,
+    "ingredients": [
+      {
+        "item": "Desc_PlutoniumCell_C",
+        "amount": 30,
+        "per_min": 7.5
+      },
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 18,
+        "per_min": 4.5
+      },
+      {
+        "item": "Desc_ElectromagneticControlRod_C",
+        "amount": 6,
+        "per_min": 1.5
+      },
+      {
+        "item": "Desc_AluminumPlateReinforced_C",
+        "amount": 10,
+        "per_min": 2.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PlutoniumFuelRod_C",
+        "amount": 1,
+        "per_min": 0.25
+      }
+    ],
+    "produced_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_8-5_C"
+    ]
+  },
+  "Recipe_RadioControlUnit_C": {
+    "name": "Radio Control Unit",
+    "alternate": false,
+    "duration_s": 48,
+    "ingredients": [
+      {
+        "item": "Desc_AluminumCasing_C",
+        "amount": 32,
+        "per_min": 40.0
+      },
+      {
+        "item": "Desc_CrystalOscillator_C",
+        "amount": 1,
+        "per_min": 1.25
+      },
+      {
+        "item": "Desc_Computer_C",
+        "amount": 2,
+        "per_min": 2.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_ModularFrameLightweight_C",
+        "amount": 2,
+        "per_min": 2.5
+      }
+    ],
+    "produced_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ManufacturerMk1_C",
+      "BP_WorkBenchComponent_C",
+      "FGBuildableAutomatedWorkBench"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Quartz_3_3_C",
+      "Schematic_7-5_C"
+    ]
+  },
+  "Recipe_Rebar_Explosive_C": {
+    "name": "Explosive Rebar",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_SpikedRebar_C",
+        "amount": 2,
+        "per_min": 10.0
+      },
+      {
+        "item": "Desc_GunpowderMK2_C",
+        "amount": 2,
+        "per_min": 10.0
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 2,
+        "per_min": 10.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Rebar_Explosive_C",
+        "amount": 1,
+        "per_min": 5.0
+      }
+    ],
+    "produced_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ManufacturerMk1_C",
+      "BP_WorkshopComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1.333333,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Research_Sulfur_4_2_C"
+    ]
+  },
+  "Recipe_SAMFluctuator_C": {
+    "name": "SAM Fluctuator",
+    "alternate": false,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_SAMIngot_C",
+        "amount": 6,
+        "per_min": 60.0
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 5,
+        "per_min": 50.0
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 3,
+        "per_min": 30.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SAMFluctuator_C",
+        "amount": 1,
+        "per_min": 10.0
+      }
+    ],
+    "produced_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ManufacturerMk1_C",
+      "BP_WorkBenchComponent_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_9-1_C",
+      "Research_Alien_SAMFluctuator_C"
+    ]
+  },
+  "Recipe_SingularityCell_C": {
+    "name": "Singularity Cell",
+    "alternate": false,
+    "duration_s": 60,
+    "ingredients": [
+      {
+        "item": "Desc_SpaceElevatorPart_9_C",
+        "amount": 1,
+        "per_min": 1.0
+      },
+      {
+        "item": "Desc_DarkMatter_C",
+        "amount": 20,
+        "per_min": 20.0
+      },
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 100,
+        "per_min": 100.0
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 200,
+        "per_min": 200.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SingularityCell_C",
+        "amount": 10,
+        "per_min": 10.0
+      }
+    ],
+    "produced_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": false,
+    "power_constant_mw": 0,
+    "power_factor": 0,
+    "unlocked_by": [
+      "Schematic_9-4_C"
+    ]
+  },
+  "Recipe_SpaceElevatorPart_11_C": {
+    "name": "Ballistic Warp Drive",
+    "alternate": false,
+    "duration_s": 60,
+    "ingredients": [
+      {
+        "item": "Desc_SpaceElevatorPart_8_C",
+        "amount": 1,
+        "per_min": 1.0
+      },
+      {
+        "item": "Desc_SingularityCell_C",
+        "amount": 5,
+        "per_min": 5.0
+      },
+      {
+        "item": "Desc_QuantumOscillator_C",
+        "amount": 2,
+        "per_min": 2.0
+      },
+      {
+        "item": "Desc_DarkMatter_C",
+        "amount": 40,
+        "per_min": 40.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SpaceElevatorPart_11_C",
+        "amount": 1,
+        "per_min": 1.0
+      }
+    ],
+    "produced_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 500,
+    "power_factor": 1000,
+    "unlocked_by": [
+      "Schematic_9-4_C"
+    ]
+  },
+  "Recipe_SpaceElevatorPart_4_C": {
+    "name": "Modular Engine",
+    "alternate": false,
+    "duration_s": 60,
+    "ingredients": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 2,
+        "per_min": 2.0
+      },
+      {
+        "item": "Desc_Rubber_C",
+        "amount": 15,
+        "per_min": 15.0
+      },
+      {
+        "item": "Desc_SpaceElevatorPart_1_C",
+        "amount": 2,
+        "per_min": 2.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SpaceElevatorPart_4_C",
+        "amount": 1,
+        "per_min": 1.0
+      }
+    ],
+    "produced_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-2_C"
+    ]
+  },
+  "Recipe_SpaceElevatorPart_5_C": {
+    "name": "Adaptive Control Unit",
+    "alternate": false,
+    "duration_s": 60,
+    "ingredients": [
+      {
+        "item": "Desc_SpaceElevatorPart_3_C",
+        "amount": 5,
+        "per_min": 5.0
+      },
+      {
+        "item": "Desc_CircuitBoard_C",
+        "amount": 5,
+        "per_min": 5.0
+      },
+      {
+        "item": "Desc_ModularFrameHeavy_C",
+        "amount": 1,
+        "per_min": 1.0
+      },
+      {
+        "item": "Desc_Computer_C",
+        "amount": 2,
+        "per_min": 2.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SpaceElevatorPart_5_C",
+        "amount": 1,
+        "per_min": 1.0
+      }
+    ],
+    "produced_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_5-2_C"
+    ]
+  },
+  "Recipe_SpaceElevatorPart_8_C": {
+    "name": "Thermal Propulsion Rocket",
+    "alternate": false,
+    "duration_s": 120,
+    "ingredients": [
+      {
+        "item": "Desc_SpaceElevatorPart_4_C",
+        "amount": 5,
+        "per_min": 2.5
+      },
+      {
+        "item": "Desc_MotorLightweight_C",
+        "amount": 2,
+        "per_min": 1.0
+      },
+      {
+        "item": "Desc_CoolingSystem_C",
+        "amount": 6,
+        "per_min": 3.0
+      },
+      {
+        "item": "Desc_ModularFrameFused_C",
+        "amount": 2,
+        "per_min": 1.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SpaceElevatorPart_8_C",
+        "amount": 2,
+        "per_min": 1.0
+      }
+    ],
+    "produced_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_ManufacturerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_8-4_C"
+    ]
+  }
+}

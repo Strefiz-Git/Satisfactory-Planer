@@ -1,0 +1,637 @@
+{
+  "Build_CeilingLight_C": {
+    "class_id": "Build_CeilingLight_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_CeilingLight_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_CeilingLight_C/name/Ceiling+Light",
+    "name": "Ceiling Light"
+  },
+  "Build_ConveyorAttachmentMergerPriority_C": {
+    "class_id": "Build_ConveyorAttachmentMergerPriority_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PriorityMerger_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorAttachmentMergerPriority_C/name/Priority+Merger",
+    "name": "Priority Merger"
+  },
+  "Build_ConveyorAttachmentMerger_C": {
+    "class_id": "Build_ConveyorAttachmentMerger_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ConveyorMerger_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorAttachmentMerger_C/name/Conveyor+Merger",
+    "name": "Conveyor Merger"
+  },
+  "Build_ConveyorAttachmentSplitterProgrammable_C": {
+    "class_id": "Build_ConveyorAttachmentSplitterProgrammable_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ProgrammableSplitter_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorAttachmentSplitterProgrammable_C/name/Programmable+Splitter",
+    "name": "Programmable Splitter"
+  },
+  "Build_ConveyorAttachmentSplitterSmart_C": {
+    "class_id": "Build_ConveyorAttachmentSplitterSmart_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SmartSplitter_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorAttachmentSplitterSmart_C/name/Smart+Splitter",
+    "name": "Smart Splitter"
+  },
+  "Build_ConveyorAttachmentSplitter_C": {
+    "class_id": "Build_ConveyorAttachmentSplitter_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ConveyorSplitter_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorAttachmentSplitter_C/name/Conveyor+Splitter",
+    "name": "Conveyor Splitter"
+  },
+  "Build_ConveyorBeltMk1_C": {
+    "class_id": "Build_ConveyorBeltMk1_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/ConveyorMk1_256.png?v=1796722659",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorBeltMk1_C/name/Conveyor+Belt+Mk.1",
+    "name": "Conveyor Belt Mk.1"
+  },
+  "Build_ConveyorBeltMk2_C": {
+    "class_id": "Build_ConveyorBeltMk2_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/ConveyorMk2_256.png?v=1796722659",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorBeltMk2_C/name/Conveyor+Belt+Mk.2",
+    "name": "Conveyor Belt Mk.2"
+  },
+  "Build_ConveyorBeltMk3_C": {
+    "class_id": "Build_ConveyorBeltMk3_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/ConveyorMk3_256.png?v=1796722659",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorBeltMk3_C/name/Conveyor+Belt+Mk.3",
+    "name": "Conveyor Belt Mk.3"
+  },
+  "Build_ConveyorBeltMk4_C": {
+    "class_id": "Build_ConveyorBeltMk4_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/ConveyorMk4_256.png?v=1796722659",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorBeltMk4_C/name/Conveyor+Belt+Mk.4",
+    "name": "Conveyor Belt Mk.4"
+  },
+  "Build_ConveyorBeltMk5_C": {
+    "class_id": "Build_ConveyorBeltMk5_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/ConveyorMk5_256.png?v=1796722659",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorBeltMk5_C/name/Conveyor+Belt+Mk.5",
+    "name": "Conveyor Belt Mk.5"
+  },
+  "Build_ConveyorBeltMk6_C": {
+    "class_id": "Build_ConveyorBeltMk6_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/ConveyorMk6_256.png?v=1796722659",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorBeltMk6_C/name/Conveyor+Belt+Mk.6",
+    "name": "Conveyor Belt Mk.6"
+  },
+  "Build_ConveyorCeilingAttachment_C": {
+    "class_id": "Build_ConveyorCeilingAttachment_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ConvCeilingAttachment_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorCeilingAttachment_C/name/Conveyor+Ceiling+Mount",
+    "name": "Conveyor Ceiling Mount"
+  },
+  "Build_ConveyorLiftMk1_C": {
+    "class_id": "Build_ConveyorLiftMk1_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/ConveyorLiftMK1_256.png?v=1796722659",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorLiftMk1_C/name/Conveyor+Lift+Mk.1",
+    "name": "Conveyor Lift Mk.1"
+  },
+  "Build_ConveyorLiftMk2_C": {
+    "class_id": "Build_ConveyorLiftMk2_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/ConveyorLiftMK2_256.png?v=1796722659",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorLiftMk2_C/name/Conveyor+Lift+Mk.2",
+    "name": "Conveyor Lift Mk.2"
+  },
+  "Build_ConveyorLiftMk3_C": {
+    "class_id": "Build_ConveyorLiftMk3_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/ConveyorLiftMK3_256.png?v=1796722659",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorLiftMk3_C/name/Conveyor+Lift+Mk.3",
+    "name": "Conveyor Lift Mk.3"
+  },
+  "Build_ConveyorLiftMk4_C": {
+    "class_id": "Build_ConveyorLiftMk4_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/ConveyorLiftMK4_256.png?v=1796722659",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorLiftMk4_C/name/Conveyor+Lift+Mk.4",
+    "name": "Conveyor Lift Mk.4"
+  },
+  "Build_ConveyorLiftMk5_C": {
+    "class_id": "Build_ConveyorLiftMk5_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/ConveyorLiftMK5_256.png?v=1796722659",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorLiftMk5_C/name/Conveyor+Lift+Mk.5",
+    "name": "Conveyor Lift Mk.5"
+  },
+  "Build_ConveyorLiftMk6_C": {
+    "class_id": "Build_ConveyorLiftMk6_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/ConveyorLiftMK6_256.png?v=1796722659",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorLiftMk6_C/name/Conveyor+Lift+Mk.6",
+    "name": "Conveyor Lift Mk.6"
+  },
+  "Build_ConveyorMonitor_C": {
+    "class_id": "Build_ConveyorMonitor_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ConveyorThroughputMonitor_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorMonitor_C/name/Conveyor+Throughput+Monitor",
+    "name": "Conveyor Throughput Monitor"
+  },
+  "Build_ConveyorPoleStackable_C": {
+    "class_id": "Build_ConveyorPoleStackable_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/ConveyorPoleMulti_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorPoleStackable_C/name/Stackable+Conveyor+Pole",
+    "name": "Stackable Conveyor Pole"
+  },
+  "Build_ConveyorPoleWall_C": {
+    "class_id": "Build_ConveyorPoleWall_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ConvWallAttachment_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorPoleWall_C/name/Conveyor+Wall+Mount",
+    "name": "Conveyor Wall Mount"
+  },
+  "Build_ConveyorPole_C": {
+    "class_id": "Build_ConveyorPole_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ConveyorPole_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorPole_C/name/Conveyor+Pole",
+    "name": "Conveyor Pole"
+  },
+  "Build_ConveyorWallHole_C": {
+    "class_id": "Build_ConveyorWallHole_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ConveyorWallHole_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ConveyorWallHole_C/name/Conveyor+Wall+Hole",
+    "name": "Conveyor Wall Hole"
+  },
+  "Build_ElevatorFloorStop_C": {
+    "class_id": "Build_ElevatorFloorStop_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PelevatorFloorstop_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_ElevatorFloorStop_C/name/Elevator+Floor+Stop",
+    "name": "Elevator Floor Stop"
+  },
+  "Build_Elevator_C": {
+    "class_id": "Build_Elevator_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PersonnelElevator_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_Elevator_C/name/Personnel+Elevator",
+    "name": "Personnel Elevator"
+  },
+  "Build_FloodlightPole_C": {
+    "class_id": "Build_FloodlightPole_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_FloodLight_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_FloodlightPole_C/name/Flood+Light+Tower",
+    "name": "Flood Light Tower"
+  },
+  "Build_FloodlightWall_C": {
+    "class_id": "Build_FloodlightWall_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_FloodlightWall_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_FloodlightWall_C/name/Wall-Mounted+Flood+Light",
+    "name": "Wall-Mounted Flood Light"
+  },
+  "Build_FoundationPassthrough_Hypertube_C": {
+    "class_id": "Build_FoundationPassthrough_Hypertube_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_HypertubeFloorHole_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_FoundationPassthrough_Hypertube_C/name/Hypertube+Floor+Hole",
+    "name": "Hypertube Floor Hole"
+  },
+  "Build_FoundationPassthrough_Lift_C": {
+    "class_id": "Build_FoundationPassthrough_Lift_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ConveyorFloorHole_256.png?v=1796722661",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_FoundationPassthrough_Lift_C/name/Conveyor+Lift+Floor+Hole",
+    "name": "Conveyor Lift Floor Hole"
+  },
+  "Build_FoundationPassthrough_Pipe_C": {
+    "class_id": "Build_FoundationPassthrough_Pipe_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PipeFloorHole_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_FoundationPassthrough_Pipe_C/name/Pipeline+Floor+Hole",
+    "name": "Pipeline Floor Hole"
+  },
+  "Build_HyperPoleStackable_C": {
+    "class_id": "Build_HyperPoleStackable_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_HyperTubeStackable_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_HyperPoleStackable_C/name/Stackable+Hypertube+Support",
+    "name": "Stackable Hypertube Support"
+  },
+  "Build_HyperTubeJunction_C": {
+    "class_id": "Build_HyperTubeJunction_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_HypertubeJunction_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_HyperTubeJunction_C/name/Hypertube+Junction",
+    "name": "Hypertube Junction"
+  },
+  "Build_HyperTubeWallHole_C": {
+    "class_id": "Build_HyperTubeWallHole_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_HyperTube_WallHole_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_HyperTubeWallHole_C/name/Hypertube+Wall+Hole",
+    "name": "Hypertube Wall Hole"
+  },
+  "Build_HyperTubeWallSupport_C": {
+    "class_id": "Build_HyperTubeWallSupport_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_HyperTube_WallSupport_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_HyperTubeWallSupport_C/name/Hypertube+Wall+Support",
+    "name": "Hypertube Wall Support"
+  },
+  "Build_HypertubeTJunction_C": {
+    "class_id": "Build_HypertubeTJunction_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_HypertubeBranch_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_HypertubeTJunction_C/name/Hypertube+Branch",
+    "name": "Hypertube Branch"
+  },
+  "Build_JumpPadAdjustable_C": {
+    "class_id": "Build_JumpPadAdjustable_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_JumpPad_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_JumpPadAdjustable_C/name/Jump+Pad",
+    "name": "Jump Pad"
+  },
+  "Build_LandingPad_C": {
+    "class_id": "Build_LandingPad_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/LandingPad_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_LandingPad_C/name/U-Jelly+Landing+Pad",
+    "name": "U-Jelly Landing Pad"
+  },
+  "Build_LightsControlPanel_C": {
+    "class_id": "Build_LightsControlPanel_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_LightsControlPanel_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_LightsControlPanel_C/name/Light+Control+Panel",
+    "name": "Light Control Panel"
+  },
+  "Build_PipeHyperStart_C": {
+    "class_id": "Build_PipeHyperStart_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/HyperTubeStart_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PipeHyperStart_C/name/Hypertube+Entrance",
+    "name": "Hypertube Entrance"
+  },
+  "Build_PipeHyperSupport_C": {
+    "class_id": "Build_PipeHyperSupport_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/HyperTubePole_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PipeHyperSupport_C/name/Hypertube+Support",
+    "name": "Hypertube Support"
+  },
+  "Build_PipeHyper_C": {
+    "class_id": "Build_PipeHyper_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/HyperTube_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PipeHyper_C/name/Hypertube",
+    "name": "Hypertube"
+  },
+  "Build_PipeSupportStackable_C": {
+    "class_id": "Build_PipeSupportStackable_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/PipePole_Stackable_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PipeSupportStackable_C/name/Stackable+Pipeline+Support",
+    "name": "Stackable Pipeline Support"
+  },
+  "Build_PipelineJunction_Cross_C": {
+    "class_id": "Build_PipelineJunction_Cross_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/PipelineJunction_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PipelineJunction_Cross_C/name/Pipeline+Junction",
+    "name": "Pipeline Junction"
+  },
+  "Build_PipelineJunction_T_C": {
+    "class_id": "Build_PipelineJunction_T_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PipelineTJunction_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PipelineJunction_T_C/name/Pipeline+T-Junction",
+    "name": "Pipeline T-Junction"
+  },
+  "Build_PipelineMK2_C": {
+    "class_id": "Build_PipelineMK2_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PipeMK2Indicator_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PipelineMK2_C/name/Pipeline+Mk.2",
+    "name": "Pipeline Mk.2"
+  },
+  "Build_PipelineMK2_NoIndicator_C": {
+    "class_id": "Build_PipelineMK2_NoIndicator_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PipeMK2_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PipelineMK2_NoIndicator_C/name/Clean+Pipeline+Mk.2",
+    "name": "Clean Pipeline Mk.2"
+  },
+  "Build_PipelinePumpMk2_C": {
+    "class_id": "Build_PipelinePumpMk2_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PipePumpMK2_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PipelinePumpMk2_C/name/Pipeline+Pump+Mk.2",
+    "name": "Pipeline Pump Mk.2"
+  },
+  "Build_PipelinePump_C": {
+    "class_id": "Build_PipelinePump_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/PipePump_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PipelinePump_C/name/Pipeline+Pump+Mk.1",
+    "name": "Pipeline Pump Mk.1"
+  },
+  "Build_PipelineSupportWallHole_C": {
+    "class_id": "Build_PipelineSupportWallHole_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/PipeSupportWallHole_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PipelineSupportWallHole_C/name/Pipeline+Wall+Hole",
+    "name": "Pipeline Wall Hole"
+  },
+  "Build_PipelineSupportWall_C": {
+    "class_id": "Build_PipelineSupportWall_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/PipeSupportWall_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PipelineSupportWall_C/name/Pipeline+Wall+Support",
+    "name": "Pipeline Wall Support"
+  },
+  "Build_PipelineSupport_C": {
+    "class_id": "Build_PipelineSupport_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/PipePole_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PipelineSupport_C/name/Pipeline+Support",
+    "name": "Pipeline Support"
+  },
+  "Build_Pipeline_C": {
+    "class_id": "Build_Pipeline_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PipeMK1Indicator_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_Pipeline_C/name/Pipeline+Mk.1",
+    "name": "Pipeline Mk.1"
+  },
+  "Build_Pipeline_NoIndicator_C": {
+    "class_id": "Build_Pipeline_NoIndicator_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Pipes_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_Pipeline_NoIndicator_C/name/Clean+Pipeline+Mk.1",
+    "name": "Clean Pipeline Mk.1"
+  },
+  "Build_PortalSatellite_C": {
+    "class_id": "Build_PortalSatellite_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PortalSatellite_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PortalSatellite_C/name/Satellite+Portal",
+    "name": "Satellite Portal"
+  },
+  "Build_Portal_C": {
+    "class_id": "Build_Portal_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Portal_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_Portal_C/name/Main+Portal",
+    "name": "Main Portal"
+  },
+  "Build_PowerLine_C": {
+    "class_id": "Build_PowerLine_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/Powerline_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PowerLine_C/name/Power+Line",
+    "name": "Power Line"
+  },
+  "Build_PowerPoleMk1_C": {
+    "class_id": "Build_PowerPoleMk1_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/PowerPoleMk1_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PowerPoleMk1_C/name/Power+Pole+Mk.1",
+    "name": "Power Pole Mk.1"
+  },
+  "Build_PowerPoleMk2_C": {
+    "class_id": "Build_PowerPoleMk2_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/PowerPoleMk2_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PowerPoleMk2_C/name/Power+Pole+Mk.2",
+    "name": "Power Pole Mk.2"
+  },
+  "Build_PowerPoleMk3_C": {
+    "class_id": "Build_PowerPoleMk3_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/PowerPoleMk3_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PowerPoleMk3_C/name/Power+Pole+Mk.3",
+    "name": "Power Pole Mk.3"
+  },
+  "Build_PowerPoleWallDouble_C": {
+    "class_id": "Build_PowerPoleWallDouble_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/PowerPoleWallDouble_MK1_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PowerPoleWallDouble_C/name/Double+Wall+Outlet+Mk.1",
+    "name": "Double Wall Outlet Mk.1"
+  },
+  "Build_PowerPoleWallDouble_Mk2_C": {
+    "class_id": "Build_PowerPoleWallDouble_Mk2_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/PowerPoleWallDouble_MK2_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PowerPoleWallDouble_Mk2_C/name/Double+Wall+Outlet+Mk.2",
+    "name": "Double Wall Outlet Mk.2"
+  },
+  "Build_PowerPoleWallDouble_Mk3_C": {
+    "class_id": "Build_PowerPoleWallDouble_Mk3_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/PowerPoleWallDouble_MK3_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PowerPoleWallDouble_Mk3_C/name/Double+Wall+Outlet+Mk.3",
+    "name": "Double Wall Outlet Mk.3"
+  },
+  "Build_PowerPoleWall_C": {
+    "class_id": "Build_PowerPoleWall_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/PowerPoleWall_MK1_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PowerPoleWall_C/name/Wall+Outlet+Mk.1",
+    "name": "Wall Outlet Mk.1"
+  },
+  "Build_PowerPoleWall_Mk2_C": {
+    "class_id": "Build_PowerPoleWall_Mk2_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/PowerPoleWall_MK2_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PowerPoleWall_Mk2_C/name/Wall+Outlet+Mk.2",
+    "name": "Wall Outlet Mk.2"
+  },
+  "Build_PowerPoleWall_Mk3_C": {
+    "class_id": "Build_PowerPoleWall_Mk3_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/PowerPoleWall_MK3_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PowerPoleWall_Mk3_C/name/Wall+Outlet+Mk.3",
+    "name": "Wall Outlet Mk.3"
+  },
+  "Build_PowerSwitch_C": {
+    "class_id": "Build_PowerSwitch_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PowerSwitch_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PowerSwitch_C/name/Power+Switch",
+    "name": "Power Switch"
+  },
+  "Build_PowerTowerPlatform_C": {
+    "class_id": "Build_PowerTowerPlatform_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PowerTowerPlatform_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PowerTowerPlatform_C/name/Power+Tower+Platform",
+    "name": "Power Tower Platform"
+  },
+  "Build_PowerTower_C": {
+    "class_id": "Build_PowerTower_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PowerTower_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PowerTower_C/name/Power+Tower",
+    "name": "Power Tower"
+  },
+  "Build_PriorityPowerSwitch_C": {
+    "class_id": "Build_PriorityPowerSwitch_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SmartSwitch_256.png?v=1796722666",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_PriorityPowerSwitch_C/name/Priority+Power+Switch",
+    "name": "Priority Power Switch"
+  },
+  "Build_RailroadBlockSignal_C": {
+    "class_id": "Build_RailroadBlockSignal_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_BlockSignal_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_RailroadBlockSignal_C/name/Block+Signal",
+    "name": "Block Signal"
+  },
+  "Build_RailroadEndStop_C": {
+    "class_id": "Build_RailroadEndStop_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_BufferStop_256.png?v=1796722660",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_RailroadEndStop_C/name/Buffer+Stop",
+    "name": "Buffer Stop"
+  },
+  "Build_RailroadPathSignal_C": {
+    "class_id": "Build_RailroadPathSignal_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PathSignal_256.png?v=1796722663",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_RailroadPathSignal_C/name/Path+Signal",
+    "name": "Path Signal"
+  },
+  "Build_RailroadSwitchControl_C": {
+    "class_id": "Build_RailroadSwitchControl_C",
+    "category": "structures",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_RailroadSwitchControl_C/name/Railroad+Switch+Control",
+    "name": "Railroad Switch Control",
+    "image_url": "https://static.satisfactory-calculator.com/img/Railroad_Switch_Control.png?v=1637917413",
+    "size": {
+      "width_m": 3,
+      "length_m": 12,
+      "height_m": 1
+    }
+  },
+  "Build_RailroadTrack_C": {
+    "class_id": "Build_RailroadTrack_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/Track_256.png?v=1796722668",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_RailroadTrack_C/name/Railway",
+    "name": "Railway"
+  },
+  "Build_StandaloneWidgetSign_Huge_C": {
+    "class_id": "Build_StandaloneWidgetSign_Huge_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SignHuge_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_StandaloneWidgetSign_Huge_C/name/Large+Billboard",
+    "name": "Large Billboard"
+  },
+  "Build_StandaloneWidgetSign_Large_C": {
+    "class_id": "Build_StandaloneWidgetSign_Large_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SignLarge_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_StandaloneWidgetSign_Large_C/name/Small+Billboard",
+    "name": "Small Billboard"
+  },
+  "Build_StandaloneWidgetSign_Medium_C": {
+    "class_id": "Build_StandaloneWidgetSign_Medium_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SignMedium_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_StandaloneWidgetSign_Medium_C/name/Display+Sign",
+    "name": "Display Sign"
+  },
+  "Build_StandaloneWidgetSign_Portrait_C": {
+    "class_id": "Build_StandaloneWidgetSign_Portrait_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SignPortrait_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_StandaloneWidgetSign_Portrait_C/name/Portrait+Sign",
+    "name": "Portrait Sign"
+  },
+  "Build_StandaloneWidgetSign_SmallVeryWide_C": {
+    "class_id": "Build_StandaloneWidgetSign_SmallVeryWide_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SignSmallVeryWide_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_StandaloneWidgetSign_SmallVeryWide_C/name/Label+Sign+%284+m%29",
+    "name": "Label Sign (4 m)"
+  },
+  "Build_StandaloneWidgetSign_SmallWide_C": {
+    "class_id": "Build_StandaloneWidgetSign_SmallWide_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SignSmallWide_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_StandaloneWidgetSign_SmallWide_C/name/Label+Sign+%283+m%29",
+    "name": "Label Sign (3 m)"
+  },
+  "Build_StandaloneWidgetSign_Small_C": {
+    "class_id": "Build_StandaloneWidgetSign_Small_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SignSmall_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_StandaloneWidgetSign_Small_C/name/Label+Sign+%282+m%29",
+    "name": "Label Sign (2 m)"
+  },
+  "Build_StandaloneWidgetSign_Square_C": {
+    "class_id": "Build_StandaloneWidgetSign_Square_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SignSquare_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_StandaloneWidgetSign_Square_C/name/Square+Sign+%282+m%29",
+    "name": "Square Sign (2 m)"
+  },
+  "Build_StandaloneWidgetSign_Square_Small_C": {
+    "class_id": "Build_StandaloneWidgetSign_Square_Small_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SignSquareSmall_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_StandaloneWidgetSign_Square_Small_C/name/Square+Sign+%281+m%29",
+    "name": "Square Sign (1 m)"
+  },
+  "Build_StandaloneWidgetSign_Square_Tiny_C": {
+    "class_id": "Build_StandaloneWidgetSign_Square_Tiny_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SignSquareTiny_256.png?v=1796722665",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_StandaloneWidgetSign_Square_Tiny_C/name/Square+Sign+%280.5+m%29",
+    "name": "Square Sign (0.5 m)"
+  },
+  "Build_StreetLight_C": {
+    "class_id": "Build_StreetLight_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_StreetLight_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_StreetLight_C/name/Street+Light",
+    "name": "Street Light"
+  },
+  "Build_TrainPlatformEmpty_02_C": {
+    "class_id": "Build_TrainPlatformEmpty_02_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PlatformCatwalk_256.png?v=1796722664",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_TrainPlatformEmpty_02_C/name/Empty+Platform+With+Catwalk",
+    "name": "Empty Platform With Catwalk"
+  },
+  "Build_TrainPlatformEmpty_C": {
+    "class_id": "Build_TrainPlatformEmpty_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_EmptyPlatform_256.png?v=1796722662",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_TrainPlatformEmpty_C/name/Empty+Platform",
+    "name": "Empty Platform"
+  },
+  "Build_TrainStation_C": {
+    "class_id": "Build_TrainStation_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_TrainStation_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_TrainStation_C/name/Train+Station",
+    "name": "Train Station"
+  },
+  "Build_Valve_C": {
+    "class_id": "Build_Valve_C",
+    "category": "structures",
+    "image_url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Valve_256.png?v=1796722667",
+    "site_url": "https://satisfactory-calculator.com/en/structures/detail/id/Build_Valve_C/name/Valve",
+    "name": "Valve"
+  }
+}

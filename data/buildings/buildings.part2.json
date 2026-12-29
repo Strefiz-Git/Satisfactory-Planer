@@ -1,0 +1,515 @@
+{
+  "Build_StorageContainerMk1_C": {
+    "name": "Storage Container",
+    "description": "Contains 24 slots for storing large amounts of items. Has 1 Conveyor Belt input port and 1 Conveyor Belt output port.",
+    "native_class": "FGBuildableStorage",
+    "descriptor": "Desc_StorageContainerMk1_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 5,
+      "length_m": 10,
+      "height_m": 4
+    },
+    "ports": {
+      "inputs": 1,
+      "outputs": 1
+    },
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 10
+      }
+    ],
+    "icon_texture": "IconDesc_StorageContainer_512",
+    "image": "Build_StorageContainerMk1_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_StorageContainerMk1_C/name/Storage+Container",
+    "site_category": "buildings"
+  },
+  "Build_StorageContainerMk2_C": {
+    "name": "Industrial Storage Container",
+    "description": "Contains 48 slots for storing large amounts of items. Has 2 Conveyor Belt input ports and 2 Conveyor Belt output ports.",
+    "native_class": "FGBuildableStorage",
+    "descriptor": "Desc_StorageContainerMk2_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 5,
+      "length_m": 10,
+      "height_m": 8
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 2
+    },
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_SteelPlate_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_SteelPipe_C",
+        "amount": 20
+      }
+    ],
+    "icon_texture": "IconDesc_StorageContainerMk2_512",
+    "image": "Build_StorageContainerMk2_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_StorageContainerMk2_C/name/Industrial+Storage+Container",
+    "site_category": "buildings"
+  },
+  "Build_StorageHazard_C": {
+    "name": "Hazard Storage Box",
+    "description": "Contains 25 slots for storing large amounts of items.",
+    "native_class": "FGBuildableStorage",
+    "descriptor": "Desc_StorageHazard_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 1,
+      "length_m": 2,
+      "height_m": 1
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 6
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 6
+      }
+    ],
+    "icon_texture": "IconDesc_StorageHazard_512",
+    "image": "Build_StorageHazard_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_StorageHazard_C/name/Hazard+Storage+Box",
+    "site_category": "buildings"
+  },
+  "Build_StorageMedkit_C": {
+    "name": "Medical Storage Box",
+    "description": "Contains 25 slots for storing large amounts of items.",
+    "native_class": "FGBuildableStorage",
+    "descriptor": "Desc_StorageMedkit_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 1,
+      "length_m": 2,
+      "height_m": 1
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 6
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 6
+      }
+    ],
+    "icon_texture": "IconDesc_StorageMedkit_512",
+    "image": "Build_StorageMedkit_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_StorageMedkit_C/name/Medical+Storage+Box",
+    "site_category": "buildings"
+  },
+  "Build_StoragePlayer_C": {
+    "name": "Personal Storage Box",
+    "description": "Contains 25 slots for storing large amounts of items.",
+    "native_class": "FGBuildableStorage",
+    "descriptor": "Desc_StoragePlayer_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 1,
+      "length_m": 2,
+      "height_m": 1
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 6
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 6
+      }
+    ],
+    "icon_texture": "PlayerStorage_512",
+    "image": "Build_StoragePlayer_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_StoragePlayer_C/name/Personal+Storage+Box",
+    "site_category": "buildings"
+  },
+  "Build_TradingPost_C": {
+    "name": "The HUB",
+    "description": "The heart of your factory. This is where you complete FICSIT milestones to unlock additional schematics for buildings, vehicles, parts, equipment, etc.",
+    "native_class": "FGBuildableTradingPost",
+    "descriptor": "Desc_TradingPost_C",
+    "power_consumption_mw": 0,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 14,
+      "length_m": 26,
+      "height_m": 28
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_OreIron_C",
+        "amount": 20
+      }
+    ],
+    "icon_texture": "Hub_512",
+    "image": "Build_TradingPost_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_TradingPost_C/name/The+HUB",
+    "site_category": "buildings"
+  },
+  "Build_TrainDockingStationLiquid_C": {
+    "name": "Fluid Freight Platform",
+    "description": "Loads and unloads Freight Cars that stop at the Freight Platform. Loading and unloading options can be set by configuring the building. Snaps to other Platforms and Stations. Needs to be connected to a powered Railway to function.",
+    "native_class": "FGBuildableTrainPlatformCargo",
+    "descriptor": "Desc_TrainDockingStationLiquid_C",
+    "power_consumption_mw": 50,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 16,
+      "length_m": 34,
+      "height_m": 20
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 2
+    },
+    "power_used_mw_site": 50,
+    "build_cost": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 100
+      }
+    ],
+    "icon_texture": "IconDesc_TrainDockingFluid_512",
+    "image": "Build_TrainDockingStationLiquid_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_TrainDockingStationLiquid_C/name/Fluid+Freight+Platform",
+    "site_category": "buildings"
+  },
+  "Build_TrainDockingStation_C": {
+    "name": "Freight Platform",
+    "description": "Loads and unloads Freight Cars that stop at the Freight Platform. Loading and unloading options can be set by configuring the building. Snaps to other Platforms and Stations. Needs to be connected to a powered Railway to function.",
+    "native_class": "FGBuildableTrainPlatformCargo",
+    "descriptor": "Desc_TrainDockingStation_C",
+    "power_consumption_mw": 50,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 16,
+      "length_m": 34,
+      "height_m": 20
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 2
+    },
+    "power_used_mw_site": 50,
+    "build_cost": [
+      {
+        "item": "Desc_Motor_C",
+        "amount": 5
+      },
+      {
+        "item": "Desc_SteelPlateReinforced_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Plastic_C",
+        "amount": 25
+      },
+      {
+        "item": "Desc_Cement_C",
+        "amount": 50
+      },
+      {
+        "item": "Desc_Wire_C",
+        "amount": 100
+      }
+    ],
+    "icon_texture": "IconDesc_DockingStation_512",
+    "image": "Build_TrainDockingStation_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_TrainDockingStation_C/name/Freight+Platform",
+    "site_category": "buildings"
+  },
+  "Build_TruckStation_C": {
+    "name": "Truck Station",
+    "description": "Sends or receives resources to/from vehicles. Has 48 inventory slots. Transfers up to 120 stacks per minute to/from docked vehicles. Always refuels vehicles if it has access to a matching fuel type.",
+    "native_class": "FGBuildableDockingStation",
+    "descriptor": "Desc_TruckStation_C",
+    "power_consumption_mw": 20,
+    "power_consumption_exponent": 1.6,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 18,
+      "length_m": 15,
+      "height_m": 12
+    },
+    "ports": {
+      "inputs": 2,
+      "outputs": 1
+    },
+    "power_used_mw_site": 20,
+    "build_cost": [
+      {
+        "item": "Desc_ModularFrame_C",
+        "amount": 15
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_Cable_C",
+        "amount": 50
+      }
+    ],
+    "icon_texture": "IconDesc_TruckStation_512",
+    "image": "Build_TruckStation_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_TruckStation_C/name/Truck+Station",
+    "site_category": "buildings"
+  },
+  "Build_WaterPump_C": {
+    "name": "Water Extractor",
+    "description": "Extracts water from the body of water it is built on. Note: the water needs to be sufficiently deep, and rivers are generally not deep enough. Default Extraction Rate: 120 m³ of water per minute. Head Lift: 10 m (Allows fluids to be transported 10 meters upwards.)",
+    "native_class": "FGBuildableWaterPump",
+    "descriptor": "Desc_WaterPump_C",
+    "power_consumption_mw": 20,
+    "power_consumption_exponent": 1.321929,
+    "manufacturing_speed": null,
+    "min_potential": 0.01,
+    "max_potential": 1,
+    "shard_slots": 0,
+    "shard_slot_size": 0,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": 1,
+    "extractor_type": "None",
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 20,
+      "length_m": 20,
+      "height_m": 26
+    },
+    "ports": {
+      "outputs": 1
+    },
+    "power_used_mw_site": 20,
+    "build_cost": [
+      {
+        "item": "Desc_CopperSheet_C",
+        "amount": 20
+      },
+      {
+        "item": "Desc_IronPlateReinforced_C",
+        "amount": 10
+      },
+      {
+        "item": "Desc_Rotor_C",
+        "amount": 10
+      }
+    ],
+    "icon_texture": "Waterpump_512",
+    "image": "Build_WaterPump_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_WaterPump_C/name/Water+Extractor",
+    "site_category": "buildings"
+  },
+  "Build_WorkBench_C": {
+    "name": "Crafting Bench",
+    "description": "Allows you to manually craft a wide range of different parts. These parts can then be used to construct various factory buildings, vehicles, and equipment.",
+    "native_class": "FGBuildable",
+    "descriptor": "Desc_WorkBench_C",
+    "power_consumption_mw": null,
+    "power_consumption_exponent": null,
+    "manufacturing_speed": null,
+    "min_potential": null,
+    "max_potential": null,
+    "shard_slots": null,
+    "shard_slot_size": null,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 3,
+      "length_m": 6,
+      "height_m": 4
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 3
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 3
+      }
+    ],
+    "icon_texture": "Workbench_512",
+    "image": "Build_WorkBench_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_WorkBench_C/name/Crafting+Bench",
+    "site_category": "buildings"
+  },
+  "Build_Workshop_C": {
+    "name": "Equipment Workshop",
+    "description": "Used to manually craft equipment.",
+    "native_class": "FGBuildable",
+    "descriptor": "Desc_Workshop_C",
+    "power_consumption_mw": null,
+    "power_consumption_exponent": null,
+    "manufacturing_speed": null,
+    "min_potential": null,
+    "max_potential": null,
+    "shard_slots": null,
+    "shard_slot_size": null,
+    "belt_speed_cm_s": null,
+    "flow_limit_m3_min": null,
+    "extract_cycle_time_s": null,
+    "extractor_type": null,
+    "max_sort_rules": null,
+    "size": {
+      "width_m": 6,
+      "length_m": 10,
+      "height_m": 6
+    },
+    "ports": null,
+    "power_used_mw_site": null,
+    "build_cost": [
+      {
+        "item": "Desc_IronPlate_C",
+        "amount": 6
+      },
+      {
+        "item": "Desc_IronRod_C",
+        "amount": 4
+      }
+    ],
+    "icon_texture": "Workshop_512",
+    "image": "Build_Workshop_C.png",
+    "site_url": "https://satisfactory-calculator.com/en/buildings/detail/id/Build_Workshop_C/name/Equipment+Workshop",
+    "site_category": "buildings"
+  }
+}

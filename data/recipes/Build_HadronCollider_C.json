@@ -1,0 +1,187 @@
+{
+  "Recipe_DarkMatter_C": {
+    "name": "Dark Matter Crystal",
+    "alternate": false,
+    "duration_s": 2,
+    "ingredients": [
+      {
+        "item": "Desc_Diamond_C",
+        "amount": 1,
+        "per_min": 30.0
+      },
+      {
+        "item": "Desc_DarkEnergy_C",
+        "amount": 5000,
+        "per_min": 150000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_DarkMatter_C",
+        "amount": 1,
+        "per_min": 30.0
+      }
+    ],
+    "produced_in": [
+      "Build_HadronCollider_C"
+    ],
+    "crafted_in": [
+      "Build_HadronCollider_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 500,
+    "power_factor": 1000,
+    "unlocked_by": [
+      "Schematic_9-2_C"
+    ]
+  },
+  "Recipe_Diamond_C": {
+    "name": "Diamonds",
+    "alternate": false,
+    "duration_s": 2,
+    "ingredients": [
+      {
+        "item": "Desc_Coal_C",
+        "amount": 20,
+        "per_min": 600.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Diamond_C",
+        "amount": 1,
+        "per_min": 30.0
+      }
+    ],
+    "produced_in": [
+      "Build_HadronCollider_C"
+    ],
+    "crafted_in": [
+      "Build_HadronCollider_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 250,
+    "power_factor": 500,
+    "unlocked_by": [
+      "Schematic_9-1_C"
+    ]
+  },
+  "Recipe_Ficsonium_C": {
+    "name": "Ficsonium",
+    "alternate": false,
+    "duration_s": 6,
+    "ingredients": [
+      {
+        "item": "Desc_PlutoniumWaste_C",
+        "amount": 1,
+        "per_min": 10.0
+      },
+      {
+        "item": "Desc_SingularityCell_C",
+        "amount": 1,
+        "per_min": 10.0
+      },
+      {
+        "item": "Desc_DarkEnergy_C",
+        "amount": 20000,
+        "per_min": 200000.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_Ficsonium_C",
+        "amount": 1,
+        "per_min": 10.0
+      }
+    ],
+    "produced_in": [
+      "Build_HadronCollider_C"
+    ],
+    "crafted_in": [
+      "Build_HadronCollider_C"
+    ],
+    "manual_manufacturing_multiplier": 0,
+    "variable_power": true,
+    "power_constant_mw": 500,
+    "power_factor": 1000,
+    "unlocked_by": [
+      "Schematic_9-5_C"
+    ]
+  },
+  "Recipe_Plutonium_C": {
+    "name": "Plutonium Pellet",
+    "alternate": false,
+    "duration_s": 60,
+    "ingredients": [
+      {
+        "item": "Desc_NonFissibleUranium_C",
+        "amount": 100,
+        "per_min": 100.0
+      },
+      {
+        "item": "Desc_NuclearWaste_C",
+        "amount": 25,
+        "per_min": 25.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_PlutoniumPellet_C",
+        "amount": 30,
+        "per_min": 30.0
+      }
+    ],
+    "produced_in": [
+      "Build_HadronCollider_C"
+    ],
+    "crafted_in": [
+      "Build_HadronCollider_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 250,
+    "power_factor": 500,
+    "unlocked_by": [
+      "Schematic_8-5_C"
+    ]
+  },
+  "Recipe_SpaceElevatorPart_9_C": {
+    "name": "Nuclear Pasta",
+    "alternate": false,
+    "duration_s": 120,
+    "ingredients": [
+      {
+        "item": "Desc_CopperDust_C",
+        "amount": 200,
+        "per_min": 100.0
+      },
+      {
+        "item": "Desc_PressureConversionCube_C",
+        "amount": 1,
+        "per_min": 0.5
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_SpaceElevatorPart_9_C",
+        "amount": 1,
+        "per_min": 0.5
+      }
+    ],
+    "produced_in": [
+      "Build_HadronCollider_C"
+    ],
+    "crafted_in": [
+      "Build_HadronCollider_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 500,
+    "power_factor": 1000,
+    "unlocked_by": [
+      "Schematic_8-5_C"
+    ]
+  }
+}
