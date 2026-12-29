@@ -18,7 +18,8 @@
   <a target="code" href="///C:/Users/Strefiz/Documents/GitHub/Satisfactory-Planer/app/main.py" type="text/plain"><tt>main.py</tt></a>
 <span class="moduletype">Script</span>  <div class="import">
 imports:
-    <a href="#PySide6.QtWidgets">PySide6.QtWidgets</a>
+    <a href="#PySide6.QtGui">PySide6.QtGui</a>
+ &#8226;   <a href="#PySide6.QtWidgets">PySide6.QtWidgets</a>
  &#8226;   <a href="#_collections_abc">_collections_abc</a>
  &#8226;   <a href="#_weakrefset">_weakrefset</a>
  &#8226;   <a href="#abc">abc</a>
@@ -332,6 +333,7 @@ imported by:
  &#8226;   <a href="#app.ui.icons">app.ui.icons</a>
  &#8226;   <a href="#app.ui.item_picker">app.ui.item_picker</a>
  &#8226;   <a href="#app.ui.main_window">app.ui.main_window</a>
+ &#8226;   <a href="#main.py">main.py</a>
 
   </div>
 
@@ -1377,6 +1379,7 @@ imported by:
  &#8226;   <a href="#app.formatting">app.formatting</a>
  &#8226;   <a href="#app.importer">app.importer</a>
  &#8226;   <a href="#app.layout">app.layout</a>
+ &#8226;   <a href="#app.layout.graph_layout">app.layout.graph_layout</a>
  &#8226;   <a href="#app.layout.plant">app.layout.plant</a>
  &#8226;   <a href="#app.network">app.network</a>
  &#8226;   <a href="#app.network.builder">app.network.builder</a>
@@ -1388,7 +1391,6 @@ imported by:
  &#8226;   <a href="#app.simulator">app.simulator</a>
  &#8226;   <a href="#app.ui">app.ui</a>
  &#8226;   <a href="#app.ui.file_actions">app.ui.file_actions</a>
- &#8226;   <a href="#app.ui.graph_view">app.ui.graph_view</a>
  &#8226;   <a href="#app.ui.inputs_tab">app.ui.inputs_tab</a>
  &#8226;   <a href="#app.ui.main_window">app.ui.main_window</a>
  &#8226;   <a href="#app.ui.options_tab">app.ui.options_tab</a>
@@ -1608,7 +1610,7 @@ imported by:
     <a href="#app">app</a>
  &#8226;   <a href="#app.checklist">app.checklist</a>
  &#8226;   <a href="#app.export_text">app.export_text</a>
- &#8226;   <a href="#app.ui.graph_view">app.ui.graph_view</a>
+ &#8226;   <a href="#app.layout.graph_layout">app.layout.graph_layout</a>
  &#8226;   <a href="#app.ui.plant_view">app.ui.plant_view</a>
  &#8226;   <a href="#app.ui.summary_view">app.ui.summary_view</a>
 
@@ -1643,11 +1645,15 @@ imported by:
 <span class="moduletype">Package</span>  <div class="import">
 imports:
     <a href="#app">app</a>
+ &#8226;   <a href="#app.layout">app.layout</a>
+ &#8226;   <a href="#app.layout.graph_routing">app.layout.graph_routing</a>
 
   </div>
   <div class="import">
 imported by:
-    <a href="#app.layout.graph_layout">app.layout.graph_layout</a>
+    <a href="#app.layout">app.layout</a>
+ &#8226;   <a href="#app.layout.graph_layout">app.layout.graph_layout</a>
+ &#8226;   <a href="#app.layout.graph_routing">app.layout.graph_routing</a>
  &#8226;   <a href="#app.layout.plant">app.layout.plant</a>
  &#8226;   <a href="#app.layout.routing">app.layout.routing</a>
  &#8226;   <a href="#app.layout.stages">app.layout.stages</a>
@@ -1661,12 +1667,39 @@ imported by:
   <a target="code" href="///C:/Users/Strefiz/Documents/GitHub/Satisfactory-Planer/app/layout/graph_layout.py" type="text/plain"><tt>app.layout.graph_layout</tt></a>
 <span class="moduletype">SourceModule</span>  <div class="import">
 imports:
-    <a href="#app.layout">app.layout</a>
+    <a href="#app">app</a>
+ &#8226;   <a href="#app.formatting">app.formatting</a>
+ &#8226;   <a href="#app.layout">app.layout</a>
+ &#8226;   <a href="#app.layout.graph_routing">app.layout.graph_routing</a>
+ &#8226;   <a href="#app.layout.stages">app.layout.stages</a>
+ &#8226;   <a href="#collections">collections</a>
+ &#8226;   <a href="#dataclasses">dataclasses</a>
+ &#8226;   <a href="#fractions">fractions</a>
+ &#8226;   <a href="#math">math</a>
 
   </div>
   <div class="import">
 imported by:
     <a href="#app.ui.graph_view">app.ui.graph_view</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="app.layout.graph_routing"></a>
+  <a target="code" href="///C:/Users/Strefiz/Documents/GitHub/Satisfactory-Planer/app/layout/graph_routing.py" type="text/plain"><tt>app.layout.graph_routing</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#app.layout">app.layout</a>
+ &#8226;   <a href="#itertools">itertools</a>
+ &#8226;   <a href="#math">math</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#app.layout">app.layout</a>
+ &#8226;   <a href="#app.layout.graph_layout">app.layout.graph_layout</a>
 
   </div>
 
@@ -1724,7 +1757,8 @@ imports:
   </div>
   <div class="import">
 imported by:
-    <a href="#app.layout.plant">app.layout.plant</a>
+    <a href="#app.layout.graph_layout">app.layout.graph_layout</a>
+ &#8226;   <a href="#app.layout.plant">app.layout.plant</a>
 
   </div>
 
@@ -2122,9 +2156,7 @@ imported by:
   <a target="code" href="///C:/Users/Strefiz/Documents/GitHub/Satisfactory-Planer/app/ui/graph_view.py" type="text/plain"><tt>app.ui.graph_view</tt></a>
 <span class="moduletype">SourceModule</span>  <div class="import">
 imports:
-    <a href="#app">app</a>
- &#8226;   <a href="#app.formatting">app.formatting</a>
- &#8226;   <a href="#app.layout.graph_layout">app.layout.graph_layout</a>
+    <a href="#app.layout.graph_layout">app.layout.graph_layout</a>
  &#8226;   <a href="#app.ui">app.ui</a>
  &#8226;   <a href="#app.ui.canvas">app.ui.canvas</a>
  &#8226;   <a href="#app.ui.draw">app.ui.draw</a>
@@ -2330,6 +2362,7 @@ imported by:
 <span class="moduletype">SourceModule</span>  <div class="import">
 imports:
     <a href="#app.ui">app.ui</a>
+ &#8226;   <a href="#zlib">zlib</a>
 
   </div>
   <div class="import">
@@ -2757,6 +2790,7 @@ imports:
 imported by:
     <a href="#_pydecimal">_pydecimal</a>
  &#8226;   <a href="#app.checklist">app.checklist</a>
+ &#8226;   <a href="#app.layout.graph_layout">app.layout.graph_layout</a>
  &#8226;   <a href="#app.layout.stages">app.layout.stages</a>
  &#8226;   <a href="#app.simulator">app.simulator</a>
  &#8226;   <a href="#ast">ast</a>
@@ -2920,6 +2954,7 @@ imported by:
  &#8226;   <a href="#app.core.machines">app.core.machines</a>
  &#8226;   <a href="#app.core.production">app.core.production</a>
  &#8226;   <a href="#app.data_loader">app.data_loader</a>
+ &#8226;   <a href="#app.layout.graph_layout">app.layout.graph_layout</a>
  &#8226;   <a href="#app.layout.plant">app.layout.plant</a>
  &#8226;   <a href="#app.network.model">app.network.model</a>
  &#8226;   <a href="#app.planner">app.planner</a>
@@ -6066,6 +6101,7 @@ imported by:
  &#8226;   <a href="#app.core.recipes">app.core.recipes</a>
  &#8226;   <a href="#app.core.simplex">app.core.simplex</a>
  &#8226;   <a href="#app.data_loader">app.data_loader</a>
+ &#8226;   <a href="#app.layout.graph_layout">app.layout.graph_layout</a>
  &#8226;   <a href="#app.network.balancer">app.network.balancer</a>
  &#8226;   <a href="#app.network.builder">app.network.builder</a>
  &#8226;   <a href="#app.network.manifold">app.network.manifold</a>
@@ -6948,6 +6984,7 @@ imported by:
   <tt>itertools</tt> <span class="moduletype"><i>(builtin module)</i></span>  <div class="import">
 imported by:
     <a href="#_pydecimal">_pydecimal</a>
+ &#8226;   <a href="#app.layout.graph_routing">app.layout.graph_routing</a>
  &#8226;   <a href="#calendar">calendar</a>
  &#8226;   <a href="#collections">collections</a>
  &#8226;   <a href="#dataclasses">dataclasses</a>
@@ -7192,6 +7229,8 @@ imported by:
  &#8226;   <a href="#_pydecimal">_pydecimal</a>
  &#8226;   <a href="#app.checklist">app.checklist</a>
  &#8226;   <a href="#app.core.machines">app.core.machines</a>
+ &#8226;   <a href="#app.layout.graph_layout">app.layout.graph_layout</a>
+ &#8226;   <a href="#app.layout.graph_routing">app.layout.graph_routing</a>
  &#8226;   <a href="#app.layout.plant">app.layout.plant</a>
  &#8226;   <a href="#app.network.builder">app.network.builder</a>
  &#8226;   <a href="#app.network.trees">app.network.trees</a>
@@ -8872,7 +8911,8 @@ imported by:
   <a name="zlib"></a>
   <tt>zlib</tt> <span class="moduletype"><i>(builtin module)</i></span>  <div class="import">
 imported by:
-    <a href="#encodings.zlib_codec">encodings.zlib_codec</a>
+    <a href="#app.ui.theme">app.ui.theme</a>
+ &#8226;   <a href="#encodings.zlib_codec">encodings.zlib_codec</a>
  &#8226;   <a href="#gzip">gzip</a>
  &#8226;   <a href="#shutil">shutil</a>
  &#8226;   <a href="#tarfile">tarfile</a>

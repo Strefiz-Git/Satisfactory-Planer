@@ -47,13 +47,14 @@ class GraphView(Canvas):
         tip = "\n".join(filter(None, (card.tooltip or card.title, card.subtitle)))
         draw.box(scene, x, y, w, h, border).setToolTip(tip)
         if card.kind in ("splitter", "merger"):
-            draw.text(scene, card.title, x + w / 2, y + h / 2, 9, bold=True)
+            draw.text(scene, card.title, x + w / 2, y + h / 2, 9,
+                      bold=True, max_width=w - 4)
             return
         if card.icon:
             image = scene.addPixmap(pixmap(self.data, card.icon, 28))
             image.setPos(x + w / 2 - 14, y + 3)
             image.setZValue(2)
-        draw.text(scene, card.title, cx, y + 42, 11, bold=True)
+        draw.text(scene, card.title, cx, y + 42, 11, bold=True, max_width=w - 6)
         lines = draw.wrap(card.subtitle, w - 10, 9)
         for i, line in enumerate(lines):
             draw.text(scene, line, cx, y + 57 + 12 * i, 9)

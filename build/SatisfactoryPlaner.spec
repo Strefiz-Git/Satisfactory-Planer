@@ -5,7 +5,7 @@ a = Analysis(
     ['C:\\Users\\Strefiz\\Documents\\GitHub\\Satisfactory-Planer\\app\\main.py'],
     pathex=['C:\\Users\\Strefiz\\Documents\\GitHub\\Satisfactory-Planer'],
     binaries=[],
-    datas=[],
+    datas=[('C:\\Users\\Strefiz\\Documents\\GitHub\\Satisfactory-Planer\\app\\resources\\icon.png', 'app/resources')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
@@ -32,6 +32,7 @@ exe = EXE(
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
+    icon=['C:\\Users\\Strefiz\\Documents\\GitHub\\Satisfactory-Planer\\app\\resources\\icon.ico'],
 )
 coll = COLLECT(
     exe,

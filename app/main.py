@@ -2,6 +2,7 @@
 import sys
 from pathlib import Path
 
+from PySide6.QtGui import QIcon
 from PySide6.QtWidgets import QApplication, QMessageBox
 
 if __package__ in (None, ""):  # permite "python app/main.py" e o PyInstaller
@@ -16,6 +17,12 @@ def main() -> int:
     application = QApplication(sys.argv)
     application.setStyle("Fusion")
     application.setStyleSheet(STYLE)
+    if getattr(sys, "frozen", False):
+        icon_path = Path(sys._MEIPASS) / "app" / "resources" / "icon.png"
+    else:
+        icon_path = Path(__file__).resolve().parent / "resources" / "icon.png"
+    if icon_path.is_file():
+        application.setWindowIcon(QIcon(str(icon_path)))
     try:
         data = GameData()
     except (OSError, ValueError, KeyError) as error:

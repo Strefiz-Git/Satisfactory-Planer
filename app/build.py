@@ -3,6 +3,7 @@
 Uso, na raiz do projeto:  python app/build.py
 """
 import json
+import os
 import shutil
 from pathlib import Path
 
@@ -16,7 +17,9 @@ def main():
     PyInstaller.__main__.run([
         str(ROOT / "app" / "main.py"), "--name", "SatisfactoryPlaner", "--noconfirm",
         "--windowed", "--paths", str(ROOT), "--distpath", str(ROOT / "dist"),
-        "--workpath", str(ROOT / "build"), "--specpath", str(ROOT / "build")])
+        "--workpath", str(ROOT / "build"), "--specpath", str(ROOT / "build"),
+        "--icon", str(ROOT / "app" / "resources" / "icon.ico"),
+        "--add-data", f"{ROOT / 'app' / 'resources' / 'icon.png'}{os.pathsep}app/resources"])
     ignore = shutil.ignore_patterns(".cache", "__pycache__", "*.pyc")
     for folder in ("data", "images", "scripts"):
         if (ROOT / folder).is_dir():
