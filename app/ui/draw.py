@@ -5,6 +5,7 @@ from PySide6.QtGui import (QBrush, QColor, QFont, QFontMetricsF, QPainterPath,
 from PySide6.QtWidgets import QGraphicsPathItem
 
 from . import theme
+from .icons import IconItem
 
 
 def box(scene, x, y, w, h, border, fill=theme.CARD, radius=5, width=2):
@@ -95,7 +96,8 @@ def port(scene, end, towards, colour, r=3.5):
 
 
 def icon(scene, image, cx, cy):
-    item = scene.addPixmap(image)
+    item = IconItem(image)
+    scene.addItem(item)
     item.setPos(cx - image.width() / 2, cy - image.height() / 2)
     item.setZValue(2.5)
     item.setData(0, "icon")

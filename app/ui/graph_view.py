@@ -40,6 +40,11 @@ class GraphView(Canvas):
                 self.hover.add("link", index, draw.arrow(scene, head, colours[link.item]))
         for card in graph.cards.values():
             self._card(graph, card)
+        if any(link.loop for link in graph.links):
+            end = scene.itemsBoundingRect()
+            note = draw.text(scene, "Tracejado: realimentação", end.center().x(),
+                             end.bottom() + 20, 11)
+            note.setData(0, "legend")
         self.fit()
         if self.transform().m11() < 0.55:  # redes grandes: legíveis, a começar nas entradas
             self.resetTransform()

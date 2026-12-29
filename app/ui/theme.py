@@ -1,4 +1,7 @@
 """Cores e folha de estilos do tema escuro."""
+from functools import lru_cache
+from math import ceil
+
 BG, PANEL, CARD, BORDER = "#262626", "#303030", "#3a3a3a", "#4c4c4c"
 TEXT, MUTED = "#e8e8e8", "#a0a0a0"
 BELT, PIPE, LOOP = "#3b82d6", "#38b6a8", "#e0913a"
@@ -17,9 +20,20 @@ ITEM_COLORS = (
 )
 
 
+@lru_cache(maxsize=None)
+def readable(colour: str, floor: float = 0.35) -> str:
+    """Mistura com branco as cores escuras até à luminância mínima."""
+    rgb = [int(colour[i:i + 2], 16) for i in (1, 3, 5)]
+    lum = sum(k * v for k, v in zip((0.2126, 0.7152, 0.0722), rgb)) / 255
+    if lum >= floor:
+        return colour
+    mix = (floor - lum) / (1 - lum)
+    return "#" + "".join(f"{ceil(v + (255 - v) * mix):02x}" for v in rgb)
+
+
 def item_colours(items) -> dict:
     """item -> cor, sem repetições até 48 itens; igual para o mesmo conjunto."""
-    return {item: ITEM_COLORS[i % len(ITEM_COLORS)] for i, item in enumerate(sorted(set(items)))}
+    return {item: readable(ITEM_COLORS[i % len(ITEM_COLORS)]) for i, item in enumerate(sorted(set(items)))}
 
 
 STYLE = f"""

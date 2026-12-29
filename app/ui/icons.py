@@ -1,9 +1,17 @@
 """Imagens de images/<ClassName>.png, com um ícone de iniciais quando faltam."""
-from PySide6.QtCore import Qt
+from collections import OrderedDict
+
+from PySide6.QtCore import QRectF, Qt
 from PySide6.QtGui import QColor, QFont, QImage, QPainter, QPixmap
+from PySide6.QtWidgets import QGraphicsPixmapItem
 
 _cache: dict = {}
 _sources: dict = {}                     # PNG já sem a margem transparente
+_origin: dict = {}                      # cacheKey do pixmap base -> (PNG, tamanho)
+_variants: OrderedDict = OrderedDict()  # LRU: (PNG, lado) -> pixmap
+_used = 0
+MAX_BYTES = 48 * 1024 * 1024
+STEPS = (1, 1.5, 2, 3, 4, 6, 8, 12, 16, 24, 32)
 _VISIBLE = bytes(255 if a > 8 else 0 for a in range(256))
 
 
@@ -38,8 +46,50 @@ def pixmap(data, class_name: str, size=48) -> QPixmap:
         image = _placeholder(data, class_name, size)
     else:
         image = image.scaled(size, size, Qt.KeepAspectRatio, Qt.SmoothTransformation)
+        _origin[image.cacheKey()] = (path, size)
     _cache[key] = image
     return image
+
+
+def variant(path, size: int, zoom: float) -> QPixmap:
+    """Versão do ícone para este zoom, por degraus e nunca acima do PNG recortado."""
+    global _used
+    source = _source(path)
+    native = max(source.width(), source.height())
+    step = next((s for s in STEPS if s >= zoom - 0.01), STEPS[-1])
+    side = round(size * step)
+    if side >= native:
+        return source
+    key = (path, side)
+    if key in _variants:
+        _variants.move_to_end(key)
+        return _variants[key]
+    image = source.scaled(side, side, Qt.KeepAspectRatio, Qt.SmoothTransformation)
+    _variants[key] = image
+    _used += image.width() * image.height() * 4
+    while _used > MAX_BYTES and len(_variants) > 1:
+        old = _variants.popitem(last=False)[1]
+        _used -= old.width() * old.height() * 4
+    return image
+
+
+class IconItem(QGraphicsPixmapItem):
+    """Mantém a geometria do pixmap base e pinta a variante do zoom atual."""
+
+    def __init__(self, image: QPixmap):
+        super().__init__(image)
+        self.origin = _origin.get(image.cacheKey())     # None nas iniciais
+        self.setTransformationMode(Qt.SmoothTransformation)
+
+    def shown(self, zoom: float) -> QPixmap:
+        return variant(*self.origin, zoom) if self.origin else self.pixmap()
+
+    def paint(self, painter, option, widget=None):
+        zoom = option.levelOfDetailFromTransform(painter.worldTransform())
+        image = self.shown(zoom * painter.device().devicePixelRatioF())
+        painter.setRenderHint(QPainter.SmoothPixmapTransform)
+        target = QRectF(self.offset(), self.pixmap().deviceIndependentSize())
+        painter.drawPixmap(target, image, QRectF(image.rect()))
 
 
 def _placeholder(data, class_name: str, size: int) -> QPixmap:
