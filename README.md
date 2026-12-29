@@ -38,6 +38,9 @@ python -m app
    **Checklist**.
    - No **Grafo**: `Realista / Simples` e `Para a direita / Para baixo`,
      zoom com a roda do rato, arrastar para mover, `Ajustar à janela`.
+   - No **Grafo** e na **Planta**, passa o rato sobre uma ligação ou um cartão:
+     a cadeia do material fica destacada (até à máquina anterior e seguinte), o
+     resto esbate e o tracejado e as bolinhas andam no sentido do fluxo.
    - Na **Planta**: escolhe o andar no seletor; a escala é em metros sobre a
      grelha de foundations.
    - Barra superior: `Novo`, `Abrir`, `Guardar` (JSON em `projects/`),

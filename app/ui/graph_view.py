@@ -2,8 +2,10 @@
 from .. import formatting
 from ..layout import arrows
 from ..layout.graph_layout import layout
+from ..network.model import JUNCTIONS
 from . import draw, theme
 from .canvas import Canvas
+from .hover import junction_name
 from .icons import junction_icon, pixmap
 
 
@@ -19,6 +21,7 @@ class GraphView(Canvas):
     def show_plan(self, plan):
         self.plan = plan
         scene = self.scene()
+        self.hover.reset()
         scene.clear()
         graph = layout(self.data, plan, self.downwards, self.simple)
         colours = theme.item_colours([e.item for e in plan.network.edges]
@@ -29,10 +32,12 @@ class GraphView(Canvas):
         obstacles += [(x - 7, y - 7, 14, 14) for link in graph.links
                       for x, y in (graph.points(link)[0], graph.points(link)[-1])]
         heads = arrows.place([graph.points(link) for link in graph.links], obstacles)
-        for link, head in zip(graph.links, heads):
-            self._edge(graph, link, colours[link.item])
+        self.hover.network([(link.src, link.dst, link.item) for link in graph.links],
+                           [c.id for c in graph.cards.values() if c.kind in JUNCTIONS])
+        for index, (link, head) in enumerate(zip(graph.links, heads)):
+            self._edge(graph, index, link, colours[link.item])
             if head:
-                draw.arrow(scene, head, colours[link.item])
+                self.hover.add("link", index, draw.arrow(scene, head, colours[link.item]))
         for card in graph.cards.values():
             self._card(graph, card)
         self.fit()
@@ -44,13 +49,13 @@ class GraphView(Canvas):
             self.centerOn(x + (0 if self.downwards else 400),
                           y + (400 if self.downwards else 0))
 
-    def _edge(self, graph, link, colour):
+    def _edge(self, graph, index, link, colour):
         name = self.data.item_name(link.item)
         fluid = self.data.is_fluid(link.item)
         tip = text = f"{name}\n{formatting.rate(link.rate, fluid)}"
         path = graph.points(link)
-        draw.port(self.scene(), path[0], path[1], colour)
-        draw.port(self.scene(), path[-1], path[-2], colour)
+        ports = (draw.port(self.scene(), path[0], path[1], colour),
+                 draw.port(self.scene(), path[-1], path[-2], colour))
         if self.data.is_fluid(link.item):
             lines = draw.pipe(self.scene(), graph.points(link), colour, link.loop)
         else:
@@ -58,11 +63,17 @@ class GraphView(Canvas):
         for line in lines:
             line.setToolTip(tip)
         x, y, w, h = graph.label_box(link)
-        draw.box(self.scene(), x, y, w, h, colour, theme.BG, 3, 1).setZValue(2)
-        draw.icon(self.scene(), pixmap(self.data, link.item, 18), x + 11, y + h / 2)
-        for row, line in enumerate(text.split("\n")):
-            draw.text(self.scene(), line, x + 10 + w / 2, y + 8 + 12 * row, 10,
-                      colour=colour, max_width=w - 22)
+        frame = draw.box(self.scene(), x, y, w, h, colour, theme.BG, 3, 1)
+        frame.setZValue(2)
+        frame.setToolTip(tip)
+        words = [draw.text(self.scene(), line, x + 10 + w / 2, y + 8 + 12 * row, 10,
+                           colour=colour, max_width=w - 22)
+                 for row, line in enumerate(text.split("\n"))]
+        image = draw.icon(self.scene(), pixmap(self.data, link.item, 18), x + 11, y + h / 2)
+        self.hover.line(index, *lines)
+        self.hover.add("link", index, *ports, frame, image, *words)
+        self.hover.route(index, path, colour)
+        self.hover.label(index, (x, y, w, h))
 
     def _card(self, graph, card):
         scene = self.scene()
@@ -72,21 +83,28 @@ class GraphView(Canvas):
                   theme.OUTPUT if card.state == "output" else
                   theme.PARTIAL if card.state == "partial" else theme.FULL)
         tip = "\n".join(filter(None, (card.tooltip or card.title, card.subtitle)))
-        draw.box(scene, x, y, w, h, border).setToolTip(tip)
-        if card.kind in ("pipe_junction", "splitter", "merger"):
+        if card.kind in JUNCTIONS:
+            tip = junction_name(card.kind, card.title == "Smart")
+        shape = draw.box(scene, x, y, w, h, border)
+        shape.setToolTip(tip)
+        self.hover.card(card.id, (x, y, w, h))
+        self.hover.add("card", card.id, shape)
+        if card.kind in JUNCTIONS:
             count = sum(card.id in (link.src, link.dst) for link in graph.links)
             name = junction_icon(card.kind, count, card.title == "Smart")
             words = card.title.split() if card.kind == "pipe_junction" else []
             size = 26 if words else int(min(w, h)) - 4
-            draw.icon(scene, pixmap(self.data, name, size), cx, y + 15 if words else cy)
-            for i, word in enumerate(words):
-                draw.text(scene, word, cx, y + 34 + 10 * i, 9, bold=True, max_width=w - 4)
+            parts = [draw.icon(scene, pixmap(self.data, name, size), cx, y + 15 if words else cy)]
+            parts += [draw.text(scene, word, cx, y + 34 + 10 * i, 9, bold=True, max_width=w - 4)
+                      for i, word in enumerate(words)]
+            self.hover.add("card", card.id, *parts)
             return
+        parts = []
         if card.icon:
-            draw.icon(scene, pixmap(self.data, card.icon, ICON), cx, y + 2 + ICON / 2)
-        draw.text(scene, card.title, cx, y + 46, 11, bold=True, max_width=w - 6)
+            parts.append(draw.icon(scene, pixmap(self.data, card.icon, ICON), cx, y + 2 + ICON / 2))
+        parts.append(draw.text(scene, card.title, cx, y + 46, 11, bold=True, max_width=w - 6))
         lines = draw.wrap(card.subtitle, w - 10, 9)
-        for i, line in enumerate(lines):
-            draw.text(scene, line, cx, y + 59 + 11 * i, 9)
+        parts += [draw.text(scene, line, cx, y + 59 + 11 * i, 9) for i, line in enumerate(lines)]
         if card.clock:
-            draw.text(scene, card.clock, cx, y + 59 + 11 * len(lines), 9, bold=True)
+            parts.append(draw.text(scene, card.clock, cx, y + 59 + 11 * len(lines), 9, bold=True))
+        self.hover.add("card", card.id, *parts)

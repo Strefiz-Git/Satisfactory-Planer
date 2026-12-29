@@ -1,7 +1,8 @@
 """Primitivas de desenho partilhadas pelo grafo e pela planta."""
 from PySide6.QtCore import QPointF, QRectF, Qt
-from PySide6.QtGui import (QBrush, QColor, QFont, QFontMetricsF, QPainterPath, QPen,
-                           QPolygonF)
+from PySide6.QtGui import (QBrush, QColor, QFont, QFontMetricsF, QPainterPath,
+                           QPainterPathStroker, QPen, QPolygonF)
+from PySide6.QtWidgets import QGraphicsPathItem
 
 from . import theme
 
@@ -45,7 +46,17 @@ def text(scene, content, cx, cy, size=10, colour=theme.TEXT, bold=False,
         back = scene.addRect(item.sceneBoundingRect().adjusted(-3, -1, 3, 1),
                              QPen(Qt.NoPen), QBrush(QColor(background)))
         back.setZValue(2)
+        item.setData(1, back)
     return item
+
+
+class _Line(QGraphicsPathItem):
+    """Só o traço conta para o rato; o Qt contaria também o interior do "L"."""
+
+    def shape(self):
+        stroker = QPainterPathStroker()
+        stroker.setWidth(max(self.pen().widthF(), 4))
+        return stroker.createStroke(self.path())
 
 
 def polyline(scene, points, colour, dashed=False, width=2):
@@ -56,7 +67,9 @@ def polyline(scene, points, colour, dashed=False, width=2):
     pen = QPen(QColor(colour), width)
     if dashed:
         pen.setStyle(Qt.DashLine)
-    item = scene.addPath(path, pen)
+    item = _Line(path)
+    item.setPen(pen)
+    scene.addItem(item)
     item.setZValue(-1)
     return item
 

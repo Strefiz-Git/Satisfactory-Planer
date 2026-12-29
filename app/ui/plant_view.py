@@ -2,8 +2,10 @@
 from .. import formatting, rules
 from ..layout import arrows
 from ..layout.routing import floor_paths
+from ..network.model import JUNCTIONS
 from . import draw, theme
 from .canvas import Canvas
+from .hover import junction_name
 from .icons import junction_icon, pixmap
 from .legend import legend
 
@@ -20,7 +22,10 @@ class PlantView(Canvas):
     def show_plant(self, plan, plant, floor=0):
         self.plan, self.plant, self.floor = plan, plant, floor
         scene, net = self.scene(), plan.network
+        self.hover.reset()
         scene.clear()
+        self.hover.network([(e.src, e.dst, e.item) for e in net.edges],
+                           [k for k, n in net.nodes.items() if n.kind in JUNCTIONS])
         wide, deep = plant.floors[floor]
         side = rules.FOUNDATION_M * SCALE
         for column in range(wide):
@@ -38,12 +43,13 @@ class PlantView(Canvas):
         for (belt, _, end), path, head in zip(shown, paths, arrows.place(paths, obstacles)):
             self._belt(belt, end, path, colours[net.edges[belt.edge].item])
             if head:
-                draw.arrow(scene, head, colours[net.edges[belt.edge].item])
+                self.hover.add("link", belt.edge,
+                               draw.arrow(scene, head, colours[net.edges[belt.edge].item]))
         for belt in plant.belts:  # lifts que só atravessam este andar
             low, high = sorted((belt.floor, belt.floor + belt.lift))
             if low < floor < high:
                 x, y = (v * SCALE for v in belt.points[-1])
-                self._lift(x, y, colours[net.edges[belt.edge].item], "",
+                self._lift(belt.edge, x, y, colours[net.edges[belt.edge].item], "",
                            f"Lift de passagem: andar {belt.floor + 1} para {belt.floor + belt.lift + 1}")
         for key, piece in plant.pieces.items():
             if piece.floor == floor:
@@ -67,28 +73,34 @@ class PlantView(Canvas):
             lines = [draw.polyline(scene, path, colour, bool(belt.lift))]
         for line in lines:
             line.setToolTip(tip)
+        self.hover.line(belt.edge, *lines)
+        self.hover.route(belt.edge, path, colour)
         if not belt.lift or end == "partida":
-            draw.port(scene, path[0], path[1], colour)
+            self.hover.add("link", belt.edge, draw.port(scene, path[0], path[1], colour))
         if not belt.lift or end == "chegada":
-            draw.port(scene, path[-1], path[-2], colour)
+            self.hover.add("link", belt.edge, draw.port(scene, path[-1], path[-2], colour))
         if not belt.lift:
             return
         arrow = "▲" if belt.lift > 0 else "▼"
         if end == "partida":
-            self._lift(*path[-1], colour, f"{arrow}{target}", tip)
+            self._lift(belt.edge, *path[-1], colour, f"{arrow}{target}", tip)
         else:
-            self._lift(*path[0], colour, f"de{belt.floor + 1}", tip)
+            self._lift(belt.edge, *path[0], colour, f"de{belt.floor + 1}", tip)
 
-    def _lift(self, x, y, colour, label, tip):
+    def _lift(self, edge, x, y, colour, label, tip):
         """Marca do lift: quadrado na coluna, com o andar de destino ou de origem."""
         mark = draw.box(self.scene(), x - LIFT, y - LIFT, 2 * LIFT, 2 * LIFT, colour,
                         theme.BG, 2, 2)
         mark.setZValue(1.5)
         mark.setData(0, "lift")
         mark.setToolTip(tip)
+        self.hover.add("link", edge, mark)
+        self.hover.label(edge, (x - LIFT, y - LIFT, 2 * LIFT, 2 * LIFT))
         if label:
-            draw.text(self.scene(), label, x, y - LIFT - 6, 9, colour=colour, bold=True,
-                      background=theme.BG).setToolTip(tip)
+            text = draw.text(self.scene(), label, x, y - LIFT - 6, 9, colour=colour, bold=True,
+                             background=theme.BG)
+            text.setToolTip(tip)
+            self.hover.add("link", edge, text, text.data(1))
 
     def _piece(self, node, piece):
         x, y, w, h = (v * SCALE for v in (piece.x, piece.y, piece.w, piece.h))
@@ -110,9 +122,12 @@ class PlantView(Canvas):
         elif node.kind in ("splitter", "merger", "pipe_junction"):
             count = len(self.plan.network.incoming(node.id)) + len(self.plan.network.outgoing(node.id))
             name = junction_icon(node.kind, count, node.smart)
-            shape.setToolTip(node.label)
+            shape.setToolTip(junction_name(node.kind, node.smart))
         else:
             name = node.item
-        draw.icon(self.scene(), pixmap(self.data, name, size), cx, cy - label / 2)
+        self.hover.card(node.id, (x, y, w, h))
+        self.hover.add("card", node.id, shape, draw.icon(
+            self.scene(), pixmap(self.data, name, size), cx, cy - label / 2))
         if node.building:
-            draw.text(self.scene(), formatting.percent1(node.clock), cx, y + h - 10, 11)
+            self.hover.add("card", node.id, draw.text(
+                self.scene(), formatting.percent1(node.clock), cx, y + h - 10, 11))
