@@ -4,7 +4,7 @@ from math import ceil
 
 from .. import rules
 from .routing import count_crossings, route
-from .stages import MACHINE, rows
+from .stages import COLLECT, DISTRIBUTE, MACHINE, rows
 
 F = rules.FOUNDATION_M
 GAP = 2                    # folga mínima entre peças da mesma fila
@@ -40,6 +40,9 @@ class Plant:
     floor_height: int = 12
 
 
+SHIFT = 2.5       # desvio lateral entre materiais, em metros
+
+
 def _size(data, node) -> tuple:
     if node.building:
         return data.building_size(node.building)
@@ -65,6 +68,19 @@ def _lay_row(data, net, keys, wanted, width) -> list:
     return lines
 
 
+def _machine_x(start, neighbours, x_of, net):
+    """Posição da máquina mais próxima, seguindo a cadeia de junções."""
+    queue, seen = [start], {start}
+    for key in queue:
+        for other in neighbours.get(key, []):
+            if net.nodes[other].kind == "machine" and other in x_of:
+                return x_of[other]
+            if other not in seen:
+                seen.add(other)
+                queue.append(other)
+    return None
+
+
 def _stages(data, net, where) -> tuple:
     """etapa -> filas de peças (distribuição, máquinas, recolha) e largura útil."""
     blocks = {}
@@ -78,23 +94,46 @@ def _stages(data, net, where) -> tuple:
     for edge in net.edges:
         near.setdefault(edge.src, []).append(edge.dst)
         near.setdefault(edge.dst, []).append(edge.src)
+    before, after, item_of = {}, {}, {}
+    for edge in net.edges:
+        item_of[edge.src] = item_of[edge.dst] = edge.item
+        if not edge.loop:
+            before.setdefault(edge.dst, []).append(edge.src)
+            after.setdefault(edge.src, []).append(edge.dst)
     stages, x_of = [], {}
     for stage in sorted(blocks):
         lines, placed = blocks[stage], {}
-        for line in (MACHINE, 0, 2):  # máquinas primeiro: os corredores seguem-nas
+        for line in (MACHINE, DISTRIBUTE, COLLECT):  # máquinas primeiro: o resto segue-as
             keys = lines.get(line, [])
             if not keys:
                 continue
-            wanted = {}
-            for position, key in enumerate(keys):
-                known = [x_of[n] for n in near.get(key, []) if n in x_of]
-                fallback = position * (width / max(1, len(keys)))
-                wanted[key] = sum(known) / len(known) if known else fallback
-            placed[line] = _lay_row(data, net, keys, wanted, width)
-            for row in placed[line]:
-                for key, x, w, _ in row:
-                    x_of[key] = x + w / 2
-        stages.append([row for line in sorted(placed) for row in placed[line]])
+            if line == MACHINE:
+                wanted = {}
+                for position, key in enumerate(keys):
+                    known = [x_of[n] for n in near.get(key, []) if n in x_of]
+                    fallback = position * (width / max(1, len(keys)))
+                    wanted[key] = sum(known) / len(known) if known else fallback
+                groups = [wanted]
+            else:       # uma fila por material, cada peça junto da sua máquina
+                by_item = {}
+                for position, key in enumerate(keys):
+                    by_item.setdefault(item_of.get(key, ""), []).append((position, key))
+                groups = []
+                for index, item in enumerate(sorted(by_item)):
+                    shift = (index - (len(by_item) - 1) / 2) * SHIFT
+                    wanted = {}
+                    for position, key in by_item[item]:
+                        anchor = _machine_x(key, after if line == DISTRIBUTE else before, x_of, net)
+                        if anchor is None:
+                            anchor = position * (width / len(keys))
+                        wanted[key] = anchor + shift
+                    groups.append(wanted)
+            for index, wanted in enumerate(groups):
+                placed[line, index] = _lay_row(data, net, list(wanted), wanted, width)
+                for row in placed[line, index]:
+                    for key, x, w, _ in row:
+                        x_of[key] = x + w / 2
+        stages.append([row for part in sorted(placed) for row in placed[part]])
     return stages, width
 
 
