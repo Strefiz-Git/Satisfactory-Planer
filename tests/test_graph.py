@@ -152,3 +152,15 @@ def test_window_view_controls(data, tmp_path):
             window._view_mode(simple)
             assert window.graph.export_png(str(tmp_path / f"g{downward}{simple}.png"))
     application.processEvents()
+
+
+def test_juncoes_recebem_pela_esquerda_vindas_de_mergers(real_data):
+    from app.layout.graph_layout import layout
+    from test_fluids import make
+
+    for item in ("Desc_ModularFrame_C",):
+        graph = layout(real_data, make(real_data, item, False))
+        cards = graph.cards
+        inner = [(cards[l.src], cards[l.dst]) for l in graph.links
+                 if l.src in cards and cards[l.src].kind == "merger" == cards[l.dst].kind]
+        assert all(a.column < z.column for a, z in inner)

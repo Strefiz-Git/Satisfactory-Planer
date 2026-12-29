@@ -188,9 +188,23 @@ def _realistic_cards(data, plan, downwards) -> tuple:
             bases = {k: float(slots.get(targets[k], i % cap)) if slots
                      else float(i % cap) for i, k in enumerate(keys)}
             # uma coluna por bloco, com no máximo 2 junções à mesma altura
-            parts, used = [], []
-            for k in keys:
-                for p, counts in enumerate(used):
+            parts, used, first_part = [], [], 0
+            depth = dict.fromkeys(keys, 0)       # junção que alimenta outra fica antes
+            inner = [(e.src, e.dst) for e in net.edges
+                     if line == COLLECT and not e.loop and e.src in depth and e.dst in depth]
+            for _ in keys:
+                changed = False
+                for a, z in inner:
+                    if depth[z] <= depth[a]:
+                        depth[z], changed = depth[a] + 1, True
+                if not changed:
+                    break
+            level = []
+            for k in sorted(keys, key=depth.get):
+                if level and level[-1] != depth[k]:
+                    first_part = len(used)
+                level.append(depth[k])
+                for p, counts in enumerate(used[first_part:], first_part):
                     if counts.get(bases[k], 0) < 2:
                         parts.append((p, k))
                         counts[bases[k]] = counts.get(bases[k], 0) + 1

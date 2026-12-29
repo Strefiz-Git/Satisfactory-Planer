@@ -181,6 +181,26 @@ def _spots(cards: dict, step: float, v_base: float, w: float, h: float,
             for k in range(int(low), int(high) + 1)}
 
 
+class _Grid:
+    """Retângulos indexados por células, para não comparar com todos."""
+
+    def __init__(self):
+        self.cells = {}
+
+    @staticmethod
+    def _keys(x, y, w, h):
+        return ((i, j) for i in range(int(x // 128), int((x + w) // 128) + 1)
+                for j in range(int(y // 128), int((y + h) // 128) + 1))
+
+    def add(self, rect, tag=None):
+        for key in self._keys(*rect):
+            self.cells.setdefault(key, []).append((rect, tag))
+
+    def hits(self, rect, item=None):
+        return any(tag != item and _overlaps(rect, other)
+                   for key in self._keys(*rect) for other, tag in self.cells.get(key, ()))
+
+
 def _labels(cards: dict, links: list, step: float, v_base: float,
             downwards: bool) -> None:
     """Coloca as etiquetas /min sem tapar cartões nem outras etiquetas."""
@@ -190,15 +210,15 @@ def _labels(cards: dict, links: list, step: float, v_base: float,
                                 (link.points[-1], link.points[-2])):
             u += PORT if nu > u else -PORT
             taken.append((u - PORT, v - PORT, 2 * PORT, 2 * PORT))
-    segments = []
-    if len(links) < 400:
-        for link in links:
-            for (x1, y1), (x2, y2) in zip(link.points, link.points[1:]):
-                segments.append((_rect(x1, y1, x2, y2), link.item))
+    solid, belts = _Grid(), _Grid()
+    for rect in taken:
+        solid.add(rect)
+    for link in links:
+        for (x1, y1), (x2, y2) in zip(link.points, link.points[1:]):
+            belts.add(_rect(x1, y1, x2, y2), link.item)
 
     def clean(rect, item):
-        return (not any(_overlaps(rect, r) for r in taken)
-                and not any(o != item and _overlaps(rect, s) for s, o in segments))
+        return not solid.hits(rect, item="") and not belts.hits(rect, item)
 
     columns = sorted({c.column for c in cards.values()})
     gutters = max(1, len(columns) - 1)
@@ -215,14 +235,14 @@ def _labels(cards: dict, links: list, step: float, v_base: float,
         near = islice(_candidates(link, w, h), 900 if len(links) < 400 else 60)
         found = next(((x, y) for x, y in near if clean((x, y, w, h), link.item)), None)
         if found is None:  # ponto livre mais próximo da própria belt
-            free = ((x + d, y) for x, y in points for d in (0, -45, 45)
-                    if clean((x + d, y, w, h), link.item))
-            found = min(free, key=lambda p: _distance((p[0] + w / 2, p[1] + h / 2), link.points),
-                        default=None)
+            free = sorted(((x + d, y) for x, y in points for d in (0, -45, 45)),
+                          key=lambda p: _distance((p[0] + w / 2, p[1] + h / 2), link.points))
+            found = next((p for p in free if clean((*p, w, h), link.item)), None)
         if found is None:  # último recurso: abaixo de todos os cartões
             found = (min(c.u for c in cards.values()) - w / 2, park + 16 * len(taken))
         link.label = (*found, w, h)
         taken.append(link.label)
+        solid.add(link.label)
 
 
 def finish(cards: dict, links: list, boundaries: dict, step: float,
