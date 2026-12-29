@@ -147,6 +147,38 @@ def _route(cards: dict, links: list, boundaries: dict, step: float, v_base: floa
         link.points = _simplify(points)
 
 
+def _spread(cards: dict, links: list, gap: float = 8) -> None:
+    """Afasta troços paralelos de ligações diferentes que ficaram colados."""
+    boxes = [(c.u - c.du / 2 - 4, c.v - c.dv / 2 - 4, c.du + 8, c.dv + 8)
+             for c in cards.values()]
+    placed = [[], []]          # [verticais, horizontais]: (posição, de, até, ligação)
+
+    def crowded(axis, pos, lo, hi, link):
+        return any(abs(pos - p) < gap and min(hi, b) - max(lo, a) > 8
+                   and not (o.item == link.item and (o.src == link.src or o.dst == link.dst))
+                   for p, a, b, o in placed[axis])
+
+    for link in links:
+        points = [list(p) for p in link.points]
+        for i in range(len(points) - 1):
+            a, b = points[i], points[i + 1]
+            axis = 0 if a[0] == b[0] else 1
+            lo, hi = sorted((a[1 - axis], b[1 - axis]))
+            pos = a[axis]
+            if 0 < i < len(points) - 2 and crowded(axis, pos, lo, hi, link):
+                before, after = points[i - 1][axis], points[i + 2][axis]
+                for shift in (8, -8, 16, -16, 24, -24):
+                    new = pos + shift
+                    rect = (new, lo, 0, hi - lo) if axis == 0 else (lo, new, hi - lo, 0)
+                    if ((new - before) * (pos - before) > 0 and (new - after) * (pos - after) > 0
+                            and not crowded(axis, new, lo, hi, link)
+                            and not any(_overlaps(rect, box) for box in boxes)):
+                        a[axis] = b[axis] = pos = new
+                        break
+            placed[axis].append((pos, lo, hi, link))
+        link.points = [tuple(p) for p in points]
+
+
 def _candidates(link, w: float, h: float):
     """Posições possíveis para a etiqueta, a começar nos troços mais longos."""
     segments = sorted(zip(link.points, link.points[1:]),
@@ -257,6 +289,7 @@ def finish(cards: dict, links: list, boundaries: dict, step: float,
     """Calcula portas, rotas e etiquetas; devolve (max_u, max_v)."""
     _ports(cards, links)
     _route(cards, links, boundaries, step, v_base)
+    _spread(cards, links)
     _labels(cards, links, step, v_base, downwards)
     max_u = max(c.u + c.du / 2 for c in cards.values())
     max_v = max(c.v + c.dv / 2 for c in cards.values())

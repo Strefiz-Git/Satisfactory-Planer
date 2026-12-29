@@ -290,14 +290,17 @@ def _simple_cards(data, plan, downwards) -> tuple:
 
 def _position(cards: dict, columns: list, step: float) -> dict:
     u, boundaries = 0.0, {}
+    joints = {col for col, _ in columns}           # colunas só com junções
+    joints -= {c.column for c in cards.values() if c.kind not in JUNCTIONS}
     for col, du in columns:
         du = max((c.du for c in cards.values() if c.column == col), default=du)
         u += du / 2
         for card in cards.values():
             if card.column == col:
                 card.u, card.v = u, V0 + card.slot * step
-        boundaries[col] = u + du / 2 + GUTTER / 2
-        u += du / 2 + GUTTER
+        gutter = GUTTER * (0.65 if {col, col + 1} <= joints else 1)
+        boundaries[col] = u + du / 2 + gutter / 2
+        u += du / 2 + gutter
     return boundaries
 
 
