@@ -69,12 +69,12 @@ def _tracks(cards: dict, links: list, boundaries: dict) -> dict:
     for link in links:
         src, dst = cards[link.src], cards[link.dst]
         cs, cd = src.column, dst.column
-        if cs == cd or cd == cs + 1:
+        if cd == cs + 1:
             keys = [cs]
-        elif cd < cs:
-            keys = [cs, cd]
-        else:
-            keys = [cs, cd - 1]
+        else:       # entra sempre pela esquerda: usa o corredor antes do destino
+            keys = [cs] + [k for k in (cd - 1,) if k in boundaries and k != cs]
+            if cs == cd and cs - 1 in boundaries:
+                keys = [cs]
         for col in keys:
             uses.setdefault(col, []).append((link.v_out, link.item, id(link)))
     tracks = {}
@@ -121,21 +121,28 @@ def _route(cards: dict, links: list, boundaries: dict, step: float, v_base: floa
         u0, u1 = src.u + src.du / 2, dst.u - dst.du / 2
         v0, v1 = link.v_out, link.v_in
         cs, cd = src.column, dst.column
-        if cs == cd:
+        if cs == cd:  # sai à direita, passa entre cartões e entra à esquerda
             g = tracks.get((id(link), cs), u0 + 20)
-            points = [(u0, v0), (g, v0), (g, v1), (u0, v1)]
+            gl = u1 - 22
+            side = 1 if dst.v > src.v else -1
+            near = min((c.v - side * c.dv / 2 for c in cards.values()
+                        if c.column == cs and side * (c.v - src.v) > 0),
+                       key=lambda e: side * e)
+            edge = src.v + side * src.dv / 2
+            # fora do meio, onde passam os corredores das ligações longas
+            vc = (edge + near) / 2 + max(0, min(16, abs(near - edge) / 2 - 4))
+            points = [(u0, v0), (g, v0), (g, vc), (gl, vc), (gl, v1), (u1, v1)]
         elif cd == cs + 1:
             g = tracks[id(link), cs]
             points = [(u0, v0), (g, v0), (g, v1), (u1, v1)]
-        elif cd < cs:  # realimentação: contorna todos os cartões por baixo
-            gs, ge = tracks[id(link), cs], tracks[id(link), cd]
-            vc = below + (loops % 4) * 12
-            loops += 1
-            points = [(u0, v0), (gs, v0), (gs, vc), (ge, vc),
-                      (ge, v1), (dst.u + dst.du / 2, v1)]
         else:
-            gs, ge = tracks[id(link), cs], tracks[id(link), cd - 1]
-            vc = _corridor(v0, v1, step, v_base, corridors)
+            gs = tracks[id(link), cs]
+            ge = tracks.get((id(link), cd - 1), u1 - 30)
+            if link.loop:  # realimentação: contorna todos os cartões por baixo
+                vc = below + (loops % 4) * 12
+                loops += 1
+            else:
+                vc = _corridor(v0, v1, step, v_base, corridors)
             points = [(u0, v0), (gs, v0), (gs, vc), (ge, vc), (ge, v1), (u1, v1)]
         link.points = _simplify(points)
 

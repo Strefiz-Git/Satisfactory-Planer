@@ -164,3 +164,14 @@ def test_juncoes_recebem_pela_esquerda_vindas_de_mergers(real_data):
         inner = [(cards[l.src], cards[l.dst]) for l in graph.links
                  if l.src in cards and cards[l.src].kind == "merger" == cards[l.dst].kind]
         assert all(a.column < z.column for a, z in inner)
+
+
+@pytest.mark.parametrize("item", ["Desc_ModularFrame_C", "Desc_ModularFrameHeavy_C"])
+def test_todas_as_ligacoes_entram_pela_esquerda(real_data, item):
+    from app.layout.graph_layout import layout
+    from test_fluids import make
+
+    graph = layout(real_data, make(real_data, item, False))
+    for link in graph.links:
+        (x0, _), (x1, _) = graph.points(link)[-2:]
+        assert x1 > x0, link
