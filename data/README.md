@@ -17,6 +17,7 @@ Todos os ficheiros estao em UTF-8, com `ensure_ascii=False`, e usam **o nome da 
 | `site_catalog.json` | classe do site | catalogo bruto do satisfactory-calculator (URLs, categorias, tamanhos, portas) |
 | `image_map.json` | classe do jogo | `file`, `url`, `category`, `name`; `_meta` com contagens |
 | `images_missing.json` | lista | classes sem imagem mapeada (a app deve mostrar icone com o nome) |
+| `image_dead_urls.json` | lista | classes cujo URL PNG do site devolveu 404 (legado 1.0); ignoradas no mapeamento |
 
 `images/<ClasseDoJogo>.png` contem os PNG 256x256 (uma descarga por classe, com resume).
 Os icones pertencem a Coffee Stain Studios e sao para uso pessoal.

@@ -1,10 +1,12 @@
 [
   "BP_EquipmentDescriptorCandyCane_C",
+  "Build_InvertedRamp_Metal_8x1_C",
   "Build_JumpPadTilted_C",
   "Build_JumpPad_C",
   "Build_PillarTop_C",
   "Build_SteelWall_8x4_C",
   "Build_WalkwayTrun_C",
+  "Build_Wall_Conveyor_8x4_04_C",
   "Desc_AlienPowerBuilding_C",
   "Desc_AssemblerMk1_C",
   "Desc_Barrier_Corner_C",

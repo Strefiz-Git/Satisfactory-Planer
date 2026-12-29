@@ -707,12 +707,6 @@
     "category": "architecture",
     "name": "Double Ramp (8 m)"
   },
-  "Build_InvertedRamp_Metal_8x1_C": {
-    "file": "Build_InvertedRamp_Metal_8x1_C.png",
-    "url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_SteelInvertRamp1m_256.png?v=",
-    "category": "architecture",
-    "name": "Inverted Ramp (1 m)"
-  },
   "Build_InvertedRamp_Metal_8x2_C": {
     "file": "Build_InvertedRamp_Metal_8x2_C.png",
     "url": "https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_SteelInvertRamp2m_256.png?v=1725286584",
@@ -1774,12 +1768,6 @@
     "url": "https://static.satisfactory-calculator.com/img/gameStable1.2/Wall_Conveyor_x3_Orange_256.png?v=1796722668",
     "category": "architecture",
     "name": "Conveyor Wall x 3"
-  },
-  "Build_Wall_Conveyor_8x4_04_C": {
-    "file": "Build_Wall_Conveyor_8x4_04_C.png",
-    "url": "https://static.satisfactory-calculator.com/img/gameStable1.0/Wall_Conveyor_Perpendicular_Orange_256.png?v=",
-    "category": "architecture",
-    "name": "Perpendicular Wall Conveyor"
   },
   "Build_SteelWall_8x1_C": {
     "file": "Build_SteelWall_8x1_C.png",
@@ -4696,5 +4684,16 @@
     "url": "https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_FICSMAS_Cartridge_256.png?v=1796722662",
     "category": "ficsmas",
     "name": "FICSMAS Data Cartridge Day 14"
+  },
+  "_meta": {
+    "generated_at": "2026-12-29T12:20:09",
+    "total": 781,
+    "downloaded": 781,
+    "failed": [],
+    "dead_urls": [
+      "Build_InvertedRamp_Metal_8x1_C",
+      "Build_Wall_Conveyor_8x4_04_C"
+    ],
+    "naming": "images/<ClasseDoJogo>.png"
   }
 }

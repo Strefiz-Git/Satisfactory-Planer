@@ -413,9 +413,10 @@ def build_data(docs_path: Path, site_catalog: dict[str, Any]) -> None:
             recipes[r]["unlocked_by"].append(cn)
 
     # --- image map --------------------------------------------------------
+    dead = set(read_json(DATA_DIR / "image_dead_urls.json", []) or [])
     image_map: dict[str, Any] = {}
     for key, site in site_catalog.items():
-        if site.get("image_url"):
+        if site.get("image_url") and key not in dead:
             image_map[key] = {
                 "file": f"{site.get('class_id', key)}.png",
                 "url": site["image_url"],
@@ -637,6 +638,7 @@ def download_images(delay: float, limit: int = 0) -> None:
     log(f"[images] {len(todo)} por descarregar (de {len(image_map)})")
     ok = 0
     failed = []
+    dead_urls = []
     for idx, (cid, info) in enumerate(todo, 1):
         dest = IMAGES_DIR / info["file"]
         for attempt in range(3):
@@ -647,6 +649,7 @@ def download_images(delay: float, limit: int = 0) -> None:
                     ok += 1
                     break
                 if r.status_code == 404:
+                    dead_urls.append(cid)
                     break
             except Exception as e:
                 log(f"  erro {cid}: {e}")
@@ -658,13 +661,25 @@ def download_images(delay: float, limit: int = 0) -> None:
         if idx % 100 == 0:
             log(f"  imagens: {idx}/{len(todo)}")
 
+    # URLs 404 do site (legado 1.0): remover mapeamento e tratar como imagem em falta
+    for cid in dead_urls:
+        image_map.pop(cid, None)
+    dead_file = DATA_DIR / "image_dead_urls.json"
+    write_json(dead_file, sorted(set(dead_urls) | set(read_json(dead_file, []) or [])))
     present = {p.name for p in IMAGES_DIR.glob("*.png")}
-    missing = sorted(cid for cid, info in image_map.items() if info["file"] not in present)
+    data_items = read_json(DATA_DIR / "items.json", {}) or {}
+    data_buildings = read_json(DATA_DIR / "buildings.json", {}) or {}
+    missing = sorted(set(
+        [cid for cid, info in image_map.items() if info["file"] not in present]
+        + [cn for cn, o in {**data_items, **data_buildings}.items()
+           if cn not in image_map and not o.get("virtual")]
+    ))
     image_map["_meta"] = {
         "generated_at": dt.datetime.now().isoformat(timespec="seconds"),
         "total": len([k for k in image_map if k != "_meta"]),
         "downloaded": len(present),
         "failed": failed,
+        "dead_urls": dead_urls,
         "naming": "images/<ClasseDoJogo>.png",
     }
     write_json(DATA_DIR / "image_map.json", image_map)
