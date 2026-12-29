@@ -94,8 +94,13 @@ class GameData:
         return self.build_recipes.get(building.replace("Build_", "Desc_", 1), [])
 
     def image_path(self, class_name: str) -> Path | None:
-        path = self.images_dir / f"{class_name}.png"
-        return path if path.exists() else None
+        for name in (class_name,
+                     class_name.replace("Build_", "Desc_", 1),
+                     class_name.replace("Desc_", "Build_", 1)):
+            path = self.images_dir / f"{name}.png"
+            if path.exists():
+                return path
+        return None
 
     def producible_items(self) -> list:
         found = {i for r in self.recipes.values() if not r.event for i in r.outputs}
