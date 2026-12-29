@@ -1,5 +1,20 @@
 # TODO
 
+## README.md dentro de `dist/` (futuro, para distribuição)
+
+Quando o pacote for entregue a utilizadores, trazer um `README.md` para dentro de
+`dist/SatisfactoryPlaner/` (ao lado de `SatisfactoryPlaner.exe`), e fazer
+`app/build.py` o copiar/gerar automaticamente. Deve explicar:
+- como usar o programa (Outputs, Inputs, Options, Calcular, Grafo/Planta/Checklist,
+  projetos, exportações) e que `data/`, `images/`, `scripts/` e `config.json`
+  têm de ficar ao lado do `.exe`;
+- se estiver desatualizado face ao jogo: importar o `en-US.json` pelo botão de
+  *Options*, acrescentar/repor ícones `images/<ClassName>.png` via FModel (não
+  descarregar do CDN), validar com `python scripts/validate_data.py`;
+- limites/avisos (`BUGS.md`) e licença de terceiros (`LICENSE`).
+Registo correspondente na secção «Nota para o futuro: README.md dentro de dist/»
+do `README.md` da raiz.
+
 ## Ícone da aplicação (estudado, ainda não implementado)
 
 Fonte atual (fora do projeto): `C:\Users\Strefiz\Downloads\SatisIcon\`
