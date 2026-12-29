@@ -5,6 +5,7 @@ from PySide6.QtWidgets import (QCheckBox, QFormLayout, QLineEdit, QListWidget, Q
 
 from .. import rules
 from ..settings import Options
+from .option_help import with_info
 from .widgets import combo, label
 
 SPINS = {"tier": ("Tier desbloqueado", 0, 9), "shards": ("Power shards por máquina", 0, 3),
@@ -31,18 +32,19 @@ class OptionsTab(QWidget):
         defaults = Options()
         for name, (title, low, high) in SPINS.items():
             self.widgets[name] = QSpinBox(minimum=low, maximum=high)
-            form.addRow(title, self.widgets[name])
+            form.addRow(with_info(name, title), self.widgets[name])
         for name, (title, choices) in COMBOS.items():
             self.widgets[name] = combo(choices, getattr(defaults, name))
-            form.addRow(title, self.widgets[name])
+            form.addRow(with_info(name, title), self.widgets[name])
         for name, title in TEXTS.items():
             self.widgets[name] = QLineEdit()
-            form.addRow(title, self.widgets[name])
+            form.addRow(with_info(name, title), self.widgets[name])
         for name, title in CHECKS.items():
             self.widgets[name] = QCheckBox(title)
-            form.addRow(self.widgets[name])
+            form.addRow(with_info(name, title, self.widgets[name]))
         layout.addLayout(form)
-        layout.addWidget(label("Receitas alternativas desbloqueadas", "heading"))
+        heading = "Receitas alternativas desbloqueadas"
+        layout.addWidget(with_info("alternates", heading, label(heading, "heading")))
         self.search = QLineEdit(placeholderText="Procurar receita")
         self.alternates = QListWidget()
         for recipe in data.alternates():
@@ -53,7 +55,8 @@ class OptionsTab(QWidget):
             self.alternates.addItem(entry)
         self.search.textChanged.connect(self._filter)
         self.import_button = QPushButton("Importar en-US.json do jogo")
-        for widget in (self.search, self.alternates, self.import_button):
+        for widget in (self.search, self.alternates,
+                       with_info("import", "Importar en-US.json", self.import_button)):
             layout.addWidget(widget)
         self.set_options(defaults)
 

@@ -1,0 +1,26 @@
+"""Separador Options: botões «i» e validação dos multiplicadores."""
+import pytest
+from PySide6.QtWidgets import QApplication, QToolButton
+
+from app.planner import plan
+from test_fluids import Options, Project, Target
+
+app = QApplication.instance() or QApplication([])
+
+
+def test_cada_campo_tem_explicacao(real_data):
+    from app.ui.option_help import HELP
+    from app.ui.options_tab import OptionsTab
+
+    tab = OptionsTab(real_data)
+    names = {b.objectName()[5:] for b in tab.findChildren(QToolButton)
+             if b.objectName().startswith("info_")}
+    assert names == set(HELP) == set(tab.widgets) | {"alternates", "import"}
+
+
+@pytest.mark.parametrize("field", ["cost_multiplier", "energy_multiplier"])
+@pytest.mark.parametrize("value", ["abc", "0", "-1", "1/0"])
+def test_multiplicador_invalido(real_data, field, value):
+    options = Options(tier=9, mam=True, **{field: value})
+    with pytest.raises(ValueError, match="Multiplicador"):
+        plan(real_data, Project(targets=[Target("Desc_IronRod_C", "10")], options=options))

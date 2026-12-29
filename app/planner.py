@@ -56,6 +56,15 @@ def _assemble(data, project: Project, result, options) -> Plan:
 
 def plan(data, project: Project) -> Plan:
     options = replace(project.options)
+    for name, value in (("custo", options.cost_multiplier),
+                        ("energia", options.energy_multiplier)):
+        try:
+            valid = to_fraction(value) > 0
+        except (ValueError, ZeroDivisionError):
+            valid = False
+        if not valid:
+            raise ValueError(f"Multiplicador de {name} inválido: «{value}». "
+                             "Escreve um número maior que 0, por exemplo 1 ou 1,5.")
     if options.no_overclock:
         options.shards = 0
     targets = {t.item: to_fraction(t.rate) for t in project.targets}
