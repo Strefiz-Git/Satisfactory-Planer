@@ -4,6 +4,8 @@ from fractions import Fraction
 BELT_CAPACITY = {1: 60, 2: 120, 3: 270, 4: 480, 5: 780, 6: 1200}
 BELT_TIER = {1: 0, 2: 2, 3: 4, 4: 5, 5: 7, 6: 9}
 PIPE_CAPACITY = {1: 300, 2: 600}
+PIPE_TIER = {1: 3, 2: 6}
+SMART_SPLITTER_TIER = 3     # pesquisa no MAM
 MINER_TIER = {1: 0, 2: 4, 3: 8}
 PURITY = {"impure": Fraction(1, 2), "normal": Fraction(1), "pure": Fraction(2)}
 PURITY_LABEL = {"impure": "Impuro", "normal": "Normal", "pure": "Puro"}

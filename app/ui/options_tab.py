@@ -6,6 +6,7 @@ from PySide6.QtWidgets import (QCheckBox, QFormLayout, QLineEdit, QListWidget, Q
 from .. import rules
 from ..settings import Options
 from .option_help import with_info
+from .locked import beside, watch
 from .widgets import combo, label
 
 SPINS = {"tier": ("Tier desbloqueado", 0, 9), "shards": ("Power shards por máquina", 0, 3),
@@ -26,7 +27,7 @@ TEXTS = {"cost_multiplier": "Multiplicador de custo", "energy_multiplier": "Mult
 class OptionsTab(QWidget):
     def __init__(self, data):
         super().__init__()
-        self.data, self.widgets = data, {}
+        self.data, self.widgets, self.notes = data, {}, {}
         layout = QVBoxLayout(self)
         form = QFormLayout()
         defaults = Options()
@@ -35,13 +36,19 @@ class OptionsTab(QWidget):
             form.addRow(with_info(name, title), self.widgets[name])
         for name, (title, choices) in COMBOS.items():
             self.widgets[name] = combo(choices, getattr(defaults, name))
-            form.addRow(with_info(name, title), self.widgets[name])
+            field = self.widgets[name]
+            if name in ("belt", "pipe"):
+                field = beside(self, name, field)
+            form.addRow(with_info(name, title), field)
         for name, title in TEXTS.items():
             self.widgets[name] = QLineEdit()
             form.addRow(with_info(name, title), self.widgets[name])
         for name, title in CHECKS.items():
             self.widgets[name] = QCheckBox(title)
-            form.addRow(with_info(name, title, self.widgets[name]))
+            field = self.widgets[name]
+            if name == "smart_splitter":
+                field = beside(self, name, field)
+            form.addRow(with_info(name, title, field))
         layout.addLayout(form)
         heading = "Receitas alternativas desbloqueadas"
         layout.addWidget(with_info("alternates", heading, label(heading, "heading")))
@@ -59,6 +66,7 @@ class OptionsTab(QWidget):
                        with_info("import", "Importar en-US.json", self.import_button)):
             layout.addWidget(widget)
         self.set_options(defaults)
+        watch(self)
 
     def _filter(self, text):
         for row in range(self.alternates.count()):

@@ -22,10 +22,14 @@ class Plan:
     power: float
 
 
-def _unlock_warnings(options, nodes) -> list:
+def _unlock_warnings(options, nodes, nodes_of_net) -> list:
     found = []
     if rules.BELT_TIER[options.belt] > options.tier:
         found.append(f"O belt Mk{options.belt} só desbloqueia no tier {rules.BELT_TIER[options.belt]}.")
+    if any(n.kind == "pipe_junction" for n in nodes_of_net) \
+            and rules.PIPE_TIER[options.pipe] > options.tier:
+        found.append(f"A pipe Mk{options.pipe} só desbloqueia no tier "
+                     f"{rules.PIPE_TIER[options.pipe]}.")
     for miner in sorted({n.miner for n in nodes}):
         if rules.MINER_TIER[miner] > options.tier:
             found.append(f"O miner Mk{miner} só desbloqueia no tier {rules.MINER_TIER[miner]}.")
@@ -51,7 +55,7 @@ def _assemble(data, project: Project, result, options) -> Plan:
                       * float(to_fraction(options.energy_multiplier)))
     if options.cost_multiplier != "1":
         warnings.append("Multiplicador de custo: o arredondamento do jogo não está confirmado.")
-    return Plan(result, groups, net, _unlock_warnings(options, project.nodes) + warnings, power)
+    return Plan(result, groups, net, _unlock_warnings(options, project.nodes, net.nodes.values()) + warnings, power)
 
 
 def plan(data, project: Project) -> Plan:

@@ -24,3 +24,16 @@ def test_multiplicador_invalido(real_data, field, value):
     options = Options(tier=9, mam=True, **{field: value})
     with pytest.raises(ValueError, match="Multiplicador"):
         plan(real_data, Project(targets=[Target("Desc_IronRod_C", "10")], options=options))
+
+
+def test_aviso_de_nao_desbloqueado(real_data):
+    from app.ui.options_tab import OptionsTab
+
+    tab = OptionsTab(real_data)
+    shown = lambda name: not tab.notes[name].isHidden()
+    assert not shown("belt") and not shown("pipe")
+    tab.widgets["tier"].setValue(4)
+    assert shown("belt") and shown("pipe")
+    assert tab.options().belt == 6          # continua a poder escolher-se
+    tab.widgets["belt"].setCurrentIndex(tab.widgets["belt"].findData(3))
+    assert not shown("belt")
