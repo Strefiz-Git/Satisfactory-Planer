@@ -1,0 +1,226 @@
+"""Rotas ortogonais e etiquetas /min do grafo (sem Qt).
+
+Trabalha em coordenadas de fluxo: u é o eixo do fluxo, v o eixo transversal.
+Os belts saem pela face de saída de um cartão, usam os corredores entre
+colunas e as faixas entre linhas, e entram na face de entrada do destino.
+"""
+from itertools import islice
+from math import ceil
+
+TRACK = 11            # distância entre faixas verticais de um corredor
+CLEAR = 5             # folga entre uma faixa e a borda do corredor
+LABEL_H = 14
+LABEL_CHAR = 5.6
+
+
+def rect_of(card) -> tuple:
+    """Retângulo (u, v, du, dv) de um cartão."""
+    return (card.u - card.du / 2, card.v - card.dv / 2, card.du, card.dv)
+
+
+def _overlaps(a, b) -> bool:
+    return (a[0] < b[0] + b[2] and b[0] < a[0] + a[2]
+            and a[1] < b[1] + b[3] and b[1] < a[1] + a[3])
+
+
+def _rect(x1, y1, x2, y2) -> tuple:
+    return (min(x1, x2), min(y1, y2), abs(x2 - x1), abs(y2 - y1))
+
+
+def _simplify(points: list) -> list:
+    """Retira pontos repetidos e pontos intermediários colineares."""
+    clean = []
+    for p in points:
+        if not clean or abs(clean[-1][0] - p[0]) > 1e-6 or abs(clean[-1][1] - p[1]) > 1e-6:
+            clean.append(p)
+    result = []
+    for i, p in enumerate(clean):
+        if 0 < i < len(clean) - 1:
+            a, b = result[-1], clean[i + 1]
+            same_u = abs(a[0] - p[0]) < 1e-6 and abs(p[0] - b[0]) < 1e-6
+            same_v = abs(a[1] - p[1]) < 1e-6 and abs(p[1] - b[1]) < 1e-6
+            if same_u or same_v:
+                continue
+        result.append(p)
+    return result
+
+
+def _ports(cards: dict, links: list) -> None:
+    """Distribui as portas de entrada/saída ao longo da altura de cada cartão."""
+    outs, ins = {}, {}
+    for link in links:
+        outs.setdefault(link.src, []).append(link)
+        ins.setdefault(link.dst, []).append(link)
+    for key, group in outs.items():
+        card = cards[key]
+        for i, link in enumerate(group):
+            link.v_out = card.v + (i + 1) / (len(group) + 1) * card.dv - card.dv / 2
+    for key, group in ins.items():
+        card = cards[key]
+        for i, link in enumerate(group):
+            link.v_in = card.v + (i + 1) / (len(group) + 1) * card.dv - card.dv / 2
+
+
+def _tracks(cards: dict, links: list, boundaries: dict) -> dict:
+    """Atribui a cada ligação uma faixa própria em cada corredor que usa."""
+    uses = {}
+    for link in links:
+        src, dst = cards[link.src], cards[link.dst]
+        cs, cd = src.column, dst.column
+        if cs == cd or cd == cs + 1:
+            keys = [cs]
+        elif cd < cs:
+            keys = [cs, cd]
+        else:
+            keys = [cs, cd - 1]
+        for col in keys:
+            uses.setdefault(col, []).append((link.v_out, link.item, id(link)))
+    tracks = {}
+    for col, group in uses.items():
+        group.sort()
+        middle, u = boundaries[col], None
+        # o corredor vai da borda direita da coluna col à esquerda da seguinte
+        right = cards_by_column(cards, col, "right")
+        left = cards_by_column(cards, col + 1, "left")
+        if left is not None and right is not None:
+            middle = (right + left) / 2
+            room = max(0, (left - right) / 2 - CLEAR)
+            step = min(TRACK, 2 * room / max(1, len(group) - 1)) if len(group) > 1 else 0
+        else:
+            step = TRACK
+        for i, (_, _, key) in enumerate(group):
+            tracks[key, col] = middle + (i - (len(group) - 1) / 2) * step
+    return tracks
+
+
+def cards_by_column(cards: dict, column: int, side: str):
+    """Borda extrema de uma coluna ('right' ou 'left') em u."""
+    edges = [(c.u + c.du / 2 if side == "right" else c.u - c.du / 2)
+             for c in cards.values() if c.column == column]
+    return max(edges) if side == "right" else (min(edges) if edges else None)
+
+
+def _corridor(v0: float, v1: float, step: float, v_base: float, used: dict) -> float:
+    """Faixa horizontal entre linhas de cartões, o mais próxima possível da ligação."""
+    target = (v0 + v1) / 2
+    k = round((target - v_base) / step - 0.5)
+    chosen = v_base + (k + 0.5) * step
+    n = used.get(k, 0)
+    used[k] = n + 1
+    return chosen + ((n % 3) - 1) * 4
+
+
+def _route(cards: dict, links: list, boundaries: dict, step: float, v_base: float) -> None:
+    tracks, corridors = _tracks(cards, links, boundaries), {}
+    below = v_base + (max(c.slot for c in cards.values()) + 1.5) * step
+    loops = 0
+    for link in links:
+        src, dst = cards[link.src], cards[link.dst]
+        u0, u1 = src.u + src.du / 2, dst.u - dst.du / 2
+        v0, v1 = link.v_out, link.v_in
+        cs, cd = src.column, dst.column
+        if cs == cd:
+            g = tracks.get((id(link), cs), u0 + 20)
+            points = [(u0, v0), (g, v0), (g, v1), (u0, v1)]
+        elif cd == cs + 1:
+            g = tracks[id(link), cs]
+            points = [(u0, v0), (g, v0), (g, v1), (u1, v1)]
+        elif cd < cs:  # realimentação: contorna todos os cartões por baixo
+            gs, ge = tracks[id(link), cs], tracks[id(link), cd]
+            vc = below + (loops % 4) * 12
+            loops += 1
+            points = [(u0, v0), (gs, v0), (gs, vc), (ge, vc),
+                      (ge, v1), (dst.u + dst.du / 2, v1)]
+        else:
+            gs, ge = tracks[id(link), cs], tracks[id(link), cd - 1]
+            vc = _corridor(v0, v1, step, v_base, corridors)
+            points = [(u0, v0), (gs, v0), (gs, vc), (ge, vc), (ge, v1), (u1, v1)]
+        link.points = _simplify(points)
+
+
+def _candidates(link, w: float, h: float):
+    """Posições possíveis para a etiqueta, a começar nos troços mais longos."""
+    segments = sorted(zip(link.points, link.points[1:]),
+                      key=lambda ab: abs(ab[1][0] - ab[0][0]) + abs(ab[1][1] - ab[0][1]),
+                      reverse=True)
+    for (x1, y1), (x2, y2) in segments:
+        horizontal = abs(y2 - y1) < 1e-6
+        for t in (0.2, 0.5, 0.8):
+            x, y = x1 + (x2 - x1) * t, y1 + (y2 - y1) * t
+            for gap in (4, 12, 20):
+                if horizontal:
+                    yield x - w / 2, y - h - gap
+                    yield x - w / 2, y + gap
+                else:
+                    yield x + gap, y - h / 2
+                    yield x - w - gap, y - h / 2
+
+
+def _spots(cards: dict, step: float, v_base: float, w: float, h: float,
+           extra_rows: int) -> dict:
+    """Linhas de pontos livres entre colunas e entre faixas de cartões."""
+    columns = sorted({c.column for c in cards.values()})
+    gutters = []
+    for col in columns[:-1]:
+        right = cards_by_column(cards, col, "right")
+        left = cards_by_column(cards, col + 1, "left")
+        if right is not None and left is not None:
+            gutters.append((right + left) / 2)
+    low = min(c.slot for c in cards.values()) - 1
+    high = max(c.slot for c in cards.values()) + extra_rows
+    return {k: [(u - w / 2, v_base + (k + 0.5) * step - h / 2) for u in gutters]
+            for k in range(int(low), int(high) + 1)}
+
+
+def _labels(cards: dict, links: list, step: float, v_base: float) -> None:
+    """Coloca as etiquetas /min sem tapar cartões nem outras etiquetas."""
+    taken = [rect_of(c) for c in cards.values()]
+    segments = []
+    if len(links) < 400:
+        for link in links:
+            for (x1, y1), (x2, y2) in zip(link.points, link.points[1:]):
+                segments.append((_rect(x1, y1, x2, y2), link.item))
+
+    def clean(rect, item):
+        return (not any(_overlaps(rect, r) for r in taken)
+                and not any(o != item and _overlaps(rect, s) for s, o in segments))
+
+    columns = sorted({c.column for c in cards.values()})
+    gutters = max(1, len(columns) - 1)
+    spots = _spots(cards, step, v_base, 50, LABEL_H, ceil(len(links) / gutters) + 2)
+    rows = sorted(spots)
+    park = max(c.v + c.dv / 2 for c in cards.values()) + step
+
+    for link in links:
+        w, h = len(link.caption) * LABEL_CHAR + 6, LABEL_H
+        near = islice(_candidates(link, w, h), 90 if len(links) < 400 else 24)
+        found = next(((x, y) for x, y in near if clean((x, y, w, h), link.item)), None)
+        if found is None:
+            cy = sum(p[1] for p in link.points) / len(link.points)
+            row = round((cy - v_base) / step - 0.5)
+            order = sorted(rows, key=lambda k: abs(k - row))
+            for k in order:
+                found = next(((x, y) for x, y in spots[k]
+                              if not any(_overlaps((x, y, w, h), r) for r in taken)), None)
+                if found is not None:
+                    break
+        if found is None:  # último recurso: abaixo de todos os cartões
+            found = (min(c.u for c in cards.values()) - w / 2, park + 16 * len(taken))
+        link.label = (*found, w, h)
+        taken.append(link.label)
+
+
+def finish(cards: dict, links: list, boundaries: dict, step: float,
+           v_base: float = 0) -> tuple:
+    """Calcula portas, rotas e etiquetas; devolve (max_u, max_v)."""
+    _ports(cards, links)
+    _route(cards, links, boundaries, step, v_base)
+    _labels(cards, links, step, v_base)
+    max_u = max(c.u + c.du / 2 for c in cards.values())
+    max_v = max(c.v + c.dv / 2 for c in cards.values())
+    for link in links:
+        for u, v in link.points:
+            max_u, max_v = max(max_u, u), max(max_v, v)
+        x, y, w, h = link.label
+        max_u, max_v = max(max_u, x + w), max(max_v, y + h)
+    return max_u, max_v

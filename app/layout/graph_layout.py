@@ -1,75 +1,274 @@
-"""Disposição em camadas (Sugiyama simplificado) para o grafo da rede."""
+"""Disposição do grafo por etapas, com uma coluna por receita (sem Qt).
+
+A vista realista mostra cada máquina, splitter e merger; os manifolds ficam em
+três colunas verticais alinhadas. A vista simples agrupa cada receita num só
+cartão ("x8 Smelter"). "Para baixo" é a mesma disposição com os eixos trocados.
+"""
+from collections import deque
+from dataclasses import dataclass, field
+from fractions import Fraction
+from math import ceil
+
+from .. import formatting
+from . import graph_routing as routing
+from .stages import COLLECT, DISTRIBUTE, MACHINE, recipe_stages, rows
+
+CARD = (118, 80)
+JUNCTION = (46, 28)
+GROUP_CARD = (150, 74)
+STEP = 130
+GROUP_STEP = 112
+GUTTER = 90
+V0 = 80
 
 
-def _back_edges(net, succ) -> set:
-    back, state = set(), {}
-    for start in net.nodes:
-        if start in state:
-            continue
-        state[start] = 1
-        stack = [(start, iter(succ.get(start, [])))]
-        while stack:
-            node, children = stack[-1]
-            child = next(children, None)
-            if child is None:
-                state[node] = 2
-                stack.pop()
-            elif state.get(child) == 1:
-                back.add((node, child))
-            elif child not in state:
-                state[child] = 1
-                stack.append((child, iter(succ.get(child, []))))
-    return back
+@dataclass
+class Card:
+    id: object
+    kind: str
+    column: int
+    slot: float
+    du: float
+    dv: float
+    title: str = ""
+    subtitle: str = ""
+    clock: str = ""
+    icon: str = ""
+    state: str = ""
+    tooltip: str = ""
+    u: float = 0
+    v: float = 0
 
 
-def layers(net) -> dict:
-    succ = {}
-    for edge in net.edges:
-        if not edge.loop:
-            succ.setdefault(edge.src, []).append(edge.dst)
-    back = _back_edges(net, succ)
-    degree = {key: 0 for key in net.nodes}
-    for src, children in succ.items():
-        for dst in children:
-            if (src, dst) not in back:
-                degree[dst] += 1
-    depth = {key: 0 for key in net.nodes}
-    ready = [key for key, value in degree.items() if not value]
-    while ready:
-        src = ready.pop()
-        for dst in succ.get(src, []):
-            if (src, dst) in back:
+@dataclass
+class Link:
+    src: object
+    dst: object
+    item: str
+    rate: Fraction
+    caption: str
+    loop: bool = False
+    points: list = field(default_factory=list)
+    label: tuple = ()
+
+
+@dataclass
+class Graph:
+    cards: dict
+    links: list
+    width: float
+    height: float
+    downwards: bool = False
+    simple: bool = False
+
+    def card_box(self, card: Card) -> tuple:
+        """(x, y, w, h) com o centro do cartão, já na orientação escolhida."""
+        u, v, du, dv = card.u, card.v, card.du, card.dv
+        return (v, u, dv, du) if self.downwards else (u, v, du, dv)
+
+    def points(self, link: Link) -> list:
+        return [(v, u) for u, v in link.points] if self.downwards else link.points
+
+    def label_box(self, link: Link) -> tuple:
+        """(x, y, w, h) com o canto superior esquerdo da etiqueta."""
+        u, v, du, dv = link.label
+        return (v, u, dv, du) if self.downwards else (u, v, du, dv)
+
+
+def _card_for_node(node, column, slot) -> Card:
+    junction = node.kind in ("splitter", "merger")
+    du, dv = JUNCTION if junction else CARD
+    if junction:
+        title = "Smart" if node.smart else node.label
+        subtitle = clock = icon = ""
+        state = ""
+    else:
+        icon = node.building or node.item
+        if node.building:
+            title, subtitle = node.label, node.item
+        else:
+            title = {"output": "Armazém", "surplus": "Excedente"}.get(node.kind, "Entrada")
+            subtitle = node.item
+        clock = f"[{formatting.percent(node.clock)}]" if node.clock != 1 else ""
+        state = ("output" if node.kind in ("output", "surplus")
+                 else "partial" if node.clock != 1 else "full")
+    return Card(node.id, node.kind, column, slot, du, dv,
+                title, subtitle, clock, icon, state, node.label)
+
+
+def _group_key(node) -> object:
+    return node.recipe if node.kind == "machine" else (node.kind, node.item)
+
+
+def _nearest_machine(net, start: int, direction: str, junctions: set) -> int:
+    """Junção -> máquina/entrada/saída mais próxima no mesmo ramo."""
+    seen = {start}
+    queue = deque([start])
+    while queue:
+        key = queue.popleft()
+        node = net.nodes[key]
+        if node.kind not in junctions:
+            return key
+        edges = net.incoming(key) if direction == "back" else net.outgoing(key)
+        for edge in edges:
+            other = edge.src if direction == "back" else edge.dst
+            if other not in seen and net.nodes[other].kind in junctions:
+                seen.add(other)
+                queue.append(other)
+    return None
+
+
+def _realistic_cards(data, plan) -> tuple:
+    net, where = plan.network, rows(data, plan)
+    junctions = {"splitter", "merger"}
+    bundle_of, targets = {}, {}
+    for key, (stage, line) in where.items():
+        node = net.nodes[key]
+        if line == MACHINE:
+            bundle_of[key] = (stage, _group_key(node))
+        else:
+            direction = "back" if line == COLLECT else "forward"
+            target = _nearest_machine(net, key, direction, junctions)
+            targets[key] = target
+            group = _group_key(net.nodes[target]) if target is not None else ("junção", line)
+            bundle_of[key] = (where[target][0] if target is not None else stage, group)
+    first = {}
+    for key in sorted(where):
+        if where[key][1] == MACHINE:
+            first.setdefault(bundle_of[key], key)
+    bundles = sorted(first, key=lambda b: (b[0], first[b]))
+    leftovers = {}
+    for key in sorted(where):
+        b = bundle_of[key]
+        if b not in first:
+            leftovers.setdefault(b, key)
+    bundles += sorted(leftovers, key=lambda b: (b[0], leftovers[b]))
+    member = {b: [] for b in bundles}
+    for key in sorted(where):
+        member[bundle_of[key]].append((where[key][1], key))
+
+    tallest = {}
+    for b in bundles:
+        n = sum(1 for l, _ in member[b] if l == MACHINE)
+        tallest[b[0]] = max(tallest.get(b[0], 1), n or 1)
+
+    columns, cards = [], {}
+    for b in bundles:
+        machine_keys = [k for l, k in member[b] if l == MACHINE]
+        slots = {k: float(i) for i, k in enumerate(machine_keys)}
+        for line in (DISTRIBUTE, MACHINE, COLLECT):
+            keys = [k for l, k in member[b] if l == line]
+            if not keys:
                 continue
-            depth[dst] = max(depth[dst], depth[src] + 1)
-            degree[dst] -= 1
-            if not degree[dst]:
-                ready.append(dst)
-    return depth
+            du, dv = (CARD if line == MACHINE else JUNCTION)
+            cap = len(slots) or tallest.get(b[0], 1)
+            n_cols = (1 if line == MACHINE else ceil(len(keys) / (2 * cap)))
+            for part in ([keys] if line == MACHINE else
+                         [keys[p::n_cols] for p in range(n_cols)]):
+                col = len(columns)
+                columns.append((col, du))
+                if line == MACHINE:
+                    assigned = {k: slots[k] for k in part}
+                else:
+                    def base_of(i, k):
+                        if slots:
+                            return float(slots.get(targets[k], i % cap))
+                        return float(i % cap)
+                    counts = {}
+                    for i, k in enumerate(part):
+                        base = base_of(i, k)
+                        counts[base] = counts.get(base, 0) + 1
+                    seen, assigned = {}, {}
+                    for i, k in enumerate(part):
+                        base = base_of(i, k)
+                        n = seen.get(base, 0)
+                        seen[base] = n + 1
+                        offset = 0 if counts[base] == 1 else (-0.11, 0.11)[n % 2]
+                        assigned[k] = base + offset
+                for k in part:
+                    cards[k] = _card_for_node(net.nodes[k], col, assigned[k])
+    links = [Link(e.src, e.dst, e.item, e.rate,
+                  formatting.rate(e.rate, data.is_fluid(e.item)), e.loop)
+             for e in net.edges if e.src in cards and e.dst in cards]
+    return cards, links, columns, STEP
 
 
-def positions(net, gap_layer=190, gap_node=100, sweeps=6) -> dict:
-    """Devolve nó -> (x, y) com o fluxo da esquerda para a direita."""
-    depth = layers(net)
-    columns = {}
-    for key, level in depth.items():
-        columns.setdefault(level, []).append(key)
-    near = {key: [] for key in net.nodes}
-    for edge in net.edges:
-        near[edge.src].append(edge.dst)
-        near[edge.dst].append(edge.src)
-    y = {key: i for column in columns.values() for i, key in enumerate(column)}
-    order = sorted(columns)
-    for sweep in range(sweeps):
-        for level in order if sweep % 2 == 0 else reversed(order):
-            step = -1 if sweep % 2 == 0 else 1
+def _simple_cards(data, plan) -> tuple:
+    groups, production = plan.groups, plan.production
+    stages = recipe_stages(data, groups)
+    last = max(stages.values(), default=0) + 1
+    cards, columns, supply, demand = {}, [], {}, {}
 
-            def centre(key):
-                found = [y[o] for o in near[key] if depth[o] == level + step]
-                return sum(found) / len(found) if found else y[key]
+    def add_card(cid, stage, kind, title, subtitle, icon="", clock="", state="full"):
+        col = stage
+        while len(columns) <= col:
+            columns.append((len(columns), GROUP_CARD[0]))
+        slot = sum(1 for c in cards.values() if c.column == col)
+        cards[cid] = Card(cid, kind, col, float(slot), *GROUP_CARD,
+                          title, subtitle, clock, icon, state, title)
+        return cid
 
-            column = columns[level]
-            column.sort(key=centre)
-            offset = sum(centre(k) for k in column) / len(column) - (len(column) - 1) / 2
-            for i, key in enumerate(column):
-                y[key] = offset + i
-    return {key: (depth[key] * gap_layer, y[key] * gap_node) for key in net.nodes}
+    for item, rate in production.raw.items():
+        cid = add_card(("src", item), 0, "source", "Entrada", data.item_name(item),
+                       icon=item, clock=formatting.rate(rate, data.is_fluid(item)))
+        supply.setdefault(item, []).append((cid, rate))
+    for group in groups:
+        total = sum(group.clocks, Fraction(0))
+        count = len(group.clocks)
+        avg = total / count
+        clock = f"[{formatting.percent(avg)}]" if avg != 1 else ""
+        cid = add_card(("recipe", group.recipe), stages[group.recipe], "machine",
+                       f"x{count} {data.building_name(group.building)}",
+                       data.recipes[group.recipe].name,
+                       icon=group.building, clock=clock)
+        for item, rate in group.outputs.items():
+            supply.setdefault(item, []).append((cid, rate * total))
+        for item, rate in group.inputs.items():
+            demand.setdefault(item, []).append((cid, rate * total))
+    for kind, title, wanted in (("output", "Armazém", production.targets),
+                                ("surplus", "Excedente", production.surplus)):
+        for item, rate in wanted.items():
+            cid = add_card((kind, item), last, kind, title, data.item_name(item),
+                           icon=item, state="output")
+            demand.setdefault(item, []).append((cid, rate))
+
+    links = []
+    for item in sorted(set(supply) | set(demand)):
+        fluid = data.is_fluid(item)
+        srcs, dsts = list(supply.get(item, [])), list(demand.get(item, []))
+        while srcs and dsts:
+            src, have = srcs[0]
+            dst, need = dsts[0]
+            amount = min(have, need)
+            if amount > 0:
+                links.append(Link(src, dst, item, amount, formatting.rate(amount, fluid)))
+            if have <= need:
+                srcs.pop(0)
+            else:
+                srcs[0] = (src, have - amount)
+            if need <= have:
+                dsts.pop(0)
+            else:
+                dsts[0] = (dst, need - amount)
+    return cards, links, columns, GROUP_STEP
+
+
+def _position(cards: dict, columns: list, step: float) -> dict:
+    u, boundaries = 0.0, {}
+    for col, du in columns:
+        u += du / 2
+        for card in cards.values():
+            if card.column == col:
+                card.u, card.v = u, V0 + card.slot * step
+        boundaries[col] = u + du / 2 + GUTTER / 2
+        u += du / 2 + GUTTER
+    return boundaries
+
+
+def layout(data, plan, downwards=False, simple=False) -> Graph:
+    """Devolve o grafo pronto a desenhar, com rotas e etiquetas calculadas."""
+    cards, links, columns, step = (
+        _simple_cards(data, plan) if simple else _realistic_cards(data, plan))
+    boundaries = _position(cards, columns, step)
+    width, height = routing.finish(cards, links, boundaries, step, V0)
+    return Graph(cards, links, width + 60, height + 60, downwards, simple)
