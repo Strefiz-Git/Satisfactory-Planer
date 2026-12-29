@@ -48,29 +48,27 @@ Depois, opcional: ler o .sav para saber o que está desbloqueado; usar blueprint
 
 ## Testes de aceitação
 - [ ] 3 x 5/min para 5 x 3/min
-- [ ] 4 x 15/min para 5 x 12/min, com belts Mk1 (manifold) e Mk2 (balancer)
+- [ ] 4 x 15/min para 5 x 12/min: aceitar qualquer rede exata que respeite a Mk (manifold em Mk1; balancer em funil pede Mk2; em matriz, cada entrada dividida por 6 com 1 retorno, cabe em Mk1)
 - [ ] 10 Modular Frames/min: 240 minério, nenhum troço acima de 120 com Mk2
 - [ ] 210 quartz/min em Silica e Quartz Crystal sem overclock
 - [ ] Em todos: fluxo que entra = fluxo que sai em cada nó
 
 ## Imagens (PNG)
-Fontes a usar:
-- https://satisfactory-calculator.com/en/buildings
-- https://satisfactory-calculator.com/en/architecture
-- https://satisfactory-calculator.com/en/structures
-- https://satisfactory-calculator.com/en/items
-- https://satisfactory-calculator.com/en/tools
-- https://satisfactory-calculator.com/en/vehicles
-- https://satisfactory-calculator.com/en/fauna
-- https://satisfactory-calculator.com/en/statues
-- https://satisfactory-calculator.com/en/ficsmas
-
-- [ ] Script que descarrega cada PNG uma só vez para `images/`, com pausas entre pedidos, para uso pessoal
-- [ ] Respeitar o robots.txt e os termos do site; se não permitir, avisar e usar os ícones da instalação do jogo
-- [ ] Gerar um ficheiro que liga cada classe do jogo ao nome da imagem e listar as que faltam
+- [ ] Extrair os ícones da instalação do jogo com o FModel (ver secção 11 de `pesquisa.md`); não descarregar do satisfactory-calculator.com
+- [ ] Guardar em `images/<ClassName>.png` e listar as que faltam
+- [ ] Os PNG já existentes em `images/` só ficam se vierem do jogo
+- [ ] `.gitignore`: `images/`, `en-US.json`, `scripts/.cache/`, `__pycache__/`
+- [ ] Não incluir ícones no repositório nem dentro do .exe
 
 ## Referência visual e de informação
 Base: https://satisfactory-calculator.com/en/planners/production
 - [ ] Abrir a página e registar o que mostra: separadores Outputs, Inputs e Options, cartões de máquina com imagem, /min em cada ligação e os painéis de resumo
 - [ ] Ficar bastante parecido no aspeto e nas informações, com código próprio
 - [ ] Única diferença de fundo: nada de splitters abstratos; cada splitter e merger segue as regras do jogo
+
+## Antes de começar
+- [ ] Ler `PlaningFase/pesquisa.md` e seguir as "Recomendações para a implementação"
+- [ ] Rever o que já existe em `scripts/` e `data/` e reaproveitar o que estiver correto
+- [ ] Comparar as receitas com o `en-US.json` da instalação
+- [ ] Escrever o simulador de fluxo antes do gerador de redes
+- [ ] Copiar código só de projetos MIT (ex.: sf-balancer), mantendo o aviso de copyright

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-29T12:18:10",
+  "game_version": "1.2.6",
+  "game_build": "++FactoryGame+rel-main-1.2.6-CL-588266",
+  "docs_source": "D:\\SteamLibrary\\steamapps\\common\\Satisfactory\\CommunityResources\\Docs\\en-US.json",
+  "site_source": "https://satisfactory-calculator.com",
+  "counts": {
+    "items": 1072,
+    "recipes": 872,
+    "alternate_recipes": 111,
+    "buildings": 540,
+    "schematics": 574,
+    "site_entries": 783,
+    "mapped_images": 783,
+    "missing_images": 554
+  },
+  "notes": [
+    "per_min calculado a 100% de clock e velocidade base da maquina; overclock, somersloops e potencia variavel nao estao incluidos.",
+    "size e ports vem de satisfactory-calculator.com quando disponivel; Docs.json nao contem dimensoes nem posicoes das portas."
+  ]
+}

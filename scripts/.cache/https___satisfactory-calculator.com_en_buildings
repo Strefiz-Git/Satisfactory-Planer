@@ -1,0 +1,1602 @@
+<!DOCTYPE html><html class="APPLICATION_ENV_production h-100" lang="en">
+<head>
+    <title>Buildings / [SCIM] Satisfactory - Calculator | Gaming Tool/Wiki/Database to empower the players.</title>    <meta charset="UTF-8">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" >
+<meta name="og:image" content="https://static.satisfactory-calculator.com/img/favicons/android-chrome-192x192.png" >    <meta name="description" content="Satisfactory helper to calculate your production needs. | Gaming Tool/Wiki/Database to empower the players." />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    <link href="https://static.satisfactory-calculator.com/css/main.css?v=1714215070" rel="stylesheet" type="text/css" />
+    <link href="https://static.satisfactory-calculator.com/css/languages.css?v=1715420512" rel="stylesheet" type="text/css" />
+    <link href="https://static.satisfactory-calculator.com/css/fontAwesome.css?v=1594037138" rel="stylesheet" type="text/css" />
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <link rel="apple-touch-icon" sizes="57x57" href="https://static.satisfactory-calculator.com/img/favicons/apple-touch-icon-57x57.png" />
+    <link rel="apple-touch-icon" sizes="60x60" href="https://static.satisfactory-calculator.com/img/favicons/apple-touch-icon-60x60.png" />
+    <link rel="apple-touch-icon" sizes="72x72" href="https://static.satisfactory-calculator.com/img/favicons/apple-touch-icon-72x72.png" />
+    <link rel="apple-touch-icon" sizes="76x76" href="https://static.satisfactory-calculator.com/img/favicons/apple-touch-icon-76x76.png" />
+    <link rel="apple-touch-icon" sizes="114x114" href="https://static.satisfactory-calculator.com/img/favicons/apple-touch-icon-114x114.png" />
+    <link rel="apple-touch-icon" sizes="120x120" href="https://static.satisfactory-calculator.com/img/favicons/apple-touch-icon-120x120.png" />
+    <link rel="apple-touch-icon" sizes="144x144" href="https://static.satisfactory-calculator.com/img/favicons/apple-touch-icon-144x144.png" />
+    <link rel="apple-touch-icon" sizes="152x152" href="https://static.satisfactory-calculator.com/img/favicons/apple-touch-icon-152x152.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="https://static.satisfactory-calculator.com/img/favicons/apple-touch-icon-180x180.png" />
+    <link rel="icon" type="image/png" href="https://static.satisfactory-calculator.com/img/favicons/favicon-16x16.png" sizes="16x16" />
+    <link rel="icon" type="image/png" href="https://static.satisfactory-calculator.com/img/favicons/favicon-32x32.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="https://static.satisfactory-calculator.com/img/favicons/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/png" href="https://static.satisfactory-calculator.com/img/favicons/android-chrome-192x192.png" sizes="192x192" />
+    <link rel="manifest" href="https://static.satisfactory-calculator.com/img/favicons/manifest.json" />
+    <link rel="shortcut icon" href="https://static.satisfactory-calculator.com/img/favicons/favicon.ico" />
+    <meta name="msapplication-TileColor" content="#FFFFFF" />
+    <meta name="msapplication-TileImage" content="https://static.satisfactory-calculator.com/img/favicons/mstile-144x144.png" />
+    <meta name="theme-color" content="#FFFFFF" />
+
+    <meta property="og:url" content="https://satisfactory-calculator.com" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="[SCIM] Satisfactory - Calculator" />
+    <meta property="og:description" content="Satisfactory helper to calculate your production needs. | Gaming Tool/Wiki/Database to empower the players." />
+
+    <meta name="google-site-verification" content="bQlQ8CNO2TnlxdUkv3kDxxXGECyuVtF4siaUQKmTRB4" />
+
+                    <link rel="canonical" href="https://satisfactory-calculator.com/en/buildings" hreflang="en" />
+                <link rel="alternate" href="https://satisfactory-calculator.com/en/buildings" hreflang="en" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/ar/buildings" hreflang="ar" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/cs/buildings" hreflang="cs" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/da/buildings" hreflang="da" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/de/buildings" hreflang="de" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/es/buildings" hreflang="es" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/fa/buildings" hreflang="fa" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/fi/buildings" hreflang="fi" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/fr/buildings" hreflang="fr" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/he/buildings" hreflang="he" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/hu/buildings" hreflang="hu" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/it/buildings" hreflang="it" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/ja/buildings" hreflang="ja" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/ko/buildings" hreflang="ko" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/nl/buildings" hreflang="nl" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/no/buildings" hreflang="no" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/pl/buildings" hreflang="pl" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/pt/buildings" hreflang="pt" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/pt_BR/buildings" hreflang="pt" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/ru/buildings" hreflang="ru" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/sk/buildings" hreflang="sk" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/sv/buildings" hreflang="sv" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/th/buildings" hreflang="th" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/tr/buildings" hreflang="tr" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/uk/buildings" hreflang="uk" />
+                    <link rel="alternate" href="https://satisfactory-calculator.com/zh/buildings" hreflang="zh" />
+    
+        
+        <!-- Venatus Ad Manager -->
+                <script src="https://hb.vntsm.com/v4/live/vms/sites/satisfactory-calculator.com/index.js" async></script>
+        <script>self.__VM = self.__VM || [];</script>
+            <!-- / Venatus Ad Manager -->
+    </head>
+<body class="d-flex flex-column h-100">
+        <!-- Venatus Ad Manager -->
+                <template id="ta-ab-template">
+            <div class="ta-ab-overlay" id="ta-ab-overlay">
+                <div class="ta-ab-modal">
+                    <button class="ta-ab-close" id="ta-ab-close">&times;</button>
+                    <img class="ta-ab-logo" src="https://static.satisfactory-calculator.com/img/calculatorLogo.png?v=1600155838" alt="[SCIM] Satisfactory - Calculator" />
+                    <h2 class="ta-ab-heading">Help keep awesome!</h2>
+                    <p class="ta-ab-message">
+                    Hey there! We see you're using an ad blocker.<br />
+                    Ads help us keep the servers running, the features updated,<br />
+                    and our community thriving.<br /><br />
+                    <!--
+                    <strong>Go Pro:</strong> Get an ad-free experience, faster tracking,<br />
+                    more site customization, and support us directly!<br /><br />
+                    <strong>Allow Ads:</strong> Whitelist satisfactory-calculator.com to<br />
+                    keep the free experience alive.
+                    -->
+                    </p>
+                    <div class="ta-ab-actions">
+                        <button class="ta-ab-btn primary" id="ta-ab-allow">Allow ads</button>
+                        <!-- <button class="ta-ab-btn outline" id="ta-ab-pro">Go Premium</button> -->
+                    </div>
+                    <a id="ta-ab-member" class="ta-ab-footer" href="/en/user/sign/in">
+                        Already a Premium Member?
+                    </a>
+                </div>
+            </div>
+        </template>
+        <template id="ta-ab-whitelist-template">
+            <div class="ta-ab-modal__whitelist">
+                <h2 class="ta-ab-heading">How to Whitelist satisfactory-calculator.com</h2>
+                <p class="ta-ab-message">
+                Open your ad blocker's toolbar icon,<br />
+                choose "Don't block on this site" or "Whitelist this domain,"<br />
+                then come back here and click Refresh Page.
+                </p>
+                <div class="ta-ab-actions">
+                    <button class="ta-ab-btn primary" id="ta-ab-refresh">Refresh Page</button>
+                </div>
+            </div>
+        </template>
+            <!-- / Venatus Ad Manager -->
+        <header class="sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <a class="navbar-brand p-0" href="/">
+                                <img src="https://static.satisfactory-calculator.com/img/calculatorLogo.png?v=1600155838" alt="[SCIM] Satisfactory - Calculator" title="[SCIM] Satisfactory - Calculator">
+                            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mr-auto">
+                    <li class="nav-item dropdown ">
+                        <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false"><i class="fas fa-cog mr-1"></i>Planners</a>
+                        <div class="dropdown-menu">
+                                                        <a href="/en/planners/production" class="dropdown-item ">
+                                <i class="fas fa-user-hard-hat mr-1"></i>
+                                Production planner                            </a>
+                                                        <a href="/en/planners/power" class="dropdown-item ">
+                                <i class="fas fa-bolt mr-1"></i>
+                                Power planner                            </a>
+                        </div>
+                    </li>
+                                        <li class="nav-item ">
+                        <a href="/en/interactive-map" class="nav-link">
+                            <i class="fas fa-map-marked-alt mr-1"></i>
+                            Interactive map                        </a>
+                    </li>
+                                        <li class="nav-item dropdown active">
+                        <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">Game resources</a>
+                        <div class="dropdown-menu">
+                            <a href="/en/buildings" class="dropdown-item active">
+                                <i class="fas fa-industry-alt mr-1"></i>
+                                Buildings                            </a>
+                            <a href="/en/architecture" class="dropdown-item ">
+                                <i class="fas fa-archway mr-1"></i>
+                                Architecture                            </a>
+                            <a href="/en/structures" class="dropdown-item ">
+                                <i class="fas fa-box mr-1"></i>
+                                Structures                            </a>
+                            <a href="/en/items" class="dropdown-item ">
+                                <i class="fas fa-tools mr-1"></i>
+                                Items                            </a>
+                            <a href="/en/tools" class="dropdown-item ">
+                                <i class="fas fa-hammer mr-1"></i>
+                                Tools                            </a>
+                            <a href="/en/vehicles" class="dropdown-item ">
+                                <i class="fas fa-truck-monster mr-1"></i>
+                                Vehicles                            </a>
+                            <a href="/en/fauna" class="dropdown-item ">
+                                <i class="fas fa-paw mr-1"></i>
+                                Fauna                            </a>
+                            <a href="/en/statues" class="dropdown-item ">
+                                <i class="fas fa-gingerbread-man mr-1"></i>
+                                Statues                            </a>
+                            <div class="dropdown-divider"></div>
+                            <a href="/en/ficsmas" class="dropdown-item ">
+                                <i class="fas fa-tree-christmas mr-1"></i>
+                                FICS*MAS Holiday Event                            </a>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown ">
+                        <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">Game progression</a>
+                        <div class="dropdown-menu">
+                            <a href="/en/milestones" class="dropdown-item ">
+                                <i class="fas fa-flask mr-1"></i>
+                                Milestones                            </a>
+                            <a href="/en/mam" class="dropdown-item ">
+                                <i class="fas fa-radar mr-1"></i>
+                                M.A.M.                            </a>
+                            <a href="/en/awesome-shop" class="dropdown-item ">
+                                <i class="fas fa-shopping-cart mr-1"></i>
+                                AWESOME Shop                            </a>
+                            <a href="/en/tetromino-leader-board" class="dropdown-item ">
+                                <i class="fas fa-game-board-alt mr-1"></i>
+                                FICSIT Productive Packer Deluxe | World Leaderboard                            </a>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown ">
+                        <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">
+                            <i class="fas fa-print mr-1"></i>
+                            Blueprints                        </a>
+                        <div class="dropdown-menu">
+                            <a href="/en/blueprints" class="dropdown-item ">
+                                <i class="fas fa-print mr-1"></i>
+                                Blueprints                            </a>
+                            <a href="/en/megaprints" class="dropdown-item ">
+                                <i class="fas fa-microchip mr-1"></i>
+                                Megaprints                            </a>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown ">
+                        <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">
+                            <i class="fas fa-gavel mr-1"></i>
+                            Workbench                        </a>
+                        <div class="dropdown-menu">
+                            <a href="/en/mods" class="dropdown-item ">
+                                <i class="fas fa-wrench mr-1"></i>
+                                Mods                            </a>
+                            <a href="/en/workbench/color" class="dropdown-item ">
+                                <i class="fas fa-paint-roller mr-1"></i>
+                                Color converter                            </a>
+                            <a href="/en/hard-drives" class="dropdown-item ">
+                                <i class="fas fa-hdd mr-1"></i>
+                                Hard Drives                            </a>
+                            <a href="/en/balancers" class="dropdown-item ">
+                                <i class="fas fa-random mr-1"></i>
+                                Balancers                            </a>
+                        </div>
+                    </li>
+                </ul>
+
+                <ul class="navbar-nav">
+                    <li class="nav-item mr-3">
+                        <div class="btn-group">
+                            <button type="button" class="btn btn-lg btn-warning dropdown-toggle text-secondary" data-toggle="dropdown" style="font-weight:bold;font-size:110%;">
+                                Game branch <em class="small">(Stable)</em>
+                            </button>
+                            <div class="dropdown-menu" style="min-width: 100%;">
+                                <a class="dropdown-item " href="?switchGameBranch=Stable">Stable (1.2)</a>
+                                
+                                                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://x.com/AnthorNet" target="_blank" title="Twitter" data-hover="tooltip">
+                            <i class="fab fa-twitter mr-1"></i>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://discord.gg/2DxVyMt9mp" target="_blank" title="Discord server" data-hover="tooltip">
+                            <i class="fab fa-discord mr-1"></i>
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown flex-grow-0 flex-shrink-1">
+                        <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown" role="button">
+                            <span class="lang-sm" lang="en"></span>
+                            <span class="d-inline d-lg-none d-xl-none">Languages</span>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right">
+                                                                                                                                            <a href="/ar/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="ar"></span> العربية                                <small><em>(Arabic)</em></small>
+                            </a>
+                                                                                                                <a href="/cs/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="cs"></span> čeština                                <small><em>(Czech)</em></small>
+                            </a>
+                                                                                                                <a href="/da/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="da"></span> Dansk                                <small><em>(Danish)</em></small>
+                            </a>
+                                                                                                                <a href="/de/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="de"></span> Deutsch                                <small><em>(German)</em></small>
+                            </a>
+                                                                                                                <a href="/es/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="es"></span> Español                                <small><em>(Spanish)</em></small>
+                            </a>
+                                                                                                                <a href="/fa/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="fa"></span> فارسی                                <small><em>(Persian)</em></small>
+                            </a>
+                                                                                                                <a href="/fi/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="fi"></span> Suomi                                <small><em>(Finnish)</em></small>
+                            </a>
+                                                                                                                <a href="/fr/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="fr"></span> Français                                <small><em>(French)</em></small>
+                            </a>
+                                                                                                                <a href="/he/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="he"></span> עברית                                <small><em>(Hebrew)</em></small>
+                            </a>
+                                                                                                                <a href="/hu/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="hu"></span> Magyar                                <small><em>(Hungarian)</em></small>
+                            </a>
+                                                                                                                <a href="/it/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="it"></span> Italiano                                <small><em>(Italian)</em></small>
+                            </a>
+                                                                                                                <a href="/ja/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="ja"></span> 日本語                                <small><em>(Japanese)</em></small>
+                            </a>
+                                                                                                                <a href="/ko/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="ko"></span> 한국어                                <small><em>(Korean)</em></small>
+                            </a>
+                                                                                                                <a href="/nl/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="nl"></span> Nederlands                                <small><em>(Dutch)</em></small>
+                            </a>
+                                                                                                                <a href="/no/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="no"></span> Norsk                                <small><em>(Norwegian)</em></small>
+                            </a>
+                                                                                                                <a href="/pl/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="pl"></span> Polski                                <small><em>(Polish)</em></small>
+                            </a>
+                                                                                                                <a href="/pt/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="pt"></span> Português                                <small><em>(Portuguese)</em></small>
+                            </a>
+                                                                                                                <a href="/pt_BR/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="pt_BR"></span> Português do Brasil                                <small><em>(Brazilian Portuguese)</em></small>
+                            </a>
+                                                                                                                <a href="/ru/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="ru"></span> русский                                <small><em>(Russian)</em></small>
+                            </a>
+                                                                                                                <a href="/sk/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="sk"></span> Slovenčina                                <small><em>(Slovak)</em></small>
+                            </a>
+                                                                                                                <a href="/sv/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="sv"></span> Svenska                                <small><em>(Swedish)</em></small>
+                            </a>
+                                                                                                                <a href="/th/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="th"></span> ไทย                                <small><em>(Thai)</em></small>
+                            </a>
+                                                                                                                <a href="/tr/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="tr"></span> Türkçe                                <small><em>(Turkish)</em></small>
+                            </a>
+                                                                                                                <a href="/uk/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="uk"></span> українська                                <small><em>(Ukrainian)</em></small>
+                            </a>
+                                                                                                                <a href="/zh/buildings" class="dropdown-item">
+                                <span class="lang-sm" lang="zh"></span> 中文                                <small><em>(Chinese)</em></small>
+                            </a>
+                                                                                </div>
+                    </li>
+                    <li class="nav-item dropdown flex-grow-0 flex-shrink-1">
+                        <a href="#" class="nav-link dropdown-toggle " data-toggle="dropdown" role="button">
+                            <i class="fas fa-user"></i>
+                                                                                </a>
+                        <div class="dropdown-menu dropdown-menu-right">
+                                                    <a href="/en/user/sign/in" class="dropdown-item">
+                                Sign in                            </a>
+                            <a href="/en/user/sign/up" class="dropdown-item">
+                                Sign up                            </a>
+                                                </div>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div id="lightrope">
+    <ul><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li></ul>
+</div>
+
+<style type="text/css">
+#lightrope {
+    padding-bottom: 35px;
+}
+#lightrope > ul {
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    position: absolute;
+    z-index: 999;
+    margin: -25px 0 0 0;
+    padding: 0;
+    pointer-events: none;
+    width: 100%;
+}
+
+    #lightrope li {
+        position: relative;
+        -webkit-animation-fill-mode: both;
+              animation-fill-mode: both;
+        -webkit-animation-iteration-count: infinite;
+              animation-iteration-count: infinite;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: block;
+        width: 12px;
+        height: 28px;
+        border-radius: 50%;
+        margin: 30px;
+        display: inline-block;
+        background: rgb(0, 179, 247);
+
+        box-shadow: 0px 4.6666666667px 24px 3px rgb(0, 179, 247);
+        animation-name: flash-1;
+        animation-duration: 2s;
+    }
+
+    #lightrope li:nth-child(2n+1) {
+        background: rgb(2, 158, 76);
+        box-shadow: 0px 4.6666666667px 24px 3px rgba(2, 158, 76, 0.5);
+
+        animation-name: flash-2;
+        animation-duration: 0.4s;
+    }
+    #lightrope li:nth-child(4n+2) {
+        background: rgb(255, 113, 0);
+        box-shadow: 0px 4.6666666667px 24px 3px rgb(255, 113, 0);
+
+        animation-name: flash-3;
+        animation-duration: 1.1s;
+    }
+    #lightrope li:nth-child(odd) {
+        animation-duration: 1.8s;
+    }
+    #lightrope li:nth-child(3n+1) {
+        animation-duration: 1.4s;
+    }
+
+    #lightrope li:before {
+        content: "";
+        position: absolute;
+        background: #222;
+        width: 10px;
+        height: 9.3333333333px;
+        border-radius: 3px;
+        top: -4.6666666667px;
+        left: 1px;
+    }
+
+    #lightrope li:after {
+        content: "";
+        top: -14px;
+        left: 9px;
+        position: absolute;
+        width: 65px;
+        height: 18.6666666667px;
+        border-bottom: solid #222 2px;
+        border-radius: 50%;
+    }
+    #lightrope li:last-child:after {
+        content: none;
+    }
+    #lightrope li:first-child {
+        margin-left: -60px;
+    }
+
+        @keyframes flash-1 {
+        0%, 100% {
+            background: rgb(0, 179, 247);
+            box-shadow: 0px 4.6666666667px 24px 3px rgb(0, 179, 247);
+        }
+        50% {
+            background: rgba(0, 179, 247, 0.4);
+            box-shadow: 0px 4.6666666667px 24px 3px rgba(0, 179, 247, 0.2);
+        }
+    }
+    @keyframes flash-2 {
+        0%, 100% {
+            background: rgb(2, 158, 76);
+            box-shadow: 0px 4.6666666667px 24px 3px rgb(2, 158, 76);
+        }
+        50% {
+            background: rgba(2, 158, 76, 0.4);
+            box-shadow: 0px 4.6666666667px 24px 3px rgba(2, 158, 76, 0.2);
+        }
+    }
+    @keyframes flash-3 {
+        0%, 100% {
+            background: rgb(255, 113, 0);
+            box-shadow: 0px 4.6666666667px 24px 3px rgb(255, 113, 0);
+        }
+        50% {
+            background: rgba(255, 113, 0, 0.4);
+            box-shadow: 0px 4.6666666667px 24px 3px rgba(255, 113, 0, 0.2);
+        }
+    }
+    </style>
+    <main role="main" class="py-3 flex-fill">
+                
+                
+                
+                        <div class="container-fluid">
+            <div class="row d-flex align-items-stretch">
+                <div class="col-xl-8 mb-3">
+                    <div class="card h-100">
+                        <div class="card-body p-1 d-flex align-items-center justify-content-center" id="DynamicWidth-Slot-9" style="height: 264px;"></div>
+                    </div>
+                    <script>
+                    self.__VM.push(function (admanager, scope) {
+                        scope.Config.buildPlacement((configBuilder) => {
+                            configBuilder.add("leaderboard");
+                            configBuilder.addDefaultOrUnique("mpu").setBreakPoint({mediaQuery:"max-width:1000px"});
+                        }).display("DynamicWidth-Slot-9");
+                    });
+                    </script>                </div>
+                <div class="col-xl-4 mb-3">
+                    <div class="card h-100">
+                        <div class="card-body p-1 d-flex align-items-center justify-content-center" id="DynamicInStream-Slot-1" style="height: 264px;overflow: hidden;"></div>
+                    </div>
+                    <style type="text/css">#DynamicInStream-Slot-1 > span:first-child {margin: auto !important;}</style>
+                    <script>
+                    self.__VM.push(function (admanager, scope) {
+                        scope.Config.get("video").display("DynamicInStream-Slot-1");
+                    });
+                    </script>                </div>
+            </div>
+        </div>
+        
+        <div class="container-fluid">
+        <div class="row">
+        <div class="col-12">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item active" aria-current="page">
+                        <i class="fas fa-industry-alt mr-1"></i>
+                        Buildings                    </li>
+                    <li class="breadcrumb-item">
+                        Extraction                    </li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <div class="row">
+                        <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_MinerMk1_C/name/Miner+Mk.1">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_MinerMk1_256.png?v=1796722663" alt="Miner Mk.1" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_MinerMk1_C/name/Miner+Mk.1">
+                            <strong>Miner Mk.1</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_MinerMk2_C/name/Miner+Mk.2">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_MinerMk2_256.png?v=1796722663" alt="Miner Mk.2" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_MinerMk2_C/name/Miner+Mk.2">
+                            <strong>Miner Mk.2</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_MinerMk3_C/name/Miner+Mk.3">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_MinerMk3_256.png?v=1796722663" alt="Miner Mk.3" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_MinerMk3_C/name/Miner+Mk.3">
+                            <strong>Miner Mk.3</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_OilPump_C/name/Oil+Extractor">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/OilPump_256.png?v=1796722667" alt="Oil Extractor" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_OilPump_C/name/Oil+Extractor">
+                            <strong>Oil Extractor</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_WaterPump_C/name/Water+Extractor">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/Waterpump_256.png?v=1796722668" alt="Water Extractor" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_WaterPump_C/name/Water+Extractor">
+                            <strong>Water Extractor</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_FrackingSmasher_C/name/Resource+Well+Pressurizer">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Smasher_256.png?v=1796722666" alt="Resource Well Pressurizer" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_FrackingSmasher_C/name/Resource+Well+Pressurizer">
+                            <strong>Resource Well Pressurizer</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_FrackingExtractor_C/name/Resource+Well+Extractor">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Extractor_256.png?v=1796722662" alt="Resource Well Extractor" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_FrackingExtractor_C/name/Resource+Well+Extractor">
+                            <strong>Resource Well Extractor</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    </div>
+
+    <div class="row">
+        <div class="col-12 mb-3">
+            <div class="card h-100">
+                        <div class="card-body p-1 d-flex align-items-center justify-content-center" id="DynamicWidth-Slot-1" style="min-height: 264px;"></div>
+                    </div>
+                    <script>
+                    self.__VM.push(function (admanager, scope) {
+                        scope.Config.buildPlacement((configBuilder) => {
+                            configBuilder.add("billboard");
+                            configBuilder.addDefaultOrUnique("mobile_takeover").setBreakPoint({mediaQuery:"max-width:1000px"});
+                        }).display("DynamicWidth-Slot-1");
+                    });
+                    </script>        </div>
+    </div>
+        <div class="row">
+        <div class="col-12">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item active" aria-current="page">
+                        <i class="fas fa-industry-alt mr-1"></i>
+                        Buildings                    </li>
+                    <li class="breadcrumb-item">
+                        Production                    </li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <div class="row">
+                                                                                                                                        <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_SmelterMk1_C/name/Smelter">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_SmelterMk1_256.png?v=1796722666" alt="Smelter" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_SmelterMk1_C/name/Smelter">
+                            <strong>Smelter</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_FoundryMk1_C/name/Foundry">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Foundry_256.png?v=1796722662" alt="Foundry" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_FoundryMk1_C/name/Foundry">
+                            <strong>Foundry</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_ConstructorMk1_C/name/Constructor">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_ConstructorMk1_256.png?v=1796722661" alt="Constructor" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_ConstructorMk1_C/name/Constructor">
+                            <strong>Constructor</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_AssemblerMk1_C/name/Assembler">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_AssemblerMk1_256.png?v=1796722660" alt="Assembler" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_AssemblerMk1_C/name/Assembler">
+                            <strong>Assembler</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_ManufacturerMk1_C/name/Manufacturer">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Manufacturer_256.png?v=1796722663" alt="Manufacturer" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_ManufacturerMk1_C/name/Manufacturer">
+                            <strong>Manufacturer</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_OilRefinery_C/name/Refinery">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_OilRefinery_256.png?v=1796722663" alt="Refinery" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_OilRefinery_C/name/Refinery">
+                            <strong>Refinery</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_Packager_C/name/Packager">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Packager_256.png?v=1796722663" alt="Packager" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_Packager_C/name/Packager">
+                            <strong>Packager</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_Blender_C/name/Blender">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Blender_256.png?v=1796722660" alt="Blender" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_Blender_C/name/Blender">
+                            <strong>Blender</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_HadronCollider_C/name/Particle+Accelerator">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_HadronCollider_256.png?v=1796722663" alt="Particle Accelerator" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_HadronCollider_C/name/Particle+Accelerator">
+                            <strong>Particle Accelerator</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_QuantumEncoder_C/name/Quantum+Encoder">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_QuantumEncoder_256.png?v=1796722665" alt="Quantum Encoder" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_QuantumEncoder_C/name/Quantum+Encoder">
+                            <strong>Quantum Encoder</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_Converter_C/name/Converter">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_Converter_256.png?v=1796722661" alt="Converter" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_Converter_C/name/Converter">
+                            <strong>Converter</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    </div>
+
+    <div class="row">
+        <div class="col-12 mb-3">
+            <div class="card h-100">
+                        <div class="card-body p-1 d-flex align-items-center justify-content-center" id="DynamicWidth-Slot-2" style="height: 264px;"></div>
+                    </div>
+                    <script>
+                    self.__VM.push(function (admanager, scope) {
+                        scope.Config.buildPlacement((configBuilder) => {
+                            configBuilder.add("billboard");
+                            configBuilder.addDefaultOrUnique("mpu").setBreakPoint({mediaQuery:"max-width:1000px"});
+                        }).display("DynamicWidth-Slot-2");
+                    });
+                    </script>        </div>
+    </div>
+        <div class="row">
+        <div class="col-12">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item active" aria-current="page">
+                        <i class="fas fa-industry-alt mr-1"></i>
+                        Buildings                    </li>
+                    <li class="breadcrumb-item">
+                        Generators                    </li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <div class="row">
+                                                                                                                                                                                                                                                                                                                        <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_GeneratorBiomass_Automated_C/name/Biomass+Burner">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.0/IconDesc_BiomassGenerator_256.png?v=1725286543" alt="Biomass Burner" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_GeneratorBiomass_Automated_C/name/Biomass+Burner">
+                            <strong>Biomass Burner</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_GeneratorCoal_C/name/Coal-Powered+Generator">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_CoalGenerator_256.png?v=1796722661" alt="Coal-Powered Generator" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_GeneratorCoal_C/name/Coal-Powered+Generator">
+                            <strong>Coal-Powered Generator</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_GeneratorFuel_C/name/Fuel-Powered+Generator">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/FuelGenerator_256.png?v=1796722660" alt="Fuel-Powered Generator" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_GeneratorFuel_C/name/Fuel-Powered+Generator">
+                            <strong>Fuel-Powered Generator</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_GeneratorGeoThermal_C/name/Geothermal+Generator">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/GeoThermalPowerGenerator_256.png?v=1796722660" alt="Geothermal Generator" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_GeneratorGeoThermal_C/name/Geothermal+Generator">
+                            <strong>Geothermal Generator</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_GeneratorNuclear_C/name/Nuclear+Power+Plant">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/NuclearPowerplant_256.png?v=1796722667" alt="Nuclear Power Plant" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_GeneratorNuclear_C/name/Nuclear+Power+Plant">
+                            <strong>Nuclear Power Plant</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_PowerStorageMk1_C/name/Power+Storage">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PowerStorage_256.png?v=1796722664" alt="Power Storage" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_PowerStorageMk1_C/name/Power+Storage">
+                            <strong>Power Storage</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_AlienPowerBuilding_C/name/Alien+Power+Augmenter">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_AlienPowerAugmenter_256.png?v=1796722660" alt="Alien Power Augmenter" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_AlienPowerBuilding_C/name/Alien+Power+Augmenter">
+                            <strong>Alien Power Augmenter</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    </div>
+
+    <div class="row">
+        <div class="col-12 mb-3">
+            <div class="card h-100">
+                        <div class="card-body p-1 d-flex align-items-center justify-content-center" id="DynamicWidth-Slot-3" style="height: 264px;"></div>
+                    </div>
+                    <script>
+                    self.__VM.push(function (admanager, scope) {
+                        scope.Config.buildPlacement((configBuilder) => {
+                            configBuilder.add("billboard");
+                            configBuilder.addDefaultOrUnique("mpu").setBreakPoint({mediaQuery:"max-width:1000px"});
+                        }).display("DynamicWidth-Slot-3");
+                    });
+                    </script>        </div>
+    </div>
+        <div class="row">
+        <div class="col-12">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item active" aria-current="page">
+                        <i class="fas fa-industry-alt mr-1"></i>
+                        Buildings                    </li>
+                    <li class="breadcrumb-item">
+                        Special                    </li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <div class="row">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_TradingPost_C/name/The+HUB">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/Hub_256.png?v=1796722660" alt="The HUB" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_TradingPost_C/name/The+HUB">
+                            <strong>The HUB</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_Mam_C/name/MAM">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/MAM_256.png?v=1796722667" alt="MAM" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_Mam_C/name/MAM">
+                            <strong>MAM</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_PortalPotty_C/name/SPWN">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_PortableToilet_256.png?v=1796722664" alt="SPWN" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_PortalPotty_C/name/SPWN">
+                            <strong>SPWN</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_SpaceElevator_C/name/Space+Elevator">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/SpaceElevator_256.png?v=1796722668" alt="Space Elevator" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_SpaceElevator_C/name/Space+Elevator">
+                            <strong>Space Elevator</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_BlueprintDesigner_C/name/Blueprint+Designer+Mk.1">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_BlueprintDesigner_256.png?v=1796722660" alt="Blueprint Designer Mk.1" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_BlueprintDesigner_C/name/Blueprint+Designer+Mk.1">
+                            <strong>Blueprint Designer Mk.1</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_BlueprintDesigner_MK2_C/name/Blueprint+Designer+Mk.2">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_BlueprintDesignerMK2_256.png?v=1796722660" alt="Blueprint Designer Mk.2" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_BlueprintDesigner_MK2_C/name/Blueprint+Designer+Mk.2">
+                            <strong>Blueprint Designer Mk.2</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_BlueprintDesigner_Mk3_C/name/Blueprint+Designer+Mk.3">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_BlueprintDesignerMK3_256.png?v=1796722660" alt="Blueprint Designer Mk.3" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_BlueprintDesigner_Mk3_C/name/Blueprint+Designer+Mk.3">
+                            <strong>Blueprint Designer Mk.3</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_ResourceSink_C/name/AWESOME+Sink">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/ResourceSink_256.png?v=1796722668" alt="AWESOME Sink" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_ResourceSink_C/name/AWESOME+Sink">
+                            <strong>AWESOME Sink</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_ResourceSinkShop_C/name/AWESOME+Shop">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/ResourceSinkShop_256.png?v=1796722668" alt="AWESOME Shop" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_ResourceSinkShop_C/name/AWESOME+Shop">
+                            <strong>AWESOME Shop</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    </div>
+
+    <div class="row">
+        <div class="col-12 mb-3">
+            <div class="card h-100">
+                        <div class="card-body p-1 d-flex align-items-center justify-content-center" id="DynamicWidth-Slot-4" style="height: 264px;"></div>
+                    </div>
+                    <script>
+                    self.__VM.push(function (admanager, scope) {
+                        scope.Config.buildPlacement((configBuilder) => {
+                            configBuilder.add("billboard");
+                            configBuilder.addDefaultOrUnique("mpu").setBreakPoint({mediaQuery:"max-width:1000px"});
+                        }).display("DynamicWidth-Slot-4");
+                    });
+                    </script>        </div>
+    </div>
+        <div class="row">
+        <div class="col-12">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item active" aria-current="page">
+                        <i class="fas fa-industry-alt mr-1"></i>
+                        Buildings                    </li>
+                    <li class="breadcrumb-item">
+                        Workstations                    </li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <div class="row">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_WorkBench_C/name/Crafting+Bench">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/Workbench_256.png?v=1796722668" alt="Crafting Bench" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_WorkBench_C/name/Crafting+Bench">
+                            <strong>Crafting Bench</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_Workshop_C/name/Equipment+Workshop">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/Workshop_256.png?v=1796722668" alt="Equipment Workshop" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_Workshop_C/name/Equipment+Workshop">
+                            <strong>Equipment Workshop</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    </div>
+
+    <div class="row">
+        <div class="col-12 mb-3">
+            <div class="card h-100">
+                        <div class="card-body p-1 d-flex align-items-center justify-content-center" id="DynamicWidth-Slot-5" style="height: 264px;"></div>
+                    </div>
+                    <script>
+                    self.__VM.push(function (admanager, scope) {
+                        scope.Config.buildPlacement((configBuilder) => {
+                            configBuilder.add("billboard");
+                            configBuilder.addDefaultOrUnique("mpu").setBreakPoint({mediaQuery:"max-width:1000px"});
+                        }).display("DynamicWidth-Slot-5");
+                    });
+                    </script>        </div>
+    </div>
+        <div class="row">
+        <div class="col-12">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item active" aria-current="page">
+                        <i class="fas fa-industry-alt mr-1"></i>
+                        Buildings                    </li>
+                    <li class="breadcrumb-item">
+                        Storage                    </li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <div class="row">
+                                                                                                                                                                                                                                                                                                                                                                                                                                        <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_StoragePlayer_C/name/Personal+Storage+Box">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/PlayerStorage_256.png?v=1796722668" alt="Personal Storage Box" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_StoragePlayer_C/name/Personal+Storage+Box">
+                            <strong>Personal Storage Box</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_StorageMedkit_C/name/Medical+Storage+Box">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_StorageMedkit_256.png?v=1796722667" alt="Medical Storage Box" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_StorageMedkit_C/name/Medical+Storage+Box">
+                            <strong>Medical Storage Box</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_StorageHazard_C/name/Hazard+Storage+Box">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_StorageHazard_256.png?v=1796722667" alt="Hazard Storage Box" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_StorageHazard_C/name/Hazard+Storage+Box">
+                            <strong>Hazard Storage Box</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_StorageContainerMk1_C/name/Storage+Container">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_StorageContainer_256.png?v=1796722667" alt="Storage Container" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_StorageContainerMk1_C/name/Storage+Container">
+                            <strong>Storage Container</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_StorageContainerMk2_C/name/Industrial+Storage+Container">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_StorageContainerMk2_256.png?v=1796722667" alt="Industrial Storage Container" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_StorageContainerMk2_C/name/Industrial+Storage+Container">
+                            <strong>Industrial Storage Container</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_PipeStorageTank_C/name/Fluid+Buffer">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.0/FluidStorage_256.png?v=1725286549" alt="Fluid Buffer" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_PipeStorageTank_C/name/Fluid+Buffer">
+                            <strong>Fluid Buffer</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_IndustrialTank_C/name/Industrial+Fluid+Buffer">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/FluidStorageIndustrial_256.png?v=1796722660" alt="Industrial Fluid Buffer" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_IndustrialTank_C/name/Industrial+Fluid+Buffer">
+                            <strong>Industrial Fluid Buffer</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_CentralStorage_C/name/Dimensional+Depot+Uploader">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_CentralStorage_256.png?v=1796722660" alt="Dimensional Depot Uploader" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_CentralStorage_C/name/Dimensional+Depot+Uploader">
+                            <strong>Dimensional Depot Uploader</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_StackableShelf_C/name/Basic+Shelf+Unit">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_StackableShelf_256.png?v=1796722666" alt="Basic Shelf Unit" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_StackableShelf_C/name/Basic+Shelf+Unit">
+                            <strong>Basic Shelf Unit</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    </div>
+
+    <div class="row">
+        <div class="col-12 mb-3">
+            <div class="card h-100">
+                        <div class="card-body p-1 d-flex align-items-center justify-content-center" id="DynamicWidth-Slot-6" style="height: 264px;"></div>
+                    </div>
+                    <script>
+                    self.__VM.push(function (admanager, scope) {
+                        scope.Config.buildPlacement((configBuilder) => {
+                            configBuilder.add("billboard");
+                            configBuilder.addDefaultOrUnique("mpu").setBreakPoint({mediaQuery:"max-width:1000px"});
+                        }).display("DynamicWidth-Slot-6");
+                    });
+                    </script>        </div>
+    </div>
+        <div class="row">
+        <div class="col-12">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item active" aria-current="page">
+                        <i class="fas fa-industry-alt mr-1"></i>
+                        Buildings                    </li>
+                    <li class="breadcrumb-item">
+                        Docking stations                    </li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <div class="row">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_TruckStation_C/name/Truck+Station">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_TruckStation_256.png?v=1796722667" alt="Truck Station" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_TruckStation_C/name/Truck+Station">
+                            <strong>Truck Station</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_FluidTruckStation_C/name/Fluid+Truck+Station">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_TruckStation_Fluid_256.png?v=1796722667" alt="Fluid Truck Station" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_FluidTruckStation_C/name/Fluid+Truck+Station">
+                            <strong>Fluid Truck Station</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_DroneStation_C/name/Drone+Port">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_DronePort_256.png?v=1796722662" alt="Drone Port" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_DroneStation_C/name/Drone+Port">
+                            <strong>Drone Port</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_TrainDockingStation_C/name/Freight+Platform">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_DockingStation_256.png?v=1796722662" alt="Freight Platform" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_TrainDockingStation_C/name/Freight+Platform">
+                            <strong>Freight Platform</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_TrainDockingStationLiquid_C/name/Fluid+Freight+Platform">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/IconDesc_TrainDockingFluid_256.png?v=1796722667" alt="Fluid Freight Platform" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_TrainDockingStationLiquid_C/name/Fluid+Freight+Platform">
+                            <strong>Fluid Freight Platform</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    </div>
+
+    <div class="row">
+        <div class="col-12 mb-3">
+            <div class="card h-100">
+                        <div class="card-body p-1 d-flex align-items-center justify-content-center" id="DynamicWidth-Slot-7" style="height: 264px;"></div>
+                    </div>
+                    <script>
+                    self.__VM.push(function (admanager, scope) {
+                        scope.Config.buildPlacement((configBuilder) => {
+                            configBuilder.add("billboard");
+                            configBuilder.addDefaultOrUnique("mpu").setBreakPoint({mediaQuery:"max-width:1000px"});
+                        }).display("DynamicWidth-Slot-7");
+                    });
+                    </script>        </div>
+    </div>
+        <div class="row">
+        <div class="col-12">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item active" aria-current="page">
+                        <i class="fas fa-industry-alt mr-1"></i>
+                        Buildings                    </li>
+                    <li class="breadcrumb-item">
+                        Towers                    </li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <div class="row">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_LookoutTower_C/name/Lookout+Tower">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/LookOutTower_256.png?v=1796722667" alt="Lookout Tower" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_LookoutTower_C/name/Lookout+Tower">
+                            <strong>Lookout Tower</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                <div class="col-6 col-sm-4 col-md-3 d-flex flex-column">
+            <div class="card mb-3 text-center flex-grow-1">
+                <div class="card-body">
+                    <a href="/en/buildings/detail/id/Build_RadarTower_C/name/Radar+Tower">
+                        <img src="https://static.satisfactory-calculator.com/img/gameStable1.2/RadarTower_256.png?v=1796722668" alt="Radar Tower" class="mb-3 img-fluid" loading="lazy" />
+                    </a>
+                    <h6 class="m-0">
+                        <a href="/en/buildings/detail/id/Build_RadarTower_C/name/Radar+Tower">
+                            <strong>Radar Tower</strong>
+                        </a>
+                    </h6>
+                </div>
+            </div>
+        </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    </div>
+
+    <div class="row">
+        <div class="col-12 mb-3">
+            <div class="card h-100">
+                        <div class="card-body p-1 d-flex align-items-center justify-content-center" id="DynamicWidth-Slot-8" style="height: 264px;"></div>
+                    </div>
+                    <script>
+                    self.__VM.push(function (admanager, scope) {
+                        scope.Config.buildPlacement((configBuilder) => {
+                            configBuilder.add("billboard");
+                            configBuilder.addDefaultOrUnique("mpu").setBreakPoint({mediaQuery:"max-width:1000px"});
+                        }).display("DynamicWidth-Slot-8");
+                    });
+                    </script>        </div>
+    </div>
+    </div>
+    </main>
+
+    <footer class="footer py-3 bg-dark">
+        <div class="container-fluid">
+            <span class="text-muted">
+                An <a href="https://www.anthor.net/" target="_blank">AnthorNet</a> platform &copy; 2019-2026 | Gaming Tool/Wiki/Database to empower the players. | <a href="/en/privacy">Privacy Policy</a><br />
+                The assets comes from Satisfactory or from websites created and owned by Coffee Stain Studios, who hold the copyright of Satisfactory. All trademarks and registered trademarks present in the image are proprietary to Coffee Stain Studios.
+            </span>
+        </div>
+    </footer>
+
+            
+    <script type="text/javascript" src="https://static.satisfactory-calculator.com/js/jquery-3.4.1.min.js?v=1584077720"></script>
+    <script type="text/javascript" src="https://static.satisfactory-calculator.com/js/popper-1.16.0.min.js?v=1584078346"></script>
+    <script type="text/javascript" src="https://static.satisfactory-calculator.com/js/bootstrap-4.4.1.min.js?v=1584078196"></script>
+    <script src="https://cdn.jsdelivr.net/npm/js-cookie@2/src/js.cookie.min.js"></script>
+
+    
+    
+    <script type="text/javascript">
+    $(document).ready(function(){
+        if($.fn.tooltip)
+        {
+            $('body').tooltip({
+                selector: '[data-hover="tooltip"]'
+            });
+        }
+        
+        
+            });
+    </script>
+    
+        <script type="text/javascript">
+        var disableStr = 'ga-disable-UA-496332-24';
+        if(document.cookie.indexOf(disableStr + '=true') > -1)
+        {
+            window[disableStr] = true;
+        }
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-496332-24"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'UA-496332-24');
+    </script>
+    
+        
+        <!-- Venatus Ad Manager -->
+                <style>
+            .ta-ab-overlay {
+                position: fixed;
+                inset: 0;
+                background: rgba(0,0,0,0.5);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                z-index: 9999;
+                padding: 1rem;
+                box-sizing: border-box;
+            }
+            .ta-ab-modal {
+                background: #161616;
+                border-radius: 8px;
+                max-width: 80%;
+                width: 100%;
+                box-shadow: 0 4px 20px rgba(0,0,0,0.7);
+                position: relative;
+                padding: 2rem;
+                box-sizing: border-box;
+                font-family: sans-serif;
+                text-align: center;
+                color: #fff;
+            }
+            .ta-ab-logo {
+                max-width: 300px; width: 80%; margin: 0 auto 2rem; display: block;
+            }
+            .ta-ab-heading {
+                margin: 0 0 1rem; font-size: 2rem; color: #fff;
+            }
+            .ta-ab-message {
+                font-size: 1.5rem; line-height: 1.5; color: #ddd;
+                margin: 0 0 1.5rem;
+            }
+            .ta-ab-actions {
+                display: flex; gap: 1rem; justify-content: center;
+                flex-wrap: wrap; margin-bottom: 1rem;
+            }
+            .ta-ab-btn {
+                min-width: 200px; /* wider taps */
+                padding: .75rem 1.5rem; font-size: 1.5rem; border-radius: 4px;
+                cursor: pointer; box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+                transition: background .2s ease;
+            }
+            .ta-ab-btn.primary {
+                background: #28a745; color: #fff; border: none;
+            }
+            .ta-ab-btn.primary:hover {
+                background: #218838;
+            }
+            .ta-ab-btn.outline {
+                background: transparent; color: #fff;
+                border: 2px solid #fff;
+            }
+            .ta-ab-btn.outline:hover {
+                background: rgba(255,255,255,0.1);
+            }
+            .ta-ab-footer {
+                display: block; margin-top: 1rem;
+                font-size: .9rem; color: #fff; text-decoration: underline;
+            }
+            .ta-ab-close {
+                position: absolute;
+                top: 0.5rem;
+                right: 0.5rem;
+                background: none;
+                border: none;
+                font-size: 1.5rem;
+                line-height: 1;
+                cursor: pointer;
+                color: #bbb;
+                padding: 0;
+            }
+            .ta-ab-close:hover {
+                color: #fff;
+            }
+        </style>
+            <!-- / Venatus Ad Manager -->
+    </body>
+</html>
