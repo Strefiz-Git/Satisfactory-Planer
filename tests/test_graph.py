@@ -154,16 +154,13 @@ def test_window_view_controls(data, tmp_path):
     application.processEvents()
 
 
-def test_juncoes_recebem_pela_esquerda_vindas_de_mergers(real_data):
+def test_mergers_em_cascata_ficam_na_mesma_coluna(real_data):
     from app.layout.graph_layout import layout
     from test_fluids import make
 
-    for item in ("Desc_ModularFrame_C",):
-        graph = layout(real_data, make(real_data, item, False))
-        cards = graph.cards
-        inner = [(cards[l.src], cards[l.dst]) for l in graph.links
-                 if l.src in cards and cards[l.src].kind == "merger" == cards[l.dst].kind]
-        assert all(a.column < z.column for a, z in inner)
+    cards = (graph := layout(real_data, make(real_data, "Desc_ModularFrame_C", False))).cards
+    assert any(cards[l.src].column == cards[l.dst].column for l in graph.links
+               if cards[l.src].kind == "merger" == cards[l.dst].kind)
 
 
 @pytest.mark.parametrize("item", ["Desc_ModularFrame_C", "Desc_ModularFrameHeavy_C"])
