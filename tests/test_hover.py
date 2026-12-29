@@ -125,3 +125,15 @@ def test_rato_real_e_tooltips(real_data):
     assert {"Splitter", "Merger"} <= tips
     assert any("/min" in tip for tip in tips)
     app.processEvents()
+
+
+def test_borda_dupla_nas_divisoes_desiguais(real_data):
+    from app.ui.graph_view import GraphView
+
+    application()
+    view = GraphView(real_data)
+    view.show_plan(make(real_data, "Desc_ModularFrame_C", False))
+    assert view.uneven and flow_items(view, "uneven")
+    view.hover.set(("link", 0))
+    view.hover.clear()
+    assert_plain(view)

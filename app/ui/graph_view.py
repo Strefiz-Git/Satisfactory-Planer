@@ -34,15 +34,25 @@ class GraphView(Canvas):
         heads = arrows.place([graph.points(link) for link in graph.links], obstacles)
         self.hover.network([(link.src, link.dst, link.item) for link in graph.links],
                            [c.id for c in graph.cards.values() if c.kind in JUNCTIONS])
+        rates = {}                      # splitters simples com saídas diferentes
+        for link in graph.links:
+            if graph.cards[link.src].kind == "splitter":
+                rates.setdefault(link.src, []).append(link.rate)
+        self.uneven = {k for k, r in rates.items() if max(r) - min(r) > 1e-6}
         for index, (link, head) in enumerate(zip(graph.links, heads)):
             self._edge(graph, index, link, colours[link.item])
             if head:
                 self.hover.add("link", index, draw.arrow(scene, head, colours[link.item]))
         for card in graph.cards.values():
             self._card(graph, card)
+        notes = []
         if any(link.loop for link in graph.links):
+            notes.append("Tracejado: realimentação")
+        if self.uneven:
+            notes.append("Borda dupla: o splitter divide por igual até uma saída encher")
+        for note_text in notes:
             end = scene.itemsBoundingRect()
-            note = draw.text(scene, "Tracejado: realimentação", end.center().x(),
+            note = draw.text(scene, note_text, end.center().x(),
                              end.bottom() + 20, 11)
             note.setData(0, "legend")
         self.fit()
@@ -65,8 +75,12 @@ class GraphView(Canvas):
             lines = draw.pipe(self.scene(), graph.points(link), colour, link.loop)
         else:
             lines = [draw.polyline(self.scene(), graph.points(link), colour, link.loop)]
+        special = link.src in self.uneven
         for line in lines:
             line.setToolTip(tip)
+        if special:
+            tip += ("\n\nValor com a linha estabilizada. O splitter divide por igual;\n"
+                    "quando uma saída enche, o excesso segue pelas outras.")
         x, y, w, h = graph.label_box(link)
         frame = draw.box(self.scene(), x, y, w, h, colour, theme.BG, 3, 1)
         frame.setZValue(2)
@@ -74,9 +88,16 @@ class GraphView(Canvas):
         words = [draw.text(self.scene(), line, x + 10 + w / 2, y + 8 + 12 * row, 10,
                            colour=colour, max_width=w - 22)
                  for row, line in enumerate(text.split("\n"))]
+        frames = [frame]
+        if special:                     # borda dupla, por dentro da etiqueta
+            frames.append(draw.box(self.scene(), x + 3, y + 3, w - 6, h - 6,
+                                   colour, theme.BG, 2, 1))
+            frames[1].setZValue(2)
+            frames[1].setToolTip(tip)
+            frames[1].setData(0, "uneven")
         image = draw.icon(self.scene(), pixmap(self.data, link.item, 18), x + 11, y + h / 2)
         self.hover.line(index, *lines)
-        self.hover.add("link", index, *ports, frame, image, *words)
+        self.hover.add("link", index, *ports, *frames, image, *words)
         self.hover.route(index, path, colour)
         self.hover.label(index, (x, y, w, h))
 
