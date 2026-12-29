@@ -44,7 +44,8 @@ def test_planta_icones_bolas_legenda(real_data):
     view = PlantView(real_data)
     view.show_plant(result, plant)
     items = view.scene().items()
-    assert sum(i.data(0) == "port" for i in items) == 2 * sum(b.floor == 0 for b in plant.belts)
+    ends = sum((b.floor == 0) + (b.floor + b.lift == 0) for b in plant.belts)  # saídas e entradas
+    assert sum(i.data(0) == "port" for i in items) == ends
     assert sum(i.data(0) == "icon" for i in items) >= sum(p.floor == 0 for p in plant.pieces.values())
     texts = [i.text() for i in items if hasattr(i, "text")]
     assert "Andar 1" in texts and "Tracejado: lift entre andares" in texts

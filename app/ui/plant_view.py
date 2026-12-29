@@ -1,12 +1,15 @@
 """Planta 2D: um andar de cada vez, à escala, sobre a grelha de foundations."""
 from .. import formatting, rules
 from ..layout import arrows
+from ..layout.routing import floor_paths
 from . import draw, theme
 from .canvas import Canvas
 from .icons import junction_icon, pixmap
 from .legend import legend
 
-SCALE = 9   # píxeis por metro
+SCALE = 9      # píxeis por metro
+LIFT = 5       # meio lado da marca de um lift
+ICON_MAX = 176
 
 
 class PlantView(Canvas):
@@ -25,36 +28,67 @@ class PlantView(Canvas):
                 draw.box(scene, column * side, row * side, side, side, theme.BORDER,
                          theme.PANEL, 0, 1).setZValue(-2)
         colours = theme.item_colours(e.item for e in net.edges)
-        belts = [belt for belt in plant.belts if belt.floor == floor]
-        paths = [[(x * SCALE, y * SCALE) for x, y in belt.points] for belt in belts]
+        shown = floor_paths(plant, floor)
+        paths = [[(x * SCALE, y * SCALE) for x, y in points] for _, points, _ in shown]
         obstacles = [(p.x * SCALE, p.y * SCALE, p.w * SCALE, p.h * SCALE)
                      for p in plant.pieces.values() if p.floor == floor]
-        for belt, path, head in zip(belts, paths, arrows.place(paths, obstacles)):
-            edge = net.edges[belt.edge]
-            fluid = self.data.is_fluid(edge.item)
-            colour = colours[edge.item]
-            note = f" (lift para o andar {floor + belt.lift + 1})" if belt.lift else ""
-            tip = f"{self.data.item_name(edge.item)} {formatting.rate(edge.rate, fluid)}{note}"
-            if fluid:
-                lines = draw.pipe(scene, path, colour, bool(belt.lift))
-            else:
-                lines = [draw.polyline(scene, path, colour, bool(belt.lift))]
-            for line in lines:
-                line.setToolTip(tip)
-            draw.port(scene, path[0], path[1], colour)
-            draw.port(scene, path[-1], path[-2], colour)
-            if belt.lift:
-                draw.text(scene, f"Lift → Andar {floor + belt.lift + 1}", path[-1][0],
-                          path[-1][1] - 12, 10, colour=colour, background=theme.BG)
+        ends = [path[-1 if end == "partida" else 0]
+                for (belt, _, end), path in zip(shown, paths) if belt.lift]
+        obstacles += [(x - LIFT, y - LIFT, 2 * LIFT, 2 * LIFT) for x, y in ends]
+        for (belt, _, end), path, head in zip(shown, paths, arrows.place(paths, obstacles)):
+            self._belt(belt, end, path, colours[net.edges[belt.edge].item])
             if head:
-                draw.arrow(scene, head, colour)
+                draw.arrow(scene, head, colours[net.edges[belt.edge].item])
+        for belt in plant.belts:  # lifts que só atravessam este andar
+            low, high = sorted((belt.floor, belt.floor + belt.lift))
+            if low < floor < high:
+                x, y = (v * SCALE for v in belt.points[-1])
+                self._lift(x, y, colours[net.edges[belt.edge].item], "",
+                           f"Lift de passagem: andar {belt.floor + 1} para {belt.floor + belt.lift + 1}")
         for key, piece in plant.pieces.items():
             if piece.floor == floor:
                 self._piece(net.nodes[key], piece)
         draw.text(scene, f"Andar {floor + 1}", wide * side / 2, -16, 16, bold=True)
-        items = {net.edges[belt.edge].item for belt in belts}
+        items = {net.edges[belt.edge].item for belt, _, _ in shown}
         legend(scene, self.data, items, colours, 0, deep * side + 16)
         self.fit()
+
+    def _belt(self, belt, end, path, colour):
+        """Um troço visível neste andar: do porto de saída, ou até ao de entrada."""
+        scene, edge = self.scene(), self.plan.network.edges[belt.edge]
+        fluid = self.data.is_fluid(edge.item)
+        tip = f"{self.data.item_name(edge.item)} {formatting.rate(edge.rate, fluid)}"
+        target = belt.floor + belt.lift + 1
+        if belt.lift:
+            tip += f" (lift do andar {belt.floor + 1} para o andar {target})"
+        if fluid:
+            lines = draw.pipe(scene, path, colour, bool(belt.lift))
+        else:
+            lines = [draw.polyline(scene, path, colour, bool(belt.lift))]
+        for line in lines:
+            line.setToolTip(tip)
+        if not belt.lift or end == "partida":
+            draw.port(scene, path[0], path[1], colour)
+        if not belt.lift or end == "chegada":
+            draw.port(scene, path[-1], path[-2], colour)
+        if not belt.lift:
+            return
+        arrow = "▲" if belt.lift > 0 else "▼"
+        if end == "partida":
+            self._lift(*path[-1], colour, f"{arrow}{target}", tip)
+        else:
+            self._lift(*path[0], colour, f"de{belt.floor + 1}", tip)
+
+    def _lift(self, x, y, colour, label, tip):
+        """Marca do lift: quadrado na coluna, com o andar de destino ou de origem."""
+        mark = draw.box(self.scene(), x - LIFT, y - LIFT, 2 * LIFT, 2 * LIFT, colour,
+                        theme.BG, 2, 2)
+        mark.setZValue(1.5)
+        mark.setData(0, "lift")
+        mark.setToolTip(tip)
+        if label:
+            draw.text(self.scene(), label, x, y - LIFT - 6, 9, colour=colour, bold=True,
+                      background=theme.BG).setToolTip(tip)
 
     def _piece(self, node, piece):
         x, y, w, h = (v * SCALE for v in (piece.x, piece.y, piece.w, piece.h))
@@ -69,7 +103,8 @@ class PlantView(Canvas):
             name = f"{name}: {self.data.recipes[node.recipe].name}"
         shape.setToolTip(f"{name} [{formatting.percent(node.clock)}]" if node.building else name)
         cx, cy = x + w / 2, y + h / 2
-        size = max(8, int(min(w, h) * 0.55))
+        label = 18 if node.building else 0
+        size = int(min(ICON_MAX, w - 6, h - label - 6))
         if node.building:
             name = node.building
         elif node.kind in ("splitter", "merger", "pipe_junction"):
@@ -78,6 +113,6 @@ class PlantView(Canvas):
             shape.setToolTip(node.label)
         else:
             name = node.item
-        draw.icon(self.scene(), pixmap(self.data, name, size), cx, cy - (6 if node.building else 0))
+        draw.icon(self.scene(), pixmap(self.data, name, size), cx, cy - label / 2)
         if node.building:
-            draw.text(self.scene(), formatting.percent1(node.clock), cx, y + h - 9, 10)
+            draw.text(self.scene(), formatting.percent1(node.clock), cx, y + h - 10, 11)

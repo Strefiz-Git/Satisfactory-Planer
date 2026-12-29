@@ -31,6 +31,9 @@
 - Modo inverso sem clock parcial: só para produtos feitos diretamente de recursos.
 - Planta: é um esquema. Os cruzamentos são contados mas não resolvidos em altura, os
   comprimentos de belts são aproximados e os lifts contam como belt nos materiais.
+  Cada lift ocupa uma coluna própria (1,5 m entre colunas), sem verificar a base real
+  do conveyor lift nem a altura mínima em jogo. Planos com muitos andares (ex.:
+  Packaged Ionized Fuel) ficam com troços horizontais longos e muitos cruzamentos.
 - Planta e grafo: em redes grandes há etiquetas e linhas sobrepostas.
 - O .exe tem de ser gerado no Windows (`python app/build.py`); não foi testado aqui.
 

@@ -63,7 +63,11 @@ def build(data, plan, options) -> Checklist:
         fluid = data.is_fluid(edge.item)
         mk = options.pipe if fluid else options.belt
         kind = "Pipe" if fluid else "Belt"
-        lift = f", lift de {abs(belt.lift)} andar(es)" if belt.lift else ""
+        lift = ""
+        if belt.lift:
+            x, y = belt.points[-1]
+            lift = (f", lift do andar {belt.floor + 1} para o {belt.floor + belt.lift + 1} "
+                    f"em x {x:.0f} m, y {y:.0f} m")
         result.add("Belts e pipes", f"{kind} Mk{mk} {name(edge.src)} para {name(edge.dst)}: "
                    f"{data.item_name(edge.item)} {formatting.rate(edge.rate, fluid)}, "
                    f"cerca de {belt.length:.0f} m{lift}")

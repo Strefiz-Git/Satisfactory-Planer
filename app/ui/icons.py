@@ -1,8 +1,31 @@
 """Imagens de images/<ClassName>.png, com um ícone de iniciais quando faltam."""
 from PySide6.QtCore import Qt
-from PySide6.QtGui import QColor, QFont, QPainter, QPixmap
+from PySide6.QtGui import QColor, QFont, QImage, QPainter, QPixmap
 
 _cache: dict = {}
+_sources: dict = {}                     # PNG já sem a margem transparente
+_VISIBLE = bytes(255 if a > 8 else 0 for a in range(256))
+
+
+def trim(image: QPixmap) -> QPixmap:
+    """Recorta, só em memória, a margem transparente à volta do desenho."""
+    alpha = image.toImage().convertToFormat(QImage.Format_Alpha8)
+    width, height, stride = alpha.width(), alpha.height(), alpha.bytesPerLine()
+    raw = bytes(alpha.constBits()).translate(_VISIBLE)
+    rows = [raw[y * stride:y * stride + width] for y in range(height)]
+    used = [y for y, row in enumerate(rows) if any(row)]
+    if not used:
+        return image
+    left = min(width - len(rows[y].lstrip(b"\0")) for y in used)
+    right = max(len(rows[y].rstrip(b"\0")) for y in used)
+    return image.copy(left, used[0], right - left, used[-1] - used[0] + 1)
+
+
+def _source(path) -> QPixmap:
+    if path not in _sources:
+        image = QPixmap(str(path))
+        _sources[path] = image if image.isNull() else trim(image)
+    return _sources[path]
 
 
 def pixmap(data, class_name: str, size=48) -> QPixmap:
@@ -10,7 +33,7 @@ def pixmap(data, class_name: str, size=48) -> QPixmap:
     if key in _cache:
         return _cache[key]
     path = data.image_path(class_name)
-    image = QPixmap(str(path)) if path else QPixmap()
+    image = _source(path) if path else QPixmap()
     if image.isNull():
         image = _placeholder(data, class_name, size)
     else:
