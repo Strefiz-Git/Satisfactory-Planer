@@ -70,6 +70,25 @@ def pipe(scene, points, colour, dashed=False):
     return item, core
 
 
+def port(scene, end, towards, colour, r=3.5):
+    """Bola de porta encostada à face do cartão, do lado de fora."""
+    dx, dy = towards[0] - end[0], towards[1] - end[1]
+    size = abs(dx) + abs(dy) or 1
+    x, y = end[0] + r * dx / size, end[1] + r * dy / size
+    dot = scene.addEllipse(x - r, y - r, 2 * r, 2 * r, QPen(Qt.NoPen), QBrush(QColor(colour)))
+    dot.setZValue(1)
+    dot.setData(0, "port")
+    return dot
+
+
+def icon(scene, image, cx, cy):
+    item = scene.addPixmap(image)
+    item.setPos(cx - image.width() / 2, cy - image.height() / 2)
+    item.setZValue(2.5)
+    item.setData(0, "icon")
+    return item
+
+
 def arrow(scene, shape, colour):
     item = scene.addPolygon(QPolygonF([QPointF(*p) for p in shape]), QPen(Qt.NoPen),
                             QBrush(QColor(colour)))

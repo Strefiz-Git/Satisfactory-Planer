@@ -9,7 +9,9 @@ from math import ceil
 
 TRACK = 11            # distância entre faixas verticais de um corredor
 CLEAR = 5             # folga entre uma faixa e a borda do corredor
-LABEL_H = 15
+LABEL_H = 28
+LABEL_ICON = 16
+PORT = 3.5            # raio da bola de porta
 LABEL_CHAR = 6.2
 
 
@@ -145,9 +147,9 @@ def _candidates(link, w: float, h: float):
                       reverse=True)
     for (x1, y1), (x2, y2) in segments:
         horizontal = abs(y2 - y1) < 1e-6
-        for t in (0.2, 0.5, 0.8, 0.35, 0.65, 0.05, 0.95):
+        for t in (0.2, 0.5, 0.8, 0.35, 0.65, 0.05, 0.95, 0.1, 0.9, 0.42, 0.58):
             x, y = x1 + (x2 - x1) * t, y1 + (y2 - y1) * t
-            for gap in (4, 12, 20):
+            for gap in (4, 12, 20, 34, 52):
                 if horizontal:
                     yield x - w / 2, y - h - gap
                     yield x - w / 2, y + gap
@@ -183,6 +185,11 @@ def _labels(cards: dict, links: list, step: float, v_base: float,
             downwards: bool) -> None:
     """Coloca as etiquetas /min sem tapar cartões nem outras etiquetas."""
     taken = [rect_of(c) for c in cards.values()]
+    for link in links:  # as bolas de porta também são obstáculos
+        for (u, v), (nu, _) in ((link.points[0], link.points[1]),
+                                (link.points[-1], link.points[-2])):
+            u += PORT if nu > u else -PORT
+            taken.append((u - PORT, v - PORT, 2 * PORT, 2 * PORT))
     segments = []
     if len(links) < 400:
         for link in links:
@@ -198,16 +205,18 @@ def _labels(cards: dict, links: list, step: float, v_base: float,
     spot = (LABEL_H, 50) if downwards else (50, LABEL_H)  # (du, dv)
     spots = _spots(cards, step, v_base, *spot, ceil(len(links) / gutters) + 2)
     points = [p for row in spots.values() for p in row]
-    park = max(c.v + c.dv / 2 for c in cards.values()) + step
+    park = max([c.v + c.dv / 2 for c in cards.values()]
+               + [v for link in links for _, v in link.points]) + step
 
     for link in links:
-        w, h = len(link.caption) * LABEL_CHAR + 6, LABEL_H
+        w, h = max(map(len, link.caption.split("\n"))) * LABEL_CHAR + 6 + LABEL_ICON, LABEL_H
         if downwards:  # o texto fica horizontal: a largura vai no eixo v
             w, h = h, w
-        near = islice(_candidates(link, w, h), 400 if len(links) < 400 else 60)
+        near = islice(_candidates(link, w, h), 900 if len(links) < 400 else 60)
         found = next(((x, y) for x, y in near if clean((x, y, w, h), link.item)), None)
         if found is None:  # ponto livre mais próximo da própria belt
-            free = (p for p in points if not any(_overlaps((*p, w, h), r) for r in taken))
+            free = ((x + d, y) for x, y in points for d in (0, -45, 45)
+                    if clean((x + d, y, w, h), link.item))
             found = min(free, key=lambda p: _distance((p[0] + w / 2, p[1] + h / 2), link.points),
                         default=None)
         if found is None:  # último recurso: abaixo de todos os cartões

@@ -1,9 +1,10 @@
 """Grafo da rede: vista realista ou simples, com o /min em cada belt."""
+from .. import formatting
 from ..layout import arrows
 from ..layout.graph_layout import layout
 from . import draw, theme
 from .canvas import Canvas
-from .icons import pixmap
+from .icons import junction_icon, pixmap
 
 
 class GraphView(Canvas):
@@ -22,6 +23,8 @@ class GraphView(Canvas):
         obstacles = [(x - w / 2, y - h / 2, w, h) for x, y, w, h in
                      map(graph.card_box, graph.cards.values())]
         obstacles += [graph.label_box(link) for link in graph.links]
+        obstacles += [(x - 7, y - 7, 14, 14) for link in graph.links
+                      for x, y in (graph.points(link)[0], graph.points(link)[-1])]
         heads = arrows.place([graph.points(link) for link in graph.links], obstacles)
         for link, head in zip(graph.links, heads):
             self._edge(graph, link, colours[link.item])
@@ -39,7 +42,12 @@ class GraphView(Canvas):
                           y + (400 if self.downwards else 0))
 
     def _edge(self, graph, link, colour):
-        tip = f"{self.data.item_name(link.item)}: {link.caption}"
+        name = self.data.item_name(link.item)
+        fluid = self.data.is_fluid(link.item)
+        tip = text = f"{name}\n{formatting.rate(link.rate, fluid)}"
+        path = graph.points(link)
+        draw.port(self.scene(), path[0], path[1], colour)
+        draw.port(self.scene(), path[-1], path[-2], colour)
         if self.data.is_fluid(link.item):
             lines = draw.pipe(self.scene(), graph.points(link), colour, link.loop)
         else:
@@ -47,8 +55,11 @@ class GraphView(Canvas):
         for line in lines:
             line.setToolTip(tip)
         x, y, w, h = graph.label_box(link)
-        draw.text(self.scene(), link.caption, x + w / 2, y + h / 2, 10,
-                  colour=colour, background=theme.BG)
+        draw.box(self.scene(), x, y, w, h, colour, theme.BG, 3, 1).setZValue(2)
+        draw.icon(self.scene(), pixmap(self.data, link.item, 14), x + 9, y + h / 2)
+        for row, line in enumerate(text.split("\n")):
+            draw.text(self.scene(), line, x + 8 + w / 2, y + 8 + 12 * row, 10,
+                      colour=colour, max_width=w - 18)
 
     def _card(self, graph, card):
         scene = self.scene()
@@ -59,16 +70,14 @@ class GraphView(Canvas):
                   theme.PARTIAL if card.state == "partial" else theme.FULL)
         tip = "\n".join(filter(None, (card.tooltip or card.title, card.subtitle)))
         draw.box(scene, x, y, w, h, border).setToolTip(tip)
-        if card.kind == "pipe_junction":
-            image = scene.addPixmap(pixmap(self.data, card.icon, 18))
-            image.setPos(x + w / 2 - 9, y + 3)
-            image.setZValue(2)
-            for i, word in enumerate(card.title.split()):
+        if card.kind in ("pipe_junction", "splitter", "merger"):
+            count = sum(card.id in (link.src, link.dst) for link in graph.links)
+            name = junction_icon(card.kind, count, card.title == "Smart")
+            words = card.title.split() if card.kind == "pipe_junction" else []
+            size = 18 if words else int(min(w, h)) - 6
+            draw.icon(scene, pixmap(self.data, name, size), cx, y + 12 if words else cy)
+            for i, word in enumerate(words):
                 draw.text(scene, word, cx, y + 28 + 11 * i, 9, bold=True, max_width=w - 4)
-            return
-        if card.kind in ("splitter", "merger"):
-            draw.text(scene, card.title, x + w / 2, y + h / 2, 9,
-                      bold=True, max_width=w - 4)
             return
         if card.icon:
             image = scene.addPixmap(pixmap(self.data, card.icon, 28))

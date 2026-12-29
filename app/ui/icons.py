@@ -37,3 +37,11 @@ def _placeholder(data, class_name: str, size: int) -> QPixmap:
     painter.drawText(image.rect(), Qt.AlignCenter, initials)
     painter.end()
     return image
+
+
+def junction_icon(kind, links, smart=False) -> str:
+    if kind == "pipe_junction":
+        return f"Build_PipelineJunction_{'T' if links <= 3 else 'Cross'}_C"
+    if kind == "merger":
+        return "Build_ConveyorAttachmentMerger_C"
+    return f"Build_ConveyorAttachmentSplitter{'Smart' if smart else ''}_C"

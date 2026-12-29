@@ -12,3 +12,8 @@ def rate(value, fluid=False) -> str:
 
 def percent(value) -> str:
     return f"{number(value * 100)}%"
+
+
+def percent1(value) -> str:
+    """Clock dos cartões: 1 casa decimal (o valor exato fica no tooltip)."""
+    return f"{float(value * 100):.1f}%".replace(".", ",")

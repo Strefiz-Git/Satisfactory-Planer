@@ -3,7 +3,8 @@ from .. import formatting, rules
 from ..layout import arrows
 from . import draw, theme
 from .canvas import Canvas
-from .icons import pixmap
+from .icons import junction_icon, pixmap
+from .legend import legend
 
 SCALE = 9   # píxeis por metro
 
@@ -40,11 +41,19 @@ class PlantView(Canvas):
                 lines = [draw.polyline(scene, path, colour, bool(belt.lift))]
             for line in lines:
                 line.setToolTip(tip)
+            draw.port(scene, path[0], path[1], colour)
+            draw.port(scene, path[-1], path[-2], colour)
+            if belt.lift:
+                draw.text(scene, f"Lift → Andar {floor + belt.lift + 1}", path[-1][0],
+                          path[-1][1] - 12, 10, colour=colour, background=theme.BG)
             if head:
                 draw.arrow(scene, head, colour)
         for key, piece in plant.pieces.items():
             if piece.floor == floor:
                 self._piece(net.nodes[key], piece)
+        draw.text(scene, f"Andar {floor + 1}", wide * side / 2, -16, 16, bold=True)
+        items = {net.edges[belt.edge].item for belt in belts}
+        legend(scene, self.data, items, colours, 0, deep * side + 16)
         self.fit()
 
     def _piece(self, node, piece):
@@ -58,16 +67,17 @@ class PlantView(Canvas):
         name = self.data.building_name(node.building) if node.building else node.label
         if node.recipe:
             name = f"{name}: {self.data.recipes[node.recipe].name}"
-        shape.setToolTip(name)
-        if node.kind == "pipe_junction":
+        shape.setToolTip(f"{name} [{formatting.percent(node.clock)}]" if node.building else name)
+        cx, cy = x + w / 2, y + h / 2
+        size = max(8, int(min(w, h) * 0.55))
+        if node.building:
+            name = node.building
+        elif node.kind in ("splitter", "merger", "pipe_junction"):
+            count = len(self.plan.network.incoming(node.id)) + len(self.plan.network.outgoing(node.id))
+            name = junction_icon(node.kind, count, node.smart)
             shape.setToolTip(node.label)
-            image = self.scene().addPixmap(pixmap(self.data, "Build_PipelineJunction_Cross_C", 24))
-            image.setPos(x + w / 2 - 12, y + h / 2 - 12)
-            image.setZValue(2)
-        elif node.building:
-            draw.text(self.scene(), self.data.building_name(node.building), x + w / 2,
-                      y + h / 2 - 8, 11, bold=True)
-            draw.text(self.scene(), formatting.percent(node.clock), x + w / 2, y + h / 2 + 8, 10)
         else:
-            letter = {"splitter": "S", "merger": "M", "output": "A", "surplus": "E"}
-            draw.text(self.scene(), letter.get(node.kind, "I"), x + w / 2, y + h / 2, 14, bold=True)
+            name = node.item
+        draw.icon(self.scene(), pixmap(self.data, name, size), cx, cy - (6 if node.building else 0))
+        if node.building:
+            draw.text(self.scene(), formatting.percent1(node.clock), cx, y + h - 9, 10)

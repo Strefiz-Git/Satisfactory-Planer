@@ -21,8 +21,7 @@ PIPE_ICON = "Build_PipelineJunction_Cross_C"
 GROUP_CARD = (150, 92)
 STEP, STEP_DOWN = 130, 150                # entre linhas / entre colunas do ecrã
 GROUP_STEP, GROUP_STEP_DOWN = 118, 190
-GUTTER = 90
-V0 = 80
+GUTTER, V0 = 150, 80
 
 
 @dataclass
@@ -102,11 +101,12 @@ def _card_for_node(data, node, column, slot) -> Card:
         else:
             title = {"output": "Armazém", "surplus": "Excedente"}.get(node.kind, "Entrada")
             subtitle = data.item_name(node.item)
-        clock = f"[{formatting.percent(node.clock)}]" if node.clock != 1 else ""
+        clock = f"[{formatting.percent1(node.clock)}]" if node.clock != 1 else ""
         state = ("output" if node.kind in ("output", "surplus")
                  else "partial" if node.clock != 1 else "full")
     return Card(node.id, node.kind, column, slot, du, dv,
-                title, subtitle, clock, icon, state, node.label)
+                title, subtitle, clock, icon, state,
+                node.label + (f" [{formatting.percent(node.clock)}]" if clock else ""))
 
 
 def _group_key(node) -> object:
@@ -236,11 +236,12 @@ def _simple_cards(data, plan, downwards) -> tuple:
         total = sum(group.clocks, Fraction(0))
         count = len(group.clocks)
         avg = total / count
-        clock = f"[{formatting.percent(avg)}]" if avg != 1 else ""
+        clock = f"[{formatting.percent1(avg)}]" if avg != 1 else ""
         cid = add_card(("recipe", group.recipe), stages[group.recipe], "machine",
                        f"x{count} {data.building_name(group.building)}",
                        data.recipes[group.recipe].name,
                        icon=group.building, clock=clock)
+        cards[cid].tooltip += f" [{formatting.percent(avg)}]" if clock else ""
         for item, rate in group.outputs.items():
             supply.setdefault(item, []).append((cid, rate * total))
         for item, rate in group.inputs.items():
