@@ -45,11 +45,11 @@ O script guarda HTML em `scripts/.cache/` para nao repetir pedidos; essa pasta e
 
 Passos manuais:
 
-1. Instalar **FModel** (https://github.com/Asvaldr/FModel/releases) e abrir.
-2. `Settings` -> `Game Directory`: `D:\SteamLibrary\steamapps\common\Satisfactory`.
-   Se o FModel pedir a chave AES, usar a chave da versao 1.2.6 (gerida/indicada pelo proprio FModel; nao baixar imagens do CDN).
-3. `Load` -> selecionar `FactoryGame` / `Satisfactory` (IoStore UE5: `.ucas`/`.utoc`).
-4. Pesquisar `IconDesc` em `Texture2D` (corresponde aos `icon_texture` registados em `data/image_map/`).
+1. Instalar **FModel** seguindo https://docs.ficsit.app/satisfactory-modding/latest/Development/ExtractGameFiles.html
+2. `Settings` -> `Game Directory`: `D:\SteamLibrary\steamapps\common\Satisfactory`;
+   usar `CommunityResources/FactoryGame.usmap` e `CustomVersions.json` (UTF-16 LE).
+3. `Load` -> abrir `FactoryGame-Windows.utoc` (assets UE5 em `.utoc`/`.ucas`).
+4. Pesquisar `IconDesc` em `Texture2D` (os caminhos vem do Docs.json: `mSmallIcon`, `mPersistentBigIcon`, e correspondem aos `icon_texture` registados em `data/image_map/`).
 5. `Select All` -> `Export` -> formato **PNG** para uma pasta local, ex.: `C:\Temp\sf_icons`.
 6. Renomear automaticamente para `images/<ClasseDoJogo>.png`:
 

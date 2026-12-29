@@ -2,23 +2,18 @@
 
 Trabalha de forma autónoma, pela checklist, sem pedir confirmação a cada passo. Lê primeiro `PlaningFase/pesquisa.md` e `data/README.md`.
 
-## Divisão de trabalho (obrigatória)
-Outra IA está, ao mesmo tempo, a tratar dos dados no mesmo repositório.
+## Dados (prontos e validados)
+Recebes o projeto em zip. `data/` está pronto (jogo 1.2.6, 872 receitas), dividido em vários JSON.
 
-NÃO cries, edites, movas nem apagues nada em:
-- `data/`, `images/`, `scripts/`, `.gitignore`
+NÃO cries, edites nem apagues nada em `data/`, `images/`, `scripts/` ou `.gitignore`. Não faças scraping, downloads de ícones nem commits.
 
-NÃO faças: extração do en-US.json, scraping, download ou extração de ícones, fragmentação de ficheiros, commits.
+A tua parte é só a aplicação, em `app/`, e os testes, em `tests/`. No fim, entrega essas pastas e os ficheiros novos da raiz.
 
-A tua parte é só a aplicação, em `app/`, e os testes, em `tests/`.
-
-## Como consumir os dados
-- `data/` está a ser dividido em vários ficheiros (pastas recipes, items, buildings, unlocks). Lê o formato em `data/README.md`.
-- [ ] Todo o acesso a dados passa por um único módulo `app/data_loader.py`
-- [ ] Enquanto o formato não estabilizar, testa com dados mínimos em `tests/fixtures/`
-- [ ] Antes da fase 3, reler `data/README.md` e ligar os dados reais
-- [ ] Imagens: ler `images/<ClassName>.png`; se faltar, mostrar um ícone com o nome
-- [ ] Se faltar um dado, anota em `BUGS.md`; não o inventes nem corrijas `data/`
+- [ ] Começar em `data/index.json` e `data/README.md`
+- [ ] Cada coleção tem `index.json` com `total`, `files` e `key_to_file`; ler também os ficheiros `.partN.json`
+- [ ] Todo o acesso a dados passa por `app/data_loader.py`
+- [ ] `images/` está vazia: ler `images/<ClassName>.png` e, se faltar, mostrar um ícone com o nome
+- [ ] Se faltar um dado, anotar em `BUGS.md`; não o inventar
 
 ## O problema a resolver
 Os planeadores atuais mostram divisões abstratas, como um splitter a dividir 15/min em 12 e 3. No jogo isso não existe. Quero um plano que eu consiga construir peça por peça.
@@ -54,7 +49,8 @@ Os planeadores atuais mostram divisões abstratas, como um splitter a dividir 15
 3. [ ] Interface e grafo
 4. [ ] Planta 2D e checklist de construção
 5. [ ] .exe com PyInstaller (data/, images/, config.json e projects/ ao lado do .exe, sem ícones dentro) e README da app
-O botão de importar o en-US.json só chama o script existente; fica para o fim.
+O botão de importar o en-US.json só chama `scripts/satisfactory_data.py`; fica para o fim.
+Se não conseguires gerar o .exe no teu ambiente, entrega o ficheiro .spec e os passos para Windows.
 
 Código reutilizado só de projetos MIT (ex.: sf-balancer), mantendo o aviso de copyright.
 

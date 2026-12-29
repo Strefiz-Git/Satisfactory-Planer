@@ -1312,8 +1312,9 @@
   "_meta": {
     "generated_at": "2026-12-29T12:25:30",
     "total": 1290,
-    "present": 0,
-    "missing": 1290,
-    "naming": "images/<ClasseDoJogo>.png"
+    "present": 1260,
+    "missing": 30,
+    "naming": "images/<ClasseDoJogo>.png",
+    "updated_at": "2026-12-29T12:47:26"
   }
 }
