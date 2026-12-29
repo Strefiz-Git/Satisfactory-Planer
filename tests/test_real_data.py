@@ -3,6 +3,8 @@ from fractions import Fraction
 
 import pytest
 
+from app.core.production import _reachable
+from app.core.simplex import Infeasible
 from app.planner import plan
 from app.settings import Node, Options, Project, Target
 
@@ -49,3 +51,37 @@ def test_somersloops_and_multipliers(real_data):
     assert doubled.production.raw["Desc_OreIron_C"] == 240
     hungry = run(real_data, "Desc_IronPlate_C", "40", energy_multiplier="2")
     assert hungry.power == pytest.approx(base.power * 2)
+
+
+# Sem cadeia automática: começam em itens apanhados à mão ou em resíduos nucleares (ver BUGS.md).
+HAND_GATHERED = {
+    "Desc_AlienProtein_C", "Desc_AlienDNACapsule_C", "Desc_GenericBiomass_C", "Desc_Biofuel_C",
+    "Desc_LiquidBiofuel_C", "Desc_PackagedBiofuel_C", "Desc_NobeliskGas_C",
+}
+NUCLEAR_WASTE = {
+    "Desc_NonFissibleUranium_C", "Desc_PlutoniumPellet_C", "Desc_PlutoniumCell_C",
+    "Desc_PlutoniumFuelRod_C", "Desc_Ficsonium_C", "Desc_FicsoniumFuelRod_C",
+}
+
+
+def test_every_machine_item_has_a_chain(real_data):
+    options = Options(tier=9, mam=True, alternates=[r.key for r in real_data.alternates()])
+    missing = {}
+    for item in real_data.producible_items():
+        try:
+            _reachable(real_data, [item], options)
+        except Infeasible as error:
+            missing[item] = str(error)
+    expected = HAND_GATHERED | NUCLEAR_WASTE
+    assert set(missing) == expected, "\n".join(f"{k}: {v}" for k, v in sorted(missing.items()))
+
+
+def test_turbofuel_without_alternates(real_data):
+    result = run(real_data, "Desc_LiquidTurboFuel_C")
+    assert "Recipe_Alternate_Turbofuel_C" in result.production.machines
+
+
+def test_alternates_need_an_alternate_schematic(real_data):
+    for recipe in real_data.alternates():
+        types = {real_data.schematics[k]["type"] for k in recipe.unlocked_by}
+        assert "EST_Alternate" in types, recipe.key

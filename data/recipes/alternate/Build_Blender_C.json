@@ -281,53 +281,6 @@
       "Schematic_Alternate_RocketFuel_Nitro_C"
     ]
   },
-  "Recipe_Alternate_Silica_Distilled_C": {
-    "name": "Alternate: Distilled Silica",
-    "alternate": true,
-    "duration_s": 6,
-    "ingredients": [
-      {
-        "item": "Desc_DissolvedSilica_C",
-        "amount": 12000,
-        "per_min": 120000.0
-      },
-      {
-        "item": "Desc_Stone_C",
-        "amount": 5,
-        "per_min": 50.0
-      },
-      {
-        "item": "Desc_Water_C",
-        "amount": 10000,
-        "per_min": 100000.0
-      }
-    ],
-    "products": [
-      {
-        "item": "Desc_Silica_C",
-        "amount": 27,
-        "per_min": 270.0
-      },
-      {
-        "item": "Desc_Water_C",
-        "amount": 8000,
-        "per_min": 80000.0
-      }
-    ],
-    "produced_in": [
-      "Build_Blender_C"
-    ],
-    "crafted_in": [
-      "Build_Blender_C"
-    ],
-    "manual_manufacturing_multiplier": 99,
-    "variable_power": true,
-    "power_constant_mw": 0,
-    "power_factor": 1,
-    "unlocked_by": [
-      "Schematic_Alternate_Silica_Distilled_C"
-    ]
-  },
   "Recipe_Alternate_TurboBlendFuel_C": {
     "name": "Alternate: Turbo Blend Fuel",
     "alternate": true,

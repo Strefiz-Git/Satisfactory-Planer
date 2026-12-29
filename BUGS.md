@@ -30,3 +30,14 @@
   comprimentos de belts são aproximados e os lifts contam como belt nos materiais.
 - Planta e grafo: em redes grandes há etiquetas e linhas sobrepostas.
 - O .exe tem de ser gerado no Windows (`python app/build.py`); não foi testado aqui.
+
+# Itens sem cadeia automática
+
+Confirmado por `test_every_machine_item_has_a_chain`, com tudo desbloqueado.
+
+- Dependem de itens apanhados à mão (restos de criaturas, folhas, madeira, micélio):
+  Alien Protein, Alien DNA Capsule, Biomass, Solid Biofuel, Liquid Biofuel,
+  Packaged Liquid Biofuel e Gas Nobelisk.
+- Dependem de resíduos de centrais nucleares, que a app não modela (não se apanham à mão):
+  Non-Fissile Uranium, Plutonium Pellet, Encased Plutonium Cell, Plutonium Fuel Rod,
+  Ficsonium e Ficsonium Fuel Rod.

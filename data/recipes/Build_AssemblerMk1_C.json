@@ -39,6 +39,44 @@
       "Schematic_7-4-1_C"
     ]
   },
+  "Recipe_Alternate_EnrichedCoal_C": {
+    "name": "Alternate: Compacted Coal",
+    "alternate": false,
+    "duration_s": 12,
+    "ingredients": [
+      {
+        "item": "Desc_Coal_C",
+        "amount": 5,
+        "per_min": 25.0
+      },
+      {
+        "item": "Desc_Sulfur_C",
+        "amount": 5,
+        "per_min": 25.0
+      }
+    ],
+    "products": [
+      {
+        "item": "Desc_CompactedCoal_C",
+        "amount": 5,
+        "per_min": 25.0
+      }
+    ],
+    "produced_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "crafted_in": [
+      "Build_AssemblerMk1_C"
+    ],
+    "manual_manufacturing_multiplier": 1,
+    "variable_power": true,
+    "power_constant_mw": 0,
+    "power_factor": 1,
+    "unlocked_by": [
+      "Schematic_Alternate_EnrichedCoal_C",
+      "Research_Sulfur_CompactedCoal_C"
+    ]
+  },
   "Recipe_AluminumSheet_C": {
     "name": "Alclad Aluminum Sheet",
     "alternate": false,

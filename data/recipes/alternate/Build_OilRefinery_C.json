@@ -300,43 +300,6 @@
       "Schematic_Alternate_Plastic1_C"
     ]
   },
-  "Recipe_Alternate_PolyesterFabric_C": {
-    "name": "Alternate: Polyester Fabric",
-    "alternate": true,
-    "duration_s": 2,
-    "ingredients": [
-      {
-        "item": "Desc_PolymerResin_C",
-        "amount": 1,
-        "per_min": 30.0
-      },
-      {
-        "item": "Desc_Water_C",
-        "amount": 1000,
-        "per_min": 30000.0
-      }
-    ],
-    "products": [
-      {
-        "item": "Desc_Fabric_C",
-        "amount": 1,
-        "per_min": 30.0
-      }
-    ],
-    "produced_in": [
-      "Build_OilRefinery_C"
-    ],
-    "crafted_in": [
-      "Build_OilRefinery_C"
-    ],
-    "manual_manufacturing_multiplier": 1,
-    "variable_power": true,
-    "power_constant_mw": 0,
-    "power_factor": 1,
-    "unlocked_by": [
-      "Research_Mycelia_2_1_C"
-    ]
-  },
   "Recipe_Alternate_PolymerResin_C": {
     "name": "Alternate: Polymer Resin",
     "alternate": true,
@@ -710,44 +673,6 @@
     "power_factor": 1,
     "unlocked_by": [
       "Schematic_Alternate_TurboHeavyFuel_C"
-    ]
-  },
-  "Recipe_Alternate_Turbofuel_C": {
-    "name": "Turbofuel",
-    "alternate": true,
-    "duration_s": 16,
-    "ingredients": [
-      {
-        "item": "Desc_LiquidFuel_C",
-        "amount": 6000,
-        "per_min": 22500.0
-      },
-      {
-        "item": "Desc_CompactedCoal_C",
-        "amount": 4,
-        "per_min": 15.0
-      }
-    ],
-    "products": [
-      {
-        "item": "Desc_LiquidTurboFuel_C",
-        "amount": 5000,
-        "per_min": 18750.0
-      }
-    ],
-    "produced_in": [
-      "Build_OilRefinery_C"
-    ],
-    "crafted_in": [
-      "Build_OilRefinery_C"
-    ],
-    "manual_manufacturing_multiplier": 1,
-    "variable_power": true,
-    "power_constant_mw": 0,
-    "power_factor": 1,
-    "unlocked_by": [
-      "Schematic_Alternate_TurboFuel_C",
-      "Research_Sulfur_TurboFuel_C"
     ]
   },
   "Recipe_Alternate_WetConcrete_C": {

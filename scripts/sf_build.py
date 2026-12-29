@@ -17,6 +17,16 @@ from sf_docs import (
 from sf_images import prepare_image_map
 
 
+def is_alternate(cn: str, recipe: dict[str, Any], unlocks: dict[str, Any]) -> bool:
+    """Alternativa: nome/classe de alternativa E desbloqueada por um schematic EST_Alternate.
+
+    Ha receitas Recipe_Alternate_* que se desbloqueiam na MAM (ex.: Turbofuel).
+    """
+    named = recipe["name"].startswith("Alternate:") or cn.startswith("Recipe_Alternate_")
+    return named and any(unlocks.get(u, {}).get("type") == "EST_Alternate"
+                         for u in recipe["unlocked_by"])
+
+
 def extract_all(docs_path: Path, site_catalog: dict[str, Any]) -> dict[str, Any]:
     """Converte Docs.json + catalogo do site nas 4 tabelas normalizadas pela classe do jogo."""
     groups = group_classes(load_docs(docs_path))
@@ -165,10 +175,9 @@ def extract_all(docs_path: Path, site_catalog: dict[str, Any]) -> dict[str, Any]
                 break
         for entry in ingredients + products:
             entry["per_min"] = round(entry["amount"] * 60.0 / duration * speed, 6) if duration else 0
-        alternate = name.startswith("Alternate:") or cn.startswith("Recipe_Alternate_")
         recipes[cn] = {
             "name": name,
-            "alternate": alternate,
+            "alternate": False,  # decidido depois de ler os schematics
             "duration_s": duration,
             "ingredients": ingredients,
             "products": products,
@@ -217,6 +226,9 @@ def extract_all(docs_path: Path, site_catalog: dict[str, Any]) -> dict[str, Any]
         }
         for r in u_recipes:
             recipes[r]["unlocked_by"].append(cn)
+
+    for cn, r in recipes.items():
+        r["alternate"] = is_alternate(cn, r, unlocks)
 
     return {
         "items": items, "recipes": recipes, "buildings": buildings,
