@@ -48,3 +48,21 @@ def test_planta_icones_bolas_legenda(real_data):
     assert sum(i.data(0) == "icon" for i in items) >= sum(p.floor == 0 for p in plant.pieces.values())
     texts = [i.text() for i in items if hasattr(i, "text")]
     assert "Andar 1" in texts and "Tracejado: lift entre andares" in texts
+
+
+def test_juncoes_quadradas_e_clock_100(real_data):
+    """Junções são quadradas e as máquinas mostram o clock mesmo a 100%."""
+    from app.layout.graph_layout import JUNCTION, PIPE_CARD
+    assert JUNCTION[0] == JUNCTION[1] and PIPE_CARD[0] == PIPE_CARD[1]
+    plan = make(real_data, "Desc_ModularFrame_C", False)
+    for simple in (False, True):
+        for downwards in (False, True):
+            graph = layout(real_data, plan, downwards, simple)
+            machines = [c for c in graph.cards.values() if c.kind == "machine"]
+            assert machines and all(c.clock.startswith("[") for c in machines)
+            assert any(c.clock == "[100,0%]" for c in machines)
+            if not simple:
+                junctions = [c for c in graph.cards.values()
+                             if c.kind in ("splitter", "merger", "pipe_junction")]
+                assert junctions
+                assert all(graph.card_box(c)[2] == graph.card_box(c)[3] for c in junctions)

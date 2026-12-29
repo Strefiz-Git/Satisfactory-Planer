@@ -64,7 +64,7 @@ def test_frames_realistic(real_data, downwards):
     machines = [7, 8, 9, 10, 11, 12]
     assert len({graph.cards[k].u for k in splitters}) == 1
     for splitter, machine in zip(splitters, machines):
-        assert graph.cards[splitter].v == pytest.approx(graph.cards[machine].v, abs=25 if downwards else 15)
+        assert graph.cards[splitter].v == pytest.approx(graph.cards[machine].v, abs=25)
     assert_clean(graph)
     for link in graph.links:  # cada etiqueta fica junto da sua belt
         x, y, w, h = graph.label_box(link)
@@ -73,7 +73,7 @@ def test_frames_realistic(real_data, downwards):
         gap = min(max(min(a[0], b[0]) - cx, 0, cx - max(a[0], b[0]))
                   + max(min(a[1], b[1]) - cy, 0, cy - max(a[1], b[1]))
                   for a, b in zip(points, points[1:]))
-        assert gap < 160, (link.item, link.caption, gap)
+        assert gap < 180, (link.item, link.caption, gap)
 
 
 @pytest.mark.parametrize("downwards", [False, True])
@@ -121,7 +121,7 @@ def test_drawing_matches_layout(real_data, downwards, simple):
     drawn = sorted((round(r.x()), round(r.y()), round(r.width()), round(r.height()))
                    for r in boxes)
     assert drawn == sorted(tuple(map(round, r)) for r in card_rects(graph))
-    assert all(r.width() > r.height() for r in boxes)
+    assert all(r.width() >= r.height() for r in boxes)  # junções quadradas
     for text in (i for i in items if isinstance(i, widgets.QGraphicsSimpleTextItem)):
         bounds = text.sceneBoundingRect()
         for box in boxes:

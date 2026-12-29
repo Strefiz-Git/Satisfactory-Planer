@@ -15,8 +15,8 @@ from . import graph_routing as routing
 from .stages import COLLECT, DISTRIBUTE, MACHINE, recipe_stages, rows
 
 CARD = (130, 92)          # (largura, altura) no ecrã, iguais nas duas direções
-JUNCTION = (46, 28)
-PIPE_CARD = (60, 48)      # ícone e "Pipeline Junction"
+JUNCTION = (46, 46)       # quadrado: mesmo tamanho no eixo do fluxo e no transversal
+PIPE_CARD = (60, 60)      # quadrado: ícone e "Pipeline Junction"
 PIPE_ICON = "Build_PipelineJunction_Cross_C"
 GROUP_CARD = (150, 92)
 STEP, STEP_DOWN = 130, 150                # entre linhas / entre colunas do ecrã
@@ -101,7 +101,7 @@ def _card_for_node(data, node, column, slot) -> Card:
         else:
             title = {"output": "Armazém", "surplus": "Excedente"}.get(node.kind, "Entrada")
             subtitle = data.item_name(node.item)
-        clock = f"[{formatting.percent1(node.clock)}]" if node.clock != 1 else ""
+        clock = f"[{formatting.percent1(node.clock)}]" if node.kind == "machine" or node.clock != 1 else ""
         state = ("output" if node.kind in ("output", "surplus")
                  else "partial" if node.clock != 1 else "full")
     return Card(node.id, node.kind, column, slot, du, dv,
@@ -236,12 +236,12 @@ def _simple_cards(data, plan, downwards) -> tuple:
         total = sum(group.clocks, Fraction(0))
         count = len(group.clocks)
         avg = total / count
-        clock = f"[{formatting.percent1(avg)}]" if avg != 1 else ""
+        clock = f"[{formatting.percent1(avg)}]"
         cid = add_card(("recipe", group.recipe), stages[group.recipe], "machine",
                        f"x{count} {data.building_name(group.building)}",
                        data.recipes[group.recipe].name,
                        icon=group.building, clock=clock)
-        cards[cid].tooltip += f" [{formatting.percent(avg)}]" if clock else ""
+        cards[cid].tooltip += f" [{formatting.percent(avg)}]"
         for item, rate in group.outputs.items():
             supply.setdefault(item, []).append((cid, rate * total))
         for item, rate in group.inputs.items():
