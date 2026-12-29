@@ -28,10 +28,13 @@ def wrap(content, width, size, max_lines=2) -> list:
     return [metrics.elidedText(line, Qt.ElideRight, width) for line in lines]
 
 
-def text(scene, content, cx, cy, size=10, colour=theme.TEXT, bold=False, background=None):
+def text(scene, content, cx, cy, size=10, colour=theme.TEXT, bold=False,
+         background=None, max_width=None):
     font = QFont()
     font.setPixelSize(size)
     font.setBold(bold)
+    if max_width is not None:
+        content = QFontMetricsF(font).elidedText(content, Qt.ElideRight, max_width)
     item = scene.addSimpleText(content, font)
     item.setBrush(QColor(colour))
     bounds = item.boundingRect()
