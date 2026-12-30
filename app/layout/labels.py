@@ -3,6 +3,7 @@ from bisect import bisect_left, bisect_right
 from itertools import islice
 from math import ceil
 
+from .. import progress
 from .spatial import Grid
 
 LABEL_H = 28
@@ -141,7 +142,8 @@ def place_labels(cards: dict, links: list, step: float, v_base: float,
     park = max([c.v + c.dv / 2 for c in cards.values()]
                + [v for link in links for _, v in link.points]) + step
 
-    for link in links:
+    for index, link in enumerate(links):
+        progress.report(progress.LABELS, index, len(links))
         w, h = max(map(len, link.caption.split("\n"))) * LABEL_CHAR + 6 + LABEL_ICON, LABEL_H
         if downwards:  # o texto fica horizontal: a largura vai no eixo v
             w, h = h, w

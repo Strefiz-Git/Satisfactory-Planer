@@ -1,8 +1,10 @@
 """Primitivas de desenho partilhadas pelo grafo e pela planta."""
-from PySide6.QtCore import QPointF, QRectF, Qt
+from math import ceil, floor
+
+from PySide6.QtCore import QLineF, QPointF, QRectF, Qt
 from PySide6.QtGui import (QBrush, QColor, QFont, QFontMetricsF, QPainterPath,
                            QPainterPathStroker, QPen, QPolygonF)
-from PySide6.QtWidgets import QGraphicsPathItem
+from PySide6.QtWidgets import QGraphicsItem, QGraphicsPathItem
 
 from . import theme
 from .icons import IconItem
@@ -12,6 +14,37 @@ def box(scene, x, y, w, h, border, fill=theme.CARD, radius=5, width=2):
     path = QPainterPath()
     path.addRoundedRect(QRectF(x, y, w, h), radius, radius)
     return scene.addPath(path, QPen(QColor(border), width), QBrush(QColor(fill)))
+
+
+class Foundations(QGraphicsItem):
+    """A grelha de um andar num só item, a pintar apenas a parte visível.
+
+    Há andares com centenas de milhares de foundations: um item por cada uma
+    prendia a janela durante minutos ao limpar a cena.
+    """
+
+    def __init__(self, wide: int, deep: int, side: float):
+        super().__init__()
+        self.wide, self.deep, self.side = wide, deep, side
+        self.setFlag(QGraphicsItem.ItemUsesExtendedStyleOption)  # dá o exposedRect
+        self.setZValue(-2)
+        self.setData(0, "foundations")
+
+    def boundingRect(self):
+        return QRectF(0, 0, self.wide * self.side, self.deep * self.side).adjusted(-1, -1, 1, 1)
+
+    def paint(self, painter, option, widget=None):
+        side = self.side
+        area = option.exposedRect.intersected(
+            QRectF(0, 0, self.wide * side, self.deep * side))
+        painter.fillRect(area, QColor(theme.PANEL))
+        top, bottom, left, right = area.top(), area.bottom(), area.left(), area.right()
+        lines = [QLineF(i * side, top, i * side, bottom)
+                 for i in range(floor(left / side), ceil(right / side) + 1)]
+        lines += [QLineF(left, i * side, right, i * side)
+                  for i in range(floor(top / side), ceil(bottom / side) + 1)]
+        painter.setPen(QPen(QColor(theme.BORDER), 1))
+        painter.drawLines(lines)
 
 
 def wrap(content, width, size, max_lines=2) -> list:

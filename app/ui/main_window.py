@@ -123,7 +123,7 @@ class MainWindow(RenderActions, FileActions, QMainWindow):
         project = Project.from_dict(self.current_project().to_dict())  # cópia para a thread
         self.graph.cancel_build()
         self.plant.cancel_build()
-        self._busy(True, "A calcular")
+        self._busy(True, "A calcular...")
         data, downwards, simple = self.data, self.graph.downwards, self.graph.simple
 
         def task():
@@ -136,6 +136,7 @@ class MainWindow(RenderActions, FileActions, QMainWindow):
     def _show(self, result):
         self.plan, self.checklist, *prepared = result
         self._busy(False)
+        self.activity = "A calcular..."      # até o desenho acabar
         large = len(self.plan.network.edges) > PROGRESSIVE_FROM
         self.graph.progressive = self.plant.progressive = large
         self.summary.show_plan(self.plan, self.checklist)

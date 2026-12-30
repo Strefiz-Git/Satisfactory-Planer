@@ -6,6 +6,7 @@ import pytest
 
 from app import checklist, planner
 from app.layout.graph_layout import layout
+from app.layout.spatial import Grid
 from app.planner import plan
 from app.settings import Options, Project, Target
 
@@ -172,3 +173,27 @@ def test_todas_as_ligacoes_entram_pela_esquerda(real_data, item):
     for link in graph.links:
         (x0, _), (x1, _) = graph.points(link)[-2:]
         assert x1 > x0, link
+
+
+def test_ligacao_para_tras_nao_atravessa_o_corredor_de_saida(real_data):
+    """O cabo de Iron Rod que recua (84->85) corre na fila junto à origem."""
+    graph = layout(real_data, frames_plan(real_data))
+    backwards = [link for link in graph.links
+                 if graph.cards[link.dst].column < graph.cards[link.src].column]
+    assert backwards
+    for link in backwards:
+        start, row = link.points[0][1], link.points[2][1]
+        assert abs(row - start) <= 130, (link.src, link.dst, start, row)
+
+
+def test_pipes_nao_raspam_pipeline_junctions(real_data):
+    """Fused Modular Frame: os corredores passavam pela aresta das junções."""
+    p = planner.plan(real_data, Project(targets=[Target("Desc_ModularFrameFused_C", "10")]))
+    graph = layout(real_data, p)
+    boxes = Grid((x - w / 2, y - h / 2, w, h)
+                 for x, y, w, h in map(graph.card_box, graph.cards.values()))
+    for link in graph.links:
+        for (x1, y1), (x2, y2) in zip(link.points, link.points[1:]):
+            inside = (min(x1, x2) + .5, min(y1, y2) + .5,
+                      max(abs(x2 - x1) - 1, 0), max(abs(y2 - y1) - 1, 0))
+            assert not boxes.hits(inside), (link.src, link.dst, link.item)

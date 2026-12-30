@@ -1,7 +1,7 @@
 """Junta tudo: projeto -> produção, máquinas, rede, energia e avisos."""
 from dataclasses import dataclass, replace
 
-from . import rules, simulator
+from . import progress, rules, simulator
 from .core import integer, production
 from .core.machines import build_groups
 from .core.production import solve, supply_limits
@@ -41,8 +41,10 @@ def _unlock_warnings(options, nodes, nodes_of_net) -> list:
 def _assemble(data, project: Project, result, options) -> Plan:
     capacity = capacity_of(data, options)
     groups = build_groups(data, result, options, capacity)
+    progress.report(progress.NETWORK)
     net, warnings = build(data, result, groups, options, project.nodes)
     if len(net.nodes) <= SIMULATION_LIMIT:
+        progress.report(progress.SIMULATE)
         warnings += simulator.check(net, capacity, name=data.item_name)[:5]
     else:
         warnings.append(f"Rede com {len(net.nodes)} peças: demasiado grande para simular; "
@@ -76,11 +78,13 @@ def plan(data, project: Project) -> Plan:
         if not supply_limits(data, project.nodes):
             raise ValueError("O modo inverso precisa de pelo menos um node.")
         if options.integer_outputs:
+            progress.report(progress.SOLVE)
             found = integer.solve(data, list(targets), options, project.nodes)
             if found:
                 return _assemble(data, project, found, options)
 
     def calculate(goal):
+        progress.report(progress.SOLVE)
         chosen = replace(options, optimise=goal)
         result = solve(data, targets, chosen, project.nodes, project.inverse)
         return _assemble(data, project, result, chosen)

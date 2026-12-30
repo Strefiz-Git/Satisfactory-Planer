@@ -4,7 +4,7 @@ from collections import Counter
 from dataclasses import dataclass, field
 from math import ceil
 
-from . import formatting, rules
+from . import formatting, progress, rules
 from .layout.plant import build_plant
 from .network.model import PIPE_JUNCTION
 
@@ -31,6 +31,7 @@ def _cost(data, result, building: str, times: int) -> None:
 
 
 def build(data, plan, options) -> Checklist:
+    progress.report(progress.PLANT)
     result = Checklist(plant=build_plant(data, plan, options.max_depth))
     net, plant = plan.network, result.plant
     number = {key: i + 1 for i, key in enumerate(sorted(plant.pieces, key=lambda k: (
@@ -60,7 +61,8 @@ def build(data, plan, options) -> Checklist:
             result.add("Splitters e mergers", f"{name(key)} {suffix} ({at})")
             _cost(data, result, f"Build_ConveyorAttachment{node.kind.title()}"
                                 f"{'Smart' if node.smart else ''}_C", 1)
-    for belt in plant.belts:
+    for index, belt in enumerate(plant.belts):
+        progress.report(progress.CHECKLIST, index, len(plant.belts))
         edge = net.edges[belt.edge]
         fluid = data.is_fluid(edge.item)
         mk = options.pipe if fluid else options.belt

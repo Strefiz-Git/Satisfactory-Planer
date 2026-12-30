@@ -4,7 +4,8 @@ Trabalha em coordenadas de fluxo: u é o eixo do fluxo, v o eixo transversal.
 Os belts saem pela face de saída de um cartão, usam os corredores entre
 colunas e as faixas entre linhas, e entram na face de entrada do destino.
 """
-from .labels import column_edges, place_labels
+from .. import progress
+from .labels import FEW, column_edges, place_labels
 from .spatial import overlaps as _overlaps
 
 TRACK = 11            # distância entre faixas verticais de um corredor
@@ -84,7 +85,7 @@ def _corridor(v0: float, v1: float, step: float, v_base: float, used: dict) -> f
     chosen = v_base + (k + 0.5) * step
     n = used.get(k, 0)
     used[k] = n + 1
-    return chosen + ((n % 3) - 1) * 4
+    return chosen + ((n % 3) - 1) * 3    # 4 encostava às Pipeline Junctions
 
 
 def _route(cards: dict, links: list, boundaries: dict, step: float, v_base: float) -> None:
@@ -119,7 +120,10 @@ def _route(cards: dict, links: list, boundaries: dict, step: float, v_base: floa
                 vc = below + (loops % 4) * 12
                 loops += 1
             else:
-                vc = _corridor(v0, v1, step, v_base, corridors)
+                # para trás, em redes pequenas: fila junto à origem, sem atravessar o
+                # corredor de saída (nas enormes juntava demasiados cabos)
+                end = v0 if cd < cs and len(links) < FEW else v1
+                vc = _corridor(v0, end, step, v_base, corridors)
             points = [(u0, v0), (gs, v0), (gs, vc), (ge, vc), (ge, v1), (u1, v1)]
         link.points = _simplify(points)
 
@@ -160,6 +164,7 @@ def _spread(cards: dict, links: list, gap: float = 8) -> None:
 def finish(cards: dict, links: list, boundaries: dict, step: float,
            v_base: float = 0, downwards: bool = False) -> tuple:
     """Calcula portas, rotas e etiquetas; devolve (max_u, max_v)."""
+    progress.report(progress.GRAPH)
     _ports(cards, links)
     _route(cards, links, boundaries, step, v_base)
     _spread(cards, links)

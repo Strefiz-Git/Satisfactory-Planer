@@ -36,10 +36,7 @@ class PlantView(Canvas):
                            [k for k, n in net.nodes.items() if n.kind in JUNCTIONS])
         wide, deep = plant.floors[floor]
         side = rules.FOUNDATION_M * SCALE
-        for column in range(wide):
-            for row in range(deep):
-                draw.box(scene, column * side, row * side, side, side, theme.BORDER,
-                         theme.PANEL, 0, 1).setZValue(-2)
+        scene.addItem(draw.Foundations(wide, deep, side))
         colours = theme.item_colours(e.item for e in net.edges)
         shown = floor_paths(plant, floor)
         paths = [[(x * SCALE, y * SCALE) for x, y in points] for _, points, _ in shown]

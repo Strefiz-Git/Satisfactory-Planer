@@ -8,6 +8,7 @@ lifts usam uma coluna sem peças nos andares que atravessam, à mesma posição
 from bisect import bisect_left, bisect_right
 from dataclasses import dataclass
 
+from .. import progress
 from .lanes import assign_lanes
 from .spatial import Intervals, Ranges, nearest_free
 
@@ -43,6 +44,7 @@ def _ports(net, where, pieces, aim) -> tuple:
         x, w, _ = pieces[node]
         floor, row = where[node]
         taken = used.setdefault((floor, row + (side == "out")), Intervals())
+        progress.report(progress.PLANT)
         edges.sort(key=lambda k: aim(k, side))
         for i, k in enumerate(edges):
             ideal = x + w * (i + 1) / (len(edges) + 1)
@@ -89,6 +91,7 @@ def _lifts(net, where, pieces, blocked, shafts) -> dict:
                 spans.add(a, b)
         solid.append(spans)
     for k, edge in enumerate(net.edges):
+        progress.report(progress.PLANT)
         low, high = sorted((where[edge.src][0], where[edge.dst][0]))
         if low == high:
             continue
@@ -147,6 +150,7 @@ def route(net, floors, width) -> Routing:
             corridors.setdefault((floor, corridor), []).append((top, bottom, key))
 
     for k, edge in enumerate(net.edges):
+        progress.report(progress.PLANT)
         (f1, r1), (f2, r2) = where[edge.src], where[edge.dst]
         x1, x2 = ports[k, "out"], ports[k, "in"]
         out, into = r1 + 1, r2
@@ -172,6 +176,7 @@ def route(net, floors, width) -> Routing:
     # 2.º passo: faixas e alturas; 3.º passo: coordenadas
     lane, count = {}, {}
     for where_at, segments in corridors.items():
+        progress.report(progress.PLANT)
         found = assign_lanes(segments)
         lane.update(found)
         count[where_at] = max(found.values()) + 1
@@ -228,6 +233,7 @@ def count_crossings(plant, limit=4000) -> int:
     """Cruzamentos entre troços horizontais e verticais do mesmo andar."""
     total = 0
     for floor in range(len(plant.floors)):
+        progress.report(progress.PLANT)
         flat, upright = [], []
         for belt, points, _ in floor_paths(plant, floor)[:limit]:
             for (x1, y1), (x2, y2) in zip(points, points[1:]):

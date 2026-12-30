@@ -1,4 +1,5 @@
 """Onde pôr a seta de sentido de cada ligação, sem tapar cartões nem etiquetas."""
+from .. import progress
 from .spatial import Grid
 
 
@@ -36,7 +37,8 @@ def _candidates(path: list, size: float):
 def place(paths: list, obstacles: list) -> list:
     """Um triângulo por caminho (ou None), fora dos obstáculos e das outras setas."""
     taken, result = Grid(obstacles), []
-    for path in paths:
+    for index, path in enumerate(paths):
+        progress.report(progress.ARROWS, index, len(paths))
         found = None
         for size in (SIZE, SIZE * 0.7):
             for tip, direction in _candidates(path, size):

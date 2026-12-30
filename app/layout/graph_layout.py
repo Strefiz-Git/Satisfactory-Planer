@@ -9,7 +9,7 @@ from dataclasses import dataclass, field
 from fractions import Fraction
 from math import ceil
 
-from .. import formatting
+from .. import formatting, progress
 from ..network.model import JUNCTIONS, PIPE_JUNCTION
 from . import graph_routing as routing
 from .stages import (COLLECT, DISTRIBUTE, MACHINE, neighbours, recipe_stages,
@@ -291,6 +291,7 @@ def _position(cards: dict, columns: list, step: float) -> dict:
 
 def layout(data, plan, downwards=False, simple=False) -> Graph:
     """Devolve o grafo pronto a desenhar, com rotas e etiquetas calculadas."""
+    progress.report(progress.GRAPH)
     cards, links, columns, step = (
         _simple_cards(data, plan, downwards) if simple
         else _realistic_cards(data, plan, downwards))

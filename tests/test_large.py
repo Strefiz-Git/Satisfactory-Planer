@@ -127,6 +127,68 @@ def test_janela_responde_e_pode_cancelar(real_data):
     window.close()
 
 
+def test_fases_e_cancelamento_param_o_trabalho(real_data):
+    from app import checklist, planner, progress
+
+    project = Project(targets=[Target("Desc_ModularFrame_C", "10")])
+    seen = []
+    with progress.listener(lambda phase, percent: seen.append((phase, percent))):
+        plan = planner.plan(real_data, project)
+        checklist.build(real_data, plan, project.options)
+    phases = list(dict.fromkeys(phase for phase, _ in seen))
+    assert phases == [progress.SOLVE, progress.NETWORK, progress.SIMULATE,
+                      progress.PLANT, progress.CHECKLIST]
+    assert all(0 <= percent <= 100 for _, percent in seen if percent is not None)
+
+    def stop(phase, percent):
+        if phase == progress.PLANT:
+            raise progress.Cancelled
+
+    with progress.listener(stop), pytest.raises(progress.Cancelled):
+        checklist.build(real_data, plan, project.options)
+    progress.report(progress.PLANT)              # sem ouvinte não faz nada
+
+
+def test_barra_de_estado_por_fase(real_data):
+    widgets = pytest.importorskip("PySide6.QtWidgets")
+    from app import progress
+    from app.ui.main_window import MainWindow
+
+    application = widgets.QApplication.instance() or widgets.QApplication([])
+    window = MainWindow(real_data)
+    shown = []
+    phase = window._phase
+    window._phase = lambda *found: (phase(*found), shown.append(
+        (window.statusBar().currentMessage(), window.phase.text())))
+    window.load_into_ui(Project(targets=[Target("Desc_ModularFrame_C", "10")]))
+    window.calculate()
+    pump(application, lambda: window.plan and not (window.computing or window.graph.building))
+    assert {left for left, _ in shown} == {"A calcular..."}
+    assert {progress.SOLVE, progress.GRAPH} <= {right for _, right in shown}
+    assert window.phase.text() == ""
+
+    window.calculate()
+    window.cancel()
+    assert window.phase.text() == "" and window.worker.cancelled
+    assert window.worker.wait(5000)
+    window.close()
+
+
+def test_grelha_da_planta_e_um_so_item(real_data):
+    widgets = pytest.importorskip("PySide6.QtWidgets")
+    from app.ui.main_window import MainWindow
+
+    application = widgets.QApplication.instance() or widgets.QApplication([])
+    window = MainWindow(real_data)
+    window.load_into_ui(Project(targets=[Target("Desc_ModularFrame_C", "10")]))
+    window.calculate()
+    pump(application, lambda: window.plan and not (window.computing or window.plant.building))
+    grids = [i for i in window.plant.scene().items() if i.data(0) == "foundations"]
+    wide, deep = window.checklist.plant.floors[0]
+    assert [(g.wide, g.deep) for g in grids] == [(wide, deep)]
+    window.close()
+
+
 def test_acima_do_limite_abre_em_simples(real_data, monkeypatch):
     from app import planner
     from app.ui import graph_view
