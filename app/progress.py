@@ -14,6 +14,7 @@ CHECKLIST = "a montar a checklist"
 GRAPH = "a calcular o layout do grafo"
 LABELS = "a colocar as etiquetas do grafo"
 ARROWS = "a colocar as setas do grafo"
+BRIDGES = "a marcar os cruzamentos do grafo"
 
 _local = threading.local()
 

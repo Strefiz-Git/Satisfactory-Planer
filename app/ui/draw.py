@@ -117,6 +117,20 @@ def pipe(scene, points, colour, dashed=False):
     return item, core
 
 
+def link(scene, points, hops, colour, fluid, dashed=False) -> list:
+    """Traço de um belt ou pipe. `points` já contém os arcos dos saltos."""
+    if not fluid:
+        return [polyline(scene, points, colour, dashed)]
+    lines = list(pipe(scene, points, colour, dashed))
+    for hop in hops:       # o interior escuro dos outros pipes não pode cortar o arco
+        over = pipe(scene, hop, colour)
+        for item, z in zip(over, (-0.85, -0.84)):
+            item.setZValue(z)
+            item.setData(0, "bridge")
+        lines += over
+    return lines
+
+
 def port(scene, end, towards, colour, r=3.5):
     """Bola de porta encostada à face do cartão, do lado de fora."""
     dx, dy = towards[0] - end[0], towards[1] - end[1]

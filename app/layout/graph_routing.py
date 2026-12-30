@@ -7,6 +7,7 @@ colunas e as faixas entre linhas, e entram na face de entrada do destino.
 from .. import progress
 from .labels import FEW, column_edges, place_labels
 from .spatial import overlaps as _overlaps
+from .untouch import untouch
 
 TRACK = 11            # distância entre faixas verticais de um corredor
 CLEAR = 5             # folga entre uma faixa e a borda do corredor
@@ -168,6 +169,8 @@ def finish(cards: dict, links: list, boundaries: dict, step: float,
     _ports(cards, links)
     _route(cards, links, boundaries, step, v_base)
     _spread(cards, links)
+    untouch(links, [(c.u - c.du / 2 - 4, c.v - c.dv / 2 - 4, c.du + 8, c.dv + 8)
+                    for c in cards.values()])
     place_labels(cards, links, step, v_base, downwards)
     max_u = max(c.u + c.du / 2 for c in cards.values())
     max_v = max(c.v + c.dv / 2 for c in cards.values())

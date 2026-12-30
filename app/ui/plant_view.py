@@ -3,6 +3,7 @@ from collections import Counter
 
 from .. import formatting, rules
 from ..layout import arrows
+from ..layout.bridges import bridge
 from ..layout.routing import floor_paths
 from ..network.model import JUNCTIONS
 from . import draw, theme
@@ -13,6 +14,7 @@ from .legend import legend
 
 SCALE = 9      # píxeis por metro
 LIFT = 5       # meio lado da marca de um lift
+HOP, PIPE_HOP = 4, 5    # raio do salto: as faixas estão a 1 m (9 px)
 ICON_MAX = 176
 BATCH = 20     # troços ou peças desenhados entre cedências
 
@@ -48,10 +50,18 @@ class PlantView(Canvas):
         total = len(shown) + len(plant.pieces)
         yield 0
         heads = arrows.place(paths, obstacles)
+        obstacles += [(min(x for x, _ in head), min(y for _, y in head),
+                       arrows.SIZE, arrows.SIZE) for head in heads if head]
+        obstacles += [(x - 4, y - 4, 8, 8) for path in paths for x, y in (path[0], path[-1])]
+        items_shown = [net.edges[belt.edge].item for belt, _, _ in shown]
+        shapes, hops = bridge(paths, [colours[item] for item in items_shown],
+                              [PIPE_HOP if self.data.is_fluid(item) else HOP
+                               for item in items_shown], obstacles)
         for index, ((belt, _, end), path, head) in enumerate(zip(shown, paths, heads)):
             if not index % BATCH:
                 yield 100 * index // total
-            self._belt(belt, end, path, colours[net.edges[belt.edge].item])
+            self._belt(belt, end, path, shapes[index], hops[index],
+                       colours[net.edges[belt.edge].item])
             if head:
                 self.hover.add("link", belt.edge,
                                draw.arrow(scene, head, colours[net.edges[belt.edge].item]))
@@ -71,7 +81,7 @@ class PlantView(Canvas):
         legend(scene, self.data, items, colours, 0, deep * side + 16)
         self.fit()
 
-    def _belt(self, belt, end, path, colour):
+    def _belt(self, belt, end, path, shape, hops, colour):
         """Um troço visível neste andar: do porto de saída, ou até ao de entrada."""
         scene, edge = self.scene(), self.plan.network.edges[belt.edge]
         fluid = self.data.is_fluid(edge.item)
@@ -79,14 +89,11 @@ class PlantView(Canvas):
         target = belt.floor + belt.lift + 1
         if belt.lift:
             tip += f" (lift do andar {belt.floor + 1} para o andar {target})"
-        if fluid:
-            lines = draw.pipe(scene, path, colour, bool(belt.lift))
-        else:
-            lines = [draw.polyline(scene, path, colour, bool(belt.lift))]
+        lines = draw.link(scene, shape, hops, colour, fluid, bool(belt.lift))
         for line in lines:
             line.setToolTip(tip)
         self.hover.line(belt.edge, *lines)
-        self.hover.route(belt.edge, path, colour)
+        self.hover.route(belt.edge, shape, colour)
         if not belt.lift or end == "partida":
             self.hover.add("link", belt.edge, draw.port(scene, path[0], path[1], colour))
         if not belt.lift or end == "chegada":

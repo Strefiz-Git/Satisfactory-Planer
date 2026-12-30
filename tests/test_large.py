@@ -195,5 +195,6 @@ def test_acima_do_limite_abre_em_simples(real_data, monkeypatch):
 
     plan = planner.plan(real_data, Project(targets=[Target("Desc_ModularFrame_C", "10")]))
     monkeypatch.setattr(graph_view, "REALISTIC_LIMIT", 10)
-    graph, heads = graph_view.prepare(real_data, plan)
+    graph, heads, bridges = graph_view.prepare(real_data, plan)
     assert len(graph.cards) < len(plan.network.nodes) and len(heads) == len(graph.links)
+    assert len(bridges[0]) == len(graph.links)

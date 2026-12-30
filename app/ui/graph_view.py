@@ -3,6 +3,7 @@ from collections import Counter
 
 from .. import formatting
 from ..layout import arrows
+from ..layout.bridges import bridge
 from ..layout.graph_layout import layout
 from ..network.model import JUNCTIONS
 from . import draw, theme
@@ -11,6 +12,7 @@ from .hover import junction_name
 from .icons import junction_icon, pixmap
 
 
+HOP, PIPE_HOP = 6, 8   # raio do salto sobre um traço da mesma cor
 ICON = 36      # ícone dos cartões de máquina, entrada e armazém
 BATCH = 20     # ligações ou cartões desenhados entre cedências
 # Acima destas ligações o desenho realista deixa de ser útil e demora demasiado.
@@ -22,14 +24,22 @@ def too_big(plan) -> bool:
 
 
 def prepare(data, plan, downwards=False, simple=False) -> tuple:
-    """(grafo, setas): a parte pesada, sem Qt, que pode correr fora da interface."""
+    """(grafo, setas, (traços, saltos)): a parte pesada, sem Qt, que pode correr fora da interface."""
     graph = layout(data, plan, downwards, simple or too_big(plan))
     obstacles = [(x - w / 2, y - h / 2, w, h) for x, y, w, h in
                  map(graph.card_box, graph.cards.values())]
     obstacles += [graph.label_box(link) for link in graph.links]
     obstacles += [(x - 7, y - 7, 14, 14) for link in graph.links
                   for x, y in (graph.points(link)[0], graph.points(link)[-1])]
-    return graph, arrows.place([graph.points(link) for link in graph.links], obstacles)
+    paths = [graph.points(link) for link in graph.links]
+    heads = arrows.place(paths, obstacles)
+    obstacles += [(min(x for x, _ in head), min(y for _, y in head), arrows.SIZE, arrows.SIZE)
+                  for head in heads if head]
+    colours = theme.item_colours([e.item for e in plan.network.edges]
+                                 + [link.item for link in graph.links])
+    radii = [PIPE_HOP if data.is_fluid(link.item) else HOP for link in graph.links]
+    return graph, heads, bridge(paths, [colours[link.item] for link in graph.links],
+                                radii, obstacles)
 
 
 class GraphView(Canvas):
@@ -46,7 +56,7 @@ class GraphView(Canvas):
         self.build(self._draw(plan, *(prepared or prepare(
             self.data, plan, self.downwards, self.simple))))
 
-    def _draw(self, plan, graph, heads):
+    def _draw(self, plan, graph, heads, bridges):
         scene = self.scene()
         colours = theme.item_colours([e.item for e in plan.network.edges]
                                      + [link.item for link in graph.links])
@@ -60,7 +70,8 @@ class GraphView(Canvas):
         self.degree = Counter(end for link in graph.links for end in {link.src, link.dst})
         total = len(graph.links) + len(graph.cards)
         for index, (link, head) in enumerate(zip(graph.links, heads)):
-            self._edge(graph, index, link, colours[link.item])
+            self._edge(graph, index, link, colours[link.item],
+                       bridges[0][index], bridges[1][index])
             if head:
                 self.hover.add("link", index, draw.arrow(scene, head, colours[link.item]))
             if not index % BATCH:
@@ -91,17 +102,14 @@ class GraphView(Canvas):
             self.centerOn(x + (0 if self.downwards else 400),
                           y + (400 if self.downwards else 0))
 
-    def _edge(self, graph, index, link, colour):
+    def _edge(self, graph, index, link, colour, shape, hops):
         name = self.data.item_name(link.item)
         fluid = self.data.is_fluid(link.item)
         tip = text = f"{name}\n{formatting.rate(link.rate, fluid)}"
         path = graph.points(link)
         ports = (draw.port(self.scene(), path[0], path[1], colour),
                  draw.port(self.scene(), path[-1], path[-2], colour))
-        if self.data.is_fluid(link.item):
-            lines = draw.pipe(self.scene(), graph.points(link), colour, link.loop)
-        else:
-            lines = [draw.polyline(self.scene(), graph.points(link), colour, link.loop)]
+        lines = draw.link(self.scene(), shape, hops, colour, fluid, link.loop)
         special = link.src in self.uneven
         for line in lines:
             line.setToolTip(tip)
@@ -125,7 +133,7 @@ class GraphView(Canvas):
         image = draw.icon(self.scene(), pixmap(self.data, link.item, 18), x + 11, y + h / 2)
         self.hover.line(index, *lines)
         self.hover.add("link", index, *ports, *frames, image, *words)
-        self.hover.route(index, path, colour)
+        self.hover.route(index, shape, colour)
         self.hover.label(index, (x, y, w, h))
 
     def _card(self, graph, card):
