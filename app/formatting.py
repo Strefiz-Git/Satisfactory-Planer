@@ -1,12 +1,20 @@
-"""Formatação de números para mostrar (o separador decimal segue a língua)."""
-from . import i18n
+"""Formatação de números para mostrar: ponto decimal e espaços de milhar."""
+import re
+
 from .i18n import Text, fmt
 
 
+def _group(integer: str) -> str:
+    """Agrupa a parte inteira de 3 em 3 algarismos: 1234567 -> '1 234 567'."""
+    return re.sub(r"(?<=\d)(?=(?:\d{3})+$)", " ", integer)
+
+
 def _decimal(text: str) -> Text:
-    """Ponto em inglês, vírgula em português e espanhol."""
-    comma = text.replace(".", ",")
-    return Text(text if i18n.current == "en-US" else comma, comma)
+    """Ponto decimal e espaços a cada 3 algarismos, em todas as línguas."""
+    sign = "-" if text.startswith("-") else ""
+    whole, dot, frac = text[len(sign):].partition(".")
+    shown = sign + _group(whole) + (dot + frac if dot else "")
+    return Text(shown, shown)
 
 
 def number(value, places=4) -> str:

@@ -3,7 +3,7 @@ from app.ui.icons import junction_icon
 
 
 def test_clock_e_icones():
-    assert percent1(1 / 6) == "16,7%"
+    assert percent1(1 / 6) == "16.7%"
     assert junction_icon("pipe_junction", 3).endswith("_T_C")
     assert junction_icon("pipe_junction", 4).endswith("_Cross_C")
     assert junction_icon("splitter", 3, True).endswith("SplitterSmart_C")
@@ -61,7 +61,7 @@ def test_juncoes_quadradas_e_clock_100(real_data):
             graph = layout(real_data, plan, downwards, simple)
             machines = [c for c in graph.cards.values() if c.kind == "machine"]
             assert machines and all(c.clock.startswith("[") for c in machines)
-            assert any(c.clock == "[100,0%]" for c in machines)
+            assert any(c.clock == "[100.0%]" for c in machines)
             if not simple:
                 junctions = [c for c in graph.cards.values()
                              if c.kind in ("splitter", "merger", "pipe_junction")]

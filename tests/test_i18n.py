@@ -36,10 +36,16 @@ def test_lookup_e_fallback():
     assert i18n.set_language("fr") == "pt" and i18n.set_language(None) == "pt"
 
 
-def test_decimais_seguem_a_lingua():
-    assert formatting.rate(2.5) == "2,5/min"
-    i18n.set_language("en-US")
-    assert formatting.rate(2.5) == "2.5/min" and formatting.rate(2.5).pt == "2,5/min"
+def test_ponto_decimal_e_espacos_de_milhar_em_todas_as_linguas():
+    assert formatting.rate(2.5) == "2.5/min"
+    assert formatting.rate(6522.826) == "6 522.826/min"
+    assert formatting.rate(1234567.5, fluid=True) == "1 234 567.5 m³/min"
+    assert formatting.number(1200) == "1 200"
+    assert formatting.number(-12345.678) == "-12 345.678"
+    for code in ("en-US", "es"):
+        i18n.set_language(code)
+        assert formatting.rate(6522.826) == "6 522.826/min"
+        assert formatting.rate(6522.826).pt == "6 522.826/min"
 
 
 def test_todas_as_chaves_tem_as_duas_linguas_e_os_mesmos_campos():
