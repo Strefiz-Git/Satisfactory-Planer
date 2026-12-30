@@ -20,6 +20,18 @@ class SummaryView(QWidget):
         clear(self.body)
         append(self.body, label(tr("Adiciona um produto e carrega em Calcular."), "muted"))
 
+    def _stats(self, values: list):
+        """Fila de cartões com um número cada: [(título, valor)]."""
+        top = QWidget()
+        row = QHBoxLayout(top)
+        for title, value in values:
+            box = card()
+            inner = QVBoxLayout(box)
+            inner.addWidget(label(title, "muted"))
+            inner.addWidget(label(value, "heading"))
+            row.addWidget(box)
+        append(self.body, top)
+
     def _panel(self, title: str, rows: list):
         """rows: [(classe para a imagem ou None, texto, valor)]."""
         box = card()
@@ -42,22 +54,14 @@ class SummaryView(QWidget):
     def show_plan(self, plan, checklist):
         clear(self.body)
         data, net = self.data, plan.network
-        top = QWidget()
-        row = QHBoxLayout(top)
-        for title, value in ((tr("Energia"), f"{formatting.number(plan.power, 1)} MW"),
-                             (tr("Máquinas"), str(net.count("machine"))),
-                             (tr("Andares"), str(len(checklist.plant.floors))),
-                             (tr("Splitters"), str(net.count("splitter"))),
-                             (tr("Mergers"), str(net.count("merger"))),
-                             (tr("Pipeline Junctions"), str(net.count("pipe_junction"))),
-                             (tr("Power shards"), str(checklist.shards)),
-                             (tr("Somersloops"), str(checklist.sloops))):
-            box = card()
-            inner = QVBoxLayout(box)
-            inner.addWidget(label(title, "muted"))
-            inner.addWidget(label(value, "heading"))
-            row.addWidget(box)
-        append(self.body, top)
+        self._stats([(tr("Energia"), f"{formatting.number(plan.power, 1)} MW"),
+                     (tr("Máquinas"), str(net.count("machine"))),
+                     (tr("Andares"), str(len(checklist.plant.floors))),
+                     (tr("Splitters"), str(net.count("splitter"))),
+                     (tr("Mergers"), str(net.count("merger"))),
+                     (tr("Pipeline Junctions"), str(net.count("pipe_junction"))),
+                     (tr("Power shards"), str(checklist.shards)),
+                     (tr("Somersloops"), str(checklist.sloops))])
         warnings = plan.warnings + checklist.plant.warnings
         if warnings:
             self._panel(tr("Avisos"), [(None, w, "") for w in warnings])

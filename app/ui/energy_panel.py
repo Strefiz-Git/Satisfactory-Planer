@@ -4,9 +4,9 @@ from PySide6.QtWidgets import (QComboBox, QDoubleSpinBox, QFormLayout, QHBoxLayo
                                QPushButton, QSpinBox, QVBoxLayout, QWidget)
 
 from .. import checklist, defaults, energy, energy_plan, rules
-from ..formatting import number, rate
 from ..i18n import tr
 from .energy_results import EnergyResults
+from .energy_summary import EnergySummary
 from .graph_view import prepare
 from .render_actions import PROGRESSIVE_FROM
 from .worker import Worker
@@ -48,9 +48,7 @@ class EnergyPanel(QWidget):
         self.clock.setRange(1, 250)
         self.clock.setValue(100)
         self.clock.setSuffix("%")
-        self.output = QLabel()
-        self.output.setTextInteractionFlags(Qt.TextSelectableByMouse)
-        self.output.setWordWrap(True)
+        self.summary = EnergySummary(data)
 
         self.form = form = QFormLayout()
         for title, widget in ((tr("Gerador"), self.generator), (tr("Combustível"), self.fuel),
@@ -72,11 +70,9 @@ class EnergyPanel(QWidget):
         self.status.setWordWrap(True)
         left.addWidget(self.status)
         left.addStretch()
-        self.output.setAlignment(Qt.AlignTop | Qt.AlignLeft)
-        self.output.setMargin(12)
         layout = QHBoxLayout(self)
         layout.addWidget(side)
-        self.results = EnergyResults(data, self.output)
+        self.results = EnergyResults(data, self.summary)
         layout.addWidget(self.results, 1)
 
         self.generator.currentIndexChanged.connect(self._generator_changed)
@@ -101,13 +97,10 @@ class EnergyPanel(QWidget):
             self.clock.setValue(100)
         self.refresh()
 
-    def _items(self, amounts):
-        return [f"  {self.data.item_name(item)}: {rate(value, self.data.is_fluid(item))}"
-                for item, value in amounts.items()]
-
     def set_data(self, data):
         """Depois de importar o en-US.json."""
-        self.data = self.results.graph.data = self.results.plant.data = data
+        self.data = self.summary.data = data
+        self.results.graph.data = self.results.plant.data = data
         for index in range(self.generator.count()):
             self.generator.setItemText(index, data.building_name(self.generator.itemData(index)))
         self._generator_changed()
@@ -161,55 +154,30 @@ class EnergyPanel(QWidget):
         self.status.setText(tr("Plano calculado"))
         large = len(self.plan.network.edges) > PROGRESSIVE_FROM
         self.results.show_plan(self.plan, self.checklist, prepared, self.checked, large)
-        self.output.setText("\n".join([*self._totals(), *self._factory()]))
-
-    def _factory(self) -> list:
-        """O que o esquema acrescenta ao resumo: cadeia de combustível, saldo e avisos."""
-        plan, built = self.plan, self.checklist
-        grid, _ = self._grid()
-        lines = ["", tr("Consumo da cadeia de combustível: {n} MW", n=number(plan.power, 1)),
-                 tr("Saldo para a rede: {n} MW", n=number(float(grid) - plan.power, 1)),
-                 tr("Os miners das entradas genéricas não entram no consumo.")]
-        if self.unfueled.value() or self.fueled.value():
-            lines.append(tr("Os Augmenters e a sua Alien Power Matrix não entram no esquema."))
-        if plan.production.raw:
-            lines += ["", tr("Entradas da fábrica"), *self._items(plan.production.raw)]
-        lines += ["", tr("Máquinas")]
-        lines += [f"  {g.count} x {self.data.building_name(g.building)}" + (
-            f" ({self.data.recipes[g.recipe].name})" if g.recipe else "") for g in plan.groups]
-        lines += ["", tr("Materiais de construção (aproximados)")]
-        lines += [f"  {self.data.item_name(i)}: {n}" for i, n in built.materials.items()]
-        warnings = plan.warnings + built.plant.warnings
-        if warnings:
-            lines += ["", tr("Avisos"), *(f"  {w}" for w in warnings)]
-        return lines
-
-    def _grid(self):
-        result = energy.calculate(
-            self.generator.currentData(), self.fuel.currentData(), self.count.value(),
-            self.clock.value(), self.purity.currentData())
-        return energy.augmented_power(result.power_mw, self.unfueled.value(), self.fueled.value())
+        self._summarise(self.plan, self.checklist)
 
     def refresh(self, *_):
         self.invalidate()
-        self.output.setText("\n".join(self._totals()))
+        self._summarise()
 
-    def _totals(self) -> list:
+    def _summarise(self, plan=None, built=None):
+        """Sem plano mostra só os valores dos geradores; com plano, também a fábrica."""
         key, count, clock = self.generator.currentData(), self.count.value(), self.clock.value()
         result = energy.calculate(key, self.fuel.currentData(), count, clock,
                                   self.purity.currentData())
-        grid, matrix = self._grid()
+        unfueled, fueled = self.unfueled.value(), self.fueled.value()
+        grid, matrix = energy.augmented_power(result.power_mw, unfueled, fueled)
         inputs = dict(result.inputs)
         if matrix:
             inputs["Desc_AlienPowerFuel_C"] = matrix
-        lines = [tr("Produção dos geradores: {n} MW", n=number(result.power_mw)),
-                 tr("Produção na rede: {n} MW", n=number(grid))]
-        if inputs:
-            lines += ["", tr("Consumo"), *self._items(inputs)]
-        if result.outputs:
-            lines += ["", tr("Resíduos"), *self._items(result.outputs)]
-        if key != energy.GEOTHERMAL and clock > 100:
-            lines += ["", tr("Power shards: {n}", n=energy.shards_needed(clock) * count)]
+        geothermal = key == energy.GEOTHERMAL
+        notes = []
         if key == "Build_GeneratorBiomass_Automated_C":
-            lines += ["", tr("Valores máximos, com o gerador a plena carga.")]
-        return lines
+            notes.append(tr("Valores máximos, com o gerador a plena carga."))
+        if plan:
+            notes.append(tr("Os miners das entradas genéricas não entram no consumo."))
+            if unfueled or fueled:
+                notes.append(tr("Os Augmenters e a sua Alien Power Matrix não entram no esquema."))
+        shards = 0 if geothermal else energy.shards_needed(clock) * count
+        self.summary.show_energy(result.power_mw, grid, inputs, result.outputs, shards,
+                                 notes, plan, built)

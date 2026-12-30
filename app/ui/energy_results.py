@@ -1,6 +1,6 @@
 """Separadores do modo Energia: resumo, grafo (esquema), planta e checklist."""
-from PySide6.QtWidgets import (QComboBox, QHBoxLayout, QPushButton, QScrollArea, QTabWidget,
-                               QVBoxLayout, QWidget)
+from PySide6.QtWidgets import (QComboBox, QHBoxLayout, QPushButton, QTabWidget, QVBoxLayout,
+                               QWidget)
 
 from ..i18n import tr
 from .checklist_view import ChecklistView
@@ -21,10 +21,7 @@ class EnergyResults(QTabWidget):
         self.direction.currentIndexChanged.connect(self._direction)
         self.view.currentIndexChanged.connect(self._view_mode)
         self.floors.currentIndexChanged.connect(self._floor)
-        area = QScrollArea()
-        area.setWidgetResizable(True)
-        area.setWidget(summary)
-        self.addTab(area, tr("Resumo"))
+        self.addTab(summary, tr("Resumo"))
         self.addTab(self._with_bar(self.graph, [self.direction, self.view]), tr("Grafo"))
         self.addTab(self._with_bar(self.plant, [self.floors]), tr("Planta"))
         self.addTab(self.steps, tr("Checklist"))
