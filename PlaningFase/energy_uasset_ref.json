@@ -1,0 +1,135 @@
+{
+  "build": "1.2.6",
+  "source": "FModel (FactoryGame-Windows.utoc) + Docs.json em Satisfactory/CommunityResources/Docs/Docs.json",
+  "note": "Índice compacto dos Default Objects verificados; os valores calculados e validados estão em energy_data.json. Pesquisar no FModel com Ctrl+F pela string `cdo`.",
+  "generators": {
+    "Build_GeneratorBiomass_Automated_C": {
+      "path": "FactoryGame/Content/FactoryGame/Buildable/Factory/GeneratorBiomass/Build_GeneratorBiomass_Automated.uasset",
+      "cdo": "\"Name\": \"Default__Build_GeneratorBiomass_Automated_C\"",
+      "properties": {
+        "mPowerProduction": 30.0,
+        "mDefaultFuelClasses": [
+          "/Game/FactoryGame/Resource/Parts/GenericBiomass/Desc_Leaves.Desc_Leaves_C",
+          "/Game/FactoryGame/Resource/Parts/GenericBiomass/Desc_Wood.Desc_Wood_C",
+          "/Game/FactoryGame/Resource/Parts/GenericBiomass/Desc_Mycelia.Desc_Mycelia_C",
+          "/Game/FactoryGame/Resource/Parts/GenericBiomass/Desc_GenericBiomass.Desc_GenericBiomass_C",
+          "/Game/FactoryGame/Resource/Parts/BioFuel/Desc_Biofuel.Desc_Biofuel_C",
+          "/Game/FactoryGame/Resource/Parts/BioFuel/Desc_PackagedBiofuel.Desc_PackagedBiofuel_C"
+        ],
+        "mIsFullBlast": false,
+        "mInventoryPotential": true
+      }
+    },
+    "Build_GeneratorCoal_C": {
+      "path": "FactoryGame/Content/FactoryGame/Buildable/Factory/GeneratorCoal/Build_GeneratorCoal.uasset",
+      "cdo": "\"Name\": \"Default__Build_GeneratorCoal_C\"",
+      "properties": {
+        "mPowerProduction": 75.0,
+        "mDefaultFuelClasses": [
+          "/Game/FactoryGame/Resource/RawResources/Coal/Desc_Coal.Desc_Coal_C",
+          "/Game/FactoryGame/Resource/Parts/CompactedCoal/Desc_CompactedCoal.Desc_CompactedCoal_C",
+          "/Game/FactoryGame/Resource/Parts/PetroleumCoke/Desc_PetroleumCoke.Desc_PetroleumCoke_C"
+        ],
+        "mRequiresSupplementalResource": true,
+        "mSupplementalResourceClass": "Desc_Water_C",
+        "mSupplementalLoadAmount": 1000,
+        "mSupplementalToPowerRatio": 10.0,
+        "mIsFullBlast": true
+      }
+    },
+    "Build_GeneratorFuel_C": {
+      "path": "FactoryGame/Content/FactoryGame/Buildable/Factory/GeneratorFuel/Build_GeneratorFuel.uasset",
+      "cdo": "\"Name\": \"Default__Build_GeneratorFuel_C\"",
+      "properties": {
+        "mPowerProduction": 250.0,
+        "mDefaultFuelClasses": [
+          "/Game/FactoryGame/Resource/Parts/Fuel/Desc_LiquidFuel.Desc_LiquidFuel_C",
+          "/Game/FactoryGame/Resource/Parts/Turbofuel/Desc_LiquidTurboFuel.Desc_LiquidTurboFuel_C",
+          "/Game/FactoryGame/Resource/Parts/BioFuel/Desc_LiquidBiofuel.Desc_LiquidBiofuel_C",
+          "/Game/FactoryGame/Resource/Parts/RocketFuel/Desc_RocketFuel.Desc_RocketFuel_C",
+          "/Game/FactoryGame/Resource/Parts/IonizedFuel/Desc_IonizedFuel.Desc_IonizedFuel_C"
+        ],
+        "mFuelLoadAmount": 1000,
+        "mIsFullBlast": true
+      }
+    },
+    "Build_GeneratorNuclear_C": {
+      "path": "FactoryGame/Content/FactoryGame/Buildable/Factory/GeneratorNuclear/Build_GeneratorNuclear.uasset",
+      "cdo": "\"Name\": \"Default__Build_GeneratorNuclear_C\"",
+      "properties": {
+        "mPowerProduction": 2500.0,
+        "mDefaultFuelClasses": [
+          "/Game/FactoryGame/Resource/Parts/NuclearFuelRod/Desc_NuclearFuelRod.Desc_NuclearFuelRod_C",
+          "/Game/FactoryGame/Resource/Parts/PlutoniumFuelRods/Desc_PlutoniumFuelRod.Desc_PlutoniumFuelRod_C",
+          "/Game/FactoryGame/Resource/Parts/FicsoniumFuelRod/Desc_FicsoniumFuelRod.Desc_FicsoniumFuelRod_C"
+        ],
+        "mRequiresSupplementalResource": true,
+        "mSupplementalResourceClass": "Desc_Water_C",
+        "mSupplementalLoadAmount": 10000,
+        "mSupplementalToPowerRatio": 1.6,
+        "mIsFullBlast": true,
+        "mOutputInventory": true
+      }
+    },
+    "Build_GeneratorGeoThermal_C": {
+      "path": "FactoryGame/Content/FactoryGame/Buildable/Factory/GeneratorGeoThermal/Build_GeneratorGeoThermal.uasset",
+      "cdo": "\"Name\": \"Default__Build_GeneratorGeoThermal_C\"",
+      "properties": {
+        "mVariablePowerProductionConstant": 0.0,
+        "mCanEverMonitorProductivity": false,
+        "mInteractWidgetSoftClass": "Widget_GeoThermal_Generator_C",
+        "power_by_purity_cpp": "AFGBuildableGeneratorGeoThermal: impure 50-150 (100), normal 100-300 (200), pure 200-600 (400) MW; ciclo sinusoidal de 60 s entre 0.5x e 1.5x"
+      }
+    },
+    "Build_AlienPowerBuilding_C": {
+      "path": "FactoryGame/Content/FactoryGame/Buildable/Factory/AlienPower/Build_AlienPowerBuilding.uasset",
+      "cdo": "\"Name\": \"Default__Build_AlienPowerBuilding_C\"",
+      "properties": {
+        "mBasePowerProduction": 500.0,
+        "mBaseBoostPercentage": 0.1,
+        "mDefaultFuelClasses": [
+          "/Game/FactoryGame/Resource/Parts/AlienPowerFuel/Desc_AlienPowerFuel.Desc_AlienPowerFuel_C"
+        ]
+      }
+    }
+  },
+  "fuel_descriptors": {
+    "Desc_AlienPowerFuel_C": {
+      "path": "FactoryGame/Content/FactoryGame/Resource/Parts/AlienPowerFuel/Desc_AlienPowerFuel.uasset",
+      "cdo": "\"Name\": \"Default__Desc_AlienPowerFuel_C\"",
+      "properties": {"mBoostPercentage": 0.2, "mBoostDuration": 12.0, "super": "FGItemDescriptorPowerBoosterFuel"}
+    },
+    "Desc_NuclearFuelRod_C": {
+      "path": "FactoryGame/Content/FactoryGame/Resource/Parts/NuclearFuelRod/Desc_NuclearFuelRod.uasset",
+      "cdo": "\"Name\": \"Default__Desc_NuclearFuelRod_C\"",
+      "properties": {"mEnergyValue": 750000.0, "mSpentFuelClass": "Desc_NuclearWaste_C", "mAmountOfWaste": 50, "mRadioactiveDecay": 50.0}
+    },
+    "Desc_PlutoniumFuelRod_C": {
+      "path": "FactoryGame/Content/FactoryGame/Resource/Parts/PlutoniumFuelRods/Desc_PlutoniumFuelRod.uasset",
+      "cdo": "\"Name\": \"Default__Desc_PlutoniumFuelRod_C\"",
+      "properties": {"mEnergyValue": 1500000.0, "mSpentFuelClass": "Desc_PlutoniumWaste_C", "mAmountOfWaste": 10, "mRadioactiveDecay": 250.0}
+    },
+    "Desc_FicsoniumFuelRod_C": {
+      "path": "FactoryGame/Content/FactoryGame/Resource/Parts/FicsoniumFuelRod/Desc_FicsoniumFuelRod.uasset",
+      "cdo": "\"Name\": \"Default__Desc_FicsoniumFuelRod_C\"",
+      "properties": {"mEnergyValue": 150000.0, "mAmountOfWaste": 0, "mRadioactiveDecay": 1000.0}
+    },
+    "Desc_RocketFuel_C": {
+      "path": "FactoryGame/Content/FactoryGame/Resource/Parts/RocketFuel/Desc_RocketFuel.uasset",
+      "cdo": "\"Name\": \"Default__Desc_RocketFuel_C\"",
+      "properties": {"mEnergyValue": 3.6, "mStackSize": "EStackSize::SS_FLUID", "mForm": "EResourceForm::RF_GAS"}
+    },
+    "Desc_PackagedRocketFuel_C": {
+      "path": "FactoryGame/Content/FactoryGame/Resource/Parts/RocketFuel/Desc_PackagedRocketFuel.uasset",
+      "cdo": "\"Name\": \"Default__Desc_PackagedRocketFuel_C\"",
+      "properties": {"mEnergyValue": 7200.0, "note": "2 m³ por botija; não é aceite no Fuel Generator"}
+    }
+  },
+  "formulas": {
+    "fuel_per_min": "mPowerProduction * 60 / (mEnergyValue * 1000 se fluido, senão mEnergyValue)",
+    "water_m3_per_min": "mSupplementalToPowerRatio * mPowerProduction * 60 / 1000",
+    "waste_per_min": "mAmountOfWaste * fuel_per_min",
+    "overclock_cpp": "AFGBuildableGenerator: linear, mMinPotential 0.01, 3 shards * +0.5, sem expoente",
+    "hardcoded_cpp": ["overclock linear", "curva sinusoidal do Geotérmico", "bloqueio de Somersloops em geradores"]
+  }
+}

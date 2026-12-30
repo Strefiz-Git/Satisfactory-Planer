@@ -113,6 +113,13 @@ cada merger e, por isso, o fluxo simulado). Opções:
 > no mesmo plano, também para não pesar a app. Implementar primeiro o modo Energia
 > de forma isolada, reutilizando a infraestrutura de rede/Planta/Checklist.
 
+Valores validados para 1.2.x em `PlaningFase/energy_data.json` (MW, combustíveis,
+consumos, água, resíduos, overclock, Somersloops e Alien Power Augmenter; frações
+exatas `50/7` e `25/6` nas notas; todos os números, class names e fórmulas
+confirmados na Satisfactory Wiki, SCIM, satisfactorycalculator.net v1.2.3.1 e,
+em última instância, diretamente nos `.uasset` / `Docs.json` do build 1.2.6 via
+FModel, com zero discrepâncias; propriedades e fórmulas oficiais nas notas do JSON).
+
 Hoje o plano só soma o consumo (`plan.power` em MW). Os geradores já estão em
 `data/buildings/` (`Build_GeneratorCoal_C`, `Build_GeneratorFuel_C`,
 `Build_GeneratorNuclear_C`, `Build_GeneratorGeoThermal_C`,
