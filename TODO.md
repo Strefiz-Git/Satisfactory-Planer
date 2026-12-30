@@ -81,3 +81,12 @@ Se o objetivo for a própria fábrica executar lógica, e não gerar ficheiros:
 
 - Gerar ficheiros `.sbp` fora do jogo (TypeScript/Python) ou automatizar lógica dentro do jogo.
 - Que layout ou lógica construir (ex.: manifolds, espirais ferroviárias, separadores de itens).
+
+---
+
+## Barra de estado durante o cálculo (pedido)
+
+Ao clicar em **Calcular**, a barra de estado não deve mostrar só "A calcular...".
+- À esquerda: manter "A calcular..." (ou equivalente curto).
+- À direita: mostrar exatamente o que está a acontecer no painel de resultados / no cálculo, por fase (ex.: "a resolver produção", "a construir rede", "a calcular layout do grafo", "a gerar planta", "a desenhar grafo/planta", "a montar checklist"), com percentagem quando for possível/fiável.
+- A mensagem deve atualizar à medida que as fases avançam e voltar ao estado normal no fim/erro.
