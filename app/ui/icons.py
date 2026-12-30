@@ -15,6 +15,14 @@ STEPS = (1, 1.5, 2, 3, 4, 6, 8, 12, 16, 24, 32)
 _VISIBLE = bytes(255 if a > 8 else 0 for a in range(256))
 
 
+def clear() -> None:
+    """Depois de importar, os nomes (iniciais) e os PNG podem ter mudado."""
+    for cache in (_cache, _sources, _origin, _variants):
+        cache.clear()
+    global _used
+    _used = 0
+
+
 def trim(image: QPixmap) -> QPixmap:
     """Recorta, só em memória, a margem transparente à volta do desenho."""
     alpha = image.toImage().convertToFormat(QImage.Format_Alpha8)

@@ -56,7 +56,7 @@ class RenderActions:
 
     def _failed(self, message):
         self._busy(False)
-        self.statusBar().showMessage(message)
+        self.statusBar().showMessage(message.split("\n")[0])
         self.warn(message)
 
     def _drawing(self, name: str, percent: int):

@@ -55,12 +55,7 @@ class OptionsTab(QWidget):
         layout.addWidget(with_info("alternates", heading, label(heading, "heading")))
         self.search = QLineEdit(placeholderText="Procurar receita")
         self.alternates = QListWidget()
-        for recipe in data.alternates():
-            entry = QListWidgetItem(recipe.name)
-            entry.setData(Qt.UserRole, recipe.key)
-            entry.setFlags(entry.flags() | Qt.ItemIsUserCheckable)
-            entry.setCheckState(Qt.Unchecked)
-            self.alternates.addItem(entry)
+        self._fill()
         self.search.textChanged.connect(self._filter)
         self.import_button = QPushButton("Importar en-US.json do jogo")
         for widget in (self.search, self.alternates,
@@ -68,6 +63,21 @@ class OptionsTab(QWidget):
             layout.addWidget(widget)
         self.set_options(defaults)
         watch(self)
+
+    def _fill(self):
+        self.alternates.clear()
+        for recipe in self.data.alternates():
+            entry = QListWidgetItem(recipe.name)
+            entry.setData(Qt.UserRole, recipe.key)
+            entry.setFlags(entry.flags() | Qt.ItemIsUserCheckable)
+            entry.setCheckState(Qt.Unchecked)
+            self.alternates.addItem(entry)
+
+    def reload(self, options: Options):
+        """A lista de receitas vem dos dados: volta a fazê-la e repõe as escolhas."""
+        self._fill()
+        self.set_options(options)
+        self._filter(self.search.text())
 
     def _filter(self, text):
         for row in range(self.alternates.count()):

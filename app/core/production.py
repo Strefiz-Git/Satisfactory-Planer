@@ -67,8 +67,12 @@ def _reachable(data, targets, options) -> list:
     return list(chosen.values())
 
 
-def solve(data, targets: dict, options: Options, nodes=(), inverse=False) -> Production:
-    """targets: item -> /min. No modo inverso os valores são proporções."""
+def solve(data, targets: dict, options: Options, nodes=(), inverse=False,
+          relax=False) -> Production:
+    """targets: item -> /min. No modo inverso os valores são proporções.
+
+    `relax` deixa passar os limites dos nodes pelo mínimo possível, para dizer o que falta.
+    """
     targets = {i: Fraction(v) for i, v in targets.items() if v > 0}
     if not targets:
         raise simplex.Infeasible("Indica pelo menos um produto com /min acima de zero.")
@@ -111,7 +115,11 @@ def solve(data, targets: dict, options: Options, nodes=(), inverse=False) -> Pro
             rows.append({j: -1, columns - 1: limits.get(item, 0)})
             bounds.append(0)
         elif not inverse and limits and item in limits:
-            rows.append({j: -1})
+            row = {j: -1}
+            if relax:                    # coluna extra, muito cara: o que falta nos nodes
+                row[len(costs)] = 1
+                costs.append(Fraction(10 ** 6))
+            rows.append(row)
             bounds.append(-limits[item])
 
     values = simplex.solve(costs, rows, bounds)

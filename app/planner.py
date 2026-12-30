@@ -2,7 +2,7 @@
 from dataclasses import dataclass, replace
 
 from . import progress, rules, shards, simulator, validation
-from .core import integer, production
+from .core import integer, production, shortage, simplex
 from .core.machines import build_groups
 from .core.production import solve, supply_limits
 from .network.builder import build, capacity_of
@@ -83,7 +83,11 @@ def plan(data, project: Project) -> Plan:
     def calculate(goal):
         progress.report(progress.SOLVE)
         chosen = replace(options, optimise=goal)
-        result = solve(data, targets, chosen, project.nodes, project.inverse)
+        try:
+            result = solve(data, targets, chosen, project.nodes, project.inverse)
+        except simplex.Infeasible as error:
+            why = shortage.explain(data, targets, chosen, project.nodes, project.inverse)
+            raise simplex.Infeasible(why or str(error)) from None
         return _assemble(data, project, result, chosen)
 
     if options.optimise != "splitters":

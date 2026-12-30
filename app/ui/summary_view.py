@@ -13,6 +13,10 @@ class SummaryView(QWidget):
         area, self.body = scroll()
         layout = QVBoxLayout(self)
         layout.addWidget(area)
+        self.empty()
+
+    def empty(self):
+        clear(self.body)
         append(self.body, label("Adiciona um produto e carrega em Calcular.", "muted"))
 
     def _panel(self, title: str, rows: list):

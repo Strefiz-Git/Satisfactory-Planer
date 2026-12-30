@@ -3,8 +3,7 @@ from pathlib import Path
 
 from PySide6.QtWidgets import QFileDialog, QMessageBox
 
-from .. import defaults, export_text, importer, paths, projects
-from ..data_loader import GameData
+from .. import defaults, export_text, paths, projects
 from ..settings import Project
 from .defaults_dialog import DefaultsDialog
 
@@ -102,21 +101,11 @@ class FileActions:
     def export_text(self):
         if not self.plan:
             return self.warn("Calcula o plano primeiro.")
-        path = self._ask_save("Exportar texto", "txt")
-        if path:
-            text = export_text.as_text(self.data, self.project, self.plan, self.checklist)
-            Path(path).write_text(text, encoding="utf-8")
-
-    def import_data(self):
-        if not self.confirm_discard():
-            return
-        path, _ = QFileDialog.getOpenFileName(self, "Escolhe o en-US.json", "", "JSON (*.json)")
-        if not path:
-            return
-        self.statusBar().showMessage("A importar os dados")
-
-        def done(_):
-            self.data = GameData()
-            QMessageBox.information(self, "Importação", "Dados importados. Reinicia a aplicação.")
-
-        self._run(lambda: importer.import_docs(path), done)
+        try:                             # a pasta de partida também pode falhar
+            path = self._ask_save("Exportar texto", "txt")
+            if path:
+                text = export_text.as_text(self.data, self.project, self.plan, self.checklist)
+                Path(path).write_text(text, encoding="utf-8")
+                self.statusBar().showMessage(f"Texto exportado para {path}", 4000)
+        except (OSError, ValueError) as error:
+            self.warn(f"Não foi possível exportar o texto: {error}")

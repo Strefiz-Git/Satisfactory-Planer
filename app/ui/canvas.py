@@ -32,6 +32,13 @@ class Canvas(QGraphicsView):
         self._timer = QTimer(self)
         self._timer.timeout.connect(self._slice)
 
+    def empty(self) -> None:
+        """Sem plano: nada do anterior fica à vista nem a ser consultado."""
+        self.cancel_build()
+        self.hover.reset()
+        self.scene().clear()
+        self.plan = None
+
     def build(self, steps) -> None:
         """`steps` desenha a cena e devolve a percentagem feita de vez em quando."""
         self.cancel_build()

@@ -8,6 +8,7 @@ from .. import checklist, defaults, planner, validation
 from ..data_loader import GameData
 from ..settings import Project
 from .checklist_view import ChecklistView
+from .data_actions import DataActions
 from .file_actions import FileActions
 from .graph_view import GraphView, prepare
 from .inputs_tab import InputsTab
@@ -20,7 +21,7 @@ from .unsaved import Unsaved
 from .widgets import label
 
 
-class MainWindow(RenderActions, FileActions, Unsaved, QMainWindow):
+class MainWindow(RenderActions, FileActions, DataActions, Unsaved, QMainWindow):
     def __init__(self, data: GameData):
         super().__init__()
         self.data, self.project = data, Project(options=defaults.load())
