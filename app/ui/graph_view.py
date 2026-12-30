@@ -12,7 +12,7 @@ from .hover import junction_name
 from .icons import junction_icon, pixmap
 
 
-HOP, PIPE_HOP = 6, 8   # raio do salto sobre um traço da mesma cor
+HOP, PIPE_HOP = 6, 8   # raio do salto sobre outro traço
 ICON = 36      # ícone dos cartões de máquina, entrada e armazém
 BATCH = 20     # ligações ou cartões desenhados entre cedências
 # Acima destas ligações o desenho realista deixa de ser útil e demora demasiado.
@@ -35,11 +35,8 @@ def prepare(data, plan, downwards=False, simple=False) -> tuple:
     heads = arrows.place(paths, obstacles)
     obstacles += [(min(x for x, _ in head), min(y for _, y in head), arrows.SIZE, arrows.SIZE)
                   for head in heads if head]
-    colours = theme.item_colours([e.item for e in plan.network.edges]
-                                 + [link.item for link in graph.links])
     radii = [PIPE_HOP if data.is_fluid(link.item) else HOP for link in graph.links]
-    return graph, heads, bridge(paths, [colours[link.item] for link in graph.links],
-                                radii, obstacles)
+    return graph, heads, bridge(paths, radii, obstacles)
 
 
 class GraphView(Canvas):

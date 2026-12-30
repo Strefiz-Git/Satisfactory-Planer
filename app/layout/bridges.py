@@ -1,4 +1,4 @@
-"""Saltos onde dois traços da mesma cor se cruzam sem se ligarem (sem Qt).
+"""Saltos onde dois traços se cruzam sem se ligarem (sem Qt).
 
 Nesta app só os cartões ligam belts: um cruzamento é sempre passagem. O troço
 vertical salta em semicírculo; se não couber, salta o horizontal. O arco fica na
@@ -15,20 +15,18 @@ CORNER, END = 2, 9       # folga a um canto; à ponta (bola de porta)
 STEPS = (0, pi / 6, pi / 3, pi / 2)
 
 
-def _segments(paths, keys) -> dict:
-    """cor -> (verticais, horizontais): (posição, de, até, caminho, troço), ordenados."""
-    found = {}
+def _segments(paths) -> tuple:
+    """(verticais, horizontais): (posição, de, até, caminho, troço), ordenados."""
+    upright, flat = [], []
     for i, path in enumerate(paths):
-        upright, flat = found.setdefault(keys[i], ([], []))
         for n, ((x1, y1), (x2, y2)) in enumerate(zip(path, path[1:])):
             if abs(x1 - x2) < 1e-6 and abs(y1 - y2) > 1e-6:
                 upright.append((x1, min(y1, y2), max(y1, y2), i, n))
             elif abs(y1 - y2) < 1e-6 and abs(x1 - x2) > 1e-6:
                 flat.append((y1, min(x1, x2), max(x1, x2), i, n))
-    for groups in found.values():
-        for group in groups:
-            group.sort()
-    return found
+    upright.sort()
+    flat.sort()
+    return upright, flat
 
 
 def _between(lines, low, high):
@@ -105,34 +103,34 @@ def _arc(pos, start, end, radius, side, upright) -> list:
     return [p for k, p in enumerate(points) if not k or p != points[k - 1]]
 
 
-def bridge(paths, keys, radii, solid=()) -> tuple:
+def bridge(paths, radii, solid=()) -> tuple:
     """(caminhos a desenhar, arcos de cada caminho).
 
-    `keys` é a cor de cada caminho, `radii` o raio do seu salto e `solid` os
+    `radii` o raio do seu salto e `solid` os
     retângulos (cartões, etiquetas, setas, portas) que os arcos não tapam.
     Um cruzamento já escondido por um deles não precisa de salto.
     """
-    hidden, found = Grid(solid), _segments(paths, keys)
+    hidden = Grid(solid)
+    upright_lines, flat_lines = _segments(paths)
     arcs = {}                                        # (caminho, troço) -> [(arco)]
-    for upright_lines, flat_lines in found.values():
-        left = {}                                    # troço horizontal -> verticais
-        for segment in upright_lines:
-            progress.report(progress.BRIDGES)
-            crossed = [o for o in _crossings(segment, flat_lines)
-                       if not hidden.hits((segment[0] - .5, o[0] - .5, 1, 1))]
-            if not crossed:
-                continue
-            i, n = segment[3:]
-            done, failed = _hop(segment, paths[i], crossed, radii[i], True,
-                                upright_lines, flat_lines, hidden)
-            arcs[i, n] = [(segment[0], *arc, True) for arc in done]
-            for other in failed:
-                left.setdefault(other, []).append(segment)
-        for segment, crossed in left.items():
-            i, n = segment[3:]
-            done, _ = _hop(segment, paths[i], sorted(crossed), radii[i], False,
-                           flat_lines, upright_lines, hidden)
-            arcs[i, n] = [(segment[0], *arc, False) for arc in done]
+    left = {}                                    # troço horizontal -> verticais
+    for segment in upright_lines:
+        progress.report(progress.BRIDGES)
+        crossed = [o for o in _crossings(segment, flat_lines)
+                   if not hidden.hits((segment[0] - .5, o[0] - .5, 1, 1))]
+        if not crossed:
+            continue
+        i, n = segment[3:]
+        done, failed = _hop(segment, paths[i], crossed, radii[i], True,
+                            upright_lines, flat_lines, hidden)
+        arcs[i, n] = [(segment[0], *arc, True) for arc in done]
+        for other in failed:
+            left.setdefault(other, []).append(segment)
+    for segment, crossed in left.items():
+        i, n = segment[3:]
+        done, _ = _hop(segment, paths[i], sorted(crossed), radii[i], False,
+                       flat_lines, upright_lines, hidden)
+        arcs[i, n] = [(segment[0], *arc, False) for arc in done]
     drawn, hops = [], []
     for i, path in enumerate(paths):
         points, mine = list(path[:1]), []

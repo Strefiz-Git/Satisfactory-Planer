@@ -119,11 +119,10 @@ def pipe(scene, points, colour, dashed=False):
 
 def link(scene, points, hops, colour, fluid, dashed=False) -> list:
     """Traço de um belt ou pipe. `points` já contém os arcos dos saltos."""
-    if not fluid:
-        return [polyline(scene, points, colour, dashed)]
-    lines = list(pipe(scene, points, colour, dashed))
-    for hop in hops:       # o interior escuro dos outros pipes não pode cortar o arco
-        over = pipe(scene, hop, colour)
+    lines = list(pipe(scene, points, colour, dashed)) if fluid else [
+        polyline(scene, points, colour, dashed)]
+    for hop in hops:       # o arco fica por cima das linhas que salta
+        over = pipe(scene, hop, colour) if fluid else [polyline(scene, hop, colour)]
         for item, z in zip(over, (-0.85, -0.84)):
             item.setZValue(z)
             item.setData(0, "bridge")

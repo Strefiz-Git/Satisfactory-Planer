@@ -54,8 +54,7 @@ class PlantView(Canvas):
                        arrows.SIZE, arrows.SIZE) for head in heads if head]
         obstacles += [(x - 4, y - 4, 8, 8) for path in paths for x, y in (path[0], path[-1])]
         items_shown = [net.edges[belt.edge].item for belt, _, _ in shown]
-        shapes, hops = bridge(paths, [colours[item] for item in items_shown],
-                              [PIPE_HOP if self.data.is_fluid(item) else HOP
+        shapes, hops = bridge(paths, [PIPE_HOP if self.data.is_fluid(item) else HOP
                                for item in items_shown], obstacles)
         for index, ((belt, _, end), path, head) in enumerate(zip(shown, paths, heads)):
             if not index % BATCH:

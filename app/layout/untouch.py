@@ -1,18 +1,16 @@
-"""Descola traços do mesmo material que se tocam sem cruzar (sem Qt).
+"""Descola traços que se tocam sem cruzar (sem Qt).
 
 Um canto encostado a outra belt, ou dois troços um por cima do outro, leem-se como
 uma ligação. Aí um salto não chega: afasta-se o troço. Nos troços das pontas isso
 desliza a porta ao longo da face do cartão.
 """
-from collections import Counter
-
 from .spatial import Grid, overlaps
 
 NEAR = 3                                  # píxeis: mais perto do que isto, tocam-se
 SHIFTS = (6, -6, 10, -10, 14, -14, 18, -18)
 PORT_EDGE, PORT_GAP = 5, 8                # folga da porta ao canto e a outra porta
 ROUNDS = 2                                # um desvio pode libertar o de outra ligação
-MAX_SAME = 400         # acima disto (por material) não há espaço e demoraria minutos
+CROWDED = 600          # troços vizinhos: acima disto não há espaço e demoraria minutos
 
 
 def _box(a, b) -> tuple:
@@ -35,18 +33,17 @@ def meets(a, b, c, d) -> bool:
 
 class _Index:
     def __init__(self, links):
-        self.links, self.grids = links, {}
+        self.links, self.grid = links, Grid()
         for k in range(len(links)):
             self.add(k)
 
     def add(self, k):
-        grid = self.grids.setdefault(self.links[k].item, Grid())
         for n, (a, b) in enumerate(zip(self.links[k].points, self.links[k].points[1:])):
-            grid.add(_box(a, b), (k, n))
+            self.grid.add(_box(a, b), (k, n))
 
     def count(self, k, points, around) -> int:
-        """Toques dos troços `around` de uma ligação com as outras do mesmo material."""
-        grid, found = self.grids[self.links[k].item], set()
+        """Toques dos troços `around` de uma ligação com todas as outras."""
+        grid, found = self.grid, set()
         for i in around:
             a, b = points[i], points[i + 1]
             box = _box(a, b)
@@ -58,6 +55,11 @@ class _Index:
                     if n + 1 < len(path) and meets(a, b, path[n], path[n + 1]):
                         found.add((i, other, n))
         return len(found)
+
+
+    def crowded(self, a, b) -> bool:
+        cells = self.grid.cells
+        return sum(len(cells.get(key, ())) for key in self.grid._keys(*_box(a, b))) > CROWDED
 
 
 class _Faces:
@@ -107,12 +109,9 @@ def untouch(links, cards) -> None:
     `cards` é {chave: (u, v, du, dv)} com o canto e o tamanho de cada cartão.
     """
     index, faces, grid = _Index(links), _Faces(links, cards), Grid(cards.values())
-    same = Counter(link.item for link in links)
     for _ in range(ROUNDS):
         changed = False
         for k, link in enumerate(links):
-            if same[link.item] > MAX_SAME:
-                continue
             i = 0
             while i < len(link.points) - 1:
                 changed |= _free(index, faces, grid, cards, k, i)
@@ -125,6 +124,8 @@ def _free(index, faces, grid, cards, k, i) -> bool:
     link = index.links[k]
     points, last = link.points, len(link.points) - 2
     around = [n for n in (i - 1, i, i + 1) if 0 <= n <= last]
+    if index.crowded(points[i], points[i + 1]):
+        return False
     now = index.count(k, points, around)
     if not now:
         return False

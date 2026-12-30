@@ -1,4 +1,4 @@
-"""Saltos e toques entre traços da mesma cor (geometria, sem Qt)."""
+"""Saltos e toques entre traços (geometria, sem Qt)."""
 from fractions import Fraction
 
 from app.layout.bridges import bridge
@@ -22,15 +22,20 @@ def _touches(links) -> int:
 
 def test_cruzamento_salta_o_vertical():
     paths = [[(0, 50), (100, 50)], [(50, 0), (50, 100)]]
-    drawn, hops = bridge(paths, ["azul", "azul"], [6, 6])
+    drawn, hops = bridge(paths, [6, 6])
     assert drawn[0] == paths[0] and not hops[0]
     assert len(hops[1]) == 1 and max(x for x, _ in drawn[1]) == 56
     assert drawn[1][0] == paths[1][0] and drawn[1][-1] == paths[1][-1]
 
 
-def test_cores_diferentes_nao_saltam():
-    paths = [[(0, 50), (100, 50)], [(50, 0), (50, 100)]]
-    assert bridge(paths, ["azul", "verde"], [6, 6])[1] == [[], []]
+def test_materiais_diferentes_tambem_se_descolam():
+    cards = {0: (0, 40, 40, 40), 1: (200, 40, 40, 40), 2: (0, 140, 40, 40), 3: (200, 0, 40, 100)}
+    links = [_link(0, 1, [(40, 60), (120, 60), (120, 70), (200, 70)]),
+             _link(2, 3, [(40, 160), (100, 160), (100, 61), (200, 61)])]
+    links[1].item = "y"
+    untouch(links, cards)
+    links[1].item = "x"
+    assert not _touches(links)
 
 
 def test_porta_desliza_quando_entrada_e_saida_ficam_a_mesma_altura():
