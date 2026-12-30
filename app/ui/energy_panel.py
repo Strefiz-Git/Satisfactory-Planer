@@ -1,11 +1,18 @@
 """Painel do modo Energia: escolhas à esquerda, resultados em texto por baixo."""
 from PySide6.QtCore import QLocale, Qt
-from PySide6.QtWidgets import (QComboBox, QDoubleSpinBox, QFormLayout, QLabel, QSpinBox,
-                               QVBoxLayout, QWidget)
+from PySide6.QtWidgets import (QComboBox, QDoubleSpinBox, QFormLayout, QHBoxLayout, QLabel,
+                               QSpinBox, QVBoxLayout, QWidget)
 
 from .. import energy, rules
 from ..formatting import number, rate
 from ..i18n import tr
+
+
+class ClockSpin(QDoubleSpinBox):
+    """Aceita 4 casas, mas não mostra zeros a mais (100%, não 100.0000%)."""
+
+    def textFromValue(self, value):
+        return f"{value:.4f}".rstrip("0").rstrip(".")
 
 
 class EnergyPanel(QWidget):
@@ -22,7 +29,7 @@ class EnergyPanel(QWidget):
         for spin in (self.count, self.unfueled, self.fueled):
             spin.setRange(0, 9999)
         self.count.setValue(1)
-        self.clock = QDoubleSpinBox()
+        self.clock = ClockSpin()
         self.clock.setLocale(QLocale.c())
         self.clock.setDecimals(4)
         self.clock.setRange(1, 250)
@@ -31,17 +38,23 @@ class EnergyPanel(QWidget):
         self.output = QLabel()
         self.output.setTextInteractionFlags(Qt.TextSelectableByMouse)
 
-        form = QFormLayout()
+        self.form = form = QFormLayout()
         for title, widget in ((tr("Gerador"), self.generator), (tr("Combustível"), self.fuel),
                               (tr("Quantidade"), self.count), (tr("Clock"), self.clock),
                               (tr("Pureza do géiser"), self.purity),
                               (tr("Augmenters sem combustível"), self.unfueled),
                               (tr("Augmenters com combustível"), self.fueled)):
             form.addRow(title, widget)
-        layout = QVBoxLayout(self)
-        layout.addLayout(form)
-        layout.addWidget(self.output)
-        layout.addStretch()
+        side = QWidget()
+        side.setFixedWidth(430)          # a mesma largura do painel de Produtos
+        left = QVBoxLayout(side)
+        left.addLayout(form)
+        left.addStretch()
+        self.output.setAlignment(Qt.AlignTop | Qt.AlignLeft)
+        self.output.setMargin(12)
+        layout = QHBoxLayout(self)
+        layout.addWidget(side)
+        layout.addWidget(self.output, 1)
 
         self.generator.currentIndexChanged.connect(self._generator_changed)
         for box in (self.fuel, self.purity):
@@ -58,9 +71,9 @@ class EnergyPanel(QWidget):
         for row in energy.load()["generators"][key]["fuels"]:
             self.fuel.addItem(self.data.item_name(row["item"]), row["item"])
         self.fuel.blockSignals(False)
-        self.fuel.setEnabled(not geothermal)
-        self.purity.setEnabled(geothermal)
-        self.clock.setEnabled(not geothermal)
+        for widget in (self.fuel, self.clock):
+            self.form.setRowVisible(widget, not geothermal)
+        self.form.setRowVisible(self.purity, geothermal)
         if geothermal:
             self.clock.setValue(100)
         self.refresh()

@@ -27,6 +27,14 @@ Lista completa e prioridades em `ROADMAP.md`.
 
 ---
 
+## Modo Energia
+
+- [ ] Modo Energia: acrescentar um **gráfico / cena visual** (geradores, combustível, água e
+      resíduos ligados) para servir de plano/schema ao utilizador, além do painel de resultados;
+      integrar depois no Grafo, Planta e Checklist sem alterar o modo Produtos.
+
+---
+
 ## Geração de blueprints (ideia para um dia, por verificar)
 
 Verificar se é possível gerar blueprints.

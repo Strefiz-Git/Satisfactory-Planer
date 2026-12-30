@@ -110,19 +110,20 @@ QPushButton {{ background: {CARD}; border: 1px solid {BORDER}; border-radius: 3p
 QPushButton:hover, QPushButton:focus {{ border-color: {ACCENT}; }}
 QPushButton#primary {{ background: {ACCENT}; color: {ACCENT_TEXT}; font-weight: 600; }}
 QPushButton:disabled {{ color: {MUTED}; }}
-QLineEdit, QComboBox, QSpinBox, QListWidget, QTreeWidget, QPlainTextEdit {{
+QToolButton:disabled, QLineEdit:disabled {{ color: {MUTED}; }}
+QLineEdit, QComboBox, QSpinBox, QDoubleSpinBox, QListWidget, QTreeWidget, QPlainTextEdit {{
     background: {BG}; border: 1px solid {BORDER}; border-radius: 3px; padding: 4px; }}
-QLineEdit:focus, QComboBox:focus, QSpinBox:focus {{ border-color: {ACCENT}; }}
-QSpinBox {{ padding-right: 24px; }}
-QSpinBox::up-button, QSpinBox::down-button {{
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QDoubleSpinBox:focus {{ border-color: {ACCENT}; }}
+QSpinBox, QDoubleSpinBox {{ padding-right: 24px; }}
+QSpinBox::up-button, QDoubleSpinBox::up-button, QSpinBox::down-button, QDoubleSpinBox::down-button {{
     subcontrol-origin: border; width: 22px; background: {CARD}; border-left: 1px solid {BORDER}; }}
-QSpinBox::up-button {{ subcontrol-position: top right; border-bottom: 1px solid {BORDER}; }}
-QSpinBox::down-button {{ subcontrol-position: bottom right; }}
-QSpinBox::up-button:hover, QSpinBox::down-button:hover {{ background: {BORDER}; }}
-QSpinBox::up-arrow {{ image: url("{RESOURCES}/arrow-up{tone}.png"); width: 10px; height: 6px; }}
-QSpinBox::down-arrow {{ image: url("{RESOURCES}/arrow-down{tone}.png"); width: 10px; height: 6px; }}
-QSpinBox::up-arrow:disabled, QSpinBox::up-arrow:off {{ image: url("{RESOURCES}/arrow-up{tone}-off.png"); }}
-QSpinBox::down-arrow:disabled, QSpinBox::down-arrow:off {{ image: url("{RESOURCES}/arrow-down{tone}-off.png"); }}
+QSpinBox::up-button, QDoubleSpinBox::up-button {{ subcontrol-position: top right; border-bottom: 1px solid {BORDER}; }}
+QSpinBox::down-button, QDoubleSpinBox::down-button {{ subcontrol-position: bottom right; }}
+QSpinBox::up-button:hover, QDoubleSpinBox::up-button:hover, QSpinBox::down-button:hover, QDoubleSpinBox::down-button:hover {{ background: {BORDER}; }}
+QSpinBox::up-arrow, QDoubleSpinBox::up-arrow {{ image: url("{RESOURCES}/arrow-up{tone}.png"); width: 10px; height: 6px; }}
+QSpinBox::down-arrow, QDoubleSpinBox::down-arrow {{ image: url("{RESOURCES}/arrow-down{tone}.png"); width: 10px; height: 6px; }}
+QSpinBox::up-arrow:disabled, QDoubleSpinBox::up-arrow:disabled, QSpinBox::up-arrow:off, QDoubleSpinBox::up-arrow:off {{ image: url("{RESOURCES}/arrow-up{tone}-off.png"); }}
+QSpinBox::down-arrow:disabled, QDoubleSpinBox::down-arrow:disabled, QSpinBox::down-arrow:off, QDoubleSpinBox::down-arrow:off {{ image: url("{RESOURCES}/arrow-down{tone}-off.png"); }}
 QTabBar::tab {{ background: {BG}; padding: 8px 18px; border: 1px solid {BORDER}; }}
 QTabBar::tab:selected {{ background: {CARD}; border-bottom: 2px solid {ACCENT}; }}
 QToolBar {{ spacing: 6px; padding: 4px; }}

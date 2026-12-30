@@ -105,7 +105,7 @@ cada merger e, por isso, o fluxo simulado). Opções:
 2. **Mudança de semântica (só com decisão explícita):** gerar a cadeia de mergers
    por vizinhança física e revalidar simulador, checklist e testes.
 
-## Produção de energia (plano curto, sem implementação)
+## Produção de energia
 
 > **Decisão do utilizador:** a app terá **dois modos separados e exclusivos** —
 > `Produtos` (o modo actual, que continua por defeito e inalterado) e `Energia`
@@ -137,6 +137,10 @@ Hoje o plano só soma o consumo (`plan.power` em MW). Os geradores já estão em
    nucleares (ver «Itens sem cadeia automática» em `BUGS.md`).
 5. **Testes:** novos casos para consumo, clock, combustível e ausência de ciclos
    entre a fábrica e os geradores.
+6. **Cena/grafo de Energia (nota do utilizador):** além do painel de resultados, o modo
+   Energia deve ter um **gráfico / cena visual** (à semelhança do Grafo e da Planta do
+   modo Produtos) com geradores, combustível, água e resíduos ligados num esquema que
+   permita às pessoas organizarem-se e terem um plano/schema do que fazer/construir.
 
 ## Repositórios para acompanhar (referência)
 
