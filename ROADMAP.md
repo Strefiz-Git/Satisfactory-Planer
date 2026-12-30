@@ -13,10 +13,10 @@ Levantamento de 30/12/2026. **[V]** = confirmado a correr ou a ler o código nes
 
 ## P0 — Não perder trabalho
 
-- [ ] Checklist: o progresso perde-se quando o plano muda. De 10 para 11 Modular Frames/min
+- [x] Checklist: o progresso perde-se quando o plano muda. De 10 para 11 Modular Frames/min
       sobrevive 1 de 229 passos. Os ids incluem número da peça, coordenadas e texto. [V]
-- [ ] Não há aviso de alterações por guardar em Novo, Abrir e ao fechar. [V]
-- [ ] Guardar substitui sem perguntar um projeto com o mesmo nome. [V]
+- [x] Não há aviso de alterações por guardar em Novo, Abrir e ao fechar. [V]
+- [x] Guardar substitui sem perguntar um projeto com o mesmo nome. [V]
 - [ ] «Exportar texto» não trata erros de escrita. [V]
 
 ## P1 — Entradas e mensagens

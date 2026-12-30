@@ -16,14 +16,16 @@ from .outputs_tab import OutputsTab
 from .plant_view import PlantView
 from .render_actions import PROGRESSIVE_FROM, RenderActions
 from .summary_view import SummaryView
+from .unsaved import Unsaved
 from .widgets import label
 
 
-class MainWindow(RenderActions, FileActions, QMainWindow):
+class MainWindow(RenderActions, FileActions, Unsaved, QMainWindow):
     def __init__(self, data: GameData):
         super().__init__()
         self.data, self.project = data, Project(options=defaults.load())
         self.from_file = False          # projeto aberto ou guardado em disco
+        self.saved_path = self.saved_state = None
         self.plan = self.checklist = self.worker = None
         self.setWindowTitle("Planeador de fábricas de Satisfactory")
         self.resize(1400, 860)
@@ -34,6 +36,7 @@ class MainWindow(RenderActions, FileActions, QMainWindow):
         split.setSizes([430, 970])
         self.setCentralWidget(split)
         self._setup_render()
+        self.mark_saved()
 
     def _toolbar(self):
         bar = self.addToolBar("Projeto")
@@ -111,6 +114,11 @@ class MainWindow(RenderActions, FileActions, QMainWindow):
         if self.plan and index >= 0:
             self.plant.show_plant(self.plan, self.checklist.plant, index)
 
+    def closeEvent(self, event):
+        if not self.confirm_discard():
+            return event.ignore()
+        super().closeEvent(event)
+
     def current_project(self) -> Project:
         self.project.name = self.name.text().strip() or "Sem nome"
         self.project.targets = self.outputs.targets
@@ -146,5 +154,9 @@ class MainWindow(RenderActions, FileActions, QMainWindow):
         self.floors.addItems([f"Andar {i + 1}" for i in range(len(self.checklist.plant.floors))])
         self.floors.blockSignals(False)
         self.plant.show_plant(self.plan, self.checklist.plant, 0)
+        clean = not self.dirty()
+        self.checklist.migrate(self.project.checked)
+        if clean:                        # só mudou o formato dos ids
+            self.mark_saved()
         self.steps.show_steps(self.checklist, self.project.checked)
         self._drawn()

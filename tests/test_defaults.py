@@ -61,6 +61,7 @@ def test_window_uses_defaults(data):
     window.options.widgets["tier"].setValue(8)
     window.apply_defaults(Options(tier=5), Options(tier=1))
     assert window.current_project().options.tier == 8
+    window._ask_unsaved = lambda: "discard"    # sem isto abria a pergunta
     window.new_project()
     assert window.current_project().options == Options(tier=1)
     window.load_into_ui(Project(options=Options(tier=6)))
