@@ -1,0 +1,117 @@
+{
+  "game_version": "1.2.x (validado na Satisfactory Wiki oficial, SCIM / satisfactory-calculator.com, satisfactorycalculator.net v1.2.3.1 e diretamente nos .uasset / Docs.json do build 1.2.6 via FModel — zero discrepâncias)",
+  "generators": {
+    "Build_GeneratorBiomass_Automated_C": {
+      "power_mw": 30,
+      "fuels": [
+        {"item": "Desc_Leaves_C", "name": "Leaves", "fuel_per_min": 120, "water_m3_per_min": 0, "waste_item": null, "waste_per_min": 0},
+        {"item": "Desc_Wood_C", "name": "Wood", "fuel_per_min": 18, "water_m3_per_min": 0, "waste_item": null, "waste_per_min": 0},
+        {"item": "Desc_Mycelia_C", "name": "Mycelia", "fuel_per_min": 90, "water_m3_per_min": 0, "waste_item": null, "waste_per_min": 0},
+        {"item": "Desc_GenericBiomass_C", "name": "Biomass", "fuel_per_min": 10, "water_m3_per_min": 0, "waste_item": null, "waste_per_min": 0},
+        {"item": "Desc_Biofuel_C", "name": "Solid Biofuel", "fuel_per_min": 4, "water_m3_per_min": 0, "waste_item": null, "waste_per_min": 0},
+        {"item": "Desc_PackagedBiofuel_C", "name": "Packaged Liquid Biofuel", "fuel_per_min": 2.4, "water_m3_per_min": 0, "waste_item": null, "waste_per_min": 0}
+      ],
+      "ports": {"solid_in": 1, "fluid_in": 0, "solid_out": 0},
+      "max_clock_percent": 250,
+      "shard_slots": 3,
+      "source_url": "https://wiki.gg"
+    },
+    "Build_GeneratorCoal_C": {
+      "power_mw": 75,
+      "fuels": [
+        {"item": "Desc_Coal_C", "name": "Coal", "fuel_per_min": 15, "water_m3_per_min": 45, "waste_item": null, "waste_per_min": 0},
+        {"item": "Desc_CompactedCoal_C", "name": "Compacted Coal", "fuel_per_min": 7.142857, "water_m3_per_min": 45, "waste_item": null, "waste_per_min": 0},
+        {"item": "Desc_PetroleumCoke_C", "name": "Petroleum Coke", "fuel_per_min": 25, "water_m3_per_min": 45, "waste_item": null, "waste_per_min": 0}
+      ],
+      "ports": {"solid_in": 1, "fluid_in": 1, "solid_out": 0},
+      "max_clock_percent": 250,
+      "shard_slots": 3,
+      "source_url": "https://satisfactory.wiki.gg/wiki/Coal-Powered_Generator"
+    },
+    "Build_GeneratorFuel_C": {
+      "power_mw": 250,
+      "fuels": [
+        {"item": "Desc_LiquidFuel_C", "name": "Fuel", "fuel_per_min": 20, "water_m3_per_min": 0, "waste_item": null, "waste_per_min": 0},
+        {"item": "Desc_LiquidBiofuel_C", "name": "Liquid Biofuel", "fuel_per_min": 20, "water_m3_per_min": 0, "waste_item": null, "waste_per_min": 0},
+        {"item": "Desc_LiquidTurboFuel_C", "name": "Turbofuel", "fuel_per_min": 7.5, "water_m3_per_min": 0, "waste_item": null, "waste_per_min": 0},
+        {"item": "Desc_RocketFuel_C", "name": "Rocket Fuel", "fuel_per_min": 4.166667, "water_m3_per_min": 0, "waste_item": null, "waste_per_min": 0},
+        {"item": "Desc_IonizedFuel_C", "name": "Ionized Fuel", "fuel_per_min": 3, "water_m3_per_min": 0, "waste_item": null, "waste_per_min": 0}
+      ],
+      "ports": {"solid_in": 0, "fluid_in": 1, "solid_out": 0},
+      "max_clock_percent": 250,
+      "shard_slots": 3,
+      "source_url": "https://wiki.gg"
+    },
+    "Build_GeneratorNuclear_C": {
+      "power_mw": 2500,
+      "fuels": [
+        {"item": "Desc_NuclearFuelRod_C", "name": "Uranium Fuel Rod", "fuel_per_min": 0.2, "water_m3_per_min": 240, "waste_item": "Desc_NuclearWaste_C", "waste_per_min": 10},
+        {"item": "Desc_PlutoniumFuelRod_C", "name": "Plutonium Fuel Rod", "fuel_per_min": 0.1, "water_m3_per_min": 240, "waste_item": "Desc_PlutoniumWaste_C", "waste_per_min": 1},
+        {"item": "Desc_FicsoniumFuelRod_C", "name": "Ficsonium Fuel Rod", "fuel_per_min": 1, "water_m3_per_min": 240, "waste_item": null, "waste_per_min": 0}
+      ],
+      "ports": {"solid_in": 1, "fluid_in": 1, "solid_out": 1},
+      "max_clock_percent": 250,
+      "shard_slots": 3,
+      "source_url": "https://satisfactory.wiki.gg/wiki/Nuclear_Power_Plant"
+    },
+    "Build_GeneratorGeoThermal_C": {
+      "power_mw": {
+        "impure": {"min": 50, "max": 150, "average": 100},
+        "normal": {"min": 100, "max": 300, "average": 200},
+        "pure": {"min": 200, "max": 600, "average": 400}
+      },
+      "fuels": [],
+      "ports": {"solid_in": 0, "fluid_in": 0, "solid_out": 0},
+      "max_clock_percent": 100,
+      "shard_slots": 0,
+      "source_url": "https://wiki.gg"
+    }
+  },
+  "overclock_formula": {
+    "supported": true,
+    "unsupported_generators": ["Build_GeneratorGeoThermal_C"],
+    "min_clock_percent": 1,
+    "max_clock_percent": 250,
+    "precision_decimals": 4,
+    "power_shards_required_above_100_percent": 3,
+    "clock_increase_per_shard_percent": 50,
+    "scaling_type": "linear",
+    "power_mw": "base_power_mw * (clock_percent / 100)",
+    "fuel_per_min": "base_fuel_per_min * (clock_percent / 100)",
+    "water_m3_per_min": "base_water_m3_per_min * (clock_percent / 100)",
+    "waste_per_min": "base_waste_per_min * (clock_percent / 100)",
+    "source_url": "https://wiki.gg"
+  },
+  "somersloop": {
+    "accepted_in_generators": false,
+    "slots": 0,
+    "effect": "Nenhum gerador de energia aceita inserção direta de Somersloops para amplificação de produção (Production Amplification). Na geração de energia, os Somersloops são usados exclusivamente como ingrediente de construção (10 unidades) do Alien Power Augmenter (Desc_AlienPowerBuilding_C).",
+    "source_url": "https://wiki.gg"
+  },
+  "alien_power_augmenter": {
+    "class_name_wiki": "Desc_AlienPowerBuilding_C",
+    "overclockable": false,
+    "ports": {"solid_in": 1, "fluid_in": 0, "solid_out": 0},
+    "independent_power_mw": 500,
+    "grid_boost_percent_unfueled": 10,
+    "grid_boost_percent_fueled": 30,
+    "fuel_item": "Alien Power Matrix",
+    "fuel_item_class": "Desc_AlienPowerFuel_C",
+    "fuel_per_min": 5,
+    "formulas": {
+      "base_production_mw": "existing_generator_production_mw + (total_apas * 500)",
+      "power_multiplier": "(0.10 * unfueled_apas) + (0.30 * fueled_apas)",
+      "augmented_production_mw": "base_production_mw * (1 + power_multiplier)"
+    },
+    "source_url": "https://wiki.gg"
+  },
+  "notas": [
+    "Verificação cruzada (SCIM e calculadoras 1.2): Todos os valores numéricos foram validados nas fichas técnicas do Satisfactory-Calculator (SCIM) — que usa diretamente os class names Build_GeneratorBiomass_Automated_C, Build_GeneratorCoal_C, Build_GeneratorFuel_C, Build_GeneratorNuclear_C e Build_GeneratorGeoThermal_C — e nos dados extraídos da v1.2.3.1 em satisfactorycalculator.net.",
+    "Alien Power Matrix confirmado: O class name do combustível do Alien Power Augmenter foi confirmado no SCIM como 'Desc_AlienPowerFuel_C' (5 itens/min).",
+    "Consistência na versão 1.2.x: As patch notes da atualização 1.2 (incluindo Game Modes com multiplicadores opcionais de consumo elétrico de 0.25x a 5x) confirmam que os valores base padrão dos geradores não sofreram alterações desde a 1.0/1.1.",
+    "Dízimas exatas de consumo: No Coal-Powered Generator, Compacted Coal (630 MJ, burn time 8.4s) corresponde à fração exata 60 / 8.4 = 50 / 7 ≈ 7.142857 itens/min. No Fuel-Powered Generator, Rocket Fuel (3600 MJ, burn time 14.4s) corresponde à fração exata 60 / 14.4 = 25 / 6 ≈ 4.166667 m³/min (arredondado para 4.167 ou 4.17 em algumas calculadoras web).",
+    "Comportamento do Biomass Burner (Build_GeneratorBiomass_Automated_C): Escala o consumo de combustível proporcionalmente à procura elétrica da rede e não carrega Power Storages. Os valores na tabela representam o consumo máximo a 100% de carga e 100% de clock. Os dois queimadores integrados no HUB produzem 20 MW cada (e queimam 1.5x mais devagar), enquanto a versão autónoma construível produz 30 MW.",
+    "Geothermal Generator (Build_GeneratorGeoThermal_C): Não aceita overclocking nem Power Shards (shard_slots = 0). A produção flutua num ciclo sinusoidal de 1 minuto entre 0.5x e 1.5x da média da pureza do géiser, e o multiplicador do Alien Power Augmenter aplica-se também a essa produção flutuante.",
+    "Validação primária (build 1.2.6, FModel + Docs.json): todos os números batem exatamente com os Default Objects dos .uasset. Propriedades: mPowerProduction, mDefaultFuelClasses, mRequiresSupplementalResource, mSupplementalResourceClass, mSupplementalToPowerRatio, mSupplementalLoadAmount, mFuelLoadAmount, mIsFullBlast, mCanChangePotential, mVariablePowerProductionConstant; nos combustíveis mEnergyValue (MJ por unidade interna; fluidos: 1 m³ = 1000 unidades), mSpentFuelClass, mAmountOfWaste, mBoostPercentage, mBoostDuration. Fórmulas: consumo/min = mPowerProduction * 60 / (mEnergyValue * 1000 se fluido); água m³/min = mSupplementalToPowerRatio * mPowerProduction * 60 / 1000; resíduos/min = mAmountOfWaste * consumo/min. Biomass Burner não é mIsFullBlast (escala com a procura); os outros quatro geradores são mIsFullBlast = true. Alien Power Matrix: mBoostPercentage = 0.2, mBoostDuration = 12.0 s (5/min)."
+  ]
+}
