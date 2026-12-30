@@ -65,6 +65,9 @@ Levantamento de 30/12/2026. **[V]** = confirmado a correr ou a ler o código nes
 
 ## Mergers e zona Iron Ingot (diagnóstico de 30/12/2026)
 
+> Nota: o utilizador não confirmou visualmente este sintoma; o diagnóstico abaixo
+> fica registado, mas não é uma tarefa autorizada sem nova confirmação.
+
 **Reprodução:** em `Desc_ModularFrameHeavy_C` e `Desc_ModularFrameFused_C` a 10/min
 (opções por omissão, vista Realista), abrir o Grafo «Para a direita» e procurar as
 ligações em que o merger de destino fica à esquerda do nó que o alimenta. Medição
@@ -121,6 +124,17 @@ Hoje o plano só soma o consumo (`plan.power` em MW). Os geradores já estão em
    nucleares (ver «Itens sem cadeia automática» em `BUGS.md`).
 5. **Testes:** novos casos para consumo, clock, combustível e ausência de ciclos
    entre a fábrica e os geradores.
+
+## Repositórios para acompanhar (referência)
+
+Se precisarmos de comparar lógica que também usamos (cálculo de produção, redes de
+belts/pipes, layout, etc.), vale a pena rever estes projetos antes de reinventar:
+
+- https://github.com/lostgearstudios/satisfactory-planner
+- Outros repos com lógica semelhante que aparecerem — ir acrescentando aqui.
+
+Só consulta/ideias: não copiar código de licença incompatível nem descarregar de
+`static.satisfactory-calculator.com` (`robots.txt: Disallow: /`).
 
 ## Por onde começar
 
