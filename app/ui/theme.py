@@ -17,22 +17,24 @@ def _palette(bg, panel, card, border, text, muted, accent, **other) -> dict:
 
 DEFAULT = "escuro"
 NAMES = {"escuro": "Escuro", "preto": "Mais escuro", "claro": "Claro", "roxo": "Roxo",
-         "azul": "Azul", "rosa": "Rosa"}
+         "azul": "Azul", "rosa": "Rosa", "rosa_claro": "Rosa claro"}
+_LIGHT = dict(BELT="#1f64b8", PIPE="#137a6f", LOOP="#a85f0c", FULL="#1b8229",
+              PARTIAL="#866800", OUTPUT="#b4530c", GLOW="#14347a", LIGHT=True)
 PALETTES = {
     "escuro": _palette("#262626", "#303030", "#3a3a3a", "#4c4c4c", "#e8e8e8", "#a0a0a0",
                        "#e7944a"),
     "preto": _palette("#111111", "#171717", "#202020", "#343434", "#e8e8e8", "#8f8f8f",
                       "#e7944a"),
     "claro": _palette("#f6f6f4", "#ebebe8", "#ffffff", "#bdbdb6", "#222222", "#5f5f5a",
-                      "#e8944a", BELT="#1f64b8", PIPE="#137a6f", LOOP="#a85f0c",
-                      FULL="#1b8229", PARTIAL="#866800", OUTPUT="#b4530c", GLOW="#14347a",
-                      LIGHT=True),
+                      "#e8944a", **_LIGHT),
     "roxo": _palette("#1f1a2b", "#272136", "#322a46", "#4a3f66", "#ece8f5", "#a89fc0",
                      "#b08af5"),
     "azul": _palette("#131d2a", "#192636", "#213247", "#355070", "#e6eef8", "#93a8c2",
                      "#5aabff"),
     "rosa": _palette("#2a1a24", "#35212e", "#43293a", "#654058", "#f8e9f1", "#c2a0b4",
                      "#f584b8"),
+    "rosa_claro": _palette("#fbe0ec", "#f7cfe0", "#fdeaf3", "#d98fb0", "#32121f", "#71405a",
+                           "#ec6aa6", **_LIGHT),
 }
 BG = PANEL = CARD = BORDER = TEXT = MUTED = ACCENT = ACCENT_TEXT = ""
 BELT = PIPE = LOOP = FULL = PARTIAL = OUTPUT = GLOW = ""
