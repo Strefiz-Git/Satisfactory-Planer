@@ -46,31 +46,38 @@ Fonte atual (fora do projeto): `C:\Users\Strefiz\Downloads\SatisIcon\`
 - `config.json`, `app/paths.py`, `data/`, `scripts/`, `app/ui/icons.py`, `.gitignore`.
 
 
----------------------
+---
 
-Um dia verificar se é possivel gerar blueprints
+## Geração de blueprints (ideia para um dia, por verificar)
 
-Resposta de outra ia - "es, it is possible to generate Satisfactory blueprints programmatically, though the method depends on whether you want to generate the blueprint files externally via code or create automated logic inside the game.
+Verificar se é possível gerar blueprints.
 
-1. External Code Generation (.sbp and .sbpcfg files)
+Notas de uma resposta de outra IA (não confirmadas):
 
-Because Satisfactory stores blueprints as binary files on PC (.sbp for layout data and .sbpcfg for metadata/icons), you can write scripts to generate or modify them outside the game.
-• File Parser Library. The open-source TypeScript/JavaScript library @etothepii/satisfactory-file-parser parses and writes both .sav save files and .sbp/.sbpcfg blueprint files to and from JSON, supporting Satisfactory 1.0, 1.1, and 1.2.
-• How it works. You can export a basic template blueprint from the game, parse it into JSON, use loops and math in your script to duplicate and offset machines, belts, and power lines, and serialize it back into binary .sbp and .sbpcfg files.
-• File location. Generated files must be placed in your save's blueprint folder (on Windows: %LocalAppData%\FactoryGame\Saved\SaveGames\blueprints\<save_name>\), and the game must be reloaded for them to appear in the build menu.
-• Console limitation. This method only works on PC, as console versions bake blueprints directly into save files rather than using standalone directories.
+É possível gerar blueprints do Satisfactory por programação. O método depende de se querem gerar os ficheiros fora do jogo ou criar lógica automática dentro dele.
 
-2. In-Game Programming & Logic
+### 1. Geração externa (ficheiros `.sbp` e `.sbpcfg`)
 
-If by "programming logic" you mean making the factory itself run code or conditional logic rather than generating the blueprint files:
-• FicsIt-Networks (Mod). For actual programming inside Satisfactory, the FicsIt-Networks mod adds programmable computers and networks that you can control using Lua scripts. Note that while it controls factory behavior, it does not natively auto-place blueprints in the world.
-• Vanilla Item Logic. Without mods, players build physical logic gates (AND, OR, inverters) inside blueprints using Smart Splitters, Priority Mergers, and conveyor belts where the presence of an item represents 1 and an empty belt represents 0.
+No PC, os blueprints são ficheiros binários (`.sbp` com o layout, `.sbpcfg` com metadados e ícones), que podem ser gerados ou alterados por scripts fora do jogo.
 
-Key Caveats for Scripted Blueprints
+- **Biblioteca de leitura e escrita:** `@etothepii/satisfactory-file-parser` (TypeScript/JavaScript, open source) converte ficheiros `.sav`, `.sbp` e `.sbpcfg` de e para JSON; suporta Satisfactory 1.0, 1.1 e 1.2.
+- **Como funciona:** exportar do jogo um blueprint base, convertê-lo para JSON, duplicar e deslocar máquinas, belts e cabos de energia com código, e voltar a gravar em `.sbp`/`.sbpcfg`.
+- **Localização (Windows):** `%LocalAppData%\FactoryGame\Saved\SaveGames\blueprints\<nome_do_save>\`. É preciso recarregar o jogo para aparecerem no menu de construção.
+- **Consolas:** este método só funciona no PC; nas consolas os blueprints ficam dentro dos saves.
 
-• Coordinate Math & Connections. Generating buildings via JSON requires accurate 3D coordinates, quaternion rotations, and object reference links for conveyor belts, pipes, and power cables to connect properly rather than just sitting next to each other.
-• Designer Boundaries. Unless you use a mod like Blueprint Designer+ to bypass size limits, the game enforces footprint boundaries (32m, 40m, or 48m cubes depending on the Designer Mk.1–Mk.3) when loading or placing the blueprint.
-If you'd like to explore this further, let me know:
-• Whether you want to generate .sbp files externally (e.g., via TypeScript/Python) or automate logic in-game
-• What specific layout or logic you are trying to build (e.g., manifold arrays, railway spirals, or item sorters)
-I can provide a code structure or setup steps tailored to your goal."
+### 2. Lógica dentro do jogo
+
+Se o objetivo for a própria fábrica executar lógica, e não gerar ficheiros:
+
+- **FicsIt-Networks (mod):** computadores e redes programáveis em Lua. Controla a fábrica, mas não coloca blueprints no mundo.
+- **Sem mods:** portas lógicas (AND, OR, inversores) com Smart Splitters, Priority Mergers e belts, em que a presença de um item vale 1 e a belt vazia vale 0.
+
+### Cuidados com blueprints gerados
+
+- **Coordenadas e ligações:** são precisas coordenadas 3D exatas, rotações em quaterniões e referências entre objetos para belts, pipes e cabos ficarem ligados, e não apenas encostados.
+- **Limites do Designer:** sem mods como o Blueprint Designer+, o jogo limita o tamanho a cubos de 32 m, 40 m ou 48 m (Designer Mk.1 a Mk.3).
+
+### Por decidir
+
+- Gerar ficheiros `.sbp` fora do jogo (TypeScript/Python) ou automatizar lógica dentro do jogo.
+- Que layout ou lógica construir (ex.: manifolds, espirais ferroviárias, separadores de itens).

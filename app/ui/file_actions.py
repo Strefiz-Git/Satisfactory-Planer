@@ -3,9 +3,10 @@ from pathlib import Path
 
 from PySide6.QtWidgets import QFileDialog, QMessageBox
 
-from .. import export_text, importer, paths, projects
+from .. import defaults, export_text, importer, paths, projects
 from ..data_loader import GameData
 from ..settings import Project
+from .defaults_dialog import DefaultsDialog
 
 
 class FileActions:
@@ -25,7 +26,24 @@ class FileActions:
         self.options.set_options(project.options)
 
     def new_project(self):
-        self.load_into_ui(Project())
+        self.load_into_ui(Project(options=defaults.load()))
+        self.from_file = False
+
+    def edit_defaults(self):
+        old = defaults.load()
+        dialog = DefaultsDialog(self.data, old, self)
+        if dialog.exec():
+            self.apply_defaults(old, dialog.options())
+
+    def apply_defaults(self, old, new):
+        try:
+            defaults.save(new)
+        except OSError as error:
+            return self.warn(f"Não foi possível guardar as predefinições: {error}")
+        # um projeto novo com as Options intactas passa a usar os novos valores
+        if not self.from_file and self.options.options() == old:
+            self.options.set_options(new)
+        self.statusBar().showMessage("Predefinições guardadas", 4000)
 
     def open_project(self):
         path, _ = QFileDialog.getOpenFileName(self, "Abrir projeto", str(self._folder()),
@@ -34,6 +52,7 @@ class FileActions:
             return
         try:
             self.load_into_ui(projects.load(path))
+            self.from_file = True
         except (OSError, ValueError, TypeError) as error:
             self.warn(f"Não foi possível abrir o projeto: {error}")
             return
@@ -43,6 +62,7 @@ class FileActions:
     def save_project(self):
         try:
             path = projects.save(self.current_project())
+            self.from_file = True
             self.statusBar().showMessage(f"Guardado em {path}", 4000)
         except OSError as error:
             self.warn(f"Não foi possível guardar: {error}")

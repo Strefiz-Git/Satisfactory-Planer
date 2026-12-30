@@ -1,9 +1,10 @@
 """Guardar e abrir projetos em projects/."""
 import json
 import re
+from dataclasses import asdict
 from pathlib import Path
 
-from . import paths
+from . import defaults, paths
 from .settings import Project
 
 
@@ -20,4 +21,7 @@ def save(project: Project, path: Path | None = None) -> Path:
 
 
 def load(path: Path) -> Project:
-    return Project.from_dict(json.loads(Path(path).read_text(encoding="utf-8")))
+    data = json.loads(Path(path).read_text(encoding="utf-8"))
+    # as opções do projeto sobrepõem os defaults; estes só preenchem o que faltar
+    data["options"] = {**asdict(defaults.load()), **data.get("options", {})}
+    return Project.from_dict(data)

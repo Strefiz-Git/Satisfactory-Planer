@@ -1,6 +1,7 @@
 """Cores e folha de estilos do tema escuro."""
 from functools import lru_cache
 from math import ceil
+from pathlib import Path
 
 BG, PANEL, CARD, BORDER = "#262626", "#303030", "#3a3a3a", "#4c4c4c"
 TEXT, MUTED = "#e8e8e8", "#a0a0a0"
@@ -36,6 +37,8 @@ def item_colours(items) -> dict:
     return {item: readable(ITEM_COLORS[i % len(ITEM_COLORS)]) for i, item in enumerate(sorted(set(items)))}
 
 
+RESOURCES = (Path(__file__).resolve().parent.parent / "resources").as_posix()
+
 STYLE = f"""
 QWidget {{ background: {PANEL}; color: {TEXT}; font-size: 13px; }}
 QMainWindow, QScrollArea, QGraphicsView {{ background: {BG}; border: none; }}
@@ -50,6 +53,16 @@ QPushButton:disabled {{ color: {MUTED}; }}
 QLineEdit, QComboBox, QSpinBox, QListWidget, QTreeWidget, QPlainTextEdit {{
     background: {BG}; border: 1px solid {BORDER}; border-radius: 3px; padding: 4px; }}
 QLineEdit:focus, QComboBox:focus, QSpinBox:focus {{ border-color: {ACCENT}; }}
+QSpinBox {{ padding-right: 24px; }}
+QSpinBox::up-button, QSpinBox::down-button {{
+    subcontrol-origin: border; width: 22px; background: {CARD}; border-left: 1px solid {BORDER}; }}
+QSpinBox::up-button {{ subcontrol-position: top right; border-bottom: 1px solid {BORDER}; }}
+QSpinBox::down-button {{ subcontrol-position: bottom right; }}
+QSpinBox::up-button:hover, QSpinBox::down-button:hover {{ background: {BORDER}; }}
+QSpinBox::up-arrow {{ image: url("{RESOURCES}/arrow-up.png"); width: 10px; height: 6px; }}
+QSpinBox::down-arrow {{ image: url("{RESOURCES}/arrow-down.png"); width: 10px; height: 6px; }}
+QSpinBox::up-arrow:disabled, QSpinBox::up-arrow:off {{ image: url("{RESOURCES}/arrow-up-off.png"); }}
+QSpinBox::down-arrow:disabled, QSpinBox::down-arrow:off {{ image: url("{RESOURCES}/arrow-down-off.png"); }}
 QTabBar::tab {{ background: {BG}; padding: 8px 18px; border: 1px solid {BORDER}; }}
 QTabBar::tab:selected {{ background: {CARD}; border-bottom: 2px solid {ACCENT}; }}
 QToolBar {{ spacing: 6px; padding: 4px; }}

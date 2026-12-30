@@ -19,7 +19,8 @@ def main():
         "--windowed", "--paths", str(ROOT), "--distpath", str(ROOT / "dist"),
         "--workpath", str(ROOT / "build"), "--specpath", str(ROOT / "build"),
         "--icon", str(ROOT / "app" / "resources" / "icon.ico"),
-        "--add-data", f"{ROOT / 'app' / 'resources' / 'icon.png'}{os.pathsep}app/resources"])
+        "--add-data", f"{ROOT / 'app' / 'resources' / 'icon.png'}{os.pathsep}app/resources",
+        "--add-data", f"{ROOT / 'app' / 'resources' / 'arrow-*.png'}{os.pathsep}app/resources"])
     ignore = shutil.ignore_patterns(".cache", "__pycache__", "*.pyc")
     for folder in ("data", "images", "scripts"):
         if (ROOT / folder).is_dir():

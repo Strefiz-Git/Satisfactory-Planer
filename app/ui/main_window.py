@@ -4,7 +4,7 @@ from PySide6.QtGui import QAction
 from PySide6.QtWidgets import (QComboBox, QHBoxLayout, QLineEdit, QMainWindow, QPushButton,
                                QSplitter, QTabWidget, QVBoxLayout, QWidget)
 
-from .. import checklist, planner
+from .. import checklist, defaults, planner
 from ..data_loader import GameData
 from ..settings import Project
 from .checklist_view import ChecklistView
@@ -22,7 +22,8 @@ from .worker import Worker
 class MainWindow(FileActions, QMainWindow):
     def __init__(self, data: GameData):
         super().__init__()
-        self.data, self.project = data, Project()
+        self.data, self.project = data, Project(options=defaults.load())
+        self.from_file = False          # projeto aberto ou guardado em disco
         self.plan = self.checklist = self.worker = None
         self.setWindowTitle("Planeador de fábricas de Satisfactory")
         self.resize(1400, 860)
@@ -38,7 +39,8 @@ class MainWindow(FileActions, QMainWindow):
         bar.setMovable(False)
         for title, slot in (("Novo", self.new_project), ("Abrir", self.open_project),
                             ("Guardar", self.save_project), ("Exportar PNG", self.export_png),
-                            ("Exportar texto", self.export_text)):
+                            ("Exportar texto", self.export_text),
+                            ("Predefinições", self.edit_defaults)):
             action = QAction(title, self)
             action.triggered.connect(slot)
             bar.addAction(action)
@@ -53,6 +55,7 @@ class MainWindow(FileActions, QMainWindow):
         tabs = QTabWidget()
         self.outputs, self.inputs = OutputsTab(self.data), InputsTab(self.data)
         self.options = OptionsTab(self.data)
+        self.options.set_options(self.project.options)
         for widget, title in ((self.outputs, "Outputs"), (self.inputs, "Inputs"),
                               (self.options, "Options")):
             tabs.addTab(widget, title)
