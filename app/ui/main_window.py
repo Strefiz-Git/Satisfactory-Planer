@@ -9,17 +9,17 @@ from ..data_loader import GameData
 from ..settings import Project
 from .checklist_view import ChecklistView
 from .file_actions import FileActions
-from .graph_view import GraphView
+from .graph_view import GraphView, prepare
 from .inputs_tab import InputsTab
 from .options_tab import OptionsTab
 from .outputs_tab import OutputsTab
 from .plant_view import PlantView
+from .render_actions import PROGRESSIVE_FROM, RenderActions
 from .summary_view import SummaryView
 from .widgets import label
-from .worker import Worker
 
 
-class MainWindow(FileActions, QMainWindow):
+class MainWindow(RenderActions, FileActions, QMainWindow):
     def __init__(self, data: GameData):
         super().__init__()
         self.data, self.project = data, Project(options=defaults.load())
@@ -33,6 +33,7 @@ class MainWindow(FileActions, QMainWindow):
         split.addWidget(self._results_panel())
         split.setSizes([430, 970])
         self.setCentralWidget(split)
+        self._setup_render()
 
     def _toolbar(self):
         bar = self.addToolBar("Projeto")
@@ -70,7 +71,7 @@ class MainWindow(FileActions, QMainWindow):
     def _results_panel(self):
         self.summary, self.graph = SummaryView(self.data), GraphView(self.data)
         self.plant, self.steps = PlantView(self.data), ChecklistView()
-        direction = QComboBox()
+        direction = self.direction = QComboBox()
         direction.addItems(["Para a direita", "Para baixo"])
         direction.currentIndexChanged.connect(self._direction)
         self.view = QComboBox()
@@ -100,13 +101,11 @@ class MainWindow(FileActions, QMainWindow):
 
     def _direction(self, index):
         self.graph.downwards = bool(index)
-        if self.plan:
-            self.graph.show_plan(self.plan)
+        self.redraw_graph()
 
     def _view_mode(self, index):
         self.graph.simple = bool(index)
-        if self.plan:
-            self.graph.show_plan(self.plan)
+        self.redraw_graph()
 
     def _floor(self, index):
         if self.plan and index >= 0:
@@ -122,35 +121,29 @@ class MainWindow(FileActions, QMainWindow):
 
     def calculate(self):
         project = Project.from_dict(self.current_project().to_dict())  # cópia para a thread
-        self.button.setEnabled(False)
-        self.statusBar().showMessage("A calcular")
+        self.graph.cancel_build()
+        self.plant.cancel_build()
+        self._busy(True, "A calcular")
+        data, downwards, simple = self.data, self.graph.downwards, self.graph.simple
 
         def task():
-            plan = planner.plan(self.data, project)
-            return plan, checklist.build(self.data, plan, project.options)
+            plan = planner.plan(data, project)
+            return (plan, checklist.build(data, plan, project.options),
+                    prepare(data, plan, downwards, simple))
 
         self._run(task, self._show)
 
-    def _run(self, task, on_done):
-        self.worker = Worker(task, self)
-        self.worker.done.connect(on_done)
-        self.worker.failed.connect(self._failed)
-        self.worker.start()
-
-    def _failed(self, message):
-        self.button.setEnabled(True)
-        self.statusBar().showMessage(message)
-        self.warn(message)
-
     def _show(self, result):
-        self.plan, self.checklist = result
-        self.button.setEnabled(True)
+        self.plan, self.checklist, *prepared = result
+        self._busy(False)
+        large = len(self.plan.network.edges) > PROGRESSIVE_FROM
+        self.graph.progressive = self.plant.progressive = large
         self.summary.show_plan(self.plan, self.checklist)
-        self.graph.show_plan(self.plan)
+        self.graph.show_plan(self.plan, *prepared)
         self.floors.blockSignals(True)
         self.floors.clear()
         self.floors.addItems([f"Andar {i + 1}" for i in range(len(self.checklist.plant.floors))])
         self.floors.blockSignals(False)
         self.plant.show_plant(self.plan, self.checklist.plant, 0)
         self.steps.show_steps(self.checklist, self.project.checked)
-        self.statusBar().showMessage("Plano calculado", 4000)
+        self._drawn()

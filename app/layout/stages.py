@@ -6,6 +6,15 @@ from ..network.model import PIPE_JUNCTION
 DISTRIBUTE, MACHINE, COLLECT = 0, 1, 2
 
 
+def neighbours(net) -> dict:
+    """"back"/"forward" -> nó -> vizinhos (net.incoming percorre tudo de cada vez)."""
+    found = {"back": {}, "forward": {}}
+    for edge in net.edges:
+        found["back"].setdefault(edge.dst, []).append(edge.src)
+        found["forward"].setdefault(edge.src, []).append(edge.dst)
+    return found
+
+
 def recipe_stages(data, groups) -> dict:
     """Etapa de cada receita: 1 quando só usa recursos, depois sempre a seguir."""
     made = {}

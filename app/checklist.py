@@ -16,9 +16,11 @@ class Checklist:
     shards: int = 0
     sloops: int = 0
     plant: object = None
+    seen: Counter = field(default_factory=Counter)   # textos repetidos
 
     def add(self, section: str, text: str) -> None:
-        seen = sum(1 for _, s, t in self.steps if (s, t) == (section, text))
+        seen = self.seen[section, text]
+        self.seen[section, text] += 1
         key = hashlib.sha1(f"{section}|{text}|{seen}".encode()).hexdigest()[:12]
         self.steps.append((key, section, text))
 

@@ -3,6 +3,7 @@ from PySide6.QtCore import Qt, QTimer
 from PySide6.QtGui import QBrush, QColor, QPainterPath, QPen
 
 from ..layout import chain
+from ..layout.spatial import Grid
 
 DIM_LINK, DIM_CARD = 0.15, 0.35   # fora da cadeia; os cartões mantêm algum contexto
 THICK, LIFTED = 1.8, 0.1          # traço destacado: mais grosso e acima dos outros
@@ -12,6 +13,7 @@ WIDTH = 4                # traço pontilhado; o padrão do Qt mede-se nesta unid
 PATTERN = [0.01, 3]
 GLOW = "#cfe0ff"
 BALL, SPACING = 3.5, 44
+MAX_BALLS = 600          # em cadeias enormes, o resto fica só com o tracejado
 TOLERANCE = 7            # píxeis de ecrã à volta de um traço
 
 
@@ -36,6 +38,7 @@ class Hover:
         self.cards, self.labels = [], []  # (retângulo, chave)
         self.target, self.phase = None, 0.0
         self.overlay, self.balls, self.routes = [], [], []
+        self.covers = None               # Grid de cartões e etiquetas, feito quando preciso
 
     def network(self, links, junctions) -> None:
         self.links, self.junctions = list(links), set(junctions)
@@ -130,8 +133,9 @@ class Hover:
 
     def _balls(self, points, colour) -> None:
         length = sum(abs(c - a) + abs(d - b) for (a, b), (c, d) in zip(points, points[1:]))
+        room = MAX_BALLS - sum(len(found) for found, _ in self.balls)
         group = []
-        for _ in range(int(length // SPACING) + 1):
+        for _ in range(max(0, min(room, int(length // SPACING) + 1))):
             ball = self.view.scene().addEllipse(-BALL, -BALL, 2 * BALL, 2 * BALL,
                                                 QPen(QColor(GLOW), 1), QBrush(QColor(colour)))
             ball.setZValue(-0.6)
@@ -145,13 +149,13 @@ class Hover:
             pen = item.pen()
             pen.setDashOffset(-self.phase / WIDTH)   # negativo: avança da origem para o destino
             item.setPen(pen)
-        covers = [rect for rect, _ in self.cards + self.labels]
+        if self.covers is None:
+            self.covers = Grid(rect for rect, _ in self.cards + self.labels)
         for group, points in self.balls:
             for i, ball in enumerate(group):
                 spot = chain.along(points, self.phase % SPACING + i * SPACING)
-                visible = spot is not None and not any(
-                    x - BALL < spot[0] < x + w + BALL and y - BALL < spot[1] < y + h + BALL
-                    for x, y, w, h in covers)
+                visible = spot is not None and not self.covers.hits(
+                    (spot[0] - BALL, spot[1] - BALL, 2 * BALL, 2 * BALL))
                 ball.setVisible(visible)
                 if visible:
                     ball.setPos(*spot)

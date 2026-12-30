@@ -9,6 +9,7 @@ from bisect import bisect_left, bisect_right
 from dataclasses import dataclass
 
 from .lanes import assign_lanes
+from .spatial import Intervals, Ranges, nearest_free
 
 MARGIN = 4          # folga lateral livre, em metros
 SHAFT = 1.5         # distância entre colunas de lifts
@@ -27,8 +28,8 @@ class Routing:
     width: float
 
 
-def _free(x, taken) -> bool:
-    return all(abs(x - other) >= SPACE for other in taken)
+def _keep_away(taken, x, space=SPACE) -> None:
+    taken.add(x - space, x + space)
 
 
 def _ports(net, where, pieces, aim) -> tuple:
@@ -41,7 +42,7 @@ def _ports(net, where, pieces, aim) -> tuple:
     for (node, side), edges in sorted(table.items(), key=lambda t: (t[0][1] == "in", t[0][0])):
         x, w, _ = pieces[node]
         floor, row = where[node]
-        taken = used.setdefault((floor, row + (side == "out")), [])
+        taken = used.setdefault((floor, row + (side == "out")), Intervals())
         edges.sort(key=lambda k: aim(k, side))
         for i, k in enumerate(edges):
             ideal = x + w * (i + 1) / (len(edges) + 1)
@@ -53,41 +54,51 @@ def _ports(net, where, pieces, aim) -> tuple:
                 continue
             shifts = [0] + [s * d * 0.25 for d in range(1, int(4 * w)) for s in (1, -1)]
             found = next((ideal + s for s in shifts
-                          if x + 0.4 <= ideal + s <= x + w - 0.4 and _free(ideal + s, taken)),
+                          if x + 0.4 <= ideal + s <= x + w - 0.4 and not taken.hit(ideal + s)),
                          ideal)
             xs[k, side] = found
-            taken.append(found)
+            _keep_away(taken, found)
     return xs, used
 
 
-def _column(ideal, spans, taken, space=SPACE) -> float:
+def _column(ideal, sets) -> float:
     """x o mais perto possível de `ideal`, fora das peças e dos outros verticais."""
-    ideal, offset = round(ideal * 2) / 2, 0.0
-    while True:
-        for x in (ideal - offset, ideal + offset):
-            if (all(abs(x - other) >= space for other in taken)
-                    and not any(a - CLEAR < x < b + CLEAR for a, b in spans)):
-                return x
-        offset += 0.5
+    return nearest_free(round(ideal * 2) / 2, sets, 0.5)
 
 
-def _lifts(net, where, pieces, blocked, used) -> dict:
+def _blocked(lines) -> list:
+    """Por fila, o que as peças ocupam em x."""
+    result = []
+    for line in lines:
+        spans = Intervals()
+        for _, x, w, _ in line:
+            spans.add(x - CLEAR, x + w + CLEAR)
+        result.append(spans)
+    return result
+
+
+def _lifts(net, where, pieces, blocked, shafts) -> dict:
     """Coluna de cada lift: sem peças em nenhum dos andares que atravessa."""
-    chosen, done = {}, []
+    chosen = {}
+    done = [Intervals() for _ in blocked]         # lifts já colocados, por andar
+    solid = []                                    # peças de todas as filas, por andar
+    for rows in blocked:
+        spans = Intervals()
+        for row in rows:
+            for a, b in zip(row.starts, row.ends):
+                spans.add(a, b)
+        solid.append(spans)
     for k, edge in enumerate(net.edges):
         low, high = sorted((where[edge.src][0], where[edge.dst][0]))
         if low == high:
             continue
         floors = range(low, high + 1)
-        spans = [span for f in floors for row in blocked[f] for span in row]
-        taken = [x for x, a, b in done if a <= high and low <= b]
         ideal = sum(pieces[n][0] + pieces[n][1] / 2 for n in (edge.src, edge.dst)) / 2
-        x = _column(ideal, spans, taken, SHAFT)
+        x = _column(ideal, [s for f in floors for s in (solid[f], done[f])])
         chosen[k] = x
-        done.append((x, low, high))
         for f in floors:
-            for c in range(len(blocked[f]) + 1):
-                used.setdefault((f, c), []).append(x)
+            _keep_away(done[f], x, SHAFT)
+            _keep_away(shafts[f], x)              # conta em todos os corredores do andar
     return chosen
 
 
@@ -115,9 +126,18 @@ def route(net, floors, width) -> Routing:
         return pieces[other][0] + pieces[other][1] / 2
 
     ports, used = _ports(net, where, pieces, aim)
-    blocked = [[[(pieces[p[0]][0], pieces[p[0]][0] + pieces[p[0]][1]) for p in line]
-                for line in lines] for lines in floors]
-    shaft_x = _lifts(net, where, pieces, blocked, used)
+    blocked = [_blocked(lines) for lines in floors]
+    shafts = [Intervals() for _ in floors]        # colunas de lifts, por andar
+    shaft_x = _lifts(net, where, pieces, blocked, shafts)
+    spans_of = [Ranges(len(lines)) for lines in floors]        # peças, por fila
+    used_of = [Ranges(len(lines) + 1) for lines in floors]     # verticais, por corredor
+    for f, rows in enumerate(blocked):
+        for r, row in enumerate(rows):
+            for a, b in zip(row.starts, row.ends):
+                spans_of[f].add(r, a, b)
+    for (f, c), taken in used.items():
+        for a, b in zip(taken.starts, taken.ends):
+            used_of[f].add(c, a, b)
 
     # 1.º passo: x de cada troço vertical e os troços horizontais de cada corredor
     corridors, plans = {}, {}
@@ -140,12 +160,10 @@ def route(net, floors, width) -> Routing:
             plans[k] = (f1, f2, x1, None, x2, out, into)
         else:
             low, high = sorted((out, into))
-            spans = [span for row in range(low, high) for span in blocked[f1][row]]
-            corridors_crossed = [(f1, c) for c in range(low, high + 1)]
-            xv = _column((x1 + x2) / 2, spans,
-                         [x for c in corridors_crossed for x in used.get(c, [])])
-            for c in corridors_crossed:
-                used.setdefault(c, []).append(xv)
+            xv = _column((x1 + x2) / 2, spans_of[f1].sets(low, high - 1)
+                         + used_of[f1].sets(low, high) + [shafts[f1]])
+            for c in range(low, high + 1):
+                used_of[f1].add(c, xv - SPACE, xv + SPACE)
             down = out < into
             span(f1, out, x1 if down else xv, xv if down else x1, (k, "a"))
             span(f1, into, xv if down else x2, x2 if down else xv, (k, "b"))

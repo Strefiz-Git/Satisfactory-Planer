@@ -1,11 +1,8 @@
 """Onde pôr a seta de sentido de cada ligação, sem tapar cartões nem etiquetas."""
+from .spatial import Grid
+
 
 SIZE = 8                  # comprimento e largura da seta
-
-
-def _overlaps(a, b) -> bool:
-    return (a[0] < b[0] + b[2] and b[0] < a[0] + a[2]
-            and a[1] < b[1] + b[3] and b[1] < a[1] + a[3])
 
 
 def triangle(tip: tuple, direction: tuple, size: float) -> list:
@@ -38,17 +35,17 @@ def _candidates(path: list, size: float):
 
 def place(paths: list, obstacles: list) -> list:
     """Um triângulo por caminho (ou None), fora dos obstáculos e das outras setas."""
-    taken, result = list(obstacles), []
+    taken, result = Grid(obstacles), []
     for path in paths:
         found = None
         for size in (SIZE, SIZE * 0.7):
             for tip, direction in _candidates(path, size):
                 shape = triangle(tip, direction, size)
-                if not any(_overlaps(_bounds(shape), r) for r in taken):
+                if not taken.hits(_bounds(shape)):
                     found = shape
                     break
             if found:
-                taken.append(_bounds(found))
+                taken.add(_bounds(found))
                 break
         result.append(found)
     return result

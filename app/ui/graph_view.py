@@ -1,4 +1,6 @@
 """Grafo da rede: vista realista ou simples, com o /min em cada belt."""
+from collections import Counter
+
 from .. import formatting
 from ..layout import arrows
 from ..layout.graph_layout import layout
@@ -10,6 +12,24 @@ from .icons import junction_icon, pixmap
 
 
 ICON = 36      # ícone dos cartões de máquina, entrada e armazém
+BATCH = 20     # ligações ou cartões desenhados entre cedências
+# Acima destas ligações o desenho realista deixa de ser útil e demora demasiado.
+REALISTIC_LIMIT = 6000
+
+
+def too_big(plan) -> bool:
+    return len(plan.network.edges) > REALISTIC_LIMIT
+
+
+def prepare(data, plan, downwards=False, simple=False) -> tuple:
+    """(grafo, setas): a parte pesada, sem Qt, que pode correr fora da interface."""
+    graph = layout(data, plan, downwards, simple or too_big(plan))
+    obstacles = [(x - w / 2, y - h / 2, w, h) for x, y, w, h in
+                 map(graph.card_box, graph.cards.values())]
+    obstacles += [graph.label_box(link) for link in graph.links]
+    obstacles += [(x - 7, y - 7, 14, 14) for link in graph.links
+                  for x, y in (graph.points(link)[0], graph.points(link)[-1])]
+    return graph, arrows.place([graph.points(link) for link in graph.links], obstacles)
 
 
 class GraphView(Canvas):
@@ -18,20 +38,18 @@ class GraphView(Canvas):
         self.data, self.plan = data, None
         self.downwards, self.simple = False, False
 
-    def show_plan(self, plan):
+    def show_plan(self, plan, prepared=None):
+        self.cancel_build()
         self.plan = plan
-        scene = self.scene()
         self.hover.reset()
-        scene.clear()
-        graph = layout(self.data, plan, self.downwards, self.simple)
+        self.scene().clear()
+        self.build(self._draw(plan, *(prepared or prepare(
+            self.data, plan, self.downwards, self.simple))))
+
+    def _draw(self, plan, graph, heads):
+        scene = self.scene()
         colours = theme.item_colours([e.item for e in plan.network.edges]
                                      + [link.item for link in graph.links])
-        obstacles = [(x - w / 2, y - h / 2, w, h) for x, y, w, h in
-                     map(graph.card_box, graph.cards.values())]
-        obstacles += [graph.label_box(link) for link in graph.links]
-        obstacles += [(x - 7, y - 7, 14, 14) for link in graph.links
-                      for x, y in (graph.points(link)[0], graph.points(link)[-1])]
-        heads = arrows.place([graph.points(link) for link in graph.links], obstacles)
         self.hover.network([(link.src, link.dst, link.item) for link in graph.links],
                            [c.id for c in graph.cards.values() if c.kind in JUNCTIONS])
         rates = {}                      # splitters simples com saídas diferentes
@@ -39,13 +57,22 @@ class GraphView(Canvas):
             if graph.cards[link.src].kind == "splitter":
                 rates.setdefault(link.src, []).append(link.rate)
         self.uneven = {k for k, r in rates.items() if max(r) - min(r) > 1e-6}
+        self.degree = Counter(end for link in graph.links for end in {link.src, link.dst})
+        total = len(graph.links) + len(graph.cards)
         for index, (link, head) in enumerate(zip(graph.links, heads)):
             self._edge(graph, index, link, colours[link.item])
             if head:
                 self.hover.add("link", index, draw.arrow(scene, head, colours[link.item]))
-        for card in graph.cards.values():
+            if not index % BATCH:
+                yield 100 * index // total
+        for index, card in enumerate(graph.cards.values()):
             self._card(graph, card)
+            if not index % BATCH:
+                yield 100 * (len(graph.links) + index) // total
         notes = []
+        if too_big(plan) and not self.simple:
+            notes.append(f"Vista Simples: {len(plan.network.edges)} ligações passam o limite "
+                         f"de {REALISTIC_LIMIT} do desenho Realista")
         if any(link.loop for link in graph.links):
             notes.append("Tracejado: realimentação")
         if self.uneven:
@@ -116,7 +143,7 @@ class GraphView(Canvas):
         self.hover.card(card.id, (x, y, w, h))
         self.hover.add("card", card.id, shape)
         if card.kind in JUNCTIONS:
-            count = sum(card.id in (link.src, link.dst) for link in graph.links)
+            count = self.degree[card.id]
             name = junction_icon(card.kind, count, card.title == "Smart")
             words = card.title.split() if card.kind == "pipe_junction" else []
             size = 26 if words else int(min(w, h)) - 4

@@ -1,4 +1,6 @@
 """Planta 2D: um andar de cada vez, à escala, sobre a grelha de foundations."""
+from collections import Counter
+
 from .. import formatting, rules
 from ..layout import arrows
 from ..layout.routing import floor_paths
@@ -12,6 +14,7 @@ from .legend import legend
 SCALE = 9      # píxeis por metro
 LIFT = 5       # meio lado da marca de um lift
 ICON_MAX = 176
+BATCH = 20     # troços ou peças desenhados entre cedências
 
 
 class PlantView(Canvas):
@@ -20,10 +23,15 @@ class PlantView(Canvas):
         self.data, self.plan, self.plant, self.floor = data, None, None, 0
 
     def show_plant(self, plan, plant, floor=0):
+        self.cancel_build()
         self.plan, self.plant, self.floor = plan, plant, floor
-        scene, net = self.scene(), plan.network
         self.hover.reset()
-        scene.clear()
+        self.scene().clear()
+        self.build(self._draw(plan, plant, floor))
+
+    def _draw(self, plan, plant, floor):
+        scene, net = self.scene(), plan.network
+        self.degree = Counter(end for e in net.edges for end in (e.src, e.dst))
         self.hover.network([(e.src, e.dst, e.item) for e in net.edges],
                            [k for k, n in net.nodes.items() if n.kind in JUNCTIONS])
         wide, deep = plant.floors[floor]
@@ -40,7 +48,12 @@ class PlantView(Canvas):
         ends = [path[-1 if end == "partida" else 0]
                 for (belt, _, end), path in zip(shown, paths) if belt.lift]
         obstacles += [(x - LIFT, y - LIFT, 2 * LIFT, 2 * LIFT) for x, y in ends]
-        for (belt, _, end), path, head in zip(shown, paths, arrows.place(paths, obstacles)):
+        total = len(shown) + len(plant.pieces)
+        yield 0
+        heads = arrows.place(paths, obstacles)
+        for index, ((belt, _, end), path, head) in enumerate(zip(shown, paths, heads)):
+            if not index % BATCH:
+                yield 100 * index // total
             self._belt(belt, end, path, colours[net.edges[belt.edge].item])
             if head:
                 self.hover.add("link", belt.edge,
@@ -51,7 +64,9 @@ class PlantView(Canvas):
                 x, y = (v * SCALE for v in belt.points[-1])
                 self._lift(belt.edge, x, y, colours[net.edges[belt.edge].item], "",
                            f"Lift de passagem: andar {belt.floor + 1} para {belt.floor + belt.lift + 1}")
-        for key, piece in plant.pieces.items():
+        for index, (key, piece) in enumerate(plant.pieces.items()):
+            if not index % BATCH:
+                yield 100 * (len(shown) + index) // total
             if piece.floor == floor:
                 self._piece(net.nodes[key], piece)
         draw.text(scene, f"Andar {floor + 1}", wide * side / 2, -16, 16, bold=True)
@@ -120,7 +135,7 @@ class PlantView(Canvas):
         if node.building:
             name = node.building
         elif node.kind in ("splitter", "merger", "pipe_junction"):
-            count = len(self.plan.network.incoming(node.id)) + len(self.plan.network.outgoing(node.id))
+            count = self.degree[node.id]
             name = junction_icon(node.kind, count, node.smart)
             shape.setToolTip(junction_name(node.kind, node.smart))
         else:

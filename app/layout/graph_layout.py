@@ -12,7 +12,8 @@ from math import ceil
 from .. import formatting
 from ..network.model import JUNCTIONS, PIPE_JUNCTION
 from . import graph_routing as routing
-from .stages import COLLECT, DISTRIBUTE, MACHINE, recipe_stages, rows
+from .stages import (COLLECT, DISTRIBUTE, MACHINE, neighbours, recipe_stages,
+                     rows)
 
 CARD = (130, 92)          # (largura, altura) no ecrã, iguais nas duas direções
 JUNCTION = (46, 46)       # quadrado: mesmo tamanho no eixo do fluxo e no transversal
@@ -113,7 +114,7 @@ def _group_key(node) -> object:
     return node.recipe if node.kind == "machine" else (node.kind, node.item)
 
 
-def _nearest_machine(net, start: int, direction: str, junctions: set) -> int:
+def _nearest_machine(net, start: int, near: dict, junctions: set) -> int:
     """Junção -> máquina/entrada/saída mais próxima no mesmo ramo."""
     seen = {start}
     queue = deque([start])
@@ -122,9 +123,7 @@ def _nearest_machine(net, start: int, direction: str, junctions: set) -> int:
         node = net.nodes[key]
         if node.kind not in junctions:
             return key
-        edges = net.incoming(key) if direction == "back" else net.outgoing(key)
-        for edge in edges:
-            other = edge.src if direction == "back" else edge.dst
+        for other in near.get(key, ()):
             if other not in seen:
                 seen.add(other)
                 queue.append(other)
@@ -135,7 +134,7 @@ def _realistic_cards(data, plan, downwards) -> tuple:
     step = STEP_DOWN if downwards else STEP
     across = 0 if downwards else 1                # medida transversal ao fluxo
     net, where = plan.network, rows(data, plan)
-    junctions = set(JUNCTIONS)
+    junctions, near = set(JUNCTIONS), neighbours(net)
     bundle_of, targets = {}, {}
     for key, (stage, line) in where.items():
         node = net.nodes[key]
@@ -143,7 +142,7 @@ def _realistic_cards(data, plan, downwards) -> tuple:
             bundle_of[key] = (stage, _group_key(node))
         else:
             direction = "back" if line == COLLECT else "forward"
-            target = _nearest_machine(net, key, direction, junctions)
+            target = _nearest_machine(net, key, near[direction], junctions)
             targets[key] = target
             group = _group_key(net.nodes[target]) if target is not None else ("junção", line)
             bundle_of[key] = (where[target][0] if target is not None else stage, group)

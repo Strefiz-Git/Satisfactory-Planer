@@ -76,6 +76,8 @@ class FileActions:
         if not self.plan:
             return self.warn("Calcula o plano primeiro.")
         view = self.plant if self.results.currentIndex() == 2 else self.graph
+        if view.building:
+            return self.warn("Espera que o desenho acabe.")
         path = self._ask_save("Exportar PNG", "png")
         if path and not view.export_png(path):
             self.warn("Não foi possível exportar a imagem.")
