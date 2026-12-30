@@ -133,3 +133,29 @@ T = {
     "Não foi possível apagar o tema: {error}": ("Could not delete the theme: {error}", "No se pudo eliminar el tema: {error}"),
     "Não foi possível abrir a pasta: {error}": ("Could not open the folder: {error}", "No se pudo abrir la carpeta: {error}"),
 }
+
+# modo Energia
+T.update({
+    '  Modo ': ('  Mode ', '  Modo '),
+    'Produtos': ('Products', 'Productos'),
+    'Energia': ('Power', 'Energía'),
+    'O modo não ficou guardado: {error}': ('The mode was not saved: {error}', 'El modo no se guardó: {error}'),
+    'Gerador desconhecido: {name}': ('Unknown generator: {name}', 'Generador desconocido: {name}'),
+    'O número de geradores não pode ser negativo': ('The number of generators cannot be negative', 'El número de generadores no puede ser negativo'),
+    'O geotérmico não aceita overclock': ('Geothermal cannot be overclocked', 'El geotérmico no admite overclock'),
+    'O clock tem de estar entre 1% e 250%': ('Clock must be between 1% and 250%', 'El clock debe estar entre 1% y 250%'),
+    'Combustível não aceite: {name}': ('Fuel not accepted: {name}', 'Combustible no aceptado: {name}'),
+    'Gerador': ('Generator', 'Generador'),
+    'Combustível': ('Fuel', 'Combustible'),
+    'Quantidade': ('Quantity', 'Cantidad'),
+    'Clock': ('Clock', 'Clock'),
+    'Pureza do géiser': ('Geyser purity', 'Pureza del géiser'),
+    'Augmenters sem combustível': ('Unfuelled Augmenters', 'Augmenters sin combustible'),
+    'Augmenters com combustível': ('Fuelled Augmenters', 'Augmenters con combustible'),
+    'Produção dos geradores: {n} MW': ('Generator output: {n} MW', 'Producción de los generadores: {n} MW'),
+    'Produção na rede: {n} MW': ('Grid output: {n} MW', 'Producción en la red: {n} MW'),
+    'Consumo': ('Consumption', 'Consumo'),
+    'Resíduos': ('Waste', 'Residuos'),
+    'Power shards: {n}': ('Power Shards: {n}', 'Esquirlas de energía: {n}'),
+    'Valores máximos, com o gerador a plena carga.': ('Maximum values, with the generator at full load.', 'Valores máximos, con el generador a plena carga.'),
+})

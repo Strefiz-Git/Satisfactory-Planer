@@ -2,14 +2,16 @@
 from PySide6.QtCore import Qt
 from PySide6.QtGui import QAction
 from PySide6.QtWidgets import (QComboBox, QHBoxLayout, QLineEdit, QMainWindow, QPushButton,
-                               QSplitter, QTabWidget, QVBoxLayout, QWidget)
+                               QSplitter, QStackedWidget, QTabWidget,
+                               QVBoxLayout, QWidget)
 
-from .. import checklist, defaults, planner, validation
+from .. import appearance, checklist, defaults, planner, validation
 from ..data_loader import GameData
 from ..i18n import tr
 from ..settings import Project
 from .checklist_view import ChecklistView
 from .data_actions import DataActions
+from .energy_panel import EnergyPanel
 from .file_actions import FileActions
 from .graph_view import GraphView, prepare
 from .inputs_tab import InputsTab
@@ -37,13 +39,18 @@ class MainWindow(RenderActions, FileActions, DataActions, ThemeActions, Unsaved,
         split.addWidget(self._config_panel())
         split.addWidget(self._results_panel())
         split.setSizes([430, 970])
-        self.setCentralWidget(split)
+        self.pages = QStackedWidget()
+        self.pages.addWidget(split)
+        self.pages.addWidget(EnergyPanel(data))
+        self.setCentralWidget(self.pages)
         self._setup_render()
         self.mark_saved()
+        self._apply_mode()
 
     def _toolbar(self):
         bar = self.addToolBar(tr("Projeto"))
         bar.setMovable(False)
+        self.project_actions = []
         for title, slot in (("Novo", self.new_project), ("Abrir", self.open_project),
                             ("Guardar", self.save_project), ("Exportar PNG", self.export_png),
                             ("Exportar texto", self.export_text),
@@ -51,6 +58,7 @@ class MainWindow(RenderActions, FileActions, DataActions, ThemeActions, Unsaved,
             action = QAction(tr(title), self)
             action.triggered.connect(slot)
             bar.addAction(action)
+            self.project_actions.append(action)
         self.name = QLineEdit(self.project.name)
         self.name.setMaximumWidth(280)
         bar.addWidget(label(tr("  Nome ")))
@@ -60,6 +68,27 @@ class MainWindow(RenderActions, FileActions, DataActions, ThemeActions, Unsaved,
         bar.addWidget(self._theme_button())
         bar.addWidget(label(tr("  Língua ")))
         bar.addWidget(self._language_box())
+        bar.addWidget(label(tr("  Modo ")))
+        self.mode = QComboBox()
+        for code, title in zip(appearance.MODES, (tr("Produtos"), tr("Energia"))):
+            self.mode.addItem(title, code)
+        self.mode.setCurrentIndex(self.mode.findData(appearance.load_mode()))
+        self.mode.currentIndexChanged.connect(self._change_mode)
+        bar.addWidget(self.mode)
+
+    def _change_mode(self, _):
+        self._apply_mode()
+        try:
+            appearance.save_mode(self.mode.currentData())
+        except OSError as error:
+            self.warn(tr("O modo não ficou guardado: {error}", error=error))
+
+    def _apply_mode(self):
+        """Só uma página fica ativa; as ações de projeto são do modo Produtos."""
+        products = self.mode.currentData() == "products"
+        self.pages.setCurrentIndex(0 if products else 1)
+        for item in [*self.project_actions, self.name]:
+            item.setEnabled(products)
 
     def _config_panel(self):
         panel = QWidget()

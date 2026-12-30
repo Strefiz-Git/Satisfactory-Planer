@@ -3,6 +3,8 @@ from . import paths
 
 KEY = "theme"
 LANGUAGE_KEY = "language"
+MODE_KEY = "mode"
+MODES = ("products", "energy")
 
 
 def load() -> str | None:
@@ -27,3 +29,12 @@ def _write(key: str, value: str) -> None:
     config = paths.load_config()
     config[key] = value
     paths.save_config(config)
+
+
+def load_mode() -> str:
+    saved = paths.load_config().get(MODE_KEY)
+    return saved if saved in MODES else MODES[0]
+
+
+def save_mode(mode: str) -> None:
+    _write(MODE_KEY, mode)

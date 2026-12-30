@@ -7,6 +7,8 @@ from fractions import Fraction
 from functools import lru_cache
 from pathlib import Path
 
+from .i18n import tr
+
 DATA_FILE = Path(__file__).parent / "resources" / "energy_data.json"
 GEOTHERMAL = "Build_GeneratorGeoThermal_C"
 WATER = "Desc_Water_C"
@@ -33,19 +35,19 @@ def calculate(generator: str, fuel: str | None = None, count: int = 1,
               clock: float = 100, purity: str = "normal") -> EnergyResult:
     spec = load()["generators"].get(generator)
     if spec is None:
-        raise ValueError(f"Gerador desconhecido: {generator}")
+        raise ValueError(tr("Gerador desconhecido: {name}", name=generator))
     if count < 0:
-        raise ValueError("O número de geradores não pode ser negativo")
+        raise ValueError(tr("O número de geradores não pode ser negativo"))
     if generator == GEOTHERMAL:
         if clock != 100:
-            raise ValueError("O geotérmico não aceita overclock")
+            raise ValueError(tr("O geotérmico não aceita overclock"))
         average = exact(spec["power_mw"][purity]["average"])
         return EnergyResult(average * count, {}, {})
     if not 1 <= clock <= spec["max_clock_percent"]:
-        raise ValueError("O clock tem de estar entre 1% e 250%")
+        raise ValueError(tr("O clock tem de estar entre 1% e 250%"))
     row = next((f for f in spec["fuels"] if f["item"] == fuel), None)
     if row is None:
-        raise ValueError(f"Combustível não aceite: {fuel}")
+        raise ValueError(tr("Combustível não aceite: {name}", name=fuel))
     factor = Fraction(str(round(clock, 4))) / 100 * count
     inputs = {fuel: exact(row["fuel_per_min"]) * factor}
     if row["water_m3_per_min"]:
