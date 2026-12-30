@@ -45,7 +45,7 @@ class InputsTab(QWidget):
             grid.addWidget(image, 0, 0, 2, 1)
             resource = combo(resources, node.resource)
             purity = combo([(tr(v), k) for k, v in rules.PURITY_LABEL.items()], node.purity)
-            miner = combo([(f"Miner Mk{m}", m) for m in (1, 2, 3)], node.miner)
+            miner = combo([(tr("Miner Mk{m}", m=m), m) for m in (1, 2, 3)], node.miner)
             clock = checked(QLineEdit(node.clock), clock_problem,
                             tr("Clock do extrator, de 1 a 250 %"))
             for box_widget, field in ((resource, "resource"), (purity, "purity"), (miner, "miner")):

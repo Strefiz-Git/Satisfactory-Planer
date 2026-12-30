@@ -35,6 +35,9 @@
   do conveyor lift nem a altura mínima em jogo. Planos com muitos andares (ex.:
   Packaged Ionized Fuel) ficam com troços horizontais longos e muitos cruzamentos.
 - Planta e grafo: em redes grandes há etiquetas e linhas sobrepostas.
+- Grafo (Heavy/Fused): algumas ligações entre mergers/splitters entram pelo lado
+  oposto ao fluxo por causa da ordem das colunas no layout, não da rede. Causa,
+  medições e opções em `ROADMAP.md` («Mergers e zona Iron Ingot»).
 - O .exe tem de ser gerado no Windows (`python app/build.py`); não foi testado aqui.
 
 # Itens sem cadeia automática

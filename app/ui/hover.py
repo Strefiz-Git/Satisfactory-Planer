@@ -2,6 +2,7 @@
 from PySide6.QtCore import Qt, QTimer
 from PySide6.QtGui import QBrush, QColor, QPainterPath, QPen
 
+from ..i18n import tr
 from ..layout import chain
 from ..layout.spatial import Grid
 from . import theme
@@ -163,7 +164,7 @@ class Hover:
 
 def junction_name(kind, smart=False) -> str:
     if kind == "pipe_junction":
-        return "Pipeline Junction"
+        return tr("Pipeline Junction")
     if kind == "merger":
-        return "Merger"
-    return "Smart Splitter" if smart else "Splitter"
+        return tr("Merger")
+    return tr("Smart Splitter") if smart else tr("Splitter")

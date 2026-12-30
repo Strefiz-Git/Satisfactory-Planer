@@ -22,7 +22,7 @@ Lista completa e prioridades em `ROADMAP.md`.
 - [x] Acrescentar mais temas à app (além do tema atual por defeito): um mais escuro, um claro, um roxo, um azul e um rosa. Manter o tema atual como default.
 - [x] Suporte a línguas (i18n): PT-PT, EN-US e Espanhol; seletor na barra, guardado em `config.json`, aplica-se ao reabrir. Textos em `app/locales/`.
 - [x] i18n: `README_dist` também em inglês e espanhol. A saída técnica de `scripts/satisfactory_data.py` fica em português (só aparece como detalhe de um erro de importação, que já tem título traduzido).
-- [ ] i18n, por rever: em espanhol, os nomes do jogo (Splitter, Merger, Smart Splitter, Pipeline Junction, Power Shard, Somersloop, Foundation, belt, pipe, lift, Miner, Pressurizer) ficaram em inglês; confirmar na wiki oficial antes de traduzir. Fonte mais segura: o `es-ES.json` de `CommunityResources/Docs` da instalação do jogo, se existir (a wiki em espanhol não chegou para confirmar).
+- [x] i18n: nomes do jogo em espanhol confirmados em `linguas/es-ES.json` (Divisor de cinta transportadora, Unión de cintas transportadoras, Divisor inteligente, Unión de tuberías, Esquirla de energía, Somertoc, Cimientos, Cinta transportadora, Tubería, Cinta elevadora, Taladro, Presurizador de pozo de recursos, Disco duro, velocidad de reloj, hitos). Aplicados à UI, ajudas, mensagens e `README_dist.es.md`.
 - [x] Editor de temas personalizados (ficheiros `.json` em `themes/`).
 
 ---

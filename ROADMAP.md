@@ -11,8 +11,8 @@ Levantamento de 30/12/2026. **[V]** = confirmado a correr ou a ler o código nes
 - Aviso «Ainda não desbloqueado» em belts, pipes e Smart Splitter. [V]
 - Saltos nos cruzamentos, no Grafo e na Planta. [V]
 - Temas (escuro por defeito e variantes) e editor de temas personalizados (`themes/*.json`). [V]
-- i18n PT-PT, EN-US e Español, guardado em `config.json`, com `README_dist` nas três línguas.
-  Falta rever os nomes do jogo em espanhol (ver `TODO.md`). [V]
+- i18n PT-PT, EN-US e Español, guardado em `config.json`, com `README_dist` nas três línguas
+  e nomes do jogo em espanhol confirmados em `linguas/es-ES.json`. [V]
 
 ## P0 — Não perder trabalho
 
@@ -34,8 +34,9 @@ Levantamento de 30/12/2026. **[V]** = confirmado a correr ou a ler o código nes
 
 - [x] Planta: limite de andares (incluindo 1 andar). [V]
 - [x] Planta: limite de largura e comprimento, com erro claro se não couber. [V]
-- [ ] Planta: zona Iron Ingot confusa. Ligar mergers em cadeia muda a rede: decidir antes. [R]
-- [ ] Grafo: mergers ligados pelo lado errado (1 no Heavy, 2 no Fused). [R]
+- [ ] Planta: zona Iron Ingot confusa. Causa e opções em «Mergers e zona Iron Ingot». [R]
+- [ ] Grafo: mergers ligados pelo lado errado (1 no Heavy, 2 no Fused). Causa, reprodução
+      e opções em «Mergers e zona Iron Ingot». [R]
 - [ ] Grafo: no Heavy, cerca de 5 % dos cruzamentos sem salto por falta de espaço. [V]
 - [ ] Redes muito grandes: o layout melhorou (Heavy 0,6 s; Turbo Motor 4 s), mas falta medir
       o desenho completo e os itens com mais de 5000 ligações. [V]
@@ -61,6 +62,65 @@ Levantamento de 30/12/2026. **[V]** = confirmado a correr ou a ler o código nes
 
 - [ ] `BUGS.md`: notas sobre dados e limites por reconfirmar.
 - [ ] `IDEAS.md` e `AGENTS.md` estão vazios.
+
+## Mergers e zona Iron Ingot (diagnóstico de 30/12/2026)
+
+**Reprodução:** em `Desc_ModularFrameHeavy_C` e `Desc_ModularFrameFused_C` a 10/min
+(opções por omissão, vista Realista), abrir o Grafo «Para a direita» e procurar as
+ligações em que o merger de destino fica à esquerda do nó que o alimenta. Medição
+sobre o layout atual (`app/layout/graph_layout.py::_realistic_cards`): Heavy tem
+4 ligações `merger → merger` e 23 `splitter → merger` com `col(destino) < col(origem)`;
+Fused tem 5 e 35. No Modular Frame simples é 0 (as 21 cascatas de merger ficam
+alinhadas na mesma coluna). O mesmo acontece em «Para baixo». O cálculo da rede
+está correto (`simulator.check` não reporta erros): é um problema de desenho.
+
+**Causa:** `rows()` (`app/layout/stages.py`) agrupa cada junção pelo nó de máquina/
+entrada/saída mais próximo no mesmo ramo (`_nearest_machine`), e `_realistic_cards`
+reparte as junções de cada grupo em 1 ou 2 colunas pela posição do alvo (`bases`).
+Quando um material intermédio é usado por muitas receitas (Iron Ingot, Screws,
+Coal, Concrete, Aluminum Casing), a árvore de mergers/splitters de `app/network/`
+cria arestas entre junções de grupos diferentes. A ordem das colunas segue a ordem
+dos grupos, não a topologia das arestas: um merger a jusante pode ficar à esquerda
+do que o alimenta. Como `_route` força todas as entradas pela face esquerda
+(`x1 > x0`), o cabo dá uma volta longa e parece entrar pelo lado errado.
+
+**Protótipo parcial (não aplicado):** ordenar as junções de cada grupo pela
+topologia das entradas (`near["back"]`) e obrigar a coluna de cada merger a ser ≥ à
+dos seus produtores eliminou todas as ligações `merger → merger` para trás
+(4 → 0 no Heavy, 5 → 0 no Fused) e passou os 76 testes de grafo/fluidos/pontes/
+hover/large; ficam por resolver as 23/35 `splitter → merger` e por verificar
+sobreposições e cruzamentos nas redes grandes. Só aplicar após decisão.
+
+**Zona Iron Ingot na Planta:** os Smelters e os Constructors de Iron Plate/Rod
+ficam em duas filas da mesma cor, com ligações horizontais longas (registo em
+`PlaningFase/estado_fase4_2026-12-29.md`). Ligar os mergers em cadeia entre
+vizinhos reduziria essas ligações, **mas muda a rede calculada** (que belt alimenta
+cada merger e, por isso, o fluxo simulado). Opções:
+
+1. **Só layout (recomendado):** aproximar no desenho as peças do mesmo material,
+   na Planta e no Grafo, sem alterar a rede nem os ids da checklist.
+2. **Mudança de semântica (só com decisão explícita):** gerar a cadeia de mergers
+   por vizinhança física e revalidar simulador, checklist e testes.
+
+## Produção de energia (plano curto, sem implementação)
+
+Hoje o plano só soma o consumo (`plan.power` em MW). Os geradores já estão em
+`data/buildings/` (`Build_GeneratorCoal_C`, `Build_GeneratorFuel_C`,
+`Build_GeneratorNuclear_C`, `Build_GeneratorGeoThermal_C`,
+`Build_GeneratorBiomass_Automated_C`), mas não entram no cálculo. Ordem proposta:
+
+1. **Carvão e fuel** (tiers 3 e 6): cobrir os MW em falta com o menor número de
+   geradores (clock até 250% com shards) e calcular combustível (Coal, Fuel,
+   Turbo Fuel) e água necessários.
+2. **Margem:** decidir se a UI mostra só o mínimo exato ou permite reserva
+   configurável (ex.: «+N MW de margem» ou um gerador extra).
+3. **Integração na rede:** o combustível e a água dos geradores passam a ser
+   destinos em `planner.plan`, usando os mesmos belts/pipes/junções e entrando na
+   Planta e na Checklist; sem isto o plano fica incompleto.
+4. **Nuclear e resíduos:** fase seguinte, em conjunto com os resíduos de centrais
+   nucleares (ver «Itens sem cadeia automática» em `BUGS.md`).
+5. **Testes:** novos casos para consumo, clock, combustível e ausência de ciclos
+   entre a fábrica e os geradores.
 
 ## Por onde começar
 

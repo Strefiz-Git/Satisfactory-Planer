@@ -92,7 +92,7 @@ def build(data, plan, options) -> Checklist:
                       b=belt.floor + belt.lift + 1, x=f"{x:.0f}", y=f"{y:.0f}"))
         result.add("Belts e pipes", tr(
             "{kind} Mk{mk} {src} para {dst}: {item} {rate}, cerca de {length} m{lift}",
-            kind=kind, mk=mk, src=name(edge.src), dst=name(edge.dst),
+            kind=tr(kind), mk=mk, src=name(edge.src), dst=name(edge.dst),
             item=data.item_name(edge.item), rate=formatting.rate(edge.rate, fluid),
             length=f"{belt.length:.0f}", lift=lift),
                    (kind, mk, edge.item, ids[edge.src], ids[edge.dst]))

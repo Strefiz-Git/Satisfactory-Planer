@@ -47,11 +47,11 @@ class SummaryView(QWidget):
         for title, value in ((tr("Energia"), f"{formatting.number(plan.power, 1)} MW"),
                              (tr("Máquinas"), str(net.count("machine"))),
                              (tr("Andares"), str(len(checklist.plant.floors))),
-                             ("Splitters", str(net.count("splitter"))),
-                             ("Mergers", str(net.count("merger"))),
-                             ("Pipeline Junctions", str(net.count("pipe_junction"))),
-                             ("Power shards", str(checklist.shards)),
-                             ("Somersloops", str(checklist.sloops))):
+                             (tr("Splitters"), str(net.count("splitter"))),
+                             (tr("Mergers"), str(net.count("merger"))),
+                             (tr("Pipeline Junctions"), str(net.count("pipe_junction"))),
+                             (tr("Power shards"), str(checklist.shards)),
+                             (tr("Somersloops"), str(checklist.sloops))):
             box = card()
             inner = QVBoxLayout(box)
             inner.addWidget(label(title, "muted"))
