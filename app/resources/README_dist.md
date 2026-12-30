@@ -30,7 +30,7 @@ estiveres nesse separador; senão o grafo), **Exportar texto** e **Predefiniçõ
 ## Se saiu uma versão nova do jogo
 
 1. Em **Options → Importar en-US.json do jogo**, escolhe
-   `CommunityResources/Docs/en-US.json` da tua instalação e reinicia a app.
+   `CommunityResources/Docs/en-US.json` da tua instalação. Não é preciso reiniciar.
 2. Se faltar um ícone (aparecem as iniciais), exporta o PNG com o FModel para
    `images/<ClassName>.png`. Não descarregues ícones de sites que o proíbem.
 3. Com Python instalado, confirma os dados com `python scripts/validate_data.py`.

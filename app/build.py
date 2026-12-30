@@ -30,6 +30,9 @@ def main():
     (DIST / "projects").mkdir(exist_ok=True)
     (DIST / "themes").mkdir(exist_ok=True)
     shutil.copy2(ROOT / "app" / "resources" / "README_dist.md", DIST / "README.md")
+    for code in ("en", "es"):
+        shutil.copy2(ROOT / "app" / "resources" / f"README_dist.{code}.md",
+                     DIST / f"README.{code}.md")
     for name in ("BUGS.md", "LICENSE"):
         shutil.copy2(ROOT / name, DIST / name)
     config = {"data_dir": "data", "images_dir": "images", "projects_dir": "projects",
