@@ -40,6 +40,8 @@ class Options:
     optimise: str = "resources"      # resources | machines | energy | splitters
     layout: str = "manifold"         # manifold | balancer
     max_depth: int = 12              # foundations de profundidade por andar
+    max_floors: int = 0              # andares da planta; 0 = sem limite
+    max_width: int = 0               # foundations de largura; 0 = automática
 
 
 @dataclass

@@ -3,12 +3,14 @@ from dataclasses import dataclass, field
 from math import ceil
 
 from .. import rules
+from .fit import fit, widths
 from .routing import count_crossings, route
 from .stages import COLLECT, DISTRIBUTE, MACHINE, rows
 
 F = rules.FOUNDATION_M
 GAP = 2                    # folga mínima entre peças da mesma fila
 ROW_GUESS = 5              # corredor presumido na primeira divisão por andares
+LARGE = 600                # ligações a partir das quais se experimentam menos larguras
 
 
 @dataclass
@@ -38,6 +40,7 @@ class Plant:
     floors: list = field(default_factory=list)   # (largura, profundidade) em foundations
     crossings: int = 0
     floor_height: int = 12
+    warnings: list = field(default_factory=list)  # limites que não deu para cumprir
 
 
 SHIFT = 2.5       # desvio lateral entre materiais, em metros
@@ -81,15 +84,18 @@ def _machine_x(start, neighbours, x_of, net):
     return None
 
 
-def _stages(data, net, where) -> tuple:
-    """etapa -> filas de peças (distribuição, máquinas, recolha) e largura útil."""
+def _stages(data, net, where, width=None) -> tuple:
+    """etapa -> filas de peças (distribuição, máquinas, recolha) e largura útil.
+
+    Sem `width`, a largura vem da fila de máquinas mais larga.
+    """
     blocks = {}
     for key, (stage, line) in where.items():
         blocks.setdefault(stage, {}).setdefault(line, []).append(key)
     machine_width = [sum(_size(data, net.nodes[k])[0] + GAP for k in lines.get(MACHINE, []))
                      for lines in blocks.values()]
     widest = max((_size(data, n)[0] for n in net.nodes.values()), default=F)
-    width = max(min(max(machine_width, default=F) + 2 * F, 2 * F * 12), widest)
+    width = width or max(min(max(machine_width, default=F) + 2 * F, 2 * F * 12), widest)
     near = {}
     for edge in net.edges:
         near.setdefault(edge.src, []).append(edge.dst)
@@ -137,11 +143,26 @@ def _stages(data, net, where) -> tuple:
     return stages, width
 
 
+def _need(lines) -> float:
+    """Profundidade presumida de uma etapa, em metros."""
+    return sum(max(p[3] for p in row) + ROW_GUESS for row in lines)
+
+
+def _balance(stages, count) -> list:
+    """Reparte as etapas por até `count` andares, com o mais fundo o menor possível."""
+    needs = [_need(lines) for lines in stages]
+    low, high = max(needs, default=0), sum(needs)
+    while high - low > F:
+        middle = (low + high) / 2
+        low, high = (low, middle) if len(_split(stages, set(), middle)) <= count else (middle, high)
+    return _split(stages, set(), high)
+
+
 def _split(stages, breaks, limit) -> list:
     """Agrupa etapas em andares: [[índices de etapa], ...]."""
     floors, depth = [[]], 0
     for index, lines in enumerate(stages):
-        need = sum(max(p[3] for p in row) + ROW_GUESS for row in lines)
+        need = _need(lines)
         if floors[-1] and (index in breaks or depth + need > limit):
             floors.append([])
             depth = 0
@@ -150,20 +171,41 @@ def _split(stages, breaks, limit) -> list:
     return floors
 
 
-def build_plant(data, plan, max_depth=12) -> Plant:
-    net = plan.network
-    stages, width = _stages(data, net, rows(data, plan))
-    breaks, limit = set(), max_depth * F
+def _arrange(net, stages, width, limit, count=0):
+    """Divide as etapas em andares e encaminha as ligações.
+
+    Andares de até `limit` metros; com `count`, no máximo esse número de andares.
+    """
+    breaks = set()
     while True:  # as faixas dos corredores só se conhecem depois de encaminhar
-        groups = _split(stages, breaks, limit)
+        groups = _balance(stages, count) if count else _split(stages, breaks, limit)
         floors = [[row for i in group for row in stages[i]] for group in groups]
         result = route(net, floors, width)
         deep = [g for g, depth in zip(groups, result.depths) if depth > limit and len(g) > 1]
-        if not deep:
-            break
+        if count or not deep:
+            return result
         breaks.update(g[-1] for g in deep)
 
+
+def build_plant(data, plan, max_depth=12, max_floors=0, max_width=0) -> Plant:
+    """`max_floors` e `max_width` (foundations) a zero: sem limite."""
+    net, where = plan.network, rows(data, plan)
+    stages, width = _stages(data, net, where)
     plant = Plant()
+    if max_floors > 0 or max_width > 0:
+        widest = max((_size(data, n)[0] for n in net.nodes.values()), default=F)
+
+        def arrange(wide, limit, count=0):
+            return _arrange(net, _stages(data, net, where, wide)[0], wide, limit, count)
+
+        candidates = widths(width, widest, max(0, max_width) * F, max_floors)
+        if len(net.edges) > LARGE:       # cada tentativa custa segundos
+            candidates = candidates[:2 if max_width > 0 else 1]
+        result, plant.warnings = fit(arrange, candidates, max_depth, max(0, max_floors),
+                                     max(0, max_width))
+    else:
+        result = _arrange(net, stages, width, max_depth * F)
+
     for key, (floor, x, y, w, h) in result.places.items():
         plant.pieces[key] = Piece(key, floor, x, y, w, h)
     plant.floors = [(ceil(result.width / F), max(1, ceil(d / F))) for d in result.depths]

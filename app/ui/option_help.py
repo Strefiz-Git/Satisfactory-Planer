@@ -14,6 +14,12 @@ HELP = {
               "e a energia fica 4 vezes maior.",
     "max_depth": "Tamanho máximo de cada andar da Planta, em foundations (8 m cada). Valores "
                  "menores dão mais andares; valores maiores, menos andares e maiores.",
+    "max_floors": "Número máximo de andares da Planta; 1 põe tudo no mesmo andar. Se não "
+                  "couber com a profundidade escolhida, os andares ficam mais compridos e "
+                  "aparece um aviso. «Sem limite» deixa a profundidade mandar.",
+    "max_width": "Largura máxima de cada andar, em foundations. Com a profundidade, define a "
+                 "área. Se não couber, a app mostra o mais pequeno que conseguiu e avisa. "
+                 "«Automática» deixa a app escolher.",
     "belt": "O melhor conveyor belt que vais usar. Nenhuma ligação passa do seu caudal; se "
             "for preciso, há mais máquinas ou mais belts.",
     "pipe": "A melhor pipeline que vais usar: Mk1 leva 300 m³/min e Mk2 leva 600 m³/min.",

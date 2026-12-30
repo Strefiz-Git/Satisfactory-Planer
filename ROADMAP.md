@@ -29,8 +29,8 @@ Levantamento de 30/12/2026. **[V]** = confirmado a correr ou a ler o código nes
 
 ## P2 — Grafo e Planta
 
-- [ ] Planta: limite de andares (incluindo 1 andar). [V]
-- [ ] Planta: limite de largura e comprimento, com erro claro se não couber. [V]
+- [x] Planta: limite de andares (incluindo 1 andar). [V]
+- [x] Planta: limite de largura e comprimento, com erro claro se não couber. [V]
 - [ ] Planta: zona Iron Ingot confusa. Ligar mergers em cadeia muda a rede: decidir antes. [R]
 - [ ] Grafo: mergers ligados pelo lado errado (1 no Heavy, 2 no Fused). [R]
 - [ ] Grafo: no Heavy, cerca de 5 % dos cruzamentos sem salto por falta de espaço. [V]

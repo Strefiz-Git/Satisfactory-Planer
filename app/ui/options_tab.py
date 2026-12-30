@@ -12,7 +12,10 @@ from .widgets import checked, combo, label
 
 SPINS = {"tier": ("Tier desbloqueado", 0, 9), "shards": ("Power shards por máquina", 0, 3),
          "sloops": ("Somersloops por máquina", 0, 4),
-         "max_depth": ("Profundidade por andar (foundations)", 4, 60)}
+         "max_depth": ("Profundidade por andar (foundations)", 4, 60),
+         "max_floors": ("Máximo de andares", 0, 20),
+         "max_width": ("Largura máxima (foundations)", 0, 100)}
+ZERO = {"max_floors": "Sem limite", "max_width": "Automática"}   # o que o 0 quer dizer
 CHECKS = {"mam": "Pesquisas MAM concluídas", "smart_splitter": "Smart Splitter desbloqueado",
           "no_overclock": "Sem overclock", "integer_outputs": "Preferir outputs inteiros"}
 COMBOS = {
@@ -34,6 +37,7 @@ class OptionsTab(QWidget):
         defaults = Options()
         for name, (title, low, high) in SPINS.items():
             self.widgets[name] = QSpinBox(minimum=low, maximum=high)
+            self.widgets[name].setSpecialValueText(ZERO.get(name, ""))
             form.addRow(with_info(name, title), self.widgets[name])
         for name, (title, choices) in COMBOS.items():
             self.widgets[name] = combo(choices, getattr(defaults, name))

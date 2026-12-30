@@ -19,8 +19,9 @@ def summary_lines(data, plan, checklist) -> list:
     lines.append("Materiais de construção (aproximados):")
     for item, amount in sorted(checklist.materials.items(), key=lambda p: data.item_name(p[0])):
         lines.append(f"  {data.item_name(item)}: {amount}")
-    if plan.warnings:
-        lines += ["", "Avisos:", *(f"  {w}" for w in plan.warnings)]
+    warnings = plan.warnings + checklist.plant.warnings
+    if warnings:
+        lines += ["", "Avisos:", *(f"  {w}" for w in warnings)]
     return lines
 
 

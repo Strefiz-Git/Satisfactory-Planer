@@ -45,6 +45,7 @@ class SummaryView(QWidget):
         row = QHBoxLayout(top)
         for title, value in (("Energia", f"{formatting.number(plan.power, 1)} MW"),
                              ("Máquinas", str(net.count("machine"))),
+                             ("Andares", str(len(checklist.plant.floors))),
                              ("Splitters", str(net.count("splitter"))),
                              ("Mergers", str(net.count("merger"))),
                              ("Pipeline Junctions", str(net.count("pipe_junction"))),
@@ -56,8 +57,9 @@ class SummaryView(QWidget):
             inner.addWidget(label(value, "heading"))
             row.addWidget(box)
         append(self.body, top)
-        if plan.warnings:
-            self._panel("Avisos", [(None, w, "") for w in plan.warnings])
+        warnings = plan.warnings + checklist.plant.warnings
+        if warnings:
+            self._panel("Avisos", [(None, w, "") for w in warnings])
         self._panel("Produção", self._items(plan.production.targets))
         self._panel("Recursos", self._items(plan.production.raw))
         if plan.production.surplus:

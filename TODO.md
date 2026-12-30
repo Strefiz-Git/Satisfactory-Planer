@@ -12,9 +12,9 @@ Lista completa e prioridades em `ROADMAP.md`.
 
 ## Planta
 
-- [ ] (não prioritário) Acrescentar nas definições/Options um limite para o número de andares da planta (máx. andares), incluindo permitir planear **apenas 1 andar**. Quando o limite for 1 (ou baixo), o layout da planta deve caber num único andar (ajustar largura/organização conforme necessário) e a UI/checklist devem refletir isso claramente.
+- [x] (não prioritário) Acrescentar nas definições/Options um limite para o número de andares da planta (máx. andares), incluindo permitir planear **apenas 1 andar**. Quando o limite for 1 (ou baixo), o layout da planta deve caber num único andar (ajustar largura/organização conforme necessário) e a UI/checklist devem refletir isso claramente.
 
-- [ ] (não prioritário) Permitir limitar também a área do andar (largura × comprimento / footprint) para tentar um layout mais compacto. Se, mesmo encolhendo ao máximo possível, a lógica não couber nessa área, a app deve avisar o utilizador com erro claro e sugerir/tentar aumentar até caber (comportamento final a ajustar conforme interpretação/UX pretendida).
+- [x] (não prioritário) Permitir limitar também a área do andar (largura × comprimento / footprint) para tentar um layout mais compacto. Se, mesmo encolhendo ao máximo possível, a lógica não couber nessa área, a app deve avisar o utilizador com erro claro e sugerir/tentar aumentar até caber (comportamento final a ajustar conforme interpretação/UX pretendida).
 - [x] Quando dois cabos/belts (ou pipes) da mesma cor passam um pelo outro ou se tocam num ponto, acrescentar um indicador visual para os distinguir nesse ponto (ex.: jump/bridge num dos cabos). Ajustar a solução conforme o tipo de situação; o utilizador vai enviar foto de referência.
 
 ## Temas e idiomas (futuro, não prioritário)
