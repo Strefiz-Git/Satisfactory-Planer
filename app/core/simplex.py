@@ -4,6 +4,7 @@ Como os custos não são negativos, a base de folgas é dual-viável e basta o
 simplex dual (regra de Bland para não ciclar).
 """
 from fractions import Fraction
+from ..i18n import tr
 
 
 class Infeasible(ValueError):
@@ -32,7 +33,7 @@ def solve(costs: list, rows: list, bounds: list) -> list:
         r = min(negative, key=lambda i: basis[i])
         candidates = [(reduced.get(j, 0) / -v, j) for j, v in table[r].items() if v < 0]
         if not candidates:
-            raise Infeasible("Não há solução com as receitas e os limites atuais.")
+            raise Infeasible(tr("Não há solução com as receitas e os limites atuais."))
         col = min(candidates)[1]
         pivot = table[r][col]
         table[r] = {j: v / pivot for j, v in table[r].items()}
@@ -45,7 +46,7 @@ def solve(costs: list, rows: list, bounds: list) -> list:
         if reduced.get(col):
             _eliminate(reduced, table[r], reduced[col])
         basis[r] = col
-    raise Infeasible("O cálculo não convergiu.")
+    raise Infeasible(tr("O cálculo não convergiu."))
 
 
 def _eliminate(target: dict, source: dict, factor) -> None:

@@ -1,6 +1,7 @@
 """Diálogo «Predefinições»: as Options de partida de todos os projetos novos."""
 from PySide6.QtWidgets import QDialog, QDialogButtonBox, QLabel, QMessageBox, QVBoxLayout
 
+from ..i18n import tr
 from ..settings import Options
 from ..validation import multiplier_problem
 from .options_tab import OptionsTab
@@ -12,21 +13,21 @@ NOTE = ("Valores de partida dos projetos novos. Cada projeto pode alterar as sua
 class DefaultsDialog(QDialog):
     def __init__(self, data, current: Options, parent=None):
         super().__init__(parent)
-        self.setWindowTitle("Predefinições")
+        self.setWindowTitle(tr("Predefinições"))
         self.resize(480, 760)
         self.tab = OptionsTab(data)
         self.tab.import_button.parentWidget().hide()  # importar dados não é um default
         self.tab.set_options(current)
         buttons = QDialogButtonBox(QDialogButtonBox.Save | QDialogButtonBox.Cancel
                                    | QDialogButtonBox.RestoreDefaults)
-        buttons.button(QDialogButtonBox.Save).setText("Guardar")
-        buttons.button(QDialogButtonBox.Cancel).setText("Cancelar")
+        buttons.button(QDialogButtonBox.Save).setText(tr("Guardar"))
+        buttons.button(QDialogButtonBox.Cancel).setText(tr("Cancelar"))
         reset = buttons.button(QDialogButtonBox.RestoreDefaults)
-        reset.setText("Repor de origem")
+        reset.setText(tr("Repor de origem"))
         reset.clicked.connect(lambda: self.tab.set_options(Options()))
         buttons.accepted.connect(self.accept)
         buttons.rejected.connect(self.reject)
-        note = QLabel(NOTE)
+        note = QLabel(tr(NOTE))
         note.setWordWrap(True)
         layout = QVBoxLayout(self)
         layout.addWidget(note)
@@ -39,7 +40,7 @@ class DefaultsDialog(QDialog):
     def accept(self):
         chosen = self.options()
         if multiplier_problem(chosen.cost_multiplier) or multiplier_problem(chosen.energy_multiplier):
-            QMessageBox.warning(self, "Aviso", "Os multiplicadores têm de ser números maiores "
-                                               "que 0, por exemplo 1 ou 1,5.")
+            QMessageBox.warning(self, tr("Aviso"),
+                                tr("Os multiplicadores têm de ser números maiores que 0, por exemplo 1 ou 1,5."))
             return
         super().accept()

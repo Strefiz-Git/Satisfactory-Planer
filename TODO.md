@@ -20,7 +20,10 @@ Lista completa e prioridades em `ROADMAP.md`.
 ## Temas e idiomas (futuro, não prioritário)
 
 - [x] Acrescentar mais temas à app (além do tema atual por defeito): um mais escuro, um claro, um roxo, um azul e um rosa. Manter o tema atual como default.
-- [ ] Suporte a línguas (i18n): PT-PT, EN-US e Espanhol (no máximo estas línguas para já). Permitir escolher a língua nas definições/Options e persistir a escolha.
+- [x] Suporte a línguas (i18n): PT-PT, EN-US e Espanhol; seletor na barra, guardado em `config.json`, aplica-se ao reabrir. Textos em `app/locales/`.
+- [ ] i18n, por fazer: mensagens de `scripts/satisfactory_data.py` (saída da importação) e `README_dist.md` só em português.
+- [ ] i18n, por rever: em espanhol, os nomes do jogo (Splitter, Merger, Smart Splitter, Pipeline Junction, Power Shard, Somersloop, Foundation, belt, pipe, lift, Miner, Pressurizer) ficaram em inglês; confirmar na wiki oficial antes de traduzir.
+- [x] Editor de temas personalizados (ficheiros `.json` em `themes/`).
 
 ---
 

@@ -11,7 +11,8 @@ def base_dir() -> Path:
 
 
 def load_config() -> dict:
-    config = {"data_dir": "data", "images_dir": "images", "projects_dir": "projects"}
+    config = {"data_dir": "data", "images_dir": "images", "projects_dir": "projects",
+              "themes_dir": "themes"}
     path = base_dir() / "config.json"
     if path.exists():
         try:

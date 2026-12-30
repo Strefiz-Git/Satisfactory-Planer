@@ -6,6 +6,7 @@ máximo de andares alongando-os e diz o que seria preciso.
 from math import ceil
 
 from .. import rules
+from ..i18n import tr
 
 F = rules.FOUNDATION_M
 WIDER, NARROWER = (1.5, 2, 3), (0.85, 0.7, 0.55)
@@ -49,9 +50,9 @@ def fit(arrange, candidates: list, max_depth: int, max_floors: int, max_width: i
     wide, deep, floors = size(result)
     asked = []
     if max_floors:
-        asked.append(f"{max_floors} andar(es)")
-    asked.append(f"{max_width} × {max_depth} foundations" if max_width
-                 else f"{max_depth} foundations de comprimento")
-    return result, [f"A planta não coube em {', '.join(asked)}. O mais pequeno que consegui "
-                    f"foi {floors} andar(es) de {wide} × {deep} foundations (largura × "
-                    "comprimento). Aumenta os limites em Options ou reduz a produção."]
+        asked.append(tr("{andares} andar(es)", andares=max_floors))
+    asked.append(tr("{wide} × {deep} foundations", wide=max_width, deep=max_depth) if max_width
+                 else tr("{deep} foundations de comprimento", deep=max_depth))
+    return result, [tr(
+        "A planta não coube em {asked}. O mais pequeno que consegui foi {floors} andar(es) de {wide} × {deep} foundations (largura × comprimento). Aumenta os limites em Options ou reduz a produção.",
+        asked=", ".join(asked), floors=floors, wide=wide, deep=deep)]

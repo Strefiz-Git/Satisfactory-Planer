@@ -1,6 +1,7 @@
 """Separador Outputs: produtos alvo, um cartão por produto."""
 from PySide6.QtWidgets import QCheckBox, QHBoxLayout, QLineEdit, QPushButton, QVBoxLayout, QWidget
 
+from ..i18n import tr
 from ..settings import Target
 from ..validation import rate_problem
 from .icons import pixmap
@@ -12,8 +13,8 @@ class OutputsTab(QWidget):
     def __init__(self, data):
         super().__init__()
         self.data, self.targets = data, []
-        self.inverse = QCheckBox("Modo inverso (produzir o máximo com os nodes)")
-        add = QPushButton("Adicionar produto")
+        self.inverse = QCheckBox(tr("Modo inverso (produzir o máximo com os nodes)"))
+        add = QPushButton(tr("Adicionar produto"))
         add.clicked.connect(self._add)
         area, self.cards = scroll()
         self.hint = label("", "muted")
@@ -24,8 +25,8 @@ class OutputsTab(QWidget):
         self._update_hint()
 
     def _update_hint(self):
-        self.hint.setText("Os valores são proporções entre produtos." if self.inverse.isChecked()
-                          else "Quantidade pretendida de cada produto, por minuto.")
+        self.hint.setText(tr("Os valores são proporções entre produtos.") if self.inverse.isChecked()
+                          else tr("Quantidade pretendida de cada produto, por minuto."))
 
     def _add(self):
         picker = ItemPicker(self.data, self.data.producible_items(), self)
@@ -52,7 +53,7 @@ class OutputsTab(QWidget):
             rate = checked(QLineEdit(target.rate), rate_problem)
             rate.setMaximumWidth(80)
             rate.textChanged.connect(lambda text, t=target: setattr(t, "rate", text))
-            remove = QPushButton("Remover")
+            remove = QPushButton(tr("Remover"))
             remove.clicked.connect(lambda _=False, t=target: self._remove(t))
             row.addWidget(image)
             row.addWidget(label(self.data.item_name(target.item)), 1)

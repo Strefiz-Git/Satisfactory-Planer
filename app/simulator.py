@@ -8,6 +8,7 @@ as duas coisas (é um modelo: não simula pressão nem altura).
 from collections import deque
 
 from .network.model import JUNCTIONS, PIPE_JUNCTION
+from .i18n import tr
 
 
 def water_fill(total: float, limits: list) -> list:
@@ -77,24 +78,28 @@ def check(net, capacity, tolerance=1e-4, name=str) -> list:
         out.setdefault(edge.src, []).append(edge)
         into.setdefault(edge.dst, []).append(edge)
         if edge.rate > capacity(edge.item):
-            problems.append(f"Belt acima da capacidade: {float(edge.rate):g}/min.")
+            problems.append(tr("Belt acima da capacidade: {rate}/min.",
+                               rate=f"{float(edge.rate):g}"))
         wrong = abs(value - float(edge.rate)) > tolerance
         if wrong and PIPE_JUNCTION in (net.nodes[edge.src].kind, net.nodes[edge.dst].kind):
-            pipes[edge.item] = (f"{name(edge.item)}: o simulador não confirma os caudais "
-                                "deste coletor de pipes; confirma no jogo.")
+            pipes[edge.item] = tr(
+                "{name}: o simulador não confirma os caudais deste coletor de pipes; confirma no jogo.",
+                name=name(edge.item))
         elif wrong:
-            problems.append(f"Fluxo simulado {value:g} difere do previsto {float(edge.rate):g} "
-                            f"({net.nodes[edge.src].label} para {net.nodes[edge.dst].label}).")
+            problems.append(tr(
+                "Fluxo simulado {value} difere do previsto {rate} ({src} para {dst}).",
+                value=f"{value:g}", rate=f"{float(edge.rate):g}",
+                src=net.nodes[edge.src].label, dst=net.nodes[edge.dst].label))
     for node in net.nodes.values():
         if node.kind in JUNCTIONS:
             feeds, drains = into.get(node.id, []), out.get(node.id, [])
             if sum(e.rate for e in feeds) != sum(e.rate for e in drains):
-                problems.append(f"{node.label}: entrada diferente da saída.")
+                problems.append(tr("{label}: entrada diferente da saída.", label=node.label))
             if node.kind == PIPE_JUNCTION:
                 too_many = len(feeds) + len(drains) > 4
             else:
                 ports = (1, 3) if node.kind == "splitter" else (3, 1)
                 too_many = len(feeds) > ports[0] or len(drains) > ports[1]
             if too_many:
-                problems.append(f"{node.label}: portas a mais.")
+                problems.append(tr("{label}: portas a mais.", label=node.label))
     return list(pipes.values()) + problems

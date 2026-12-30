@@ -4,13 +4,14 @@ from pathlib import Path
 from PySide6.QtWidgets import QFileDialog, QMessageBox
 
 from .. import defaults, export_text, paths, projects
+from ..i18n import tr
 from ..settings import Project
 from .defaults_dialog import DefaultsDialog
 
 
 class FileActions:
     def warn(self, message: str):
-        QMessageBox.warning(self, "Aviso", message)
+        QMessageBox.warning(self, tr("Aviso"), message)
 
     def _folder(self) -> Path:
         folder = paths.resolve("projects_dir")
@@ -29,7 +30,7 @@ class FileActions:
     def new_project(self):
         if not self.confirm_discard():
             return
-        self.load_into_ui(Project(options=defaults.load()))
+        self.load_into_ui(Project(name=tr("Sem nome"), options=defaults.load()))
         self.from_file = False
 
     def edit_defaults(self):
@@ -42,27 +43,27 @@ class FileActions:
         try:
             defaults.save(new)
         except OSError as error:
-            return self.warn(f"Não foi possível guardar as predefinições: {error}")
+            return self.warn(tr("Não foi possível guardar as predefinições: {error}", error=error))
         clean = not self.dirty()
         # um projeto novo com as Options intactas passa a usar os novos valores
         if not self.from_file and self.options.options() == old:
             self.options.set_options(new)
             if clean:
                 self.mark_saved()
-        self.statusBar().showMessage("Predefinições guardadas", 4000)
+        self.statusBar().showMessage(tr("Predefinições guardadas"), 4000)
 
     def open_project(self):
         if not self.confirm_discard():
             return
-        path, _ = QFileDialog.getOpenFileName(self, "Abrir projeto", str(self._folder()),
-                                              "Projetos (*.json)")
+        path, _ = QFileDialog.getOpenFileName(self, tr("Abrir projeto"), str(self._folder()),
+                                              tr("Projetos (*.json)"))
         if not path:
             return
         try:
             self.load_into_ui(projects.load(path))
             self.from_file, self.saved_path = True, Path(path)
         except (OSError, ValueError, TypeError) as error:
-            self.warn(f"Não foi possível abrir o projeto: {error}")
+            self.warn(tr("Não foi possível abrir o projeto: {error}", error=error))
             return
         if self.project.targets:
             self.calculate()
@@ -76,11 +77,11 @@ class FileActions:
                 return False
             projects.save(project, path)
         except OSError as error:
-            self.warn(f"Não foi possível guardar: {error}")
+            self.warn(tr("Não foi possível guardar: {error}", error=error))
             return False
         self.from_file, self.saved_path = True, path
         self.mark_saved()
-        self.statusBar().showMessage(f"Guardado em {path}", 4000)
+        self.statusBar().showMessage(tr("Guardado em {path}", path=path), 4000)
         return True
 
     def _ask_save(self, title: str, suffix: str) -> str:
@@ -90,22 +91,22 @@ class FileActions:
 
     def export_png(self):
         if not self.plan:
-            return self.warn("Calcula o plano primeiro.")
+            return self.warn(tr("Calcula o plano primeiro."))
         view = self.plant if self.results.currentIndex() == 2 else self.graph
         if view.building:
-            return self.warn("Espera que o desenho acabe.")
-        path = self._ask_save("Exportar PNG", "png")
+            return self.warn(tr("Espera que o desenho acabe."))
+        path = self._ask_save(tr("Exportar PNG"), "png")
         if path and not view.export_png(path):
-            self.warn("Não foi possível exportar a imagem.")
+            self.warn(tr("Não foi possível exportar a imagem."))
 
     def export_text(self):
         if not self.plan:
-            return self.warn("Calcula o plano primeiro.")
+            return self.warn(tr("Calcula o plano primeiro."))
         try:                             # a pasta de partida também pode falhar
-            path = self._ask_save("Exportar texto", "txt")
+            path = self._ask_save(tr("Exportar texto"), "txt")
             if path:
                 text = export_text.as_text(self.data, self.project, self.plan, self.checklist)
                 Path(path).write_text(text, encoding="utf-8")
-                self.statusBar().showMessage(f"Texto exportado para {path}", 4000)
+                self.statusBar().showMessage(tr("Texto exportado para {path}", path=path), 4000)
         except (OSError, ValueError) as error:
-            self.warn(f"Não foi possível exportar o texto: {error}")
+            self.warn(tr("Não foi possível exportar o texto: {error}", error=error))

@@ -3,16 +3,17 @@ from PySide6.QtCore import QSize, Qt
 from PySide6.QtGui import QIcon
 from PySide6.QtWidgets import QDialog, QLineEdit, QListWidget, QListWidgetItem, QVBoxLayout
 
+from ..i18n import tr
 from .icons import pixmap
 
 
 class ItemPicker(QDialog):
     def __init__(self, data, items: list, parent=None):
         super().__init__(parent)
-        self.setWindowTitle("Itens disponíveis para produção")
+        self.setWindowTitle(tr("Itens disponíveis para produção"))
         self.resize(760, 600)
         self.selected = None
-        self.search = QLineEdit(placeholderText="Procurar item")
+        self.search = QLineEdit(placeholderText=tr("Procurar item"))
         self.grid = QListWidget(viewMode=QListWidget.IconMode, resizeMode=QListWidget.Adjust,
                                 movement=QListWidget.Static, wordWrap=True)
         self.grid.setIconSize(QSize(64, 64))

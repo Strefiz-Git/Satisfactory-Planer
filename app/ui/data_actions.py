@@ -3,6 +3,7 @@ from PySide6.QtWidgets import QFileDialog, QMessageBox, QToolBar
 
 from .. import data_reload, importer
 from ..data_loader import GameData
+from ..i18n import tr
 from . import icons
 from .worker import Worker
 
@@ -11,13 +12,13 @@ class DataActions:
     def import_data(self):
         if not self.confirm_discard():
             return
-        path, _ = QFileDialog.getOpenFileName(self, "Escolhe o en-US.json", "", "JSON (*.json)")
+        path, _ = QFileDialog.getOpenFileName(self, tr("Escolhe o en-US.json"), "", "JSON (*.json)")
         if not path:
             return
         if self.computing:
             self.cancel()
         self._lock(True)                 # nada calcula com os dados a meio de serem escritos
-        self.statusBar().showMessage("A importar os dados...")
+        self.statusBar().showMessage(tr("A importar os dados..."))
         worker = Worker(lambda: importer.import_docs(path), self)
         worker.done.connect(lambda _: self._imported())
         worker.failed.connect(self._import_failed)
@@ -31,21 +32,22 @@ class DataActions:
     def _import_failed(self, message: str):
         self._lock(False)
         self.statusBar().clearMessage()
-        self.warn(f"A importação falhou: {message}")
+        self.warn(tr("A importação falhou: {error}", error=message))
 
     def _imported(self):
         try:
             data = GameData()
         except (OSError, ValueError, KeyError) as error:
-            return self._import_failed(f"os dados novos não se conseguem ler ({error}). "
-                                       "A app continua com os anteriores.")
+            return self._import_failed(tr(
+                "os dados novos não se conseguem ler ({error}). A app continua com os anteriores.",
+                error=error))
         self._lock(False)
         removed = self.reload_data(data)
-        message = "Dados importados."
+        message = tr("Dados importados.")
         if removed:
-            message += ("\n\nDeixaram de existir nos dados novos e foram retirados do projeto "
-                        "(o ficheiro guardado não mudou):\n" + "\n".join(removed))
-        QMessageBox.information(self, "Importação", message)
+            message += (tr("\n\nDeixaram de existir nos dados novos e foram retirados do projeto (o ficheiro guardado não mudou):\n")
+                        + "\n".join(removed))
+        QMessageBox.information(self, tr("Importação"), message)
         if self.project.targets:
             self.calculate()
 
@@ -73,5 +75,5 @@ class DataActions:
         self.options.reload(project.options)
         if clean and not removed:
             self.mark_saved()
-        self.statusBar().showMessage("Dados atualizados", 4000)
+        self.statusBar().showMessage(tr("Dados atualizados"), 4000)
         return removed

@@ -4,6 +4,7 @@
 """
 from PySide6.QtWidgets import QLabel, QPushButton
 
+from ..i18n import tr
 from .graph_view import prepare
 from .worker import Worker
 
@@ -16,7 +17,7 @@ class RenderActions:
         self.activity, self.drawing = "", {}     # texto à esquerda; vista -> % desenhada
         self.phase = QLabel()                    # fase em curso, à direita
         self.statusBar().addPermanentWidget(self.phase)
-        self.cancel_button = QPushButton("Cancelar")
+        self.cancel_button = QPushButton(tr("Cancelar"))
         self.cancel_button.clicked.connect(self.cancel)
         self.cancel_button.hide()
         self.statusBar().addPermanentWidget(self.cancel_button)
@@ -41,6 +42,7 @@ class RenderActions:
             worker.cancelled = True
 
     def _phase(self, phase: str, percent=None):
+        phase = tr(phase)
         self.phase.setText(phase if percent is None else f"{phase} {percent}%")
 
     def _busy(self, computing: bool, message: str = ""):
@@ -62,9 +64,9 @@ class RenderActions:
     def _drawing(self, name: str, percent: int):
         self.cancel_button.show()
         self.drawing[name] = percent
-        self.statusBar().showMessage(self.activity or "A desenhar...")
-        self.phase.setText("a desenhar " + " · ".join(
-            f"{key} {value}%" for key, value in self.drawing.items()
+        self.statusBar().showMessage(self.activity or tr("A desenhar..."))
+        self.phase.setText(tr("a desenhar ") + " · ".join(
+            f"{tr(key)} {value}%" for key, value in self.drawing.items()
             if (self.graph if key == "o grafo" else self.plant).building))
 
     def _drawn(self):
@@ -72,7 +74,7 @@ class RenderActions:
             self.cancel_button.hide()
             self.activity, self.drawing = "", {}
             self.phase.clear()
-            self.statusBar().showMessage("Plano calculado", 4000)
+            self.statusBar().showMessage(tr("Plano calculado"), 4000)
 
     def cancel(self):
         """O cálculo em curso pára no próximo ponto; o que ainda chegar é ignorado."""
@@ -80,7 +82,7 @@ class RenderActions:
         self._stop_workers()
         self.graph.cancel_build()
         self.plant.cancel_build()
-        self._busy(False, "Cancelado. Carrega em Calcular para voltar a desenhar.")
+        self._busy(False, tr("Cancelado. Carrega em Calcular para voltar a desenhar."))
 
     def redraw_graph(self):
         if not self.plan:
@@ -95,7 +97,7 @@ class RenderActions:
             self._busy(False)
             self.graph.show_plan(plan, prepared)
 
-        self._busy(True, "A dispor o grafo...")
+        self._busy(True, tr("A dispor o grafo..."))
         self._run(lambda: prepare(data, plan, downwards, simple), done)
 
     def closeEvent(self, event):

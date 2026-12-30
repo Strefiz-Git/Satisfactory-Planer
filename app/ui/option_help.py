@@ -2,6 +2,8 @@
 from PySide6.QtCore import Qt
 from PySide6.QtWidgets import QHBoxLayout, QLabel, QMessageBox, QToolButton, QWidget
 
+from ..i18n import help_text, tr
+
 HELP = {
     "tier": "Último tier de Milestones que já desbloqueaste (0 a 9). Só são usadas as receitas "
             "dos milestones até este tier. Também recebes um aviso se o belt ou o miner "
@@ -55,9 +57,10 @@ def info(name: str, title: str) -> QToolButton:
     button.setObjectName(f"info_{name}")
     button.setFixedSize(18, 18)
     button.setCursor(Qt.PointingHandCursor)
-    button.setToolTip(f"O que é «{title}»?")
+    button.setToolTip(tr("O que é «{title}»?", title=title))
     button.setProperty("info", True)             # o estilo vem do tema
-    button.clicked.connect(lambda: QMessageBox.information(button.window(), title, HELP[name]))
+    button.clicked.connect(lambda: QMessageBox.information(button.window(), title,
+                                                          help_text(name, HELP[name])))
     return button
 
 

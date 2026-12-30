@@ -6,6 +6,7 @@ from ..layout import arrows
 from ..layout.bridges import bridge
 from ..layout.routing import floor_paths
 from ..network.model import JUNCTIONS
+from ..i18n import tr
 from . import draw, theme
 from .canvas import Canvas
 from .hover import junction_name
@@ -69,13 +70,14 @@ class PlantView(Canvas):
             if low < floor < high:
                 x, y = (v * SCALE for v in belt.points[-1])
                 self._lift(belt.edge, x, y, colours[net.edges[belt.edge].item], "",
-                           f"Lift de passagem: andar {belt.floor + 1} para {belt.floor + belt.lift + 1}")
+                           tr("Lift de passagem: andar {a} para {b}",
+                              a=belt.floor + 1, b=belt.floor + belt.lift + 1))
         for index, (key, piece) in enumerate(plant.pieces.items()):
             if not index % BATCH:
                 yield 100 * (len(shown) + index) // total
             if piece.floor == floor:
                 self._piece(net.nodes[key], piece)
-        draw.text(scene, f"Andar {floor + 1}", wide * side / 2, -16, 16, bold=True)
+        draw.text(scene, tr("Andar {n}", n=floor + 1), wide * side / 2, -16, 16, bold=True)
         items = {net.edges[belt.edge].item for belt, _, _ in shown}
         legend(scene, self.data, items, colours, 0, deep * side + 16)
         self.fit()
@@ -87,7 +89,7 @@ class PlantView(Canvas):
         tip = f"{self.data.item_name(edge.item)} {formatting.rate(edge.rate, fluid)}"
         target = belt.floor + belt.lift + 1
         if belt.lift:
-            tip += f" (lift do andar {belt.floor + 1} para o andar {target})"
+            tip += tr(" (lift do andar {a} para o andar {b})", a=belt.floor + 1, b=target)
         lines = draw.link(scene, shape, hops, colour, fluid, bool(belt.lift))
         for line in lines:
             line.setToolTip(tip)
@@ -103,7 +105,7 @@ class PlantView(Canvas):
         if end == "partida":
             self._lift(belt.edge, *path[-1], colour, f"{arrow}{target}", tip)
         else:
-            self._lift(belt.edge, *path[0], colour, f"de{belt.floor + 1}", tip)
+            self._lift(belt.edge, *path[0], colour, tr("de{n}", n=belt.floor + 1), tip)
 
     def _lift(self, edge, x, y, colour, label, tip):
         """Marca do lift: quadrado na coluna, com o andar de destino ou de origem."""

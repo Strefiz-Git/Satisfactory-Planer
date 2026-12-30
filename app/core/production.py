@@ -3,6 +3,7 @@ from dataclasses import dataclass, field
 from fractions import Fraction
 
 from .. import rules
+from ..i18n import tr
 from ..settings import Options, to_fraction
 from . import simplex
 from .recipes import base_power, effective_io, usable
@@ -59,7 +60,8 @@ def _reachable(data, targets, options) -> list:
             continue
         seen.add(item)
         if item not in made:
-            raise simplex.Infeasible(f"Sem receita disponível para {data.item_name(item)}.")
+            raise simplex.Infeasible(tr("Sem receita disponível para {item}.",
+                                            item=data.item_name(item)))
         for recipe in feasible:
             if item in recipe.outputs:
                 chosen[recipe.key] = recipe
@@ -75,7 +77,7 @@ def solve(data, targets: dict, options: Options, nodes=(), inverse=False,
     """
     targets = {i: Fraction(v) for i, v in targets.items() if v > 0}
     if not targets:
-        raise simplex.Infeasible("Indica pelo menos um produto com /min acima de zero.")
+        raise simplex.Infeasible(tr("Indica pelo menos um produto com /min acima de zero."))
     recipes = _reachable(data, targets, options)
     io = [effective_io(data, r, options) for r in recipes]
     items = sorted(set(targets) | {i for ins, outs in io for i in (*ins, *outs)})
@@ -127,7 +129,7 @@ def solve(data, targets: dict, options: Options, nodes=(), inverse=False,
     if inverse:
         usage = values[-1]
         if usage <= 0:
-            raise simplex.Infeasible("No modo inverso os alvos têm de gastar recursos dos nodes.")
+            raise simplex.Infeasible(tr("No modo inverso os alvos têm de gastar recursos dos nodes."))
         scale = 1 / usage
     result = Production(scale=scale, targets={i: v * scale for i, v in targets.items()})
     result.machines = {r.key: values[j] * scale for j, r in enumerate(recipes) if values[j]}

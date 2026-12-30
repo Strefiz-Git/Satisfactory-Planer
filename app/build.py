@@ -28,10 +28,12 @@ def main():
         else:
             (DIST / folder).mkdir(exist_ok=True)
     (DIST / "projects").mkdir(exist_ok=True)
+    (DIST / "themes").mkdir(exist_ok=True)
     shutil.copy2(ROOT / "app" / "resources" / "README_dist.md", DIST / "README.md")
     for name in ("BUGS.md", "LICENSE"):
         shutil.copy2(ROOT / name, DIST / name)
-    config = {"data_dir": "data", "images_dir": "images", "projects_dir": "projects"}
+    config = {"data_dir": "data", "images_dir": "images", "projects_dir": "projects",
+              "themes_dir": "themes"}
     (DIST / "config.json").write_text(json.dumps(config, indent=2), encoding="utf-8")
 
 

@@ -2,6 +2,7 @@
 from PySide6.QtWidgets import QGridLayout, QLineEdit, QPushButton, QVBoxLayout, QWidget
 
 from .. import rules
+from ..i18n import tr
 from ..settings import Node
 from ..validation import clock_problem
 from .icons import pixmap
@@ -13,10 +14,10 @@ class InputsTab(QWidget):
         super().__init__()
         self.data, self.nodes = data, []
         area, self.cards = scroll()
-        add = QPushButton("Adicionar node")
+        add = QPushButton(tr("Adicionar node"))
         add.clicked.connect(self._add)
         layout = QVBoxLayout(self)
-        layout.addWidget(label("Sem nodes, o plano usa entradas genéricas de recursos.", "muted"))
+        layout.addWidget(label(tr("Sem nodes, o plano usa entradas genéricas de recursos."), "muted"))
         layout.addWidget(area)
         layout.addWidget(add)
 
@@ -43,16 +44,16 @@ class InputsTab(QWidget):
             image.setPixmap(pixmap(self.data, node.resource, 40))
             grid.addWidget(image, 0, 0, 2, 1)
             resource = combo(resources, node.resource)
-            purity = combo([(v, k) for k, v in rules.PURITY_LABEL.items()], node.purity)
+            purity = combo([(tr(v), k) for k, v in rules.PURITY_LABEL.items()], node.purity)
             miner = combo([(f"Miner Mk{m}", m) for m in (1, 2, 3)], node.miner)
             clock = checked(QLineEdit(node.clock), clock_problem,
-                            "Clock do extrator, de 1 a 250 %")
+                            tr("Clock do extrator, de 1 a 250 %"))
             for box_widget, field in ((resource, "resource"), (purity, "purity"), (miner, "miner")):
                 box_widget.currentIndexChanged.connect(
                     lambda _, w=box_widget, n=node, f=field: setattr(n, f, w.currentData()))
             resource.currentIndexChanged.connect(lambda _: self.refresh())
             clock.textChanged.connect(lambda text, n=node: setattr(n, "clock", text))
-            remove = QPushButton("Remover")
+            remove = QPushButton(tr("Remover"))
             remove.clicked.connect(lambda _=False, i=index: self._remove(i))
             miner.setVisible(node.resource not in rules.FLUID_EXTRACTORS)
             grid.addWidget(resource, 0, 1, 1, 2)

@@ -8,6 +8,7 @@ from pathlib import Path
 _DARK = dict(BELT="#3b82d6", PIPE="#38b6a8", LOOP="#e0913a", FULL="#2fbf46",
              PARTIAL="#d9b21f", OUTPUT="#e8823a", GLOW="#cfe0ff", ACCENT_TEXT="#1c1c1c",
              LIGHT=False)
+DARK_EXTRAS = _DARK                  # o que um tema do utilizador não precisa de escolher
 
 
 def _palette(bg, panel, card, border, text, muted, accent, **other) -> dict:
@@ -20,6 +21,7 @@ NAMES = {"escuro": "Escuro", "preto": "Mais escuro", "claro": "Claro", "roxo": "
          "azul": "Azul", "rosa": "Rosa", "rosa_claro": "Rosa claro"}
 _LIGHT = dict(BELT="#1f64b8", PIPE="#137a6f", LOOP="#a85f0c", FULL="#1b8229",
               PARTIAL="#866800", OUTPUT="#b4530c", GLOW="#14347a", LIGHT=True)
+LIGHT_EXTRAS = _LIGHT
 PALETTES = {
     "escuro": _palette("#262626", "#303030", "#3a3a3a", "#4c4c4c", "#e8e8e8", "#a0a0a0",
                        "#e7944a"),

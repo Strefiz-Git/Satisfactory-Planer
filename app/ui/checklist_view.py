@@ -2,6 +2,8 @@
 from PySide6.QtCore import Qt
 from PySide6.QtWidgets import QTreeWidget, QTreeWidgetItem
 
+from ..i18n import tr
+
 
 class ChecklistView(QTreeWidget):
     def __init__(self):
@@ -17,7 +19,7 @@ class ChecklistView(QTreeWidget):
         sections = {}
         for key, title, text in checklist.steps:
             if title not in sections:
-                sections[title] = QTreeWidgetItem(self, [title])
+                sections[title] = QTreeWidgetItem(self, [tr(title)])
                 sections[title].setExpanded(title != "Belts e pipes")
             item = QTreeWidgetItem(sections[title], [text])
             item.setData(0, Qt.UserRole, key)

@@ -3,6 +3,7 @@ from fractions import Fraction
 from math import ceil
 
 from .. import rules
+from ..i18n import fmt, tr
 from ..core.production import node_rate
 from . import balancer, manifold, pipes
 from .model import Network
@@ -22,21 +23,24 @@ def _sources(net, data, production, nodes, capacity, warnings) -> dict:
                 break
             available = node_rate(data, node)
             if available > cap:
-                warnings.append(f"Node de {name}: o extrator dá mais do que o belt; reduz o clock.")
+                warnings.append(tr("Node de {name}: o extrator dá mais do que o belt; reduz o clock.",
+                                   name=name))
             used = min(available, cap, need)
             building = (rules.FLUID_EXTRACTORS[item][0] if item in rules.FLUID_EXTRACTORS
                         else f"Build_MinerMk{node.miner}_C")
             clock = Fraction(node.clock) / 100 * used / available
-            label = f"{data.building_name(building)} ({rules.PURITY_LABEL[node.purity]})"
+            label = fmt("{building} ({purity})", building=data.building_name(building),
+                        purity=tr(rules.PURITY_LABEL[node.purity]))
             key = net.add("source", label, item=item, building=building, clock=clock)
             found.setdefault(item, []).append((key, used))
             need -= used
         if need > 0:  # sem nodes indicados: entradas genéricas, uma por belt
             if any(n.resource == item for n in nodes):
-                warnings.append(f"Os nodes de {name} não chegam: faltam {float(need):g}/min.")
+                warnings.append(tr("Os nodes de {name} não chegam: faltam {amount}/min.",
+                                   name=name, amount=f"{float(need):g}"))
             count = ceil(need / cap)
             for _ in range(count):
-                key = net.add("source", f"Entrada de {name}", item=item)
+                key = net.add("source", tr("Entrada de {name}", name=name), item=item)
                 found.setdefault(item, []).append((key, need / count))
     return found
 
@@ -65,21 +69,22 @@ def build(data, production, groups, options, nodes=()) -> tuple:
                 sources.setdefault(item, []).append((key, rate * clock))
             for item, rate in group.inputs.items():
                 sinks.setdefault(item, []).append((key, rate * clock))
-    for kind, wanted, title in (("output", production.targets, "Armazém"),
-                                ("surplus", production.surplus, "Excedente")):
+    for kind, wanted, title in (("output", production.targets, "Armazém de {name}"),
+                                ("surplus", production.surplus, "Excedente de {name}")):
         for item, rate in wanted.items():
             count = ceil(rate / capacity(item))
             for _ in range(count):
-                key = net.add(kind, f"{title} de {data.item_name(item)}", item=item)
+                key = net.add(kind, tr(title, name=data.item_name(item)), item=item)
                 sinks.setdefault(item, []).append((key, rate / count))
     for item in sorted(set(sources) | set(sinks)):
         feeds, needs = sources.get(item, []), sinks.get(item, [])
         excess = sum(r for _, r in feeds) - sum(r for _, r in needs)
         if excess > 0:
-            key = net.add("surplus", f"Excedente de {data.item_name(item)}", item=item)
+            key = net.add("surplus", tr("Excedente de {name}", name=data.item_name(item)), item=item)
             needs.append((key, excess))
         elif excess < 0:
-            warnings.append(f"Falta {float(-excess):g}/min de {data.item_name(item)}.")
+            warnings.append(tr("Falta {amount}/min de {name}.", amount=f"{float(-excess):g}",
+                               name=data.item_name(item)))
             continue
         _connect(net, data, item, feeds, needs, capacity(item), options, warnings)
     return net, warnings
@@ -92,15 +97,18 @@ def _connect(net, data, item, sources, sinks, cap, options, warnings) -> None:
     name = data.item_name(item)
     if data.is_fluid(item):  # nunca splitters nem mergers em pipes
         if options.layout == "balancer":
-            warnings.append(f"{name}: os fluidos não têm balancer; foi usado um coletor de pipes.")
+            warnings.append(tr("{name}: os fluidos não têm balancer; foi usado um coletor de pipes.",
+                               name=name))
         if pipes.connect(net, item, sources, sinks, cap):
-            warnings.append(f"{name}: uma fonte teve de ser repartida entre pipes; confirma no jogo.")
+            warnings.append(tr("{name}: uma fonte teve de ser repartida entre pipes; confirma no jogo.",
+                               name=name))
         return
     if options.layout == "balancer":
         try:
             balancer.connect(net, item, sources, sinks, cap)
             return
         except balancer.TooLarge as error:
-            warnings.append(f"{name}: {error} Foi usado um manifold.")
+            warnings.append(tr("{name}: {error} Foi usado um manifold.", name=name, error=error.args[0]))
     if manifold.connect(net, item, sources, sinks, cap, options.smart_splitter):
-        warnings.append(f"{name}: uma divisão entre belts não pôde ser exata; confirma no jogo.")
+        warnings.append(tr("{name}: uma divisão entre belts não pôde ser exata; confirma no jogo.",
+                           name=name))

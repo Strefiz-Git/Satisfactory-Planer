@@ -4,6 +4,7 @@ from PySide6.QtWidgets import (QCheckBox, QFormLayout, QLineEdit, QListWidget, Q
                                QPushButton, QSpinBox, QVBoxLayout, QWidget)
 
 from .. import rules
+from ..i18n import tr
 from ..settings import Options
 from ..validation import multiplier_problem
 from .option_help import with_info
@@ -37,33 +38,33 @@ class OptionsTab(QWidget):
         defaults = Options()
         for name, (title, low, high) in SPINS.items():
             self.widgets[name] = QSpinBox(minimum=low, maximum=high)
-            self.widgets[name].setSpecialValueText(ZERO.get(name, ""))
-            form.addRow(with_info(name, title), self.widgets[name])
+            self.widgets[name].setSpecialValueText(tr(ZERO[name]) if name in ZERO else "")
+            form.addRow(with_info(name, tr(title)), self.widgets[name])
         for name, (title, choices) in COMBOS.items():
-            self.widgets[name] = combo(choices, getattr(defaults, name))
+            self.widgets[name] = combo([(tr(text), value) for text, value in choices], getattr(defaults, name))
             field = self.widgets[name]
             if name in ("belt", "pipe"):
                 field = beside(self, name, field)
-            form.addRow(with_info(name, title), field)
+            form.addRow(with_info(name, tr(title)), field)
         for name, title in TEXTS.items():
             self.widgets[name] = checked(QLineEdit(), multiplier_problem)
-            form.addRow(with_info(name, title), self.widgets[name])
+            form.addRow(with_info(name, tr(title)), self.widgets[name])
         for name, title in CHECKS.items():
-            self.widgets[name] = QCheckBox(title)
+            self.widgets[name] = QCheckBox(tr(title))
             field = self.widgets[name]
             if name == "smart_splitter":
                 field = beside(self, name, field)
-            form.addRow(with_info(name, title, field))
+            form.addRow(with_info(name, tr(title), field))
         layout.addLayout(form)
-        heading = "Receitas alternativas desbloqueadas"
+        heading = tr("Receitas alternativas desbloqueadas")
         layout.addWidget(with_info("alternates", heading, label(heading, "heading")))
-        self.search = QLineEdit(placeholderText="Procurar receita")
+        self.search = QLineEdit(placeholderText=tr("Procurar receita"))
         self.alternates = QListWidget()
         self._fill()
         self.search.textChanged.connect(self._filter)
-        self.import_button = QPushButton("Importar en-US.json do jogo")
+        self.import_button = QPushButton(tr("Importar en-US.json do jogo"))
         for widget in (self.search, self.alternates,
-                       with_info("import", "Importar en-US.json", self.import_button)):
+                       with_info("import", tr("Importar en-US.json"), self.import_button)):
             layout.addWidget(widget)
         self.set_options(defaults)
         watch(self)

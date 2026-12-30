@@ -1,4 +1,4 @@
-"""Regras das entradas escritas pelo utilizador, com mensagens em português (sem Qt).
+"""Regras das entradas escritas pelo utilizador, com mensagens na língua da app (sem Qt).
 
 Cada `*_problem` devolve a explicação do que está mal, ou None.
 """
@@ -6,6 +6,7 @@ import re
 from fractions import Fraction
 
 from . import rules
+from .i18n import tr
 
 _NUMBER = re.compile(r"\s*[+-]?(\d+([.,]\d*)?|[.,]\d+)\s*")   # sem «1e9», «1/2», «nan»
 
@@ -19,8 +20,9 @@ def number(text) -> Fraction | None:
 
 def _not_number(text) -> str:
     if not str(text).strip():
-        return "está vazio; escreve um número."
-    return f"«{str(text).strip()}» não é um número. Escreve, por exemplo, 10 ou 2,5."
+        return tr("está vazio; escreve um número.")
+    return tr("«{text}» não é um número. Escreve, por exemplo, 10 ou 2,5.",
+              text=str(text).strip())
 
 
 def rate_problem(text) -> str | None:
@@ -28,9 +30,9 @@ def rate_problem(text) -> str | None:
     if value is None:
         return _not_number(text)
     if value < 0:
-        return "a quantidade não pode ser negativa."
+        return tr("a quantidade não pode ser negativa.")
     if value > rules.MAX_RATE:
-        return f"o máximo é {rules.MAX_RATE} por minuto."
+        return tr("o máximo é {max} por minuto.", max=rules.MAX_RATE)
     return None
 
 
@@ -39,14 +41,15 @@ def clock_problem(text) -> str | None:
     if value is None:
         return _not_number(text)
     if not rules.MIN_CLOCK <= value <= rules.MAX_CLOCK:
-        return f"o clock tem de estar entre {rules.MIN_CLOCK} % e {rules.MAX_CLOCK} %."
+        return tr("o clock tem de estar entre {low} % e {high} %.",
+                  low=rules.MIN_CLOCK, high=rules.MAX_CLOCK)
     return None
 
 
 def multiplier_problem(text) -> str | None:
     value = number(text)
     if value is None or value <= 0:
-        return "escreve um número maior que 0, por exemplo 1 ou 1,5."
+        return tr("escreve um número maior que 0, por exemplo 1 ou 1,5.")
     return None
 
 
@@ -55,15 +58,16 @@ def problems(data, project) -> list:
     found = []
     for target in project.targets:
         if problem := rate_problem(target.rate):
-            found.append(f"Produto {data.item_name(target.item)}: {problem}")
+            found.append(f"{tr('Produto')} {data.item_name(target.item)}: {problem}")
     for index, node in enumerate(project.nodes, 1):
-        where = f"Node {index} ({data.item_name(node.resource)})"
+        where = f"{tr('Node')} {index} ({data.item_name(node.resource)})"
         if problem := clock_problem(node.clock):
             found.append(f"{where}: {problem}")
         if node.purity not in rules.PURITY or node.miner not in rules.MINER_TIER:
-            found.append(f"{where}: pureza ou miner desconhecido; escolhe de novo.")
-    for name, text in (("custo", project.options.cost_multiplier),
-                       ("energia", project.options.energy_multiplier)):
+            found.append(f"{where}: " + tr("pureza ou miner desconhecido; escolhe de novo."))
+    for name, text in ((tr("custo"), project.options.cost_multiplier),
+                       (tr("energia"), project.options.energy_multiplier)):
         if problem := multiplier_problem(text):
-            found.append(f"Multiplicador de {name} inválido («{text}»): {problem}")
+            found.append(tr("Multiplicador de {name} inválido («{text}»): {problem}",
+                            name=name, text=text, problem=problem))
     return found

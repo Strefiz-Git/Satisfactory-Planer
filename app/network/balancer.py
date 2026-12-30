@@ -2,6 +2,7 @@
 from fractions import Fraction
 
 from .trees import MERGER, SPLITTER, merge, smooth_numbers, split, units
+from ..i18n import tr
 
 MAX_UNITS = 600
 MAX_LEAVES = 1500
@@ -22,7 +23,8 @@ def _plan(rate: Fraction, total_units: int, capacity) -> tuple | None:
 def distribute(net, item, source, weights, capacity) -> list:
     """Divide um belt pelos pesos; devolve [[(nó, taxa)] por peso]."""
     if sum(weights) > MAX_UNITS:
-        raise TooLarge(f"A divisão exata precisaria de {sum(weights)} partes iguais.")
+        raise TooLarge(tr("A divisão exata precisaria de {count} partes iguais.",
+                          count=sum(weights)))
     node, rate = source
     total = sum(weights)
     if len(weights) == 1:
@@ -51,7 +53,8 @@ def connect(net, item: str, sources: list, sinks: list, capacity) -> None:
     weights = units([r for _, r in sinks])
     total_units = sum(weights)
     if total_units > MAX_UNITS or len(sources) * total_units > MAX_LEAVES:
-        raise TooLarge(f"O balancer exato precisaria de {total_units} partes iguais.")
+        raise TooLarge(tr("O balancer exato precisaria de {count} partes iguais.",
+                          count=total_units))
     total = sum(r for _, r in sources)
     size_fits = _plan(total, total_units, capacity) is not None
     if len(sources) > 1 and total <= capacity and size_fits and len(sources) <= 3:

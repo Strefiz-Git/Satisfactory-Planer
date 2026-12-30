@@ -1,5 +1,6 @@
 """Porque não há solução: que recurso falta nos nodes e quanto (sem Qt)."""
 from .. import formatting
+from ..i18n import tr
 from .production import solve, supply_limits
 
 WATER = "Desc_Water_C"
@@ -22,13 +23,14 @@ def explain(data, targets: dict, options, nodes: list, inverse: bool) -> str | N
         needed = found.raw.get(item, 0)
         if needed > limit:
             fluid = data.is_fluid(item)
-            lines.append(f"- {data.item_name(item)}: precisas de {formatting.rate(needed, fluid)}, "
-                         f"os nodes dão {formatting.rate(limit, fluid)}, "
-                         f"faltam {formatting.rate(needed - limit, fluid)}.")
+            lines.append(tr("- {item}: precisas de {needed}, os nodes dão {limit}, faltam {missing}.",
+                            item=data.item_name(item), needed=formatting.rate(needed, fluid),
+                            limit=formatting.rate(limit, fluid),
+                            missing=formatting.rate(needed - limit, fluid)))
     if not lines:
         return None
-    return "\n".join(["Os nodes não chegam para o que pediste:", *lines,
-                      "Acrescenta nodes, sobe o clock ou o miner, ou reduz a quantidade."])
+    return "\n".join([tr("Os nodes não chegam para o que pediste:"), *lines,
+                      tr("Acrescenta nodes, sobe o clock ou o miner, ou reduz a quantidade.")])
 
 
 def _missing_nodes(data, targets, options, limits) -> str | None:
@@ -38,5 +40,5 @@ def _missing_nodes(data, targets, options, limits) -> str | None:
              if amount > 0 and i not in limits and i != WATER]
     if not names:
         return None
-    return ("No modo inverso só se usa o que vem dos nodes, e falta um node de: "
-            f"{', '.join(sorted(names))}.")
+    return tr("No modo inverso só se usa o que vem dos nodes, e falta um node de: {names}.",
+              names=", ".join(sorted(names)))

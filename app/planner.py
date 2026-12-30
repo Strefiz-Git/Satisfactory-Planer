@@ -2,6 +2,7 @@
 from dataclasses import dataclass, replace
 
 from . import progress, rules, shards, simulator, validation
+from .i18n import tr
 from .core import integer, production, shortage, simplex
 from .core.machines import build_groups
 from .core.production import solve, supply_limits
@@ -25,16 +26,18 @@ class Plan:
 def _unlock_warnings(options, nodes, nodes_of_net) -> list:
     found = []
     if rules.BELT_TIER[options.belt] > options.tier:
-        found.append(f"O belt Mk{options.belt} só desbloqueia no tier {rules.BELT_TIER[options.belt]}.")
+        found.append(tr("O belt Mk{mk} só desbloqueia no tier {tier}.", mk=options.belt,
+                        tier=rules.BELT_TIER[options.belt]))
     if any(n.kind == "pipe_junction" for n in nodes_of_net) \
             and rules.PIPE_TIER[options.pipe] > options.tier:
-        found.append(f"A pipe Mk{options.pipe} só desbloqueia no tier "
-                     f"{rules.PIPE_TIER[options.pipe]}.")
+        found.append(tr("A pipe Mk{mk} só desbloqueia no tier {tier}.", mk=options.pipe,
+                        tier=rules.PIPE_TIER[options.pipe]))
     for miner in sorted({n.miner for n in nodes}):
         if rules.MINER_TIER[miner] > options.tier:
-            found.append(f"O miner Mk{miner} só desbloqueia no tier {rules.MINER_TIER[miner]}.")
+            found.append(tr("O miner Mk{mk} só desbloqueia no tier {tier}.", mk=miner,
+                            tier=rules.MINER_TIER[miner]))
     if options.tier < 1:
-        found.append("Splitters e mergers só desbloqueiam no tier 1.")
+        found.append(tr("Splitters e mergers só desbloqueiam no tier 1."))
     return found
 
 
@@ -47,8 +50,9 @@ def _assemble(data, project: Project, result, options) -> Plan:
         progress.report(progress.SIMULATE)
         warnings += simulator.check(net, capacity, name=data.item_name)[:5]
     else:
-        warnings.append(f"Rede com {len(net.nodes)} peças: demasiado grande para simular; "
-                        "os caudais não foram verificados.")
+        warnings.append(tr(
+            "Rede com {count} peças: demasiado grande para simular; os caudais não foram verificados.",
+            count=len(net.nodes)))
     power = sum(g.power for g in groups)
     for node in net.nodes.values():
         if node.kind == "source" and node.building:
@@ -56,10 +60,10 @@ def _assemble(data, project: Project, result, options) -> Plan:
             power += (base * float(node.clock) ** rules.POWER_EXPONENT
                       * float(to_fraction(options.energy_multiplier)))
     if shards.well_overclocked(net):
-        warnings.append("Poços de nitrogénio acima de 100 %: os Power Shards vão no Pressurizer "
-                        "e não foram contados.")
+        warnings.append(tr(
+            "Poços de nitrogénio acima de 100 %: os Power Shards vão no Pressurizer e não foram contados."))
     if options.cost_multiplier != "1":
-        warnings.append("Multiplicador de custo: o arredondamento do jogo não está confirmado.")
+        warnings.append(tr("Multiplicador de custo: o arredondamento do jogo não está confirmado."))
     return Plan(result, groups, net, _unlock_warnings(options, project.nodes, net.nodes.values()) + warnings, power)
 
 
@@ -73,7 +77,7 @@ def plan(data, project: Project) -> Plan:
     targets = {t.item: to_fraction(t.rate) for t in project.targets}
     if project.inverse:
         if not supply_limits(data, project.nodes):
-            raise ValueError("O modo inverso precisa de pelo menos um node.")
+            raise ValueError(tr("O modo inverso precisa de pelo menos um node."))
         if options.integer_outputs:
             progress.report(progress.SOLVE)
             found = integer.solve(data, list(targets), options, project.nodes)

@@ -5,7 +5,9 @@
 Faz duplo clique em `SatisfactoryPlaner.exe`. Não precisas de instalar Python.
 
 Mantém tudo junto, na mesma pasta: `SatisfactoryPlaner.exe`, `_internal/`, `data/`,
-`images/`, `scripts/` e `config.json`. Os teus projetos ficam em `projects/`.
+`images/`, `scripts/` e `config.json`. Os teus projetos ficam em `projects/` e os temas
+que criares em `themes/`. A língua (PT-PT, EN-US ou Español) escolhe-se na barra
+de cima e aplica-se ao reabrir.
 
 ## Usar
 

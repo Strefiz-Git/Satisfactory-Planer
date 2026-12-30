@@ -2,6 +2,7 @@
 from collections import Counter
 
 from .. import formatting
+from ..i18n import tr
 from ..layout import arrows
 from ..layout.bridges import bridge
 from ..layout.graph_layout import layout
@@ -79,12 +80,13 @@ class GraphView(Canvas):
                 yield 100 * (len(graph.links) + index) // total
         notes = []
         if too_big(plan) and not self.simple:
-            notes.append(f"Vista Simples: {len(plan.network.edges)} ligações passam o limite "
-                         f"de {REALISTIC_LIMIT} do desenho Realista")
+            notes.append(tr(
+                "Vista Simples: {count} ligações passam o limite de {limit} do desenho Realista",
+                count=len(plan.network.edges), limit=REALISTIC_LIMIT))
         if any(link.loop for link in graph.links):
-            notes.append("Tracejado: realimentação")
+            notes.append(tr("Tracejado: realimentação"))
         if self.uneven:
-            notes.append("Borda dupla: o splitter divide por igual até uma saída encher")
+            notes.append(tr("Borda dupla: o splitter divide por igual até uma saída encher"))
         for note_text in notes:
             end = scene.itemsBoundingRect()
             note = draw.text(scene, note_text, end.center().x(),
@@ -111,8 +113,7 @@ class GraphView(Canvas):
         for line in lines:
             line.setToolTip(tip)
         if special:
-            tip += ("\n\nValor com a linha estabilizada. O splitter divide por igual;\n"
-                    "quando uma saída enche, o excesso segue pelas outras.")
+            tip += tr("\n\nValor com a linha estabilizada. O splitter divide por igual;\nquando uma saída enche, o excesso segue pelas outras.")
         x, y, w, h = graph.label_box(link)
         frame = draw.box(self.scene(), x, y, w, h, colour, theme.BG, 3, 1)
         frame.setZValue(2)

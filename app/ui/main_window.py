@@ -6,6 +6,7 @@ from PySide6.QtWidgets import (QComboBox, QHBoxLayout, QLineEdit, QMainWindow, Q
 
 from .. import checklist, defaults, planner, validation
 from ..data_loader import GameData
+from ..i18n import tr
 from ..settings import Project
 from .checklist_view import ChecklistView
 from .data_actions import DataActions
@@ -25,11 +26,11 @@ from .widgets import label
 class MainWindow(RenderActions, FileActions, DataActions, ThemeActions, Unsaved, QMainWindow):
     def __init__(self, data: GameData):
         super().__init__()
-        self.data, self.project = data, Project(options=defaults.load())
+        self.data, self.project = data, Project(name=tr("Sem nome"), options=defaults.load())
         self.from_file = False          # projeto aberto ou guardado em disco
         self.saved_path = self.saved_state = None
         self.plan = self.checklist = self.worker = None
-        self.setWindowTitle("Planeador de fábricas de Satisfactory")
+        self.setWindowTitle(tr("Planeador de fábricas de Satisfactory"))
         self.resize(1400, 860)
         self._toolbar()
         split = QSplitter(Qt.Horizontal)
@@ -41,21 +42,24 @@ class MainWindow(RenderActions, FileActions, DataActions, ThemeActions, Unsaved,
         self.mark_saved()
 
     def _toolbar(self):
-        bar = self.addToolBar("Projeto")
+        bar = self.addToolBar(tr("Projeto"))
         bar.setMovable(False)
         for title, slot in (("Novo", self.new_project), ("Abrir", self.open_project),
                             ("Guardar", self.save_project), ("Exportar PNG", self.export_png),
                             ("Exportar texto", self.export_text),
                             ("Predefinições", self.edit_defaults)):
-            action = QAction(title, self)
+            action = QAction(tr(title), self)
             action.triggered.connect(slot)
             bar.addAction(action)
         self.name = QLineEdit(self.project.name)
         self.name.setMaximumWidth(280)
-        bar.addWidget(label("  Nome "))
+        bar.addWidget(label(tr("  Nome ")))
         bar.addWidget(self.name)
-        bar.addWidget(label("  Tema "))
+        bar.addWidget(label(tr("  Tema ")))
         bar.addWidget(self._theme_box())
+        bar.addWidget(self._theme_button())
+        bar.addWidget(label(tr("  Língua ")))
+        bar.addWidget(self._language_box())
 
     def _config_panel(self):
         panel = QWidget()
@@ -66,9 +70,9 @@ class MainWindow(RenderActions, FileActions, DataActions, ThemeActions, Unsaved,
         self.options.set_options(self.project.options)
         for widget, title in ((self.outputs, "Outputs"), (self.inputs, "Inputs"),
                               (self.options, "Options")):
-            tabs.addTab(widget, title)
+            tabs.addTab(widget, tr(title))
         self.options.import_button.clicked.connect(self.import_data)
-        self.button = QPushButton("Calcular")
+        self.button = QPushButton(tr("Calcular"))
         self.button.setObjectName("primary")
         self.button.clicked.connect(self.calculate)
         layout.addWidget(tabs)
@@ -79,23 +83,23 @@ class MainWindow(RenderActions, FileActions, DataActions, ThemeActions, Unsaved,
         self.summary, self.graph = SummaryView(self.data), GraphView(self.data)
         self.plant, self.steps = PlantView(self.data), ChecklistView()
         direction = self.direction = QComboBox()
-        direction.addItems(["Para a direita", "Para baixo"])
+        direction.addItems([tr("Para a direita"), tr("Para baixo")])
         direction.currentIndexChanged.connect(self._direction)
         self.view = QComboBox()
-        self.view.addItems(["Realista", "Simples"])
+        self.view.addItems([tr("Realista"), tr("Simples")])
         self.view.currentIndexChanged.connect(self._view_mode)
         self.floors = QComboBox()
         self.floors.currentIndexChanged.connect(self._floor)
         self.results = QTabWidget()
-        self.results.addTab(self.summary, "Resumo")
-        self.results.addTab(self._with_bar(self.graph, [direction, self.view]), "Grafo")
-        self.results.addTab(self._with_bar(self.plant, [self.floors]), "Planta")
-        self.results.addTab(self.steps, "Checklist")
+        self.results.addTab(self.summary, tr("Resumo"))
+        self.results.addTab(self._with_bar(self.graph, [direction, self.view]), tr("Grafo"))
+        self.results.addTab(self._with_bar(self.plant, [self.floors]), tr("Planta"))
+        self.results.addTab(self.steps, tr("Checklist"))
         return self.results
 
     def _with_bar(self, view, controls):
         page, bar = QWidget(), QHBoxLayout()
-        fit = QPushButton("Ajustar à janela")
+        fit = QPushButton(tr("Ajustar à janela"))
         fit.clicked.connect(view.fit)
         for control in controls:
             bar.addWidget(control)
@@ -124,7 +128,7 @@ class MainWindow(RenderActions, FileActions, DataActions, ThemeActions, Unsaved,
         super().closeEvent(event)
 
     def current_project(self) -> Project:
-        self.project.name = self.name.text().strip() or "Sem nome"
+        self.project.name = self.name.text().strip() or tr("Sem nome")
         self.project.targets = self.outputs.targets
         self.project.inverse = self.outputs.inverse.isChecked()
         self.project.nodes = self.inputs.nodes
@@ -135,11 +139,11 @@ class MainWindow(RenderActions, FileActions, DataActions, ThemeActions, Unsaved,
         project = Project.from_dict(self.current_project().to_dict())  # cópia para a thread
         problems = validation.problems(self.data, project)
         if problems:                     # o plano anterior fica à vista
-            self.statusBar().showMessage("Corrige os valores assinalados a vermelho.", 8000)
-            return self.warn("Não dá para calcular:\n\n" + "\n".join(problems))
+            self.statusBar().showMessage(tr("Corrige os valores assinalados a vermelho."), 8000)
+            return self.warn(tr("Não dá para calcular:\n\n") + "\n".join(problems))
         self.graph.cancel_build()
         self.plant.cancel_build()
-        self._busy(True, "A calcular...")
+        self._busy(True, tr("A calcular..."))
         data, downwards, simple = self.data, self.graph.downwards, self.graph.simple
 
         def task():
@@ -152,14 +156,14 @@ class MainWindow(RenderActions, FileActions, DataActions, ThemeActions, Unsaved,
     def _show(self, result):
         self.plan, self.checklist, *prepared = result
         self._busy(False)
-        self.activity = "A calcular..."      # até o desenho acabar
+        self.activity = tr("A calcular...")      # até o desenho acabar
         large = len(self.plan.network.edges) > PROGRESSIVE_FROM
         self.graph.progressive = self.plant.progressive = large
         self.summary.show_plan(self.plan, self.checklist)
         self.graph.show_plan(self.plan, *prepared)
         self.floors.blockSignals(True)
         self.floors.clear()
-        self.floors.addItems([f"Andar {i + 1}" for i in range(len(self.checklist.plant.floors))])
+        self.floors.addItems([tr("Andar {n}", n=i + 1) for i in range(len(self.checklist.plant.floors))])
         self.floors.blockSignals(False)
         self.plant.show_plant(self.plan, self.checklist.plant, 0)
         clean = not self.dirty()

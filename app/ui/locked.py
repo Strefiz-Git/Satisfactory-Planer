@@ -4,6 +4,7 @@ from PySide6.QtGui import QColor
 from PySide6.QtWidgets import QHBoxLayout, QLabel, QStyledItemDelegate, QWidget
 
 from .. import rules
+from ..i18n import tr
 from . import theme
 
 TEXT = "Ainda não desbloqueado"
@@ -21,12 +22,12 @@ class _Delegate(QStyledItemDelegate):
             painter.save()
             painter.setPen(QColor(theme.PARTIAL))
             painter.drawText(option.rect.adjusted(0, 0, -8, 0),
-                             Qt.AlignRight | Qt.AlignVCenter, TEXT)
+                             Qt.AlignRight | Qt.AlignVCenter, tr(TEXT))
             painter.restore()
 
     def sizeHint(self, option, index):
         size = super().sizeHint(option, index)
-        size.setWidth(size.width() + option.fontMetrics.horizontalAdvance(TEXT) + 24)
+        size.setWidth(size.width() + option.fontMetrics.horizontalAdvance(tr(TEXT)) + 24)
         return size
 
 
@@ -34,7 +35,7 @@ def beside(tab, name: str, widget) -> QWidget:
     """O campo com o aviso à sua direita."""
     if not hasattr(tab, "notes"):
         tab.notes = {}
-    note = tab.notes[name] = QLabel(TEXT)
+    note = tab.notes[name] = QLabel(tr(TEXT))
     note.setObjectName("warning")
     note.hide()
     row = QWidget()

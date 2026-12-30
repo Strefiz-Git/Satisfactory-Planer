@@ -1,5 +1,6 @@
 """Estado de um projeto: alvos, nodes e opções."""
 from dataclasses import asdict, dataclass, field
+from .i18n import tr
 from fractions import Fraction
 
 SCHEMA_VERSION = 1
@@ -59,7 +60,7 @@ class Project:
     @classmethod
     def from_dict(cls, data: dict) -> "Project":
         if data.get("schema_version") != SCHEMA_VERSION:
-            raise ValueError("Versão de projeto não suportada.")
+            raise ValueError(tr("Versão de projeto não suportada."))
         known = Options.__dataclass_fields__
         # um ficheiro editado à mão pode ter números onde a interface espera texto
         targets = [Target(**t) for t in data.get("targets", [])]
