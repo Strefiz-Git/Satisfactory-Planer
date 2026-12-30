@@ -5,7 +5,7 @@ a = Analysis(
     ['C:\\Users\\Strefiz\\Documents\\GitHub\\Satisfactory-Planer\\app\\main.py'],
     pathex=['C:\\Users\\Strefiz\\Documents\\GitHub\\Satisfactory-Planer'],
     binaries=[],
-    datas=[('C:\\Users\\Strefiz\\Documents\\GitHub\\Satisfactory-Planer\\app\\resources\\icon.png', 'app/resources'), ('C:\\Users\\Strefiz\\Documents\\GitHub\\Satisfactory-Planer\\app\\resources\\arrow-*.png', 'app/resources')],
+    datas=[('C:\\Users\\Strefiz\\Documents\\GitHub\\Satisfactory-Planer\\app\\resources\\icon.png', 'app/resources'), ('C:\\Users\\Strefiz\\Documents\\GitHub\\Satisfactory-Planer\\app\\resources\\arrow-*.png', 'app/resources'), ('C:\\Users\\Strefiz\\Documents\\GitHub\\Satisfactory-Planer\\app\\resources\\energy_data.json', 'app/resources')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
