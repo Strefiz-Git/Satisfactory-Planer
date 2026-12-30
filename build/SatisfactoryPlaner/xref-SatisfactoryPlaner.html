@@ -400,6 +400,7 @@ imported by:
  &#8226;   <a href="#app.ui.option_help">app.ui.option_help</a>
  &#8226;   <a href="#app.ui.options_tab">app.ui.options_tab</a>
  &#8226;   <a href="#app.ui.outputs_tab">app.ui.outputs_tab</a>
+ &#8226;   <a href="#app.ui.render_actions">app.ui.render_actions</a>
  &#8226;   <a href="#app.ui.summary_view">app.ui.summary_view</a>
  &#8226;   <a href="#app.ui.widgets">app.ui.widgets</a>
  &#8226;   <a href="#main.py">main.py</a>
@@ -1696,9 +1697,11 @@ imported by:
  &#8226;   <a href="#app.layout.chain">app.layout.chain</a>
  &#8226;   <a href="#app.layout.graph_layout">app.layout.graph_layout</a>
  &#8226;   <a href="#app.layout.graph_routing">app.layout.graph_routing</a>
+ &#8226;   <a href="#app.layout.labels">app.layout.labels</a>
  &#8226;   <a href="#app.layout.lanes">app.layout.lanes</a>
  &#8226;   <a href="#app.layout.plant">app.layout.plant</a>
  &#8226;   <a href="#app.layout.routing">app.layout.routing</a>
+ &#8226;   <a href="#app.layout.spatial">app.layout.spatial</a>
  &#8226;   <a href="#app.layout.stages">app.layout.stages</a>
  &#8226;   <a href="#app.ui.graph_view">app.ui.graph_view</a>
  &#8226;   <a href="#app.ui.hover">app.ui.hover</a>
@@ -1714,6 +1717,7 @@ imported by:
 <span class="moduletype">SourceModule</span>  <div class="import">
 imports:
     <a href="#app.layout">app.layout</a>
+ &#8226;   <a href="#app.layout.spatial">app.layout.spatial</a>
 
   </div>
   <div class="import">
@@ -1774,8 +1778,8 @@ imported by:
 <span class="moduletype">SourceModule</span>  <div class="import">
 imports:
     <a href="#app.layout">app.layout</a>
- &#8226;   <a href="#itertools">itertools</a>
- &#8226;   <a href="#math">math</a>
+ &#8226;   <a href="#app.layout.labels">app.layout.labels</a>
+ &#8226;   <a href="#app.layout.spatial">app.layout.spatial</a>
 
   </div>
   <div class="import">
@@ -1788,11 +1792,33 @@ imported by:
 </div>
 
 <div class="node">
+  <a name="app.layout.labels"></a>
+  <a target="code" href="///C:/Users/Strefiz/Documents/GitHub/Satisfactory-Planer/app/layout/labels.py" type="text/plain"><tt>app.layout.labels</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#app.layout">app.layout</a>
+ &#8226;   <a href="#app.layout.spatial">app.layout.spatial</a>
+ &#8226;   <a href="#bisect">bisect</a>
+ &#8226;   <a href="#itertools">itertools</a>
+ &#8226;   <a href="#math">math</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#app.layout.graph_routing">app.layout.graph_routing</a>
+
+  </div>
+
+</div>
+
+<div class="node">
   <a name="app.layout.lanes"></a>
   <a target="code" href="///C:/Users/Strefiz/Documents/GitHub/Satisfactory-Planer/app/layout/lanes.py" type="text/plain"><tt>app.layout.lanes</tt></a>
 <span class="moduletype">SourceModule</span>  <div class="import">
 imports:
     <a href="#app.layout">app.layout</a>
+ &#8226;   <a href="#bisect">bisect</a>
+ &#8226;   <a href="#heapq">heapq</a>
 
   </div>
   <div class="import">
@@ -1832,6 +1858,7 @@ imported by:
 imports:
     <a href="#app.layout">app.layout</a>
  &#8226;   <a href="#app.layout.lanes">app.layout.lanes</a>
+ &#8226;   <a href="#app.layout.spatial">app.layout.spatial</a>
  &#8226;   <a href="#bisect">bisect</a>
  &#8226;   <a href="#dataclasses">dataclasses</a>
 
@@ -1840,6 +1867,28 @@ imports:
 imported by:
     <a href="#app.layout.plant">app.layout.plant</a>
  &#8226;   <a href="#app.ui.plant_view">app.ui.plant_view</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="app.layout.spatial"></a>
+  <a target="code" href="///C:/Users/Strefiz/Documents/GitHub/Satisfactory-Planer/app/layout/spatial.py" type="text/plain"><tt>app.layout.spatial</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#app.layout">app.layout</a>
+ &#8226;   <a href="#bisect">bisect</a>
+ &#8226;   <a href="#math">math</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#app.layout.arrows">app.layout.arrows</a>
+ &#8226;   <a href="#app.layout.graph_routing">app.layout.graph_routing</a>
+ &#8226;   <a href="#app.layout.labels">app.layout.labels</a>
+ &#8226;   <a href="#app.layout.routing">app.layout.routing</a>
+ &#8226;   <a href="#app.ui.hover">app.ui.hover</a>
 
   </div>
 
@@ -2199,6 +2248,7 @@ imported by:
  &#8226;   <a href="#app.ui.options_tab">app.ui.options_tab</a>
  &#8226;   <a href="#app.ui.outputs_tab">app.ui.outputs_tab</a>
  &#8226;   <a href="#app.ui.plant_view">app.ui.plant_view</a>
+ &#8226;   <a href="#app.ui.render_actions">app.ui.render_actions</a>
  &#8226;   <a href="#app.ui.summary_view">app.ui.summary_view</a>
  &#8226;   <a href="#app.ui.theme">app.ui.theme</a>
  &#8226;   <a href="#app.ui.widgets">app.ui.widgets</a>
@@ -2219,6 +2269,7 @@ imports:
  &#8226;   <a href="#app.ui">app.ui</a>
  &#8226;   <a href="#app.ui.hover">app.ui.hover</a>
  &#8226;   <a href="#app.ui.theme">app.ui.theme</a>
+ &#8226;   <a href="#time">time</a>
 
   </div>
   <div class="import">
@@ -2335,11 +2386,13 @@ imports:
  &#8226;   <a href="#app.ui.hover">app.ui.hover</a>
  &#8226;   <a href="#app.ui.icons">app.ui.icons</a>
  &#8226;   <a href="#app.ui.theme">app.ui.theme</a>
+ &#8226;   <a href="#collections">collections</a>
 
   </div>
   <div class="import">
 imported by:
     <a href="#app.ui.main_window">app.ui.main_window</a>
+ &#8226;   <a href="#app.ui.render_actions">app.ui.render_actions</a>
 
   </div>
 
@@ -2354,6 +2407,7 @@ imports:
  &#8226;   <a href="#PySide6.QtGui">PySide6.QtGui</a>
  &#8226;   <a href="#app.layout">app.layout</a>
  &#8226;   <a href="#app.layout.chain">app.layout.chain</a>
+ &#8226;   <a href="#app.layout.spatial">app.layout.spatial</a>
  &#8226;   <a href="#app.ui">app.ui</a>
 
   </div>
@@ -2499,9 +2553,9 @@ imports:
  &#8226;   <a href="#app.ui.options_tab">app.ui.options_tab</a>
  &#8226;   <a href="#app.ui.outputs_tab">app.ui.outputs_tab</a>
  &#8226;   <a href="#app.ui.plant_view">app.ui.plant_view</a>
+ &#8226;   <a href="#app.ui.render_actions">app.ui.render_actions</a>
  &#8226;   <a href="#app.ui.summary_view">app.ui.summary_view</a>
  &#8226;   <a href="#app.ui.widgets">app.ui.widgets</a>
- &#8226;   <a href="#app.ui.worker">app.ui.worker</a>
 
   </div>
   <div class="import">
@@ -2595,6 +2649,26 @@ imports:
  &#8226;   <a href="#app.ui.icons">app.ui.icons</a>
  &#8226;   <a href="#app.ui.legend">app.ui.legend</a>
  &#8226;   <a href="#app.ui.theme">app.ui.theme</a>
+ &#8226;   <a href="#collections">collections</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#app.ui.main_window">app.ui.main_window</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="app.ui.render_actions"></a>
+  <a target="code" href="///C:/Users/Strefiz/Documents/GitHub/Satisfactory-Planer/app/ui/render_actions.py" type="text/plain"><tt>app.ui.render_actions</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#PySide6.QtWidgets">PySide6.QtWidgets</a>
+ &#8226;   <a href="#app.ui">app.ui</a>
+ &#8226;   <a href="#app.ui.graph_view">app.ui.graph_view</a>
+ &#8226;   <a href="#app.ui.worker">app.ui.worker</a>
 
   </div>
   <div class="import">
@@ -2684,7 +2758,7 @@ imports:
   </div>
   <div class="import">
 imported by:
-    <a href="#app.ui.main_window">app.ui.main_window</a>
+    <a href="#app.ui.render_actions">app.ui.render_actions</a>
 
   </div>
 
@@ -2822,7 +2896,10 @@ imports:
   </div>
   <div class="import">
 imported by:
-    <a href="#app.layout.routing">app.layout.routing</a>
+    <a href="#app.layout.labels">app.layout.labels</a>
+ &#8226;   <a href="#app.layout.lanes">app.layout.lanes</a>
+ &#8226;   <a href="#app.layout.routing">app.layout.routing</a>
+ &#8226;   <a href="#app.layout.spatial">app.layout.spatial</a>
  &#8226;   <a href="#random">random</a>
  &#8226;   <a href="#statistics">statistics</a>
 
@@ -3067,7 +3144,9 @@ imported by:
  &#8226;   <a href="#app.layout.graph_layout">app.layout.graph_layout</a>
  &#8226;   <a href="#app.layout.stages">app.layout.stages</a>
  &#8226;   <a href="#app.simulator">app.simulator</a>
+ &#8226;   <a href="#app.ui.graph_view">app.ui.graph_view</a>
  &#8226;   <a href="#app.ui.icons">app.ui.icons</a>
+ &#8226;   <a href="#app.ui.plant_view">app.ui.plant_view</a>
  &#8226;   <a href="#ast">ast</a>
  &#8226;   <a href="#contextlib">contextlib</a>
  &#8226;   <a href="#dis">dis</a>
@@ -6626,7 +6705,8 @@ imports:
   </div>
   <div class="import">
 imported by:
-    <a href="#collections">collections</a>
+    <a href="#app.layout.lanes">app.layout.lanes</a>
+ &#8226;   <a href="#collections">collections</a>
  &#8226;   <a href="#main.py">main.py</a>
 
   </div>
@@ -7263,7 +7343,7 @@ imported by:
   <tt>itertools</tt> <span class="moduletype"><i>(builtin module)</i></span>  <div class="import">
 imported by:
     <a href="#_pydecimal">_pydecimal</a>
- &#8226;   <a href="#app.layout.graph_routing">app.layout.graph_routing</a>
+ &#8226;   <a href="#app.layout.labels">app.layout.labels</a>
  &#8226;   <a href="#calendar">calendar</a>
  &#8226;   <a href="#collections">collections</a>
  &#8226;   <a href="#dataclasses">dataclasses</a>
@@ -7509,8 +7589,9 @@ imported by:
  &#8226;   <a href="#app.checklist">app.checklist</a>
  &#8226;   <a href="#app.core.machines">app.core.machines</a>
  &#8226;   <a href="#app.layout.graph_layout">app.layout.graph_layout</a>
- &#8226;   <a href="#app.layout.graph_routing">app.layout.graph_routing</a>
+ &#8226;   <a href="#app.layout.labels">app.layout.labels</a>
  &#8226;   <a href="#app.layout.plant">app.layout.plant</a>
+ &#8226;   <a href="#app.layout.spatial">app.layout.spatial</a>
  &#8226;   <a href="#app.network.builder">app.network.builder</a>
  &#8226;   <a href="#app.network.trees">app.network.trees</a>
  &#8226;   <a href="#app.ui.theme">app.ui.theme</a>
@@ -8764,6 +8845,7 @@ imported by:
     <a href="#_datetime">_datetime</a>
  &#8226;   <a href="#_pydatetime">_pydatetime</a>
  &#8226;   <a href="#_strptime">_strptime</a>
+ &#8226;   <a href="#app.ui.canvas">app.ui.canvas</a>
  &#8226;   <a href="#datetime">datetime</a>
  &#8226;   <a href="#email._parseaddr">email._parseaddr</a>
  &#8226;   <a href="#email.generator">email.generator</a>
