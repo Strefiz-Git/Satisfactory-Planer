@@ -3,13 +3,16 @@
 Levantamento de 30/12/2026. **[V]** = confirmado a correr ou a ler o código neste levantamento.
 **[R]** = reportado em `BUGS.md`, `TODO.md` ou `PlaningFase/`, não reconfirmado.
 
-## Já feito (o README ainda dá o `dist/README.md` como futuro)
+## Já feito
 
 - Ícone da aplicação (`app/main.py`, `app/build.py`, `app/resources/`). [V]
 - `README.md` dentro de `dist/` (copiado de `app/resources/README_dist.md`). [V]
 - Barra de estado com a fase e a percentagem, e botão Cancelar. [V]
 - Aviso «Ainda não desbloqueado» em belts, pipes e Smart Splitter. [V]
 - Saltos nos cruzamentos, no Grafo e na Planta. [V]
+- Temas (escuro por defeito e variantes) e editor de temas personalizados (`themes/*.json`). [V]
+- i18n PT-PT, EN-US e Español, guardado em `config.json`, com `README_dist` nas três línguas.
+  Falta rever os nomes do jogo em espanhol (ver `TODO.md`). [V]
 
 ## P0 — Não perder trabalho
 
@@ -43,9 +46,11 @@ Levantamento de 30/12/2026. **[V]** = confirmado a correr ou a ler o código nes
       mas o plano só calcula o consumo. É a maior lacuna.
 - [ ] Resíduos nucleares, para fechar as cadeias de Plutonium e Ficsonium.
 - [ ] Rede elétrica: postes e cabos na checklist.
-- [ ] Atalhos (Ctrl+S, Ctrl+O, Ctrl+N) e lista de projetos recentes.
+- [ ] Atalhos (Ctrl+S, Ctrl+O, Ctrl+N) e lista de projetos recentes. Atalhos: ver `MELHORIAS_UX.md` (adiado).
 - [ ] Checklist: mostrar progresso (ex.: 40/229) e realçar na Planta a peça do passo escolhido.
-- [ ] Testes automáticos no GitHub Actions.
+      Ver `MELHORIAS_UX.md` (adiado).
+- [x] Testes automáticos no GitHub Actions (`.github/workflows/tests.yml`). Falta confirmar a
+      primeira execução no GitHub.
 
 ## P4 — Um dia
 
@@ -54,14 +59,13 @@ Levantamento de 30/12/2026. **[V]** = confirmado a correr ou a ler o código nes
 
 ## Manutenção
 
-- [ ] `BUGS.md` diz que os cruzamentos não são resolvidos e mistura dados antigos: rever.
+- [ ] `BUGS.md`: notas sobre dados e limites por reconfirmar.
 - [ ] `IDEAS.md` e `AGENTS.md` estão vazios.
 
 ## Por onde começar
 
-1. Testar os saltos na app no Windows e fazer commit.
-2. **Aviso de alterações por guardar e confirmação ao substituir.** Pequeno e evita perdas.
-3. **Ids estáveis na checklist.** Identificar cada passo pelo que é (receita, material,
-   ordem dentro do grupo) e não pelas coordenadas; migrar os projetos já guardados.
-4. Validação das entradas (P1), numa só passagem.
-5. Depois decidir entre limite de andares (P2) e produção de energia (P3).
+1. Fazer commit e push, e confirmar que o workflow passa no GitHub.
+2. Decidir o que fazer com os mergers (Heavy, Fused) e a zona Iron Ingot (P2).
+3. Depois escolher a produção de energia (P3), a maior lacuna.
+
+As melhorias de interface (`MELHORIAS_UX.md`) continuam adiadas.

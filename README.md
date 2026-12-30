@@ -72,7 +72,8 @@ python scripts/validate_data.py
 python -m pytest tests
 ```
 
-A base de testes é 65 passed (usa `tests/fixtures/` e também `data/` se existir).
+Os testes usam `tests/fixtures/` e também `data/` se existir. O GitHub Actions
+(`.github/workflows/tests.yml`) corre-os em cada push e pull request.
 
 ## Gerar o executável
 
@@ -98,20 +99,3 @@ Coffee Stain Studios e destinam-se a uso pessoal; o código do projeto é MIT
 | `dist/SatisfactoryPlaner/` | pacote distribuível gerado por `app/build.py` |
 | `PlaningFase/` | pesquisa, referências visuais e registo da refatoração do grafo |
 | `tests/` | testes automatizados |
-
-## Nota para o futuro: `README.md` dentro de `dist/`
-
-Quando o pacote distribuível for preparado para utilizadores finais, **acrescentar
-um `README.md` dentro de `dist/SatisfactoryPlaner/` (ao lado do `.exe`)**, e fazer
-`app/build.py` copiá-lo/gerá-lo automaticamente nessa pasta. Esse ficheiro deve
-explicar, sem exigir o repositório:
-
-- como abrir e usar o programa (Outputs, Inputs, Options, Calcular, Grafo,
-  Planta, Checklist, projetos e exportações);
-- que `data/`, `images/`, `scripts/` e `config.json` têm de ficar ao lado do
-  `.exe`, e que `projects/` é onde os projetos são guardados;
-- **o que fazer se o programa estiver desatualizado** face a uma versão nova do
-  jogo: importar o `en-US.json` pelo botão *Options → Importar en-US.json do
-  jogo*, adicionar/repor PNGs em `images/<ClassName>.png` via FModel (sem
-  descarregar do CDN), e validar com `python scripts/validate_data.py`;
-- onde ver limites e avisos (`BUGS.md`) e a licença/terceiros (`LICENSE`).

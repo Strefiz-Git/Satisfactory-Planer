@@ -22,7 +22,7 @@ applies when you reopen the app.
    - **Graph**: Realistic or Simple view, left to right or top to bottom. The mouse wheel
      zooms, dragging moves and hovering highlights a material's chain.
    - **Floor plan**: one floor at a time, on the foundation grid.
-   - **Checklist**: construction steps.
+   - **Checklist**: construction steps and materials.
 
 Top bar: **New**, **Open**, **Save**, **Export PNG** (the floor plan if you are on that tab,
 otherwise the graph), **Export text** and **Defaults**.

@@ -10,7 +10,7 @@
 - `build_cost` vazio em splitters, mergers, belts, pipes e foundations: a app usa a
   receita de construção em `recipes/other.*.json`.
 - `ports` só tem contagens, sem posições. A planta distribui as ligações pelos lados.
-- `images/` está vazia: a app mostra ícones com iniciais.
+- `images/` não é versionada (`.gitignore`): sem os PNGs a app mostra ícones com iniciais.
 
 # Limites da app
 
@@ -29,8 +29,8 @@
 - Itens que só se apanham à mão (madeira, restos de criaturas) e resíduos de centrais
   nucleares não têm cadeia automática.
 - Modo inverso sem clock parcial: só para produtos feitos diretamente de recursos.
-- Planta: é um esquema. Os cruzamentos são contados mas não resolvidos em altura, os
-  comprimentos de belts são aproximados e os lifts contam como belt nos materiais.
+- Planta: é um esquema. Os cruzamentos levam saltos no desenho, mas não são resolvidos em altura,
+  os comprimentos de belts são aproximados e os lifts contam como belt nos materiais.
   Cada lift ocupa uma coluna própria (1,5 m entre colunas), sem verificar a base real
   do conveyor lift nem a altura mínima em jogo. Planos com muitos andares (ex.:
   Packaged Ionized Fuel) ficam com troços horizontais longos e muitos cruzamentos.
