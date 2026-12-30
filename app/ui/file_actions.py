@@ -53,9 +53,11 @@ class FileActions:
         self.statusBar().showMessage("Predefinições guardadas", 4000)
 
     def open_project(self):
+        if not self.confirm_discard():
+            return
         path, _ = QFileDialog.getOpenFileName(self, "Abrir projeto", str(self._folder()),
                                               "Projetos (*.json)")
-        if not path or not self.confirm_discard():
+        if not path:
             return
         try:
             self.load_into_ui(projects.load(path))
@@ -106,8 +108,10 @@ class FileActions:
             Path(path).write_text(text, encoding="utf-8")
 
     def import_data(self):
+        if not self.confirm_discard():
+            return
         path, _ = QFileDialog.getOpenFileName(self, "Escolhe o en-US.json", "", "JSON (*.json)")
-        if not path or not self.confirm_discard():
+        if not path:
             return
         self.statusBar().showMessage("A importar os dados")
 
