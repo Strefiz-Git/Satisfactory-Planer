@@ -18,14 +18,17 @@
   <a target="code" href="///C:/Users/Strefiz/Documents/GitHub/Satisfactory-Planer/app/main.py" type="text/plain"><tt>main.py</tt></a>
 <span class="moduletype">Script</span>  <div class="import">
 imports:
-    <a href="#PySide6.QtGui">PySide6.QtGui</a>
+    <a href="#PySide6.QtCore">PySide6.QtCore</a>
+ &#8226;   <a href="#PySide6.QtGui">PySide6.QtGui</a>
  &#8226;   <a href="#PySide6.QtWidgets">PySide6.QtWidgets</a>
  &#8226;   <a href="#_collections_abc">_collections_abc</a>
  &#8226;   <a href="#_weakrefset">_weakrefset</a>
  &#8226;   <a href="#abc">abc</a>
  &#8226;   <a href="#app">app</a>
  &#8226;   <a href="#app.appearance">app.appearance</a>
+ &#8226;   <a href="#app.custom_themes">app.custom_themes</a>
  &#8226;   <a href="#app.data_loader">app.data_loader</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.ui.main_window">app.ui.main_window</a>
  &#8226;   <a href="#app.ui.theme_actions">app.ui.theme_actions</a>
  &#8226;   <a href="#codecs">codecs</a>
@@ -308,7 +311,9 @@ imported by:
  &#8226;   <a href="#app.ui.main_window">app.ui.main_window</a>
  &#8226;   <a href="#app.ui.option_help">app.ui.option_help</a>
  &#8226;   <a href="#app.ui.options_tab">app.ui.options_tab</a>
+ &#8226;   <a href="#app.ui.theme_editor">app.ui.theme_editor</a>
  &#8226;   <a href="#app.ui.worker">app.ui.worker</a>
+ &#8226;   <a href="#main.py">main.py</a>
 
   </div>
 
@@ -341,6 +346,7 @@ imported by:
  &#8226;   <a href="#app.ui.locked">app.ui.locked</a>
  &#8226;   <a href="#app.ui.main_window">app.ui.main_window</a>
  &#8226;   <a href="#app.ui.theme_actions">app.ui.theme_actions</a>
+ &#8226;   <a href="#app.ui.theme_editor">app.ui.theme_editor</a>
  &#8226;   <a href="#main.py">main.py</a>
 
   </div>
@@ -407,6 +413,7 @@ imported by:
  &#8226;   <a href="#app.ui.render_actions">app.ui.render_actions</a>
  &#8226;   <a href="#app.ui.summary_view">app.ui.summary_view</a>
  &#8226;   <a href="#app.ui.theme_actions">app.ui.theme_actions</a>
+ &#8226;   <a href="#app.ui.theme_editor">app.ui.theme_editor</a>
  &#8226;   <a href="#app.ui.unsaved">app.ui.unsaved</a>
  &#8226;   <a href="#app.ui.widgets">app.ui.widgets</a>
  &#8226;   <a href="#main.py">main.py</a>
@@ -1375,6 +1382,7 @@ imports:
     <a href="#app">app</a>
  &#8226;   <a href="#app.appearance">app.appearance</a>
  &#8226;   <a href="#app.checklist">app.checklist</a>
+ &#8226;   <a href="#app.custom_themes">app.custom_themes</a>
  &#8226;   <a href="#app.data_reload">app.data_reload</a>
  &#8226;   <a href="#app.defaults">app.defaults</a>
  &#8226;   <a href="#app.export_text">app.export_text</a>
@@ -1399,11 +1407,13 @@ imported by:
  &#8226;   <a href="#app.core.machines">app.core.machines</a>
  &#8226;   <a href="#app.core.production">app.core.production</a>
  &#8226;   <a href="#app.core.shortage">app.core.shortage</a>
+ &#8226;   <a href="#app.custom_themes">app.custom_themes</a>
  &#8226;   <a href="#app.data_loader">app.data_loader</a>
  &#8226;   <a href="#app.data_reload">app.data_reload</a>
  &#8226;   <a href="#app.defaults">app.defaults</a>
  &#8226;   <a href="#app.export_text">app.export_text</a>
  &#8226;   <a href="#app.formatting">app.formatting</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.importer">app.importer</a>
  &#8226;   <a href="#app.layout">app.layout</a>
  &#8226;   <a href="#app.layout.arrows">app.layout.arrows</a>
@@ -1414,6 +1424,7 @@ imported by:
  &#8226;   <a href="#app.layout.labels">app.layout.labels</a>
  &#8226;   <a href="#app.layout.plant">app.layout.plant</a>
  &#8226;   <a href="#app.layout.routing">app.layout.routing</a>
+ &#8226;   <a href="#app.locales">app.locales</a>
  &#8226;   <a href="#app.network">app.network</a>
  &#8226;   <a href="#app.network.builder">app.network.builder</a>
  &#8226;   <a href="#app.paths">app.paths</a>
@@ -1436,6 +1447,7 @@ imported by:
  &#8226;   <a href="#app.ui.plant_view">app.ui.plant_view</a>
  &#8226;   <a href="#app.ui.summary_view">app.ui.summary_view</a>
  &#8226;   <a href="#app.ui.theme_actions">app.ui.theme_actions</a>
+ &#8226;   <a href="#app.ui.theme_editor">app.ui.theme_editor</a>
  &#8226;   <a href="#app.ui.worker">app.ui.worker</a>
  &#8226;   <a href="#app.validation">app.validation</a>
  &#8226;   <a href="#main.py">main.py</a>
@@ -1470,6 +1482,7 @@ imported by:
 imports:
     <a href="#app">app</a>
  &#8226;   <a href="#app.formatting">app.formatting</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.layout.plant">app.layout.plant</a>
  &#8226;   <a href="#app.network.model">app.network.model</a>
  &#8226;   <a href="#app.progress">app.progress</a>
@@ -1571,6 +1584,7 @@ imports:
  &#8226;   <a href="#app.core">app.core</a>
  &#8226;   <a href="#app.core.recipes">app.core.recipes</a>
  &#8226;   <a href="#app.core.simplex">app.core.simplex</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.rules">app.rules</a>
  &#8226;   <a href="#app.settings">app.settings</a>
  &#8226;   <a href="#dataclasses">dataclasses</a>
@@ -1617,6 +1631,7 @@ imports:
  &#8226;   <a href="#app.core">app.core</a>
  &#8226;   <a href="#app.core.production">app.core.production</a>
  &#8226;   <a href="#app.formatting">app.formatting</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
 
   </div>
   <div class="import">
@@ -1634,6 +1649,7 @@ imported by:
 <span class="moduletype">SourceModule</span>  <div class="import">
 imports:
     <a href="#app.core">app.core</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#fractions">fractions</a>
 
   </div>
@@ -1642,6 +1658,31 @@ imported by:
     <a href="#app.core">app.core</a>
  &#8226;   <a href="#app.core.production">app.core.production</a>
  &#8226;   <a href="#app.planner">app.planner</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="app.custom_themes"></a>
+  <a target="code" href="///C:/Users/Strefiz/Documents/GitHub/Satisfactory-Planer/app/custom_themes.py" type="text/plain"><tt>app.custom_themes</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#app">app</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
+ &#8226;   <a href="#app.paths">app.paths</a>
+ &#8226;   <a href="#app.ui">app.ui</a>
+ &#8226;   <a href="#app.ui.theme">app.ui.theme</a>
+ &#8226;   <a href="#json">json</a>
+ &#8226;   <a href="#pathlib">pathlib</a>
+ &#8226;   <a href="#re">re</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#app">app</a>
+ &#8226;   <a href="#app.ui.theme_editor">app.ui.theme_editor</a>
+ &#8226;   <a href="#main.py">main.py</a>
 
   </div>
 
@@ -1676,6 +1717,7 @@ imported by:
 <span class="moduletype">SourceModule</span>  <div class="import">
 imports:
     <a href="#app">app</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
 
   </div>
   <div class="import">
@@ -1716,6 +1758,7 @@ imported by:
 imports:
     <a href="#app">app</a>
  &#8226;   <a href="#app.formatting">app.formatting</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
 
   </div>
   <div class="import">
@@ -1733,6 +1776,7 @@ imported by:
 <span class="moduletype">SourceModule</span>  <div class="import">
 imports:
     <a href="#app">app</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
 
   </div>
   <div class="import">
@@ -1751,11 +1795,67 @@ imported by:
 </div>
 
 <div class="node">
+  <a name="app.i18n"></a>
+  <a target="code" href="///C:/Users/Strefiz/Documents/GitHub/Satisfactory-Planer/app/i18n.py" type="text/plain"><tt>app.i18n</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#app">app</a>
+ &#8226;   <a href="#app.locales">app.locales</a>
+ &#8226;   <a href="#app.locales.help">app.locales.help</a>
+ &#8226;   <a href="#app.locales.messages">app.locales.messages</a>
+ &#8226;   <a href="#app.locales.ui">app.locales.ui</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#app.checklist">app.checklist</a>
+ &#8226;   <a href="#app.core.production">app.core.production</a>
+ &#8226;   <a href="#app.core.shortage">app.core.shortage</a>
+ &#8226;   <a href="#app.core.simplex">app.core.simplex</a>
+ &#8226;   <a href="#app.custom_themes">app.custom_themes</a>
+ &#8226;   <a href="#app.data_reload">app.data_reload</a>
+ &#8226;   <a href="#app.export_text">app.export_text</a>
+ &#8226;   <a href="#app.formatting">app.formatting</a>
+ &#8226;   <a href="#app.importer">app.importer</a>
+ &#8226;   <a href="#app.layout.fit">app.layout.fit</a>
+ &#8226;   <a href="#app.network.balancer">app.network.balancer</a>
+ &#8226;   <a href="#app.network.builder">app.network.builder</a>
+ &#8226;   <a href="#app.planner">app.planner</a>
+ &#8226;   <a href="#app.settings">app.settings</a>
+ &#8226;   <a href="#app.simulator">app.simulator</a>
+ &#8226;   <a href="#app.ui.checklist_view">app.ui.checklist_view</a>
+ &#8226;   <a href="#app.ui.data_actions">app.ui.data_actions</a>
+ &#8226;   <a href="#app.ui.defaults_dialog">app.ui.defaults_dialog</a>
+ &#8226;   <a href="#app.ui.file_actions">app.ui.file_actions</a>
+ &#8226;   <a href="#app.ui.graph_view">app.ui.graph_view</a>
+ &#8226;   <a href="#app.ui.inputs_tab">app.ui.inputs_tab</a>
+ &#8226;   <a href="#app.ui.item_picker">app.ui.item_picker</a>
+ &#8226;   <a href="#app.ui.legend">app.ui.legend</a>
+ &#8226;   <a href="#app.ui.locked">app.ui.locked</a>
+ &#8226;   <a href="#app.ui.main_window">app.ui.main_window</a>
+ &#8226;   <a href="#app.ui.option_help">app.ui.option_help</a>
+ &#8226;   <a href="#app.ui.options_tab">app.ui.options_tab</a>
+ &#8226;   <a href="#app.ui.outputs_tab">app.ui.outputs_tab</a>
+ &#8226;   <a href="#app.ui.plant_view">app.ui.plant_view</a>
+ &#8226;   <a href="#app.ui.render_actions">app.ui.render_actions</a>
+ &#8226;   <a href="#app.ui.summary_view">app.ui.summary_view</a>
+ &#8226;   <a href="#app.ui.theme_actions">app.ui.theme_actions</a>
+ &#8226;   <a href="#app.ui.theme_editor">app.ui.theme_editor</a>
+ &#8226;   <a href="#app.ui.unsaved">app.ui.unsaved</a>
+ &#8226;   <a href="#app.validation">app.validation</a>
+ &#8226;   <a href="#main.py">main.py</a>
+
+  </div>
+
+</div>
+
+<div class="node">
   <a name="app.importer"></a>
   <a target="code" href="///C:/Users/Strefiz/Documents/GitHub/Satisfactory-Planer/app/importer.py" type="text/plain"><tt>app.importer</tt></a>
 <span class="moduletype">SourceModule</span>  <div class="import">
 imports:
     <a href="#app">app</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.paths">app.paths</a>
  &#8226;   <a href="#shutil">shutil</a>
  &#8226;   <a href="#subprocess">subprocess</a>
@@ -1873,6 +1973,7 @@ imported by:
 <span class="moduletype">SourceModule</span>  <div class="import">
 imports:
     <a href="#app">app</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.layout">app.layout</a>
  &#8226;   <a href="#app.rules">app.rules</a>
  &#8226;   <a href="#math">math</a>
@@ -2081,6 +2182,79 @@ imported by:
 </div>
 
 <div class="node">
+  <a name="app.locales"></a>
+  <a target="code" href="///C:/Users/Strefiz/Documents/GitHub/Satisfactory-Planer/app/locales/__init__.py" type="text/plain"><tt>app.locales</tt></a>
+<span class="moduletype">Package</span>  <div class="import">
+imports:
+    <a href="#app">app</a>
+ &#8226;   <a href="#app.locales.help">app.locales.help</a>
+ &#8226;   <a href="#app.locales.messages">app.locales.messages</a>
+ &#8226;   <a href="#app.locales.ui">app.locales.ui</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#app.i18n">app.i18n</a>
+ &#8226;   <a href="#app.locales.help">app.locales.help</a>
+ &#8226;   <a href="#app.locales.messages">app.locales.messages</a>
+ &#8226;   <a href="#app.locales.ui">app.locales.ui</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="app.locales.help"></a>
+  <a target="code" href="///C:/Users/Strefiz/Documents/GitHub/Satisfactory-Planer/app/locales/help.py" type="text/plain"><tt>app.locales.help</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#app.locales">app.locales</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#app.i18n">app.i18n</a>
+ &#8226;   <a href="#app.locales">app.locales</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="app.locales.messages"></a>
+  <a target="code" href="///C:/Users/Strefiz/Documents/GitHub/Satisfactory-Planer/app/locales/messages.py" type="text/plain"><tt>app.locales.messages</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#app.locales">app.locales</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#app.i18n">app.i18n</a>
+ &#8226;   <a href="#app.locales">app.locales</a>
+
+  </div>
+
+</div>
+
+<div class="node">
+  <a name="app.locales.ui"></a>
+  <a target="code" href="///C:/Users/Strefiz/Documents/GitHub/Satisfactory-Planer/app/locales/ui.py" type="text/plain"><tt>app.locales.ui</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#app.locales">app.locales</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#app.i18n">app.i18n</a>
+ &#8226;   <a href="#app.locales">app.locales</a>
+
+  </div>
+
+</div>
+
+<div class="node">
   <a name="app.network"></a>
   <a target="code" href="///C:/Users/Strefiz/Documents/GitHub/Satisfactory-Planer/app/network/__init__.py" type="text/plain"><tt>app.network</tt></a>
 <span class="moduletype">Package</span>  <div class="import">
@@ -2111,7 +2285,8 @@ imported by:
   <a target="code" href="///C:/Users/Strefiz/Documents/GitHub/Satisfactory-Planer/app/network/balancer.py" type="text/plain"><tt>app.network.balancer</tt></a>
 <span class="moduletype">SourceModule</span>  <div class="import">
 imports:
-    <a href="#app.network">app.network</a>
+    <a href="#app.i18n">app.i18n</a>
+ &#8226;   <a href="#app.network">app.network</a>
  &#8226;   <a href="#app.network.trees">app.network.trees</a>
  &#8226;   <a href="#fractions">fractions</a>
 
@@ -2133,6 +2308,7 @@ imported by:
 imports:
     <a href="#app">app</a>
  &#8226;   <a href="#app.core.production">app.core.production</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.network">app.network</a>
  &#8226;   <a href="#app.network.balancer">app.network.balancer</a>
  &#8226;   <a href="#app.network.manifold">app.network.manifold</a>
@@ -2250,11 +2426,13 @@ imports:
 imported by:
     <a href="#app">app</a>
  &#8226;   <a href="#app.appearance">app.appearance</a>
+ &#8226;   <a href="#app.custom_themes">app.custom_themes</a>
  &#8226;   <a href="#app.data_loader">app.data_loader</a>
  &#8226;   <a href="#app.defaults">app.defaults</a>
  &#8226;   <a href="#app.importer">app.importer</a>
  &#8226;   <a href="#app.projects">app.projects</a>
  &#8226;   <a href="#app.ui.file_actions">app.ui.file_actions</a>
+ &#8226;   <a href="#app.ui.theme_editor">app.ui.theme_editor</a>
 
   </div>
 
@@ -2272,6 +2450,7 @@ imports:
  &#8226;   <a href="#app.core.production">app.core.production</a>
  &#8226;   <a href="#app.core.shortage">app.core.shortage</a>
  &#8226;   <a href="#app.core.simplex">app.core.simplex</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.network.builder">app.network.builder</a>
  &#8226;   <a href="#app.network.model">app.network.model</a>
  &#8226;   <a href="#app.progress">app.progress</a>
@@ -2379,6 +2558,7 @@ imported by:
 <span class="moduletype">SourceModule</span>  <div class="import">
 imports:
     <a href="#app">app</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#dataclasses">dataclasses</a>
  &#8226;   <a href="#fractions">fractions</a>
 
@@ -2429,6 +2609,7 @@ imported by:
 <span class="moduletype">SourceModule</span>  <div class="import">
 imports:
     <a href="#app">app</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.network.model">app.network.model</a>
  &#8226;   <a href="#collections">collections</a>
 
@@ -2475,7 +2656,8 @@ imports:
   </div>
   <div class="import">
 imported by:
-    <a href="#app.ui">app.ui</a>
+    <a href="#app.custom_themes">app.custom_themes</a>
+ &#8226;   <a href="#app.ui">app.ui</a>
  &#8226;   <a href="#app.ui.canvas">app.ui.canvas</a>
  &#8226;   <a href="#app.ui.checklist_view">app.ui.checklist_view</a>
  &#8226;   <a href="#app.ui.data_actions">app.ui.data_actions</a>
@@ -2498,6 +2680,7 @@ imported by:
  &#8226;   <a href="#app.ui.summary_view">app.ui.summary_view</a>
  &#8226;   <a href="#app.ui.theme">app.ui.theme</a>
  &#8226;   <a href="#app.ui.theme_actions">app.ui.theme_actions</a>
+ &#8226;   <a href="#app.ui.theme_editor">app.ui.theme_editor</a>
  &#8226;   <a href="#app.ui.unsaved">app.ui.unsaved</a>
  &#8226;   <a href="#app.ui.widgets">app.ui.widgets</a>
  &#8226;   <a href="#app.ui.worker">app.ui.worker</a>
@@ -2536,6 +2719,7 @@ imported by:
 imports:
     <a href="#PySide6.QtCore">PySide6.QtCore</a>
  &#8226;   <a href="#PySide6.QtWidgets">PySide6.QtWidgets</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.ui">app.ui</a>
 
   </div>
@@ -2556,6 +2740,7 @@ imports:
  &#8226;   <a href="#app">app</a>
  &#8226;   <a href="#app.data_loader">app.data_loader</a>
  &#8226;   <a href="#app.data_reload">app.data_reload</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.importer">app.importer</a>
  &#8226;   <a href="#app.ui">app.ui</a>
  &#8226;   <a href="#app.ui.icons">app.ui.icons</a>
@@ -2576,6 +2761,7 @@ imported by:
 <span class="moduletype">SourceModule</span>  <div class="import">
 imports:
     <a href="#PySide6.QtWidgets">PySide6.QtWidgets</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.settings">app.settings</a>
  &#8226;   <a href="#app.ui">app.ui</a>
  &#8226;   <a href="#app.ui.options_tab">app.ui.options_tab</a>
@@ -2624,6 +2810,7 @@ imports:
  &#8226;   <a href="#app">app</a>
  &#8226;   <a href="#app.defaults">app.defaults</a>
  &#8226;   <a href="#app.export_text">app.export_text</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.paths">app.paths</a>
  &#8226;   <a href="#app.projects">app.projects</a>
  &#8226;   <a href="#app.settings">app.settings</a>
@@ -2647,6 +2834,7 @@ imported by:
 imports:
     <a href="#app">app</a>
  &#8226;   <a href="#app.formatting">app.formatting</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.layout">app.layout</a>
  &#8226;   <a href="#app.layout.arrows">app.layout.arrows</a>
  &#8226;   <a href="#app.layout.bridges">app.layout.bridges</a>
@@ -2730,6 +2918,7 @@ imported by:
 imports:
     <a href="#PySide6.QtWidgets">PySide6.QtWidgets</a>
  &#8226;   <a href="#app">app</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.rules">app.rules</a>
  &#8226;   <a href="#app.settings">app.settings</a>
  &#8226;   <a href="#app.ui">app.ui</a>
@@ -2754,6 +2943,7 @@ imports:
     <a href="#PySide6.QtCore">PySide6.QtCore</a>
  &#8226;   <a href="#PySide6.QtGui">PySide6.QtGui</a>
  &#8226;   <a href="#PySide6.QtWidgets">PySide6.QtWidgets</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.ui">app.ui</a>
  &#8226;   <a href="#app.ui.icons">app.ui.icons</a>
 
@@ -2771,7 +2961,8 @@ imported by:
   <a target="code" href="///C:/Users/Strefiz/Documents/GitHub/Satisfactory-Planer/app/ui/legend.py" type="text/plain"><tt>app.ui.legend</tt></a>
 <span class="moduletype">SourceModule</span>  <div class="import">
 imports:
-    <a href="#app.ui">app.ui</a>
+    <a href="#app.i18n">app.i18n</a>
+ &#8226;   <a href="#app.ui">app.ui</a>
  &#8226;   <a href="#app.ui.draw">app.ui.draw</a>
  &#8226;   <a href="#app.ui.icons">app.ui.icons</a>
  &#8226;   <a href="#app.ui.theme">app.ui.theme</a>
@@ -2794,6 +2985,7 @@ imports:
  &#8226;   <a href="#PySide6.QtGui">PySide6.QtGui</a>
  &#8226;   <a href="#PySide6.QtWidgets">PySide6.QtWidgets</a>
  &#8226;   <a href="#app">app</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.rules">app.rules</a>
  &#8226;   <a href="#app.ui">app.ui</a>
  &#8226;   <a href="#app.ui.theme">app.ui.theme</a>
@@ -2819,6 +3011,7 @@ imports:
  &#8226;   <a href="#app.checklist">app.checklist</a>
  &#8226;   <a href="#app.data_loader">app.data_loader</a>
  &#8226;   <a href="#app.defaults">app.defaults</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.planner">app.planner</a>
  &#8226;   <a href="#app.settings">app.settings</a>
  &#8226;   <a href="#app.ui">app.ui</a>
@@ -2853,6 +3046,7 @@ imported by:
 imports:
     <a href="#PySide6.QtCore">PySide6.QtCore</a>
  &#8226;   <a href="#PySide6.QtWidgets">PySide6.QtWidgets</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.ui">app.ui</a>
 
   </div>
@@ -2872,6 +3066,7 @@ imports:
     <a href="#PySide6.QtCore">PySide6.QtCore</a>
  &#8226;   <a href="#PySide6.QtWidgets">PySide6.QtWidgets</a>
  &#8226;   <a href="#app">app</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.rules">app.rules</a>
  &#8226;   <a href="#app.settings">app.settings</a>
  &#8226;   <a href="#app.ui">app.ui</a>
@@ -2896,6 +3091,7 @@ imported by:
 <span class="moduletype">SourceModule</span>  <div class="import">
 imports:
     <a href="#PySide6.QtWidgets">PySide6.QtWidgets</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.settings">app.settings</a>
  &#8226;   <a href="#app.ui">app.ui</a>
  &#8226;   <a href="#app.ui.icons">app.ui.icons</a>
@@ -2919,6 +3115,7 @@ imported by:
 imports:
     <a href="#app">app</a>
  &#8226;   <a href="#app.formatting">app.formatting</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.layout">app.layout</a>
  &#8226;   <a href="#app.layout.arrows">app.layout.arrows</a>
  &#8226;   <a href="#app.layout.bridges">app.layout.bridges</a>
@@ -2949,6 +3146,7 @@ imported by:
 <span class="moduletype">SourceModule</span>  <div class="import">
 imports:
     <a href="#PySide6.QtWidgets">PySide6.QtWidgets</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.ui">app.ui</a>
  &#8226;   <a href="#app.ui.graph_view">app.ui.graph_view</a>
  &#8226;   <a href="#app.ui.worker">app.ui.worker</a>
@@ -2970,6 +3168,7 @@ imports:
     <a href="#PySide6.QtWidgets">PySide6.QtWidgets</a>
  &#8226;   <a href="#app">app</a>
  &#8226;   <a href="#app.formatting">app.formatting</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.ui">app.ui</a>
  &#8226;   <a href="#app.ui.icons">app.ui.icons</a>
  &#8226;   <a href="#app.ui.widgets">app.ui.widgets</a>
@@ -2996,7 +3195,8 @@ imports:
   </div>
   <div class="import">
 imported by:
-    <a href="#app.ui">app.ui</a>
+    <a href="#app.custom_themes">app.custom_themes</a>
+ &#8226;   <a href="#app.ui">app.ui</a>
  &#8226;   <a href="#app.ui.canvas">app.ui.canvas</a>
  &#8226;   <a href="#app.ui.draw">app.ui.draw</a>
  &#8226;   <a href="#app.ui.graph_view">app.ui.graph_view</a>
@@ -3005,6 +3205,7 @@ imported by:
  &#8226;   <a href="#app.ui.locked">app.ui.locked</a>
  &#8226;   <a href="#app.ui.plant_view">app.ui.plant_view</a>
  &#8226;   <a href="#app.ui.theme_actions">app.ui.theme_actions</a>
+ &#8226;   <a href="#app.ui.theme_editor">app.ui.theme_editor</a>
 
   </div>
 
@@ -3019,8 +3220,10 @@ imports:
  &#8226;   <a href="#PySide6.QtWidgets">PySide6.QtWidgets</a>
  &#8226;   <a href="#app">app</a>
  &#8226;   <a href="#app.appearance">app.appearance</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.ui">app.ui</a>
  &#8226;   <a href="#app.ui.theme">app.ui.theme</a>
+ &#8226;   <a href="#app.ui.theme_editor">app.ui.theme_editor</a>
 
   </div>
   <div class="import">
@@ -3033,11 +3236,37 @@ imported by:
 </div>
 
 <div class="node">
+  <a name="app.ui.theme_editor"></a>
+  <a target="code" href="///C:/Users/Strefiz/Documents/GitHub/Satisfactory-Planer/app/ui/theme_editor.py" type="text/plain"><tt>app.ui.theme_editor</tt></a>
+<span class="moduletype">SourceModule</span>  <div class="import">
+imports:
+    <a href="#PySide6.QtCore">PySide6.QtCore</a>
+ &#8226;   <a href="#PySide6.QtGui">PySide6.QtGui</a>
+ &#8226;   <a href="#PySide6.QtWidgets">PySide6.QtWidgets</a>
+ &#8226;   <a href="#app">app</a>
+ &#8226;   <a href="#app.custom_themes">app.custom_themes</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
+ &#8226;   <a href="#app.paths">app.paths</a>
+ &#8226;   <a href="#app.ui">app.ui</a>
+ &#8226;   <a href="#app.ui.theme">app.ui.theme</a>
+ &#8226;   <a href="#app.ui.widgets">app.ui.widgets</a>
+
+  </div>
+  <div class="import">
+imported by:
+    <a href="#app.ui.theme_actions">app.ui.theme_actions</a>
+
+  </div>
+
+</div>
+
+<div class="node">
   <a name="app.ui.unsaved"></a>
   <a target="code" href="///C:/Users/Strefiz/Documents/GitHub/Satisfactory-Planer/app/ui/unsaved.py" type="text/plain"><tt>app.ui.unsaved</tt></a>
 <span class="moduletype">SourceModule</span>  <div class="import">
 imports:
     <a href="#PySide6.QtWidgets">PySide6.QtWidgets</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.ui">app.ui</a>
  &#8226;   <a href="#os">os</a>
  &#8226;   <a href="#pathlib">pathlib</a>
@@ -3067,6 +3296,7 @@ imported by:
  &#8226;   <a href="#app.ui.options_tab">app.ui.options_tab</a>
  &#8226;   <a href="#app.ui.outputs_tab">app.ui.outputs_tab</a>
  &#8226;   <a href="#app.ui.summary_view">app.ui.summary_view</a>
+ &#8226;   <a href="#app.ui.theme_editor">app.ui.theme_editor</a>
 
   </div>
 
@@ -3098,6 +3328,7 @@ imported by:
 <span class="moduletype">SourceModule</span>  <div class="import">
 imports:
     <a href="#app">app</a>
+ &#8226;   <a href="#app.i18n">app.i18n</a>
  &#8226;   <a href="#app.rules">app.rules</a>
  &#8226;   <a href="#fractions">fractions</a>
  &#8226;   <a href="#re">re</a>
@@ -7740,7 +7971,8 @@ imports:
   </div>
   <div class="import">
 imported by:
-    <a href="#app.data_loader">app.data_loader</a>
+    <a href="#app.custom_themes">app.custom_themes</a>
+ &#8226;   <a href="#app.data_loader">app.data_loader</a>
  &#8226;   <a href="#app.paths">app.paths</a>
  &#8226;   <a href="#app.projects">app.projects</a>
  &#8226;   <a href="#importlib.metadata">importlib.metadata</a>
@@ -8186,6 +8418,7 @@ imports:
   <div class="import">
 imported by:
     <a href="#PySide6">PySide6</a>
+ &#8226;   <a href="#app.custom_themes">app.custom_themes</a>
  &#8226;   <a href="#app.data_loader">app.data_loader</a>
  &#8226;   <a href="#app.paths">app.paths</a>
  &#8226;   <a href="#app.projects">app.projects</a>
@@ -8464,6 +8697,7 @@ imported by:
     <a href="#_pydecimal">_pydecimal</a>
  &#8226;   <a href="#_sre">_sre</a>
  &#8226;   <a href="#_strptime">_strptime</a>
+ &#8226;   <a href="#app.custom_themes">app.custom_themes</a>
  &#8226;   <a href="#app.projects">app.projects</a>
  &#8226;   <a href="#app.validation">app.validation</a>
  &#8226;   <a href="#argparse">argparse</a>

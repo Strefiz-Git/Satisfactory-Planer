@@ -64,7 +64,7 @@
  [],
  False,
  False,
- 1798633398,
+ 1798634957,
  [('runw.exe',
    'C:\\Users\\Strefiz\\AppData\\Roaming\\Python\\Python313\\site-packages\\PyInstaller\\bootloader\\Windows-64bit-intel\\runw.exe',
    'EXECUTABLE')],
