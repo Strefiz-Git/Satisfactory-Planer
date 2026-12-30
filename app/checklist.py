@@ -64,7 +64,9 @@ def build(data, plan, options) -> Checklist:
         at = tr("andar {floor}, x {x} m, y {y} m", floor=piece.floor + 1,
                 x=f"{piece.x:.0f}", y=f"{piece.y:.0f}")
         if node.building:
-            what = data.recipes[node.recipe].name if node.recipe else data.item_name(node.item)
+            what = (data.recipes[node.recipe].name if node.recipe else
+                    data.item_name(node.item) if node.item else
+                    data.building_name(node.building))            # geotérmico: sem combustível
             section = "Máquinas" if node.kind == "machine" else "Extratores"
             result.add(section, fmt("{name}: {what}, clock {clock} ({at})", name=name(key),
                                     what=what, clock=formatting.percent(node.clock), at=at),

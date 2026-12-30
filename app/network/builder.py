@@ -64,7 +64,7 @@ def build(data, production, groups, options, nodes=()) -> tuple:
         for clock in group.clocks:
             label = data.building_name(group.building)
             key = net.add("machine", label, building=group.building, recipe=group.recipe,
-                          clock=clock)
+                          clock=clock, item=group.item)
             for item, rate in group.outputs.items():
                 sources.setdefault(item, []).append((key, rate * clock))
             for item, rate in group.inputs.items():

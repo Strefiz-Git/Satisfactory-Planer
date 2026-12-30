@@ -100,7 +100,7 @@ def _card_for_node(data, node, column, slot) -> Card:
             subtitle = (data.recipes[node.recipe].name if node.recipe
                         else data.item_name(node.item))
         else:
-            title = {"output": "Armazém", "surplus": "Excedente"}.get(node.kind, "Entrada")
+            title = node.title or {"output": "Armazém", "surplus": "Excedente"}.get(node.kind, "Entrada")
             subtitle = data.item_name(node.item)
         clock = f"[{formatting.percent1(node.clock)}]" if node.kind == "machine" or node.clock != 1 else ""
         state = ("output" if node.kind in ("output", "surplus")
@@ -217,6 +217,7 @@ def _simple_cards(data, plan, downwards) -> tuple:
     stages = recipe_stages(data, groups)
     last = max(stages.values(), default=0) + 1
     cards, columns, supply, demand = {}, [], {}, {}
+    titles = {(n.kind, n.item): n.title for n in plan.network.nodes.values() if n.title}
 
     def add_card(cid, stage, kind, title, subtitle, icon="", clock="", state="full"):
         col = stage
@@ -238,7 +239,7 @@ def _simple_cards(data, plan, downwards) -> tuple:
         clock = f"[{formatting.percent1(avg)}]"
         cid = add_card(("recipe", group.recipe), stages[group.recipe], "machine",
                        f"x{count} {data.building_name(group.building)}",
-                       data.recipes[group.recipe].name,
+                       data.recipes[group.recipe].name if group.recipe else group.note,
                        icon=group.building, clock=clock)
         cards[cid].tooltip += f" [{formatting.percent(avg)}]"
         for item, rate in group.outputs.items():
@@ -248,7 +249,8 @@ def _simple_cards(data, plan, downwards) -> tuple:
     for kind, title, wanted in (("output", "Armazém", production.targets),
                                 ("surplus", "Excedente", production.surplus)):
         for item, rate in wanted.items():
-            cid = add_card((kind, item), last, kind, title, data.item_name(item),
+            cid = add_card((kind, item), last, kind, titles.get((kind, item), title),
+                           data.item_name(item),
                            icon=item, state="output")
             demand.setdefault(item, []).append((cid, rate))
 

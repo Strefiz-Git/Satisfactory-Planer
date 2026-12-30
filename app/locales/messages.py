@@ -158,4 +158,13 @@ T.update({
     'Resíduos': ('Waste', 'Residuos'),
     'Power shards: {n}': ('Power Shards: {n}', 'Esquirlas de energía: {n}'),
     'Valores máximos, com o gerador a plena carga.': ('Maximum values, with the generator at full load.', 'Valores máximos, con el generador a plena carga.'),
+    'Indica pelo menos um gerador.': ('Enter at least one generator.', 'Indica al menos un generador.'),
+    '{name}: não há cadeia de produção com as receitas ativas ({error}). Aparece como entrada a fornecer por fora.': ('{name}: the active recipes give no production chain ({error}). It is shown as an input you supply yourself.', '{name}: las recetas activas no dan una cadena de producción ({error}). Aparece como una entrada que suministras tú.'),
+    'Armazém de resíduos: {name}': ('Waste storage: {name}', 'Almacén de residuos: {name}'),
+    'Carrega em Calcular para desenhar o esquema.': ('Press Calculate to draw the layout.', 'Pulsa Calcular para dibujar el esquema.'),
+    'Consumo da cadeia de combustível: {n} MW': ('Fuel chain consumption: {n} MW', 'Consumo de la cadena de combustible: {n} MW'),
+    'Saldo para a rede: {n} MW': ('Net output to the grid: {n} MW', 'Saldo para la red: {n} MW'),
+    'Os miners das entradas genéricas não entram no consumo.': ('Miners for generic inputs are not counted in consumption.', 'Los taladros de las entradas genéricas no cuentan en el consumo.'),
+    'Os Augmenters e a sua Alien Power Matrix não entram no esquema.': ('Augmenters and their Alien Power Matrix are not part of the layout.', 'Los Augmenters y su Alien Power Matrix no entran en el esquema.'),
+    'Entradas da fábrica': ('Factory inputs', 'Entradas de la fábrica'),
 })

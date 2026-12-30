@@ -41,9 +41,9 @@ def _unlock_warnings(options, nodes, nodes_of_net) -> list:
     return found
 
 
-def _assemble(data, project: Project, result, options) -> Plan:
+def _assemble(data, project: Project, result, options, extra=()) -> Plan:
     capacity = capacity_of(data, options)
-    groups = build_groups(data, result, options, capacity)
+    groups = build_groups(data, result, options, capacity) + list(extra)
     progress.report(progress.NETWORK)
     net, warnings = build(data, result, groups, options, project.nodes)
     if len(net.nodes) <= SIMULATION_LIMIT:

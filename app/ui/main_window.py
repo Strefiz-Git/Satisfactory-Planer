@@ -41,7 +41,8 @@ class MainWindow(RenderActions, FileActions, DataActions, ThemeActions, Unsaved,
         split.setSizes([430, 970])
         self.pages = QStackedWidget()
         self.pages.addWidget(split)
-        self.pages.addWidget(EnergyPanel(data))
+        self.energy = EnergyPanel(data)
+        self.pages.addWidget(self.energy)
         self.setCentralWidget(self.pages)
         self._setup_render()
         self.mark_saved()
@@ -154,6 +155,7 @@ class MainWindow(RenderActions, FileActions, DataActions, ThemeActions, Unsaved,
     def closeEvent(self, event):
         if not self.confirm_discard():
             return event.ignore()
+        self.energy.shutdown()
         super().closeEvent(event)
 
     def current_project(self) -> Project:

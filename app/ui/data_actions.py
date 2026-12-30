@@ -62,6 +62,7 @@ class DataActions:
         for view in (self.outputs, self.inputs, self.options, self.summary,
                      self.graph, self.plant):
             view.data = data
+        self.energy.set_data(data)
         self.plan = self.checklist = None
         self.summary.empty()
         self.graph.empty()

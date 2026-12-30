@@ -18,6 +18,8 @@ class Group:
     sloops: int
     shards: int
     power: float
+    item: str = ""        # só geradores (modo Energia): o combustível
+    note: str = ""        # só geradores: legenda do cartão na vista Simples
 
     @property
     def count(self) -> int:

@@ -80,6 +80,7 @@ class ThemeActions:
         if self.plan and not self.computing:     # o que está a calcular já sai com o tema novo
             self.redraw_graph()
             self._floor(self.floors.currentIndex())
+        self.energy.results.redraw()
         try:
             appearance.save(theme.current)
         except OSError as error:

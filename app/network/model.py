@@ -16,6 +16,7 @@ class Node:
     recipe: str = ""
     clock: Fraction = Fraction(1)
     smart: bool = False
+    title: str = ""     # título próprio do cartão (armazém de resíduos)
 
 
 @dataclass
