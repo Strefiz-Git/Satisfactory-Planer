@@ -4,6 +4,7 @@ from PySide6.QtGui import QBrush, QColor, QPainterPath, QPen
 
 from ..layout import chain
 from ..layout.spatial import Grid
+from . import theme
 
 DIM_LINK, DIM_CARD = 0.15, 0.35   # fora da cadeia; os cartões mantêm algum contexto
 THICK, LIFTED = 1.8, 0.1          # traço destacado: mais grosso e acima dos outros
@@ -11,7 +12,6 @@ INTERVAL = 30            # ms entre fotogramas
 SPEED = 1.44             # píxeis por fotograma (tracejado e bolinhas)
 WIDTH = 4                # traço pontilhado; o padrão do Qt mede-se nesta unidade
 PATTERN = [0.01, 3]
-GLOW = "#cfe0ff"
 BALL, SPACING = 3.5, 44
 MAX_BALLS = 600          # em cadeias enormes, o resto fica só com o tracejado
 TOLERANCE = 7            # píxeis de ecrã à volta de um traço
@@ -123,7 +123,7 @@ class Hover:
         path.moveTo(*points[0])
         for point in points[1:]:
             path.lineTo(*point)
-        pen = QPen(QColor(GLOW), WIDTH, Qt.CustomDashLine, Qt.RoundCap)
+        pen = QPen(QColor(theme.GLOW), WIDTH, Qt.CustomDashLine, Qt.RoundCap)
         pen.setDashPattern(PATTERN)
         item = self.view.scene().addPath(path, pen)
         item.setZValue(-0.7)             # por cima do traço, por baixo das setas e bolas de porta
@@ -137,7 +137,7 @@ class Hover:
         group = []
         for _ in range(max(0, min(room, int(length // SPACING) + 1))):
             ball = self.view.scene().addEllipse(-BALL, -BALL, 2 * BALL, 2 * BALL,
-                                                QPen(QColor(GLOW), 1), QBrush(QColor(colour)))
+                                                QPen(QColor(theme.GLOW), 1), QBrush(QColor(colour)))
             ball.setZValue(-0.6)
             ball.setData(0, "ball")
             group.append(ball)

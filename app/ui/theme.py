@@ -1,14 +1,56 @@
-"""Cores e folha de estilos do tema escuro."""
+"""Temas: cores e folha de estilos."""
 from functools import lru_cache
 from math import ceil
 from pathlib import Path
 
-BG, PANEL, CARD, BORDER = "#262626", "#303030", "#3a3a3a", "#4c4c4c"
-TEXT, MUTED = "#e8e8e8", "#a0a0a0"
-BELT, PIPE, LOOP = "#3b82d6", "#38b6a8", "#e0913a"
-FULL, PARTIAL, OUTPUT, ACCENT = "#2fbf46", "#d9b21f", "#e8823a", "#e7944a"
+# Os nomes em maiúsculas são as cores do tema atual: ler sempre como `theme.X`,
+# porque `apply` troca-as.
+_DARK = dict(BELT="#3b82d6", PIPE="#38b6a8", LOOP="#e0913a", FULL="#2fbf46",
+             PARTIAL="#d9b21f", OUTPUT="#e8823a", GLOW="#cfe0ff", ACCENT_TEXT="#1c1c1c",
+             LIGHT=False)
 
-# Uma cor por material, da mais distinta para a menos (contraste sobre o fundo escuro).
+
+def _palette(bg, panel, card, border, text, muted, accent, **other) -> dict:
+    return {**_DARK, "BG": bg, "PANEL": panel, "CARD": card, "BORDER": border,
+            "TEXT": text, "MUTED": muted, "ACCENT": accent, **other}
+
+
+DEFAULT = "escuro"
+NAMES = {"escuro": "Escuro", "preto": "Mais escuro", "claro": "Claro", "roxo": "Roxo",
+         "azul": "Azul", "rosa": "Rosa"}
+PALETTES = {
+    "escuro": _palette("#262626", "#303030", "#3a3a3a", "#4c4c4c", "#e8e8e8", "#a0a0a0",
+                       "#e7944a"),
+    "preto": _palette("#111111", "#171717", "#202020", "#343434", "#e8e8e8", "#8f8f8f",
+                      "#e7944a"),
+    "claro": _palette("#f6f6f4", "#ebebe8", "#ffffff", "#bdbdb6", "#222222", "#5f5f5a",
+                      "#e8944a", BELT="#1f64b8", PIPE="#137a6f", LOOP="#a85f0c",
+                      FULL="#1b8229", PARTIAL="#866800", OUTPUT="#b4530c", GLOW="#14347a",
+                      LIGHT=True),
+    "roxo": _palette("#1f1a2b", "#272136", "#322a46", "#4a3f66", "#ece8f5", "#a89fc0",
+                     "#b08af5"),
+    "azul": _palette("#131d2a", "#192636", "#213247", "#355070", "#e6eef8", "#93a8c2",
+                     "#5aabff"),
+    "rosa": _palette("#2a1a24", "#35212e", "#43293a", "#654058", "#f8e9f1", "#c2a0b4",
+                     "#f584b8"),
+}
+BG = PANEL = CARD = BORDER = TEXT = MUTED = ACCENT = ACCENT_TEXT = ""
+BELT = PIPE = LOOP = FULL = PARTIAL = OUTPUT = GLOW = ""
+LIGHT = False
+current = DEFAULT
+
+
+def apply(name: str) -> str:
+    """Passa a usar este tema (um nome desconhecido volta ao de origem)."""
+    global current
+    current = name if name in PALETTES else DEFAULT
+    globals().update(PALETTES[current])
+    return current
+
+
+apply(DEFAULT)
+
+# Uma cor por material, da mais distinta para a menos (contraste sobre fundo escuro).
 ITEM_COLORS = (
     "#59a7ff", "#0dff0d", "#ff2d0d", "#ff0dff", "#ffeda6", "#ff80aa",
     "#0dffff", "#08a647", "#ffff0d", "#ff9e0d", "#bf73e6", "#85a1a6",
@@ -32,14 +74,28 @@ def readable(colour: str, floor: float = 0.35) -> str:
     return "#" + "".join(f"{ceil(v + (255 - v) * mix):02x}" for v in rgb)
 
 
+@lru_cache(maxsize=None)
+def shaded(colour: str, ceiling: float = 0.4) -> str:
+    """Escurece as cores claras até à luminância máxima (temas claros)."""
+    rgb = [int(colour[i:i + 2], 16) for i in (1, 3, 5)]
+    lum = sum(k * v for k, v in zip((0.2126, 0.7152, 0.0722), rgb)) / 255
+    if lum <= ceiling:
+        return colour
+    return "#" + "".join(f"{int(v * ceiling / lum):02x}" for v in rgb)
+
+
 def item_colours(items) -> dict:
     """item -> cor, sem repetições até 48 itens; igual para o mesmo conjunto."""
-    return {item: readable(ITEM_COLORS[i % len(ITEM_COLORS)]) for i, item in enumerate(sorted(set(items)))}
+    fitted = shaded if LIGHT else readable
+    return {item: fitted(ITEM_COLORS[i % len(ITEM_COLORS)]) for i, item in enumerate(sorted(set(items)))}
 
 
 RESOURCES = (Path(__file__).resolve().parent.parent / "resources").as_posix()
 
-STYLE = f"""
+def style() -> str:
+    """Folha de estilos do tema atual."""
+    tone = "-light" if LIGHT else ""
+    return f"""
 QWidget {{ background: {PANEL}; color: {TEXT}; font-size: 13px; }}
 QMainWindow, QScrollArea, QGraphicsView {{ background: {BG}; border: none; }}
 QFrame#card {{ background: {CARD}; border: 1px solid {BORDER}; border-radius: 4px; }}
@@ -48,7 +104,7 @@ QLabel#heading {{ font-size: 15px; font-weight: 600; padding: 6px 0; }}
 QLabel#muted {{ color: {MUTED}; }}
 QPushButton {{ background: {CARD}; border: 1px solid {BORDER}; border-radius: 3px; padding: 6px 12px; }}
 QPushButton:hover, QPushButton:focus {{ border-color: {ACCENT}; }}
-QPushButton#primary {{ background: {ACCENT}; color: #1c1c1c; font-weight: 600; }}
+QPushButton#primary {{ background: {ACCENT}; color: {ACCENT_TEXT}; font-weight: 600; }}
 QPushButton:disabled {{ color: {MUTED}; }}
 QLineEdit, QComboBox, QSpinBox, QListWidget, QTreeWidget, QPlainTextEdit {{
     background: {BG}; border: 1px solid {BORDER}; border-radius: 3px; padding: 4px; }}
@@ -59,11 +115,15 @@ QSpinBox::up-button, QSpinBox::down-button {{
 QSpinBox::up-button {{ subcontrol-position: top right; border-bottom: 1px solid {BORDER}; }}
 QSpinBox::down-button {{ subcontrol-position: bottom right; }}
 QSpinBox::up-button:hover, QSpinBox::down-button:hover {{ background: {BORDER}; }}
-QSpinBox::up-arrow {{ image: url("{RESOURCES}/arrow-up.png"); width: 10px; height: 6px; }}
-QSpinBox::down-arrow {{ image: url("{RESOURCES}/arrow-down.png"); width: 10px; height: 6px; }}
-QSpinBox::up-arrow:disabled, QSpinBox::up-arrow:off {{ image: url("{RESOURCES}/arrow-up-off.png"); }}
-QSpinBox::down-arrow:disabled, QSpinBox::down-arrow:off {{ image: url("{RESOURCES}/arrow-down-off.png"); }}
+QSpinBox::up-arrow {{ image: url("{RESOURCES}/arrow-up{tone}.png"); width: 10px; height: 6px; }}
+QSpinBox::down-arrow {{ image: url("{RESOURCES}/arrow-down{tone}.png"); width: 10px; height: 6px; }}
+QSpinBox::up-arrow:disabled, QSpinBox::up-arrow:off {{ image: url("{RESOURCES}/arrow-up{tone}-off.png"); }}
+QSpinBox::down-arrow:disabled, QSpinBox::down-arrow:off {{ image: url("{RESOURCES}/arrow-down{tone}-off.png"); }}
 QTabBar::tab {{ background: {BG}; padding: 8px 18px; border: 1px solid {BORDER}; }}
 QTabBar::tab:selected {{ background: {CARD}; border-bottom: 2px solid {ACCENT}; }}
 QToolBar {{ spacing: 6px; padding: 4px; }}
+QLabel#warning {{ color: {PARTIAL}; }}
+QToolButton[info="true"] {{ border: 1px solid {MUTED}; border-radius: 9px; padding: 0;
+    font-weight: bold; }}
+QToolButton[info="true"]:hover {{ border-color: {ACCENT}; color: {ACCENT}; }}
 """

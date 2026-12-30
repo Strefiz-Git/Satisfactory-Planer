@@ -8,15 +8,16 @@ from PySide6.QtWidgets import QApplication, QMessageBox
 if __package__ in (None, ""):  # permite "python app/main.py" e o PyInstaller
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+from app import appearance  # noqa: E402
 from app.data_loader import GameData  # noqa: E402
 from app.ui.main_window import MainWindow  # noqa: E402
-from app.ui.theme import STYLE  # noqa: E402
+from app.ui.theme_actions import use  # noqa: E402
 
 
 def main() -> int:
     application = QApplication(sys.argv)
     application.setStyle("Fusion")
-    application.setStyleSheet(STYLE)
+    use(application, appearance.load())
     if getattr(sys, "frozen", False):
         icon_path = Path(sys._MEIPASS) / "app" / "resources" / "icon.png"
     else:

@@ -35,7 +35,7 @@ def beside(tab, name: str, widget) -> QWidget:
     if not hasattr(tab, "notes"):
         tab.notes = {}
     note = tab.notes[name] = QLabel(TEXT)
-    note.setStyleSheet(f"color: {theme.PARTIAL};")
+    note.setObjectName("warning")
     note.hide()
     row = QWidget()
     layout = QHBoxLayout(row)

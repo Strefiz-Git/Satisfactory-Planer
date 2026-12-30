@@ -19,7 +19,7 @@ Lista completa e prioridades em `ROADMAP.md`.
 
 ## Temas e idiomas (futuro, não prioritário)
 
-- [ ] Acrescentar mais temas à app (além do tema atual por defeito): um mais escuro, um claro, um roxo, um azul e um rosa. Manter o tema atual como default.
+- [x] Acrescentar mais temas à app (além do tema atual por defeito): um mais escuro, um claro, um roxo, um azul e um rosa. Manter o tema atual como default.
 - [ ] Suporte a línguas (i18n): PT-PT, EN-US e Espanhol (no máximo estas línguas para já). Permitir escolher a língua nas definições/Options e persistir a escolha.
 
 ---

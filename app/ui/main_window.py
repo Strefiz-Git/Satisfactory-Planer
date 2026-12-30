@@ -17,11 +17,12 @@ from .outputs_tab import OutputsTab
 from .plant_view import PlantView
 from .render_actions import PROGRESSIVE_FROM, RenderActions
 from .summary_view import SummaryView
+from .theme_actions import ThemeActions
 from .unsaved import Unsaved
 from .widgets import label
 
 
-class MainWindow(RenderActions, FileActions, DataActions, Unsaved, QMainWindow):
+class MainWindow(RenderActions, FileActions, DataActions, ThemeActions, Unsaved, QMainWindow):
     def __init__(self, data: GameData):
         super().__init__()
         self.data, self.project = data, Project(options=defaults.load())
@@ -53,6 +54,8 @@ class MainWindow(RenderActions, FileActions, DataActions, Unsaved, QMainWindow):
         self.name.setMaximumWidth(280)
         bar.addWidget(label("  Nome "))
         bar.addWidget(self.name)
+        bar.addWidget(label("  Tema "))
+        bar.addWidget(self._theme_box())
 
     def _config_panel(self):
         panel = QWidget()

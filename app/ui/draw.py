@@ -10,10 +10,10 @@ from . import theme
 from .icons import IconItem
 
 
-def box(scene, x, y, w, h, border, fill=theme.CARD, radius=5, width=2):
+def box(scene, x, y, w, h, border, fill=None, radius=5, width=2):
     path = QPainterPath()
     path.addRoundedRect(QRectF(x, y, w, h), radius, radius)
-    return scene.addPath(path, QPen(QColor(border), width), QBrush(QColor(fill)))
+    return scene.addPath(path, QPen(QColor(border), width), QBrush(QColor(fill or theme.CARD)))
 
 
 class Foundations(QGraphicsItem):
@@ -64,7 +64,7 @@ def wrap(content, width, size, max_lines=2) -> list:
     return [metrics.elidedText(line, Qt.ElideRight, width) for line in lines]
 
 
-def text(scene, content, cx, cy, size=10, colour=theme.TEXT, bold=False,
+def text(scene, content, cx, cy, size=10, colour=None, bold=False,
          background=None, max_width=None):
     font = QFont()
     font.setPixelSize(size)
@@ -72,7 +72,7 @@ def text(scene, content, cx, cy, size=10, colour=theme.TEXT, bold=False,
     if max_width is not None:
         content = QFontMetricsF(font).elidedText(content, Qt.ElideRight, max_width)
     item = scene.addSimpleText(content, font)
-    item.setBrush(QColor(colour))
+    item.setBrush(QColor(colour or theme.TEXT))
     bounds = item.boundingRect()
     item.setPos(cx - bounds.width() / 2, cy - bounds.height() / 2)
     item.setZValue(3)

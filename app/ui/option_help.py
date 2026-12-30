@@ -56,9 +56,7 @@ def info(name: str, title: str) -> QToolButton:
     button.setFixedSize(18, 18)
     button.setCursor(Qt.PointingHandCursor)
     button.setToolTip(f"O que é «{title}»?")
-    button.setStyleSheet("QToolButton { border: 1px solid #a0a0a0; border-radius: 9px; "
-                         "padding: 0; font-weight: bold; } "
-                         "QToolButton:hover { border-color: #e7944a; color: #e7944a; }")
+    button.setProperty("info", True)             # o estilo vem do tema
     button.clicked.connect(lambda: QMessageBox.information(button.window(), title, HELP[name]))
     return button
 
