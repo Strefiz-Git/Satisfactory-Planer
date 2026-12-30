@@ -3,7 +3,7 @@
 Levantamento de 30/12/2026. **[V]** = confirmado a correr ou a ler o código neste levantamento.
 **[R]** = reportado em `BUGS.md`, `TODO.md` ou `PlaningFase/`, não reconfirmado.
 
-## Já feito (o TODO.md e o README ainda o davam como futuro)
+## Já feito (o README ainda dá o `dist/README.md` como futuro)
 
 - Ícone da aplicação (`app/main.py`, `app/build.py`, `app/resources/`). [V]
 - `README.md` dentro de `dist/` (copiado de `app/resources/README_dist.md`). [V]
@@ -17,15 +17,15 @@ Levantamento de 30/12/2026. **[V]** = confirmado a correr ou a ler o código nes
       sobrevive 1 de 229 passos. Os ids incluem número da peça, coordenadas e texto. [V]
 - [x] Não há aviso de alterações por guardar em Novo, Abrir e ao fechar. [V]
 - [x] Guardar substitui sem perguntar um projeto com o mesmo nome. [V]
-- [ ] «Exportar texto» não trata erros de escrita. [V]
+- [x] «Exportar texto» não trata erros de escrita. [V]
 
 ## P1 — Entradas e mensagens
 
 - [x] Taxa ou clock não numéricos mostram «Invalid literal for Fraction». [V]
 - [x] Clock de node aceita 999 % sem aviso (o máximo do jogo é 250 %). [V]
 - [x] Power shards dos extratores com clock acima de 100 % não são contados. [V]
-- [ ] Nodes insuficientes: a mensagem não diz qual recurso falta nem quanto. [V]
-- [ ] Depois de importar o `en-US.json` é preciso reiniciar a aplicação. [V]
+- [x] Nodes insuficientes: a mensagem não diz qual recurso falta nem quanto. [V]
+- [x] Depois de importar o `en-US.json` é preciso reiniciar a aplicação. [V]
 
 ## P2 — Grafo e Planta
 
