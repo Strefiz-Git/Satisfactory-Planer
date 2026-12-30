@@ -90,3 +90,7 @@ Ao clicar em **Calcular**, a barra de estado não deve mostrar só "A calcular..
 - À esquerda: manter "A calcular..." (ou equivalente curto).
 - À direita: mostrar exatamente o que está a acontecer no painel de resultados / no cálculo, por fase (ex.: "a resolver produção", "a construir rede", "a calcular layout do grafo", "a gerar planta", "a desenhar grafo/planta", "a montar checklist"), com percentagem quando for possível/fiável.
 - A mensagem deve atualizar à medida que as fases avançam e voltar ao estado normal no fim/erro.
+
+- [ ] (não prioritário) Acrescentar nas definições/Options um limite para o número de andares da planta (máx. andares), incluindo permitir planear **apenas 1 andar**. Quando o limite for 1 (ou baixo), o layout da planta deve caber num único andar (ajustar largura/organização conforme necessário) e a UI/checklist devem refletir isso claramente.
+
+- [ ] (não prioritário) Permitir limitar também a área do andar (largura × comprimento / footprint) para tentar um layout mais compacto. Se, mesmo encolhendo ao máximo possível, a lógica não couber nessa área, a app deve avisar o utilizador com erro claro e sugerir/tentar aumentar até caber (comportamento final a ajustar conforme interpretação/UX pretendida).
