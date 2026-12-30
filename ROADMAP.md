@@ -107,6 +107,12 @@ cada merger e, por isso, o fluxo simulado). Opções:
 
 ## Produção de energia (plano curto, sem implementação)
 
+> **Decisão do utilizador:** a app terá **dois modos separados e exclusivos** —
+> `Produtos` (o modo actual, que continua por defeito e inalterado) e `Energia`
+> (geradores + combustível). Os dois modos **nunca** são calculados nem misturados
+> no mesmo plano, também para não pesar a app. Implementar primeiro o modo Energia
+> de forma isolada, reutilizando a infraestrutura de rede/Planta/Checklist.
+
 Hoje o plano só soma o consumo (`plan.power` em MW). Os geradores já estão em
 `data/buildings/` (`Build_GeneratorCoal_C`, `Build_GeneratorFuel_C`,
 `Build_GeneratorNuclear_C`, `Build_GeneratorGeoThermal_C`,
