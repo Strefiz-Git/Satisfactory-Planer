@@ -5,9 +5,10 @@ from PySide6.QtWidgets import (QCheckBox, QFormLayout, QLineEdit, QListWidget, Q
 
 from .. import rules
 from ..settings import Options
+from ..validation import multiplier_problem
 from .option_help import with_info
 from .locked import beside, watch
-from .widgets import combo, label
+from .widgets import checked, combo, label
 
 SPINS = {"tier": ("Tier desbloqueado", 0, 9), "shards": ("Power shards por máquina", 0, 3),
          "sloops": ("Somersloops por máquina", 0, 4),
@@ -41,7 +42,7 @@ class OptionsTab(QWidget):
                 field = beside(self, name, field)
             form.addRow(with_info(name, title), field)
         for name, title in TEXTS.items():
-            self.widgets[name] = QLineEdit()
+            self.widgets[name] = checked(QLineEdit(), multiplier_problem)
             form.addRow(with_info(name, title), self.widgets[name])
         for name, title in CHECKS.items():
             self.widgets[name] = QCheckBox(title)

@@ -3,7 +3,7 @@ from dataclasses import dataclass
 from fractions import Fraction
 from math import ceil
 
-from .. import rules
+from .. import rules, shards as power_shards
 from ..settings import to_fraction
 from .recipes import base_power, effective_io, sloops_used
 
@@ -52,7 +52,7 @@ def build_groups(data, production, options, capacity) -> list:
         slots = data.somersloop_slots(recipe.machine)
         amplifier = (1 + sloops / slots) ** 2 if slots else 1
         power = sum(base_power(data, recipe) * float(c) ** rules.POWER_EXPONENT for c in clocks)
-        shards = sum(max(0, ceil((c - 1) * 2)) for c in clocks)
+        shards = sum(power_shards.needed(c) for c in clocks)
         groups.append(Group(key, recipe.machine, clocks, inputs, outputs, sloops, shards,
                             power * amplifier * energy))
     return groups

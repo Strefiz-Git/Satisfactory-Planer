@@ -4,7 +4,7 @@ from collections import Counter
 from dataclasses import dataclass, field
 from math import ceil
 
-from . import formatting, progress, rules
+from . import formatting, progress, rules, shards
 from .layout.plant import build_plant
 from .network.model import PIPE_JUNCTION
 from .step_ids import NodeIds, digest
@@ -93,6 +93,6 @@ def build(data, plan, options) -> Checklist:
     order = ["Foundations", "Extratores", "Máquinas", "Splitters e mergers", "Pipeline Junctions",
              "Belts e pipes"]
     result.steps.sort(key=lambda step: order.index(step[1]))
-    result.shards = sum(g.shards for g in plan.groups)
+    result.shards = sum(g.shards for g in plan.groups) + shards.extractors(net)
     result.sloops = sum(g.sloops * g.count for g in plan.groups)
     return result

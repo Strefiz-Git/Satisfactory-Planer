@@ -59,10 +59,16 @@ class Project:
         if data.get("schema_version") != SCHEMA_VERSION:
             raise ValueError("Versão de projeto não suportada.")
         known = Options.__dataclass_fields__
+        # um ficheiro editado à mão pode ter números onde a interface espera texto
+        targets = [Target(**t) for t in data.get("targets", [])]
+        nodes = [Node(**n) for n in data.get("nodes", [])]
+        for target in targets:
+            target.rate = str(target.rate)
+        for node in nodes:
+            node.clock = str(node.clock)
         return cls(
             name=data.get("name", "Sem nome"),
-            targets=[Target(**t) for t in data.get("targets", [])],
-            nodes=[Node(**n) for n in data.get("nodes", [])],
+            targets=targets, nodes=nodes,
             options=Options(**{k: v for k, v in data.get("options", {}).items() if k in known}),
             inverse=data.get("inverse", False),
             checked=data.get("checked", []))

@@ -2,9 +2,10 @@
 from PySide6.QtWidgets import QCheckBox, QHBoxLayout, QLineEdit, QPushButton, QVBoxLayout, QWidget
 
 from ..settings import Target
+from ..validation import rate_problem
 from .icons import pixmap
 from .item_picker import ItemPicker
-from .widgets import append, card, clear, label, scroll
+from .widgets import append, card, checked, clear, label, scroll
 
 
 class OutputsTab(QWidget):
@@ -48,7 +49,7 @@ class OutputsTab(QWidget):
             row = QHBoxLayout(box)
             image = label("")
             image.setPixmap(pixmap(self.data, target.item, 48))
-            rate = QLineEdit(target.rate)
+            rate = checked(QLineEdit(target.rate), rate_problem)
             rate.setMaximumWidth(80)
             rate.textChanged.connect(lambda text, t=target: setattr(t, "rate", text))
             remove = QPushButton("Remover")

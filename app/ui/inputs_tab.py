@@ -3,8 +3,9 @@ from PySide6.QtWidgets import QGridLayout, QLineEdit, QPushButton, QVBoxLayout, 
 
 from .. import rules
 from ..settings import Node
+from ..validation import clock_problem
 from .icons import pixmap
-from .widgets import append, card, clear, combo, label, scroll
+from .widgets import append, card, checked, clear, combo, label, scroll
 
 
 class InputsTab(QWidget):
@@ -44,8 +45,8 @@ class InputsTab(QWidget):
             resource = combo(resources, node.resource)
             purity = combo([(v, k) for k, v in rules.PURITY_LABEL.items()], node.purity)
             miner = combo([(f"Miner Mk{m}", m) for m in (1, 2, 3)], node.miner)
-            clock = QLineEdit(node.clock)
-            clock.setToolTip("Clock do extrator, em percentagem")
+            clock = checked(QLineEdit(node.clock), clock_problem,
+                            "Clock do extrator, de 1 a 250 %")
             for box_widget, field in ((resource, "resource"), (purity, "purity"), (miner, "miner")):
                 box_widget.currentIndexChanged.connect(
                     lambda _, w=box_widget, n=node, f=field: setattr(n, f, w.currentData()))

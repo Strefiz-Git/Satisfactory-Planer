@@ -21,9 +21,9 @@ Levantamento de 30/12/2026. **[V]** = confirmado a correr ou a ler o código nes
 
 ## P1 — Entradas e mensagens
 
-- [ ] Taxa ou clock não numéricos mostram «Invalid literal for Fraction». [V]
-- [ ] Clock de node aceita 999 % sem aviso (o máximo do jogo é 250 %). [V]
-- [ ] Power shards dos extratores com clock acima de 100 % não são contados. [V]
+- [x] Taxa ou clock não numéricos mostram «Invalid literal for Fraction». [V]
+- [x] Clock de node aceita 999 % sem aviso (o máximo do jogo é 250 %). [V]
+- [x] Power shards dos extratores com clock acima de 100 % não são contados. [V]
 - [ ] Nodes insuficientes: a mensagem não diz qual recurso falta nem quanto. [V]
 - [ ] Depois de importar o `en-US.json` é preciso reiniciar a aplicação. [V]
 

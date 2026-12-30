@@ -98,3 +98,7 @@ Ao clicar em **Calcular**, a barra de estado não deve mostrar só "A calcular..
 
 - [ ] (não prioritário) Permitir limitar também a área do andar (largura × comprimento / footprint) para tentar um layout mais compacto. Se, mesmo encolhendo ao máximo possível, a lógica não couber nessa área, a app deve avisar o utilizador com erro claro e sugerir/tentar aumentar até caber (comportamento final a ajustar conforme interpretação/UX pretendida).
 - [x] Quando dois cabos/belts (ou pipes) da mesma cor passam um pelo outro ou se tocam num ponto, acrescentar um indicador visual para os distinguir nesse ponto (ex.: jump/bridge num dos cabos). Ajustar a solução conforme o tipo de situação; o utilizador vai enviar foto de referência.
+## Temas e idiomas (futuro, não prioritário)
+
+- [ ] Acrescentar mais temas à app (além do tema atual por defeito): um mais escuro, um claro, um roxo, um azul e um rosa. Manter o tema atual como default.
+- [ ] Suporte a línguas (i18n): PT-PT, EN-US e Espanhol (no máximo estas línguas para já). Permitir escolher a língua nas definições/Options e persistir a escolha.

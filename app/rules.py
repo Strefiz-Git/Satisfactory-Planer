@@ -16,6 +16,8 @@ FLUID_EXTRACTORS = {
     "Desc_NitrogenGas_C": ("Build_FrackingExtractor_C", 60),
 }
 POWER_EXPONENT = 1.321928
+MIN_CLOCK, MAX_CLOCK = 1, 250   # percentagem
+MAX_RATE = 100_000              # /min; acima disto a rede não é calculável
 BELT_SEGMENT_M = 2
 PIPE_SEGMENT_M = 4
 FOUNDATION_M = 8

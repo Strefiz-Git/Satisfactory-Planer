@@ -1,7 +1,7 @@
 """Junta tudo: projeto -> produção, máquinas, rede, energia e avisos."""
 from dataclasses import dataclass, replace
 
-from . import progress, rules, simulator
+from . import progress, rules, shards, simulator, validation
 from .core import integer, production
 from .core.machines import build_groups
 from .core.production import solve, supply_limits
@@ -55,22 +55,19 @@ def _assemble(data, project: Project, result, options) -> Plan:
             base = data.buildings.get(node.building, {}).get("power_consumption_mw") or 0
             power += (base * float(node.clock) ** rules.POWER_EXPONENT
                       * float(to_fraction(options.energy_multiplier)))
+    if shards.well_overclocked(net):
+        warnings.append("Poços de nitrogénio acima de 100 %: os Power Shards vão no Pressurizer "
+                        "e não foram contados.")
     if options.cost_multiplier != "1":
         warnings.append("Multiplicador de custo: o arredondamento do jogo não está confirmado.")
     return Plan(result, groups, net, _unlock_warnings(options, project.nodes, net.nodes.values()) + warnings, power)
 
 
 def plan(data, project: Project) -> Plan:
+    problems = validation.problems(data, project)
+    if problems:
+        raise ValueError("\n".join(problems))
     options = replace(project.options)
-    for name, value in (("custo", options.cost_multiplier),
-                        ("energia", options.energy_multiplier)):
-        try:
-            valid = to_fraction(value) > 0
-        except (ValueError, ZeroDivisionError):
-            valid = False
-        if not valid:
-            raise ValueError(f"Multiplicador de {name} inválido: «{value}». "
-                             "Escreve um número maior que 0, por exemplo 1 ou 1,5.")
     if options.no_overclock:
         options.shards = 0
     targets = {t.item: to_fraction(t.rate) for t in project.targets}

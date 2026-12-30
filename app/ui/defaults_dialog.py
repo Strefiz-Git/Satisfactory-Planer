@@ -1,18 +1,12 @@
 """Diálogo «Predefinições»: as Options de partida de todos os projetos novos."""
 from PySide6.QtWidgets import QDialog, QDialogButtonBox, QLabel, QMessageBox, QVBoxLayout
 
-from ..settings import Options, to_fraction
+from ..settings import Options
+from ..validation import multiplier_problem
 from .options_tab import OptionsTab
 
 NOTE = ("Valores de partida dos projetos novos. Cada projeto pode alterar as suas Options; "
         "os projetos já guardados mantêm as deles.")
-
-
-def _positive(value: str) -> bool:
-    try:
-        return to_fraction(value) > 0
-    except (ValueError, ZeroDivisionError):
-        return False
 
 
 class DefaultsDialog(QDialog):
@@ -44,7 +38,7 @@ class DefaultsDialog(QDialog):
 
     def accept(self):
         chosen = self.options()
-        if not (_positive(chosen.cost_multiplier) and _positive(chosen.energy_multiplier)):
+        if multiplier_problem(chosen.cost_multiplier) or multiplier_problem(chosen.energy_multiplier):
             QMessageBox.warning(self, "Aviso", "Os multiplicadores têm de ser números maiores "
                                                "que 0, por exemplo 1 ou 1,5.")
             return

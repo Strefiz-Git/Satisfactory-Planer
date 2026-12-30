@@ -4,7 +4,7 @@ from PySide6.QtGui import QAction
 from PySide6.QtWidgets import (QComboBox, QHBoxLayout, QLineEdit, QMainWindow, QPushButton,
                                QSplitter, QTabWidget, QVBoxLayout, QWidget)
 
-from .. import checklist, defaults, planner
+from .. import checklist, defaults, planner, validation
 from ..data_loader import GameData
 from ..settings import Project
 from .checklist_view import ChecklistView
@@ -129,6 +129,10 @@ class MainWindow(RenderActions, FileActions, Unsaved, QMainWindow):
 
     def calculate(self):
         project = Project.from_dict(self.current_project().to_dict())  # cópia para a thread
+        problems = validation.problems(self.data, project)
+        if problems:                     # o plano anterior fica à vista
+            self.statusBar().showMessage("Corrige os valores assinalados a vermelho.", 8000)
+            return self.warn("Não dá para calcular:\n\n" + "\n".join(problems))
         self.graph.cancel_build()
         self.plant.cancel_build()
         self._busy(True, "A calcular...")
