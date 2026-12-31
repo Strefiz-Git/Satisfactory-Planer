@@ -14,7 +14,7 @@ Planeador de fábricas Satisfactory (Python 3.13 + PySide6/Qt): calcula máquina
 - `scripts/` — extração/validação/build de dados (`satisfactory_data.py`, `validate_data.py`).
 - `tests/` — pytest + `tests/fixtures/`. `tests/imagens/` tem capturas/ícones para agentes (copiar para pasta temporária, nunca para `images/`).
 - `tools/blueprint/` — tool experimental `.sbp/.sbpcfg` (Node.js). **Não integrada na app.** Ver [tools/blueprint/README.md](tools/blueprint/README.md) e [tools/blueprint/REFERENCE.md](tools/blueprint/REFERENCE.md).
-- `docs/` — `ROADMAP.md`, `TODO.md`, `BUGS.md`, `MELHORIAS_UX.md`, `research/`, `planeamento/` (inclui `energy_data.json` de referência).
+- `docs/` — `ROADMAP.md`, `TODO.md`, `BUGS.md` (+ `.en.md`/`.es.md`), `MELHORIAS_UX.md`, `research/`, `planeamento/` (inclui `energy_data.json` de referência).
 - `projects/` — projetos do utilizador (local). `dist/`/`build/` — artefactos gerados (não versionar).
 
 ## Comandos (confirmados)
@@ -22,7 +22,7 @@ Planeador de fábricas Satisfactory (Python 3.13 + PySide6/Qt): calcula máquina
 ```powershell
 pip install -r app/requirements.txt
 python -m app                                   # GUI
-python -m pytest tests -q                        # testes (247 passed)
+python -m pytest tests -q                        # testes (249 passed)
 python scripts/validate_data.py                  # valida dados (erros=0)
 python app/build.py                              # gera dist/SatisfactoryPlaner/
 ```
@@ -58,6 +58,7 @@ python app/build.py                              # gera dist/SatisfactoryPlaner/
 
 - Commits pequenos e lógicos; **testes a passar antes de cada commit**.
 - Atualizar documentação afetada (`README.md`, `docs/*`, `tools/blueprint/*`) quando mudares comportamento/estrutura.
+- `docs/BUGS.md` (PT), `docs/BUGS.en.md` e `docs/BUGS.es.md` atualizam-se **juntos**.
 - Preferir `git mv` para reorganizações. Não reverta mudanças do utilizador.
 
 ## Checklist antes de dar por concluído

@@ -47,7 +47,9 @@ python -m app
      `Exportar PNG` (planta se estiveres nesse separador; caso contrário grafo)
      e `Exportar texto` (plano + checklist).
 
-Mais detalhes em `app/README.md`. Limites conhecidos e avisos em `BUGS.md`.
+Mais detalhes em `app/README.md`. Limites conhecidos e avisos em
+`docs/BUGS.md` ([English](docs/BUGS.en.md), [Español](docs/BUGS.es.md)); na pasta do
+executável são `BUGS.md`, `BUGS.en.md` e `BUGS.es.md`.
 
 ## Atualizar o jogo (receitas, imagens e etc.)
 

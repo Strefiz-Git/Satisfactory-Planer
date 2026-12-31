@@ -37,5 +37,5 @@ otherwise the graph), **Export text** and **Defaults**.
 
 ## Limits and licences
 
-Known limits are in `BUGS.md`. The code is MIT (`LICENSE`). The game icons belong to
+Known limits are in `BUGS.en.md`. The code is MIT (`LICENSE`). The game icons belong to
 Coffee Stain Studios and are for personal use.

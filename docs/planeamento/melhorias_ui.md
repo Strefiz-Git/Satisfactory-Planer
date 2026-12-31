@@ -1,6 +1,6 @@
 ﻿# Melhorias UI (plano por fases)
 
-> Estado: **PASSO 0 (planeamento)** — revisto a 31/12/2026, aguarda aprovação antes de implementar.
+> Estado: **Fase 1 entregue** (31/12/2026), aguarda aprovação. Passo 0 aprovado.
 > Regras: seguir [AGENTS.md](../../AGENTS.md). Uma fase de cada vez, só com aprovação. Sem commit nem push: cada fase é entregue num `.zip` (ficheiros novos/alterados, `CHANGELOG-FASE-X.md` e capturas em `_capturas/` quando houver mudanças visuais). Testes a passar. Tudo novo em PT/EN/ES. Não alterar `data/` nem `images/`. Não inventar dados. Testar a 1280×680 e 1400×900, temas claro/escuro/personalizado.
 
 ## Contexto confirmado (código atual)
@@ -32,13 +32,18 @@ Confirmado a 31/12/2026:
 - Atalhos: Ctrl+N, Ctrl+O, Ctrl+S, Ctrl+Enter (Calcular), Ctrl+K (pesquisar no Codex), F1 (lista de atalhos).
 - «Adicionar aos Outputs» atua no modo Produtos; a partir do modo Energia muda para Produtos sem apagar nada.
 
+Confirmado na aprovação do plano:
+- Projetos antigos abrem igual; `0` só é gravado quando escolhido explicitamente. Abrir um projeto novo numa versão antiga é um risco aceite.
+- A Fase 2 inclui o ajuste de altura do diálogo «Predefinições».
+- Fase 5: não inventar categorias; o esboço propõe «Outros/sem categoria» com base nos dados.
+
 ## Fase 1 — BUGS em 3 línguas
-- [ ] Criar `docs/BUGS.en.md` e `docs/BUGS.es.md` (tradução fiel do conteúdo atual; sem inventar).
-- [ ] Copiar os 3 BUGS para a dist no `app/build.py` (`BUGS.md`, `BUGS.en.md`, `BUGS.es.md`).
-- [ ] Apontar `README_dist.en.md`/`.es.md` para o BUGS da respetiva língua.
-- [ ] Registar no `AGENTS.md` que `docs/BUGS*.md` (PT/EN/ES) se atualizam juntos.
-- [ ] Atualizar `README.md`/docs se necessário para apontar para as versões.
-- [ ] Testes: `python -m pytest tests -q`; confirmar build copy por inspeção do código.
+- [x] Criar `docs/BUGS.en.md` e `docs/BUGS.es.md` (tradução fiel do conteúdo atual; sem inventar).
+- [x] Copiar os 3 BUGS para a dist no `app/build.py` (`BUGS.md`, `BUGS.en.md`, `BUGS.es.md`).
+- [x] Apontar `README_dist.en.md`/`.es.md` para o BUGS da respetiva língua.
+- [x] Registar no `AGENTS.md` que `docs/BUGS*.md` (PT/EN/ES) se atualizam juntos.
+- [x] Atualizar `README.md`/docs se necessário para apontar para as versões.
+- [x] Testes: `python -m pytest tests -q`; confirmar build copy por inspeção do código.
 
 **Ficheiros afetados (previstos):** `docs/BUGS.md` (fonte PT, manter), `docs/BUGS.en.md`, `docs/BUGS.es.md`, `app/build.py`, `app/resources/README_dist.en.md`, `app/resources/README_dist.es.md`, `AGENTS.md`, `README.md`.
 **Riscos:** divergência futura entre línguas.
@@ -48,7 +53,7 @@ Confirmado a 31/12/2026:
 - [ ] A ajuda de «Distribuição» diz que muda a rede.
 - [ ] Largura e comprimento numa só linha: "Tamanho máx. por andar (largura × comprimento)".
 - [ ] Comprimento (`max_depth`) aceita `0` = «Automática»; default 12. Os valores 1 a 3 não são permitidos (mínimo manual continua 4). Rever `fit.py`, `plant.py`, `settings.py`, `validation.py`, `projects.py`.
-- [ ] Regra proposta para «Automática»: experimentar uma lista fixa de larguras e escolher o andar com os lados mais próximos (empate: menor área, depois menor largura). `max_floors` e `max_width` continuam a ter prioridade. Em redes com mais de 600 ligações há menos candidatos, por isso o quadrado é mais aproximado.
+- [ ] Regra aprovada para «Automática» (determinística): experimentar uma lista fixa de larguras e escolher o andar com os lados mais próximos (empate: menor área, depois menor largura). `max_floors` e `max_width` continuam a ter prioridade. Em redes com mais de 600 ligações há menos candidatos, por isso o quadrado é mais aproximado.
 - [ ] «Predefinições»: confirmar os grupos no diálogo e ajustar a altura para caber em 680.
 - [ ] Manter textos novos em PT/EN/ES (`locales/ui.py`/`messages.py` conforme padrão).
 - [ ] Testes manuais 1280×680 e 1400×900 (claro/escuro/personalizado).
@@ -92,7 +97,7 @@ Confirmado a 31/12/2026:
 
 ## Achados extra (registar no ROADMAP)
 
-- [ ] BUGS dist: só PT copiado (`app/build.py` copia `docs/BUGS.md`); EN/ES em falta (tratado na Fase 1).
+- [x] BUGS dist: PT, EN e ES copiados por `app/build.py` (Fase 1).
 - [x] Mojibake em README/README dist: não se confirma ao ler como UTF-8 (31/12/2026). Nada alterado.
 - [ ] Sem view Codex e sem atalhos/acessibilidade explícita (Fases 4/5).
 - [ ] `tests/imagens/` é a pasta de imagens para agentes (confirmado); manter regra de não escrever em `images/`.

@@ -47,7 +47,7 @@ planta se estiveres nesse separador; caso contrário é o do grafo.
 
 ## Limites conhecidos
 
-Ver `../docs/BUGS.md`.
+Ver `../docs/BUGS.md` (`BUGS.en.md` em inglês, `BUGS.es.md` em espanhol).
 
 ## Licença de terceiros
 

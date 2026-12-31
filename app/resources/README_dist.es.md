@@ -37,5 +37,5 @@ pestaña; si no, el grafo), **Exportar texto** y **Predeterminados**.
 
 ## Límites y licencias
 
-Los límites conocidos están en `BUGS.md`. El código es MIT (`LICENSE`). Los iconos del juego
+Los límites conocidos están en `BUGS.es.md`. El código es MIT (`LICENSE`). Los iconos del juego
 pertenecen a Coffee Stain Studios y son para uso personal.

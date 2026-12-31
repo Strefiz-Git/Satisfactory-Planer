@@ -63,12 +63,12 @@ Levantamento de 30/12/2026. **[V]** = confirmado a correr ou a ler o código nes
 - [ ] `BUGS.md`: notas sobre dados e limites por reconfirmar.
 - [x] `AGENTS.md` preenchido; `IDEAS.md` removido (vazio). Estrutura do repo reorganizada em `docs/`/`tests/imagens/`/`tools/blueprint/`.
 
-## UI (planeado, aguarda aprovação)
+## UI (plano aprovado; uma fase de cada vez)
 
 Revisto a 31/12/2026. Esta secção substitui o adiamento dos atalhos; o resto de `MELHORIAS_UX.md` continua adiado.
 
 Plano detalhado: `docs/planeamento/melhorias_ui.md` (checklist por fases, ficheiros, riscos, dúvidas).
-- [ ] Fase 1: BUGS em 3 línguas (PT/EN/ES) + cópia para dist.
+- [x] Fase 1: BUGS em 3 línguas (PT/EN/ES) + cópia para dist.
 - [ ] Fase 2: Options em grupos; largura×comprimento numa linha; comprimento "Automática".
 - [ ] Fase 3: painéis "i" (não modal) em Options/Outputs/Inputs/Energia.
 - [ ] Fase 4: auditoria/correções de acessibilidade + atalhos.
