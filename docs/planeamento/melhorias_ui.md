@@ -1,6 +1,6 @@
 ﻿# Melhorias UI (plano por fases)
 
-> Estado: **Fase 5 — layout aprovado, por implementar** (31/12/2026). Passo 0 e Fases 1 a 4 aprovados/entregues.
+> Estado: **Fase 5 — entregue, aguarda aprovação** (31/12/2026). Passo 0 e Fases 1 a 5 implementados.
 > Regras: seguir [AGENTS.md](../../AGENTS.md). Uma fase de cada vez, só com aprovação. Sem commit nem push: cada fase é entregue num `.zip` (ficheiros novos/alterados, `CHANGELOG-FASE-X.md` e capturas em `_capturas/` quando houver mudanças visuais). Testes a passar. Tudo novo em PT/EN/ES. Não alterar `data/` nem `images/`. Não inventar dados. Testar a 1280×680 e 1400×900, temas claro/escuro/personalizado.
 
 ## Contexto confirmado (código atual)
@@ -110,14 +110,14 @@ A1–A11 corrigidos. Fica por fazer:
 - Confirmar no Windows: escala 125%/150%, leitor de ecrã e executável.
 
 ## Fase 5 — Codex
-- [ ] Antes de implementar: mostrar esboço do layout (categorias à esquerda, lista+ícones+pesquisa ao centro, detalhe à direita).
-- [ ] Implementar Codex: detalhe com imagem, descrição, Receitas e "Usado em" (quantidades, /min, tempo, edifício, desbloqueio), inclui edifícios (energia, tamanho, custo).
-- [ ] Receitas expansíveis; hover ingrediente mostra resumo; clique abre item; voltar/avançar.
-- [ ] Receitas bloqueadas (Tier/alternativas Options) esbatidas com cadeado; opção "só desbloqueadas".
-- [ ] Botão "Adicionar aos Outputs" e "Abrir no Codex" a partir do resto da app.
-- [ ] Nomes dos itens como vêm nos dados. Abrir depressa com >1000 itens.
-- [ ] A partir do modo Energia, «Adicionar aos Outputs» muda para Produtos sem apagar nada.
-- [ ] Textos PT/EN/ES.
+- [x] Antes de implementar: mostrar esboço do layout (categorias à esquerda, lista+ícones+pesquisa ao centro, detalhe à direita).
+- [x] Implementar Codex: detalhe com imagem, descrição, Receitas e "Usado em" (quantidades, /min, tempo, edifício, desbloqueio), inclui edifícios (energia, tamanho, custo).
+- [x] Receitas expansíveis; hover ingrediente mostra resumo; clique abre item; voltar/avançar.
+- [x] Receitas bloqueadas (Tier/alternativas Options) esbatidas com cadeado; opção "só desbloqueadas".
+- [x] Botão "Adicionar aos Outputs" e "Abrir no Codex" a partir do resto da app.
+- [x] Nomes dos itens como vêm nos dados. Abrir depressa com >1000 itens.
+- [x] A partir do modo Energia, «Adicionar aos Outputs» muda para Produtos sem apagar nada.
+- [x] Textos PT/EN/ES.
 
 **Ficheiros afetados (previstos):** novo `app/ui/codex_view.py` (ou similar), `app/ui/main_window.py` (tab/atalho/ação), `app/ui/outputs_tab.py`/`inputs_tab.py`/views (ações "Abrir no Codex"/"Adicionar"), `app/data_loader.py`/`app/core/*` (consultas/índices), `app/ui/icons.py`, `app/ui/theme.py`, `app/locales/ui.py|messages.py`, testes.
 **Riscos:** performance (>1000 itens) — evitar carregar tudo pesado na UI; dados em falta não devem mostrar campos inventados; ligação ao estado de Options (tier/alternativas) sem acoplar modos; nomes "como vêm nos dados" vs tradução da UI.
@@ -164,5 +164,5 @@ Decisões do juiz (aprovadas):
 - [x] BUGS dist: PT, EN e ES copiados por `app/build.py` (Fase 1).
 - [x] Mojibake em README/README dist: não se confirma ao ler como UTF-8 (31/12/2026). Nada alterado.
 - [x] Atalhos e acessibilidade explícita (Fase 4).
-- [ ] Sem view Codex (Fase 5).
+- [x] View Codex (Fase 5).
 - [ ] `tests/imagens/` é a pasta de imagens para agentes (confirmado); manter regra de não escrever em `images/`.

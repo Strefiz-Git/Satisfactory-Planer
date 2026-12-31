@@ -6,11 +6,12 @@ import pytest
 
 os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 from PySide6.QtCore import Qt  # noqa: E402
+from PySide6.QtGui import QImage  # noqa: E402
 from PySide6.QtTest import QTest  # noqa: E402
 from PySide6.QtWidgets import QApplication, QMenu, QPushButton  # noqa: E402
 
 from app import i18n, paths  # noqa: E402
-from app.codex import CATEGORIES, CodexIndex  # noqa: E402
+from app.codex import CATEGORIES, CodexIndex, description  # noqa: E402
 from app.settings import Options, Target  # noqa: E402
 from app.ui import theme  # noqa: E402
 from app.ui.codex_link import menu  # noqa: E402
@@ -170,3 +171,37 @@ def test_traducoes_pt_en_es_do_codex():
             assert i18n.tr(key, **({"name": "x"} if "{name}" in key else
                                    {"rate": "x"} if "{rate}" in key else
                                    {"time": "x"} if "{time}" in key else {}))
+
+
+def test_todas_as_entradas_tem_icone_real(real_data):
+    """Nenhuma entrada nem variante fica com iniciais ou com PNG vazio/branco."""
+    index = CodexIndex.of(real_data)
+    seen = {}
+    for entry in index.entries.values():
+        for key in entry.variants or (entry.key,):
+            path = real_data.image_path(key)
+            assert path is not None, key
+            if path in seen:
+                assert seen[path]
+                continue
+            image = QImage(str(path)).convertToFormat(QImage.Format_RGBA8888)
+            raw = bytes(image.constBits())
+            opaque = [raw[i:i + 4] for i in range(0, len(raw), 4 * 32) if raw[i + 3] > 8]
+            white = sum(min(px[:3]) > 230 for px in opaque)
+            ok = (image.width() >= 64 and image.height() >= 64 and len(opaque) > 0
+                  and white / len(opaque) < 0.97)
+            seen[path] = ok
+            assert ok, f"{key} -> {path.name}"
+
+
+def test_descricoes_corrigidas_sem_alterar_dados(real_data):
+    """Hard Drive, AWESOME Coupon e Pillar Top têm descrições corretas em PT/EN/ES."""
+    assert "nao e um item fisico" not in description(real_data, "Desc_HardDrive_C")
+    assert "nao e um item fisico" not in description(real_data, "Desc_ResourceSinkCoupon_C")
+    assert description(real_data, "Build_PillarTop_C") != "Pillar Top"
+    for key in ("Desc_HardDrive_C", "Desc_ResourceSinkCoupon_C", "Build_PillarTop_C"):
+        text = description(real_data, key)
+        assert text in i18n._TABLE
+        for code in ("en-US", "es"):
+            translated = i18n.translate(text, code)
+            assert translated and translated != text

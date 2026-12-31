@@ -210,4 +210,13 @@ T = {
     "Abrir o Codex": ("Open the Codex", "Abrir el Codex"),
     "Voltar ou avançar no Codex": ("Go back or forward in the Codex", "Retroceder o avanzar en el Codex"),
     "Abrir no Codex o item com o foco": ("Open the focused item in the Codex", "Abrir en el Codex el elemento con el foco"),
+    "Contém dados FICSIT. Encontra-se em locais de acidente e analisa-se no MAM para obter receitas alternativas e pesquisas.":
+        ("Contains FICSIT data. Found at Crash Sites and analyzed in the MAM to salvage alternate recipes and research.",
+         "Contiene datos FICSIT. Se encuentra en lugares de accidente y se analiza en el MAM para obtener recetas alternativas e investigaciones."),
+    "Cupão especial obtido ao depositar itens no AWESOME Sink. Usado para comprar planos e recompensas na Loja AWESOME.":
+        ("Special coupon obtained by sinking items into the AWESOME Sink. Used to purchase blueprints and rewards in the AWESOME Shop.",
+         "Cupón especial obtenido al depositar objetos en el AWESOME Sink. Se usa para comprar planos y recompensas en la Tienda AWESOME."),
+    "Topo decorativo de pilar, removido do jogo na Update 5 e substituído pelo Suporte de Pilar Grande.":
+        ("Decorative pillar top, removed from the game in Update 5 and replaced by the Big Pillar Support.",
+         "Parte superior decorativa de pilar, eliminada del juego en la Update 5 y sustituida por el Soporte de Pilar Grande."),
 }

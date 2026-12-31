@@ -3,12 +3,36 @@ from dataclasses import dataclass
 from fractions import Fraction
 
 from .core.recipes import unlocked
+from .i18n import tr
 
 CATEGORIES = ("parts", "equipment", "buildings", "vehicles")
 EQUIPMENT = ("FGEquipmentDescriptor", "FGConsumableDescriptor")
 BUILDING_CLASS = "FGBuildingDescriptor"
 CRAFTERS = {"BP_WorkBenchComponent_C": "Crafting Bench", "BP_WorkshopComponent_C": "Equipment Workshop",
             "BP_BuildGun_C": "Build Gun", "FGBuildGun": "Build Gun"}
+
+# Textos gerados em scripts/sf_build.py para a classe «Virtual» estão errados
+# (ambos são itens físicos) e o Pillar Top só traz o próprio nome no Docs.json.
+# Corrigidos cá sem alterar data/.
+_DESCRIPTIONS = {
+    "Desc_HardDrive_C":
+        "Contém dados FICSIT. Encontra-se em locais de acidente e analisa-se no MAM "
+        "para obter receitas alternativas e pesquisas.",
+    "Desc_ResourceSinkCoupon_C":
+        "Cupão especial obtido ao depositar itens no AWESOME Sink. "
+        "Usado para comprar planos e recompensas na Loja AWESOME.",
+    "Build_PillarTop_C":
+        "Topo decorativo de pilar, removido do jogo na Update 5 e substituído "
+        "pelo Suporte de Pilar Grande.",
+}
+
+
+def description(data, key: str) -> str:
+    """Descrição da entrada no Codex; `tr` mantém PT/EN/ES nas chaves corrigidas."""
+    if key in _DESCRIPTIONS:
+        return tr(_DESCRIPTIONS[key])
+    info = data.items.get(key) or data.buildings.get(key, {})
+    return info.get("description", "")
 
 
 @dataclass(frozen=True)

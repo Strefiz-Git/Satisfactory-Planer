@@ -1,5 +1,6 @@
 """Único ponto de acesso a data/ e images/."""
 import json
+import re
 from dataclasses import dataclass, field
 from fractions import Fraction
 from pathlib import Path
@@ -94,10 +95,39 @@ class GameData:
             return [(c["item"], c["amount"]) for c in own]
         return self.build_recipes.get(building.replace("Build_", "Desc_", 1), [])
 
+    # O Docs.json usa por vezes nomes de Desc_* diferentes dos Build_* com o mesmo
+    # icon_texture (ver data/image_map); estes são os casos de ordem dos tokens / escala.
+    _IMAGE_ALIASES = {
+        "Build_Foundation_ConcretePolished_8x2_2_C": "Foundation_ConcretePolished_8x2_C",
+        "Build_Foundation_ConcretePolished_8x4_C": "Foundation_ConcretePolished_8x4_C",
+        "Build_WalkwayTrun_C": "Desc_WalkwayTurn_C",
+        "Build_CatwalkCorner_C": "Desc_CatwalkTurn_C",
+    }
+
+    @classmethod
+    def _image_candidates(cls, class_name: str) -> list[str]:
+        names = [class_name,
+                 class_name.replace("Build_", "Desc_", 1),
+                 class_name.replace("Desc_", "Build_", 1),
+                 class_name.removeprefix("Build_").removeprefix("Desc_")]
+        alias = cls._IMAGE_ALIASES.get(class_name)
+        if alias:
+            names.append(alias)
+        # Build_Wall_<Material>_(Flip)Tris_8x<N>_C <-> Desc_Wall_<Material>_8x<N>_(Flip)Tris_C
+        wall = re.fullmatch(r"(?:Build|Desc)_Wall_(\w+?)_((?:Flip)?Tris)_8x(\d+)_C", class_name)
+        if wall:
+            prefix = "Desc" if class_name.startswith("Build_") else "Build"
+            names.append(f"{prefix}_Wall_{wall.group(1)}_8x{wall.group(3)}_{wall.group(2)}_C")
+        # Build_QuarterPipeMiddle_<Material>_8x<N>_C <-> Desc_QuarterPipeMiddle_<Material>_4x<N>_C
+        pipe = re.fullmatch(r"(?:Build|Desc)_QuarterPipeMiddle_(\w+)_([48])x(\d+)_C", class_name)
+        if pipe:
+            prefix = "Desc" if class_name.startswith("Build_") else "Build"
+            other = "4" if pipe.group(2) == "8" else "8"
+            names.append(f"{prefix}_QuarterPipeMiddle_{pipe.group(1)}_{other}x{pipe.group(3)}_C")
+        return names
+
     def image_path(self, class_name: str) -> Path | None:
-        for name in (class_name,
-                     class_name.replace("Build_", "Desc_", 1),
-                     class_name.replace("Desc_", "Build_", 1)):
+        for name in self._image_candidates(class_name):
             path = self.images_dir / f"{name}.png"
             if path.exists():
                 return path

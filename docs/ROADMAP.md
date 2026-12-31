@@ -72,7 +72,7 @@ Plano detalhado: `docs/planeamento/melhorias_ui.md` (checklist por fases, fichei
 - [x] Fase 2: Options em grupos; largura×comprimento numa linha; comprimento "Automática".
 - [x] Fase 3: painéis "i" (não modal) em Options/Outputs/Inputs/Energia. Entregue, aguarda aprovação.
 - [x] Fase 4: auditoria/correções de acessibilidade + atalhos. Entregue, aguarda aprovação.
-- [ ] Fase 5: Codex (layout aprovado em `docs/planeamento/melhorias_ui.md`).
+- [x] Fase 5: Codex (layout aprovado em `docs/planeamento/melhorias_ui.md`). Entregue, aguarda aprovação.
 
 ## Mergers e zona Iron Ingot (diagnóstico de 30/12/2026)
 

@@ -7,6 +7,7 @@ from PySide6.QtGui import QColor, QFont, QIcon, QPainter, QPen, QPixmap
 from PySide6.QtWidgets import QFrame, QHBoxLayout, QPushButton, QVBoxLayout, QWidget
 
 from .. import formatting
+from ..codex import description
 from ..i18n import tr
 from . import theme
 from .icons import pixmap
@@ -152,8 +153,9 @@ class Detail(QWidget):
         if self.window_.locked_entry(self.entry, self.variant):
             heading.addWidget(lock_label())
         texts.addLayout(heading)
-        if info.get("description"):
-            self.description = label(info["description"])
+        text = description(self.data, key)
+        if text:
+            self.description = label(text)
             self.description.setTextFormat(Qt.PlainText)
             self.description.setTextInteractionFlags(Qt.TextSelectableByMouse)
             texts.addWidget(self.description)
@@ -285,8 +287,9 @@ class Detail(QWidget):
         info = self.data.items.get(key) or self.data.buildings.get(key, {})
         lines = [f"<b>{escape(info.get('name', key))}</b>"]
         wrapped = lambda text: escape(fill(text, 60)).replace("\n", "<br>")
-        if info.get("description"):
-            lines.append(wrapped(info["description"]))
+        text = description(self.data, key)
+        if text:
+            lines.append(wrapped(text))
         found = self.index.producers.get(key)
         if found:
             parts = lambda rows: " + ".join(
