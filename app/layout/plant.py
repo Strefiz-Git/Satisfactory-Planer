@@ -5,12 +5,15 @@ from math import ceil
 from .. import rules
 from .fit import SQUARE, SQUARE_LARGE, fit, fit_square, square_widths, widths
 from .routing import count_crossings, route
-from .stages import COLLECT, DISTRIBUTE, MACHINE, rows
+from .stages import COLLECT, DISTRIBUTE, MACHINE, pull_splitters, rows
 
 F = rules.FOUNDATION_M
 GAP = 2                    # folga mínima entre peças da mesma fila
 ROW_GUESS = 5              # corredor presumido na primeira divisão por andares
 LARGE = 600                # ligações a partir das quais se experimentam menos larguras
+# Exceção pontual: (produtos pedidos) -> materiais cujo splitter sobe para junto do
+# primeiro consumidor. Ainda não é uma regra geral.
+EARLY_SPLITTERS = {(("Desc_ModularFrame_C", 2),): {"Desc_IronRod_C"}}
 
 
 @dataclass
@@ -193,6 +196,8 @@ def build_plant(data, plan, max_depth=12, max_floors=0, max_width=0) -> Plant:
     `max_depth` a zero: comprimento automático (andares aproximadamente quadrados).
     """
     net, where = plan.network, rows(data, plan)
+    early = EARLY_SPLITTERS.get(tuple(sorted(plan.production.targets.items())), ())
+    where = pull_splitters(net, where, early)
     stages, width = _stages(data, net, where)
     plant = Plant()
     if max_depth <= 0 or max_floors > 0 or max_width > 0:

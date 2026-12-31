@@ -76,3 +76,38 @@ def rows(data, plan) -> dict:
         else:
             result[key] = (feeds.get(key, drains.get(key, last)), DISTRIBUTE)
     return result
+
+
+def pull_splitters(net, where: dict, items) -> dict:
+    """Passa os splitters desses materiais para a etapa mais cedo que alimentam.
+
+    Assim o ramo para um consumidor próximo não tem de voltar para trás. Só muda
+    a posição na planta: a rede fica igual.
+    """
+    after = neighbours_forward(net)
+    result = dict(where)
+    for key, node in net.nodes.items():
+        if node.kind != "splitter" or node.item not in items:
+            continue
+        seen, queue, found = {key}, deque([key]), []
+        while queue:
+            for other in after.get(queue.popleft(), []):
+                if other in seen:
+                    continue
+                seen.add(other)
+                if net.nodes[other].kind in ("splitter", "merger"):
+                    queue.append(other)
+                else:
+                    found.append(where[other][0])
+        if found:
+            result[key] = (min(found + [where[key][0]]), DISTRIBUTE)
+    return result
+
+
+def neighbours_forward(net) -> dict:
+    """nó -> destinos, sem os retornos dos balancers."""
+    after = {}
+    for edge in net.edges:
+        if not edge.loop:
+            after.setdefault(edge.src, []).append(edge.dst)
+    return after

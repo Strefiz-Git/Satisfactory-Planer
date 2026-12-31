@@ -87,3 +87,24 @@ def test_recorte_dos_icones():
     empty.fill(Qt.transparent)
     assert trim(empty).width() == 8
     app.processEvents()
+
+
+def test_splitter_de_rods_junto_ao_merger(real_data):
+    """Modular Frame 2/min: o splitter das Iron Rods fica antes do consumidor mais próximo."""
+    from app.planner import plan as make_plan
+    from app.settings import Options, Project, Target
+
+    plan = make_plan(real_data, Project(targets=[Target("Desc_ModularFrame_C", "2")],
+                                        options=Options(max_depth=0, max_floors=1)))
+    net = plan.network
+    plant = build_plant(real_data, plan, 0, 1)
+
+    def only(kind):
+        return next(k for k, n in net.nodes.items()
+                    if n.kind == kind and n.item == "Desc_IronRod_C")
+
+    splitter, merger = only("splitter"), only("merger")
+    screws = next(e.dst for e in net.outgoing(splitter)
+                  if "Screw" in net.nodes[e.dst].recipe)
+    assert plant.pieces[merger].y < plant.pieces[splitter].y < plant.pieces[screws].y
+    assert sorted(e.rate for e in net.outgoing(splitter)) == [9, 12]

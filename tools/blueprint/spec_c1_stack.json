@@ -1,0 +1,18 @@
+{
+  "name": "gen_c1_stack_test",
+  "baseBlueprintJson": "base_vazio.json",
+  "sourceBlueprintJson": "warp_drive.json",
+  "sourceTypeContains": "Build_ConstructorMk1",
+  "startId": 2147420000,
+  "nx": 2,
+  "ny": 1,
+  "nz": 2,
+  "stepX": 600,
+  "stepY": 0,
+  "stepZ": 400,
+  "origin": { "x": 0, "y": 0, "z": 200 },
+  "center": true,
+  "clearExternalLinks": true,
+  "clearInventoryStacks": false,
+  "description": "Teste sbp_cli_tool: 2x1x2 Constructors empilhados."
+}

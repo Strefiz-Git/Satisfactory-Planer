@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "blueprint_name": "gen_mf_andar1_v3",
+  "grid_unit_cm": 100,
+  "defaults": {
+    "attachment_z_cm": 100,
+    "min_clearance_cm": 500
+  },
+  "seeds": {
+    "splitter": "seed_splitter",
+    "merger": "seed_merger"
+  },
+  "machines": [
+    { "id": "sm1", "type": "SmelterMk1",     "x": 800,  "y": 1600,  "z": 0, "yaw": 0, "clock": 0.8, "recipe": "Recipe_IngotIron_C" },
+    { "id": "sm2", "type": "SmelterMk1",     "x": 2800, "y": 1600,  "z": 0, "yaw": 0, "clock": 0.8, "recipe": "Recipe_IngotIron_C" },
+    { "id": "c1",  "type": "ConstructorMk1", "x": 800,  "y": 4600,  "z": 0, "yaw": 0, "clock": 0.7, "recipe": "Recipe_IronRod_C" },
+    { "id": "c2",  "type": "ConstructorMk1", "x": 2000, "y": 4600,  "z": 0, "yaw": 0, "clock": 0.7, "recipe": "Recipe_IronRod_C" },
+    { "id": "c3",  "type": "ConstructorMk1", "x": 3400, "y": 4600,  "z": 0, "yaw": 0, "clock": 0.9, "recipe": "Recipe_IronPlate_C" },
+    { "id": "c4",  "type": "ConstructorMk1", "x": 800,  "y": 7200,  "z": 0, "yaw": 0, "clock": 0.9, "recipe": "Recipe_Screw_C" },
+    { "id": "a1",  "type": "AssemblerMk1",   "x": 2200, "y": 8800,  "z": 0, "yaw": 0, "clock": 0.6, "recipe": "Recipe_IronPlateReinforced_C" },
+    { "id": "a2",  "type": "AssemblerMk1",   "x": 2200, "y": 11800, "z": 0, "yaw": 0, "clock": 1.0, "recipe": "Recipe_ModularFrame_C" }
+  ],
+  "attachments": [
+    { "id": "sp_ore",   "kind": "splitter", "role": "bus_node", "x": 1800, "y": 700,   "z": 100, "yaw": 90 },
+    { "id": "mg_ingot", "kind": "merger",   "role": "bus_node", "x": 2100, "y": 2800,  "z": 100, "yaw": 90 },
+    { "id": "sp_c12",   "kind": "splitter", "role": "bus_node", "x": 1400, "y": 3650,  "z": 100, "yaw": 90 },
+    { "id": "sp_c3",    "kind": "splitter", "role": "bus_node", "x": 2700, "y": 3650,  "z": 100, "yaw": 90 },
+    { "id": "mg_rods",  "kind": "merger",   "role": "bus_node", "x": 1400, "y": 6000,  "z": 100, "yaw": 90 },
+    { "id": "sp_rods",  "kind": "splitter", "role": "bus_node", "x": 1400, "y": 6500,  "z": 100, "yaw": 90 }
+  ]
+}
