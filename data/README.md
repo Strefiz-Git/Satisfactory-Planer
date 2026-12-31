@@ -39,26 +39,56 @@ Opcoes uteis: `--docs CAMINHO`, `--delay 4` (respeita `Crawl-delay` do site),
 
 O script guarda HTML em `scripts/.cache/` para nao repetir pedidos; essa pasta esta em `.gitignore`.
 
-## Icones: extracao do jogo com FModel (sem downloads do CDN)
+## Ícones: extrair do jogo com FModel
 
-`static.satisfactory-calculator.com/robots.txt` tem `Disallow: /`, pelo que **nao sao feitos downloads de imagens**. Os PNGs descarregados anteriormente foram apagados. Os icones pertencem a Coffee Stain Studios e destinam-se a uso pessoal.
+Os ícones não vêm no repositório: são da Coffee Stain Studios, para uso pessoal e sem
+redistribuição. Cada pessoa extrai-os da sua cópia do jogo. Não os descarregues de sites
+que o proíbem.
 
-Passos manuais:
-
-1. Instalar **FModel** seguindo https://docs.ficsit.app/satisfactory-modding/latest/Development/ExtractGameFiles.html
-2. `Settings` -> `Game Directory`: `D:\SteamLibrary\steamapps\common\Satisfactory`;
-   usar `CommunityResources/FactoryGame.usmap` e `CustomVersions.json` (UTF-16 LE).
-3. `Load` -> abrir `FactoryGame-Windows.utoc` (assets UE5 em `.utoc`/`.ucas`).
-4. Pesquisar `IconDesc` em `Texture2D` (os caminhos vem do Docs.json: `mSmallIcon`, `mPersistentBigIcon`, e correspondem aos `icon_texture` registados em `data/image_map/`).
-5. `Select All` -> `Export` -> formato **PNG** para uma pasta local, ex.: `C:\Temp\sf_icons`.
-6. Renomear automaticamente para `images/<ClasseDoJogo>.png`:
+Precisas do Satisfactory instalado, do [FModel](https://fmodel.app/) e do Python 3. Os
+comandos são para PowerShell, **na pasta que tem `data/` e `scripts/`**. Instala primeiro
+as dependências do script:
 
 ```powershell
-python scripts/satisfactory_data.py fmodel C:\Temp\sf_icons
-python scripts/satisfactory_data.py images    # atualiza images_missing.json
+pip install requests beautifulsoup4
 ```
 
-O `fmodel` cruza o nome da textura exportada com `icon_texture` / `Desc_*` / `Build_*` de `data/image_map/`, e **nao acede a internet**. Usar `--dry-run` para ver o que seria mapeado antes de copiar.
+1. No FModel, abre `Directory` > `Selector`. Em «Add Undetected Game», nome `Satisfactory`,
+   diretório = pasta de instalação do jogo. Carrega no botão **+** (não em OK), escolhe
+   `GAME_UE5_6` em «UE Versions» e depois `OK`.
+2. `Settings` > `General` > `Custom Versions`: substitui o texto todo pelo conteúdo de
+   `<jogo>\CommunityResources\CustomVersions.json` (o ficheiro é UTF-16 LE).
+3. No mesmo ecrã, ativa `Local Mapping File` e escolhe
+   `<jogo>\CommunityResources\FactoryGame.usmap`.
+4. `Settings` > `Models`: `Texture Format` = `PNG`. Confirma com `OK` e reinicia o FModel.
+5. No separador `Archives`, seleciona `FactoryGame-Windows.utoc` e carrega em `Load`.
+6. Em `Folders`, clica com o botão direito em `FactoryGame/Content/FactoryGame` >
+   `Save Folder's Packages Textures`. Exporta todas as texturas, por isso demora e ocupa
+   bastante espaço. A pasta de saída está em `Settings` > `General` (`Output Directory`).
+7. Copia só as texturas que são ícones e importa-as. Troca `<pasta de saída do FModel>` pela pasta de saída:
+
+   ```powershell
+   $nomes = Select-String -Path data\image_map\*.json -Pattern '"icon_texture":\s*"([^"]+)"' |
+       ForEach-Object { $_.Matches[0].Groups[1].Value } | Sort-Object -Unique
+   New-Item -ItemType Directory -Force C:\Temp\sf_icons | Out-Null
+   Get-ChildItem "<pasta de saída do FModel>" -Recurse -Filter *.png |
+       Where-Object { $nomes -contains $_.BaseName } | Copy-Item -Destination C:\Temp\sf_icons
+   python scripts/satisfactory_data.py fmodel C:\Temp\sf_icons
+   ```
+
+   O passo do filtro é necessário: sem ele, outras texturas com nomes parecidos podem
+   substituir ícones. Não filtres só por `IconDesc`: faltariam ícones, incluindo os belts.
+8. Reinicia a app. O script põe os ficheiros em `images/<ClassName>.png`.
+
+No Codex, estes 7 não têm textura registada em `data/image_map/`, por isso o passo 7 não os cria:
+`Build_BlueprintDesigner_Mk3_C`, `Build_PillarTop_C`,
+`Build_Wall_Conveyor_8x4_04_Steel_C`, `Build_XmassLightsLine_C`, `Build_XmassTree_C`,
+`Desc_HardDrive_C`, `Desc_ResourceSinkCoupon_C`.
+Para cada um, procura o ícone no FModel e guarda-o à mão como `images/<ClassName>.png`.
+Sem eles a app mostra as iniciais.
+
+O passo 7 também atualiza `data/images_missing.json` e `data/image_map/index.json`
+(estado local: não faças commit dessas alterações).
 
 ## Notas
 

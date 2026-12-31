@@ -10,7 +10,7 @@
 - `build_cost` is empty for splitters, mergers, belts, pipes and foundations: the app uses the
   building recipe in `recipes/other.*.json`.
 - `ports` only has counts, no positions. The floor plan spreads the connections over the sides.
-- `images/` is not under version control (`.gitignore`): without the PNGs the app shows icons with initials.
+- `images/` is not under version control (`.gitignore`): without the PNGs the app shows icons with initials. To get them with FModel, see the README.
 
 # App limits
 

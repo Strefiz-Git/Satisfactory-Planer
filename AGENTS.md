@@ -10,7 +10,7 @@ Planeador de fábricas Satisfactory (Python 3.13 + PySide6/Qt): calcula máquina
 
 - `app/` — código da app (`core/`, `network/`, `layout/`, `ui/`, `resources/`). Entrada: `python -m app`.
 - `data/` — dados do jogo (JSONs gerados). Ver [data/README.md](data/README.md). **Não alterar.**
-- `images/` — ícones do jogo (local, pode não existir; ignorado no git). **Não alterar.**
+- `images/` — ícones do jogo (local, pode não existir; não versionado). **Não alterar.** Como obtê-los: [data/README.md](data/README.md#ícones-extrair-do-jogo-com-fmodel).
 - `scripts/` — extração/validação/build de dados (`satisfactory_data.py`, `validate_data.py`).
 - `tests/` — pytest + `tests/fixtures/`. `tests/imagens/` tem capturas/ícones para agentes (copiar para pasta temporária, nunca para `images/`).
 - `tools/blueprint/` — tool experimental `.sbp/.sbpcfg` (Node.js). **Não integrada na app.** Ver [tools/blueprint/README.md](tools/blueprint/README.md) e [tools/blueprint/REFERENCE.md](tools/blueprint/REFERENCE.md).

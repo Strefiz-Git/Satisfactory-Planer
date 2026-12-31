@@ -31,9 +31,61 @@ otherwise the graph), **Export text** and **Defaults**.
 
 1. In **Options → Import the game's en-US.json**, pick
    `CommunityResources/Docs/en-US.json` from your installation. No restart is needed.
-2. If an icon is missing (initials appear), export the PNG with FModel to
-   `images/<ClassName>.png`. Do not download icons from sites that forbid it.
+2. If an icon is missing (initials appear), follow **Icons (FModel)** below.
 3. With Python installed, check the data with `python scripts/validate_data.py`.
+
+## Icons (FModel)
+
+The icons are not in the repository: they belong to Coffee Stain Studios, are for personal
+use and must not be redistributed. Extract them from your own copy of the game. Do not
+download them from sites that forbid it.
+
+You need Satisfactory installed, [FModel](https://fmodel.app/) and Python 3. The commands
+are for PowerShell, **in the folder that contains `data/` and `scripts/`**. First install
+the script's dependencies:
+
+```powershell
+pip install requests beautifulsoup4
+```
+
+1. In FModel, open `Directory` > `Selector`. Under “Add Undetected Game”, name
+   `Satisfactory`, directory = the game's install folder. Press the **+** button (not OK),
+   choose `GAME_UE5_6` in “UE Versions”, then `OK`.
+2. `Settings` > `General` > `Custom Versions`: replace all the text with the contents of
+   `<game>\CommunityResources\CustomVersions.json` (the file is UTF-16 LE).
+3. On the same screen, tick `Local Mapping File` and choose
+   `<game>\CommunityResources\FactoryGame.usmap`.
+4. `Settings` > `Models`: `Texture Format` = `PNG`. Press `OK` and restart FModel.
+5. In the `Archives` tab, select `FactoryGame-Windows.utoc` and press `Load`.
+6. In `Folders`, right-click `FactoryGame/Content/FactoryGame` >
+   `Save Folder's Packages Textures`. This exports every texture, so it takes a while and
+   uses a lot of disk space. The output folder is in `Settings` > `General`
+   (`Output Directory`).
+7. Copy only the textures that are icons and import them. Replace `<FModel output folder>` with the
+   output folder:
+
+   ```powershell
+   $nomes = Select-String -Path data\image_map\*.json -Pattern '"icon_texture":\s*"([^"]+)"' |
+       ForEach-Object { $_.Matches[0].Groups[1].Value } | Sort-Object -Unique
+   New-Item -ItemType Directory -Force C:\Temp\sf_icons | Out-Null
+   Get-ChildItem "<FModel output folder>" -Recurse -Filter *.png |
+       Where-Object { $nomes -contains $_.BaseName } | Copy-Item -Destination C:\Temp\sf_icons
+   python scripts/satisfactory_data.py fmodel C:\Temp\sf_icons
+   ```
+
+   The filter is needed: without it, other textures with similar names can overwrite
+   icons. Do not filter by `IconDesc` only: icons would be missing, including the belts.
+8. Restart the app. The script puts the files in `images/<ClassName>.png`.
+
+In the Codex, these 7 have no texture recorded in `data/image_map/`, so step 7 does not create them:
+`Build_BlueprintDesigner_Mk3_C`, `Build_PillarTop_C`,
+`Build_Wall_Conveyor_8x4_04_Steel_C`, `Build_XmassLightsLine_C`, `Build_XmassTree_C`,
+`Desc_HardDrive_C`, `Desc_ResourceSinkCoupon_C`.
+For each one, find the icon in FModel and save it by hand as `images/<ClassName>.png`.
+Without them the app shows initials.
+
+Step 7 also updates `data/images_missing.json` and `data/image_map/index.json`
+(local state: do not commit those changes).
 
 ## Limits and licences
 

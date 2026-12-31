@@ -10,7 +10,7 @@
 - `build_cost` vazio em splitters, mergers, belts, pipes e foundations: a app usa a
   receita de construção em `recipes/other.*.json`.
 - `ports` só tem contagens, sem posições. A planta distribui as ligações pelos lados.
-- `images/` não é versionada (`.gitignore`): sem os PNGs a app mostra ícones com iniciais.
+- `images/` não é versionada (`.gitignore`): sem os PNGs a app mostra ícones com iniciais. Para os obter com o FModel, ver o README.
 
 # Limites da app
 

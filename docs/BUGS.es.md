@@ -10,7 +10,7 @@
 - `build_cost` está vacío en divisores, combinadores, cintas, tuberías y cimientos: la app usa
   la receta de construcción de `recipes/other.*.json`.
 - `ports` solo tiene cantidades, sin posiciones. El plano reparte las conexiones por los lados.
-- `images/` no está versionada (`.gitignore`): sin los PNG la app muestra iconos con iniciales.
+- `images/` no está versionada (`.gitignore`): sin los PNG la app muestra iconos con iniciales. Para obtenerlos con FModel, ver el README.
 
 # Límites de la app
 
