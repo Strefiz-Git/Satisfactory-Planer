@@ -26,7 +26,7 @@ class EnergyResults(QTabWidget):
         self.floors.currentIndexChanged.connect(self._floor)
         self.addTab(summary, tr("Resumo"))
         self.addTab(self._with_bar(self.graph, [self.direction, self.view]), tr("Grafo"))
-        self.addTab(self._with_bar(self.plant, [self.floors]), tr("Planta"))
+        self.addTab(self._with_bar(self.plant, [self.floors, self.plant.filter]), tr("Planta"))
         self.addTab(self.steps, tr("Checklist"))
 
     def _with_bar(self, view, controls):

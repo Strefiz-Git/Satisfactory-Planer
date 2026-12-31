@@ -21,7 +21,7 @@ applies when you reopen the app.
    - **Summary**: machines, power, resources and warnings.
    - **Graph**: Realistic or Simple view, left to right or top to bottom. The mouse wheel
      zooms, dragging moves and hovering highlights a material's chain.
-   - **Floor plan**: one floor at a time, on the foundation grid.
+   - **Floor plan**: one floor at a time, on the foundation grid. “Filter” hides belts and pipes, all or by material.
    - **Checklist**: construction steps and materials.
 
 Top bar: **New**, **Open**, **Save**, **Export PNG** (the floor plan if you are on that tab,

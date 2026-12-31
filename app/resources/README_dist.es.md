@@ -21,7 +21,7 @@ aplica al volver a abrir la app.
    - **Resumen**: máquinas, energía, recursos y avisos.
    - **Grafo**: vista Realista o Simple, hacia la derecha o hacia abajo. La rueda hace zoom,
      arrastrar mueve y pasar el ratón resalta la cadena de un material.
-   - **Plano**: una planta cada vez, sobre la cuadrícula de cimientos.
+   - **Plano**: una planta cada vez, sobre la cuadrícula de cimientos. «Filtrar» oculta cintas y tuberías, todas o por material.
    - **Lista de construcción**: pasos para construir y materiales.
 
 Barra superior: **Nuevo**, **Abrir**, **Guardar**, **Exportar PNG** (el plano si estás en esa

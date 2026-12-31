@@ -142,7 +142,7 @@ class MainWindow(AccessActions, RenderActions, FileActions, DataActions, ThemeAc
         self.results = QTabWidget()
         self.results.addTab(self.summary, tr("Resumo"))
         self.results.addTab(self._with_bar(self.graph, [direction, self.view]), tr("Grafo"))
-        self.results.addTab(self._with_bar(self.plant, [self.floors]), tr("Planta"))
+        self.results.addTab(self._with_bar(self.plant, [self.floors, self.plant.filter]), tr("Planta"))
         self.results.addTab(self.steps, tr("Checklist"))
         return self.results
 

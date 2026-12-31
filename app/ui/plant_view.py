@@ -12,6 +12,7 @@ from .canvas import Canvas
 from .hover import junction_name
 from .icons import junction_icon, pixmap
 from .legend import legend
+from .plant_filter import PlantFilter
 
 SCALE = 9      # píxeis por metro
 LIFT = 5       # meio lado da marca de um lift
@@ -25,11 +26,21 @@ class PlantView(Canvas):
     def __init__(self, data):
         super().__init__()
         self.data, self.plan, self.plant, self.floor = data, None, None, 0
+        self.keep_view = False
+        self.filter = PlantFilter(self)
         self.setAccessibleName(tr("Planta"))
         self.setAccessibleDescription(tr(
             "+ e - para zoom, 0 ajusta, setas deslocam. O Resumo e a Checklist têm o mesmo em texto."))
 
-    def show_plant(self, plan, plant, floor=0):
+    def refresh(self):
+        """Redesenha com o filtro novo, sem mexer no zoom nem na posição."""
+        if not self.plan:
+            return
+        centre = self.mapToScene(self.viewport().rect().center())
+        self.show_plant(self.plan, self.plant, self.floor, centre)
+
+    def show_plant(self, plan, plant, floor=0, centre=None):
+        self.keep_view = centre
         self.cancel_build()
         self.plan, self.plant, self.floor = plan, plant, floor
         self.hover.reset()
@@ -45,14 +56,19 @@ class PlantView(Canvas):
         side = rules.FOUNDATION_M * SCALE
         scene.addItem(draw.Foundations(wide, deep, side))
         colours = theme.item_colours(e.item for e in net.edges)
-        shown = floor_paths(plant, floor)
+        hides = self.filter.hides
+        shown = [found for found in floor_paths(plant, floor)
+                 if not hides(net.edges[found[0].edge].item)]
+        # splitters, mergers e junctions de um material escondido saem com ele
+        pieces = {k: p for k, p in plant.pieces.items()
+                  if not (net.nodes[k].kind in JUNCTIONS and hides(net.nodes[k].item))}
         paths = [[(x * SCALE, y * SCALE) for x, y in points] for _, points, _ in shown]
         obstacles = [(p.x * SCALE, p.y * SCALE, p.w * SCALE, p.h * SCALE)
-                     for p in plant.pieces.values() if p.floor == floor]
+                     for p in pieces.values() if p.floor == floor]
         ends = [path[-1 if end == "partida" else 0]
                 for (belt, _, end), path in zip(shown, paths) if belt.lift]
         obstacles += [(x - LIFT, y - LIFT, 2 * LIFT, 2 * LIFT) for x, y in ends]
-        total = len(shown) + len(plant.pieces)
+        total = len(shown) + len(pieces)
         yield 0
         heads = arrows.place(paths, obstacles)
         obstacles += [(min(x for x, _ in head), min(y for _, y in head),
@@ -73,12 +89,12 @@ class PlantView(Canvas):
                         obstacles)
         for belt in plant.belts:  # lifts que só atravessam este andar
             low, high = sorted((belt.floor, belt.floor + belt.lift))
-            if low < floor < high:
+            if low < floor < high and not hides(net.edges[belt.edge].item):
                 x, y = (v * SCALE for v in belt.points[-1])
                 self._lift(belt.edge, x, y, colours[net.edges[belt.edge].item], "",
                            tr("Lift de passagem: andar {a} para {b}",
                               a=belt.floor + 1, b=belt.floor + belt.lift + 1))
-        for index, (key, piece) in enumerate(plant.pieces.items()):
+        for index, (key, piece) in enumerate(pieces.items()):
             if not index % BATCH:
                 yield 100 * (len(shown) + index) // total
             if piece.floor == floor:
@@ -86,7 +102,10 @@ class PlantView(Canvas):
         draw.text(scene, tr("Andar {n}", n=floor + 1), wide * side / 2, -16, 16, bold=True)
         items = {net.edges[belt.edge].item for belt, _, _ in shown}
         legend(scene, self.data, items, colours, 0, deep * side + 16)
-        self.fit()
+        if self.keep_view is None:
+            self.fit()
+        else:
+            self.centerOn(self.keep_view)
 
     def _materials(self, paths, belts, obstacles):
         """Ícone do material no troço mais longo de cada belt: não depender só da cor."""

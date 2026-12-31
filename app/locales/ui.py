@@ -1,5 +1,12 @@
 """Janelas, botões e separadores: pt -> (en-US, es). Nomes do jogo ficam em inglês."""
 T = {
+    "Filtrar": ("Filter", "Filtrar"),
+    "Filtrar ({n})": ("Filter ({n})", "Filtrar ({n})"),
+    "Belts": ("Belts", "Cintas"),
+    "Pipes": ("Pipes", "Tuberías"),
+    "Belts por material": ("Belts by material", "Cintas por material"),
+    "Pipes por material": ("Pipes by material", "Tuberías por material"),
+    "Mostrar tudo": ("Show all", "Mostrar todo"),
     "Planeador de fábricas de Satisfactory": ("Satisfactory Factory Planner", "Planificador de fábricas de Satisfactory"),
     "Projeto": ("Project", "Proyecto"),
     "Novo": ("New", "Nuevo"),

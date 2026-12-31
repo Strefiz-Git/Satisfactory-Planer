@@ -102,6 +102,7 @@ escolhe-se na barra.
      resto esbate e o tracejado e as bolinhas andam no sentido do fluxo.
    - Na **Planta**: escolhe o andar no seletor; a escala é em metros sobre a
      grelha de foundations.
+     **Filtrar** esconde belts e pipes, todos ou por material.
    - Barra superior: `Novo`, `Abrir`, `Guardar` (JSON em `projects/`),
      `Exportar PNG` (planta se estiveres nesse separador; caso contrário grafo)
      e `Exportar texto` (plano + checklist).
