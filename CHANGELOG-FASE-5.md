@@ -4,7 +4,7 @@ Janela não modal com o índice de 491 entradas (1072 itens e 540 edifícios agr
 
 ## O que mudou
 - `Ctrl+K` abre o Codex; `Esc` fecha. Três painéis: categorias / lista virtualizada / detalhe, com pesquisa, «Só desbloqueadas», voltar/avançar (`Alt+←` / `Alt+→`) e F1.
-- Categorias por `native_class`, sem «Outros»: Peças 175 (inclui 2 `Virtual` e as 16 munições/projectéis), Equipamento 22, Edifícios 286 (grupos com seletor de variante) e Veículos 8; listas A–Z sem distinção de maiúsculas.
+- Categorias por `native_class`, sem «Outros»: Peças 175 (inclui 2 `Virtual` e as 16 munições/projectéis), Equipamento 22, Edifícios 286 visíveis (292 no índice, incluindo 6 antigos escondidos; grupos com seletor de variante) e Veículos 8; listas A–Z sem distinção de maiúsculas.
 - Receitas expansíveis (closed: ícones com quantidade; open: entradas/saídas, /min, tempo de ciclo, energia e desbloqueio), «Usado em» e «Usado para construir (n)». Hover do ingrediente mostra nome, descrição e receita principal; clique abre a entrada.
 - Bloqueio segundo `core.recipes.unlocked` com as Options do modo Produtos: bloqueado só se todas as receitas relevantes estiverem bloqueadas; sem informação é neutro e visível com «Só desbloqueadas». Receitas bloqueadas legíveis, esbatidas e com cadeado desenhado.
 - «Adicionar aos Outputs» só para os 127 itens producíveis (`producible_items()`); não duplica e foca a taxa. A partir do modo Energia muda para Produtos sem apagar nada. Geradores não entram em «Usado em» de combustíveis.
@@ -42,3 +42,8 @@ Janela não modal com o índice de 491 entradas (1072 itens e 540 edifícios agr
 - `Desc_ResourceSinkCoupon_C` passa a mostrar «FICSIT Coupon» (`_NAMES` + `GameData.item_name`, usado no Codex, detalhes e tooltips); `data.items` mantém «AWESOME Coupon» e todas as chaves, receitas, pesquisas e links são inalterados.
 - `images/Desc_SpikedRebar_C.png` (Iron Rebar) substituído pelo ícone oficial da wiki (`Iron_Rebar.png`): caixa laranja com varões, confirmado como `Desc_SpikedRebar_C`. `Desc_ResourceSinkCoupon_C.png` e `Desc_HardDrive_C.png` são os ícones oficiais laranjas já presentes (bilhete e disco rígido).
 - `python -m pytest tests -q`: 315 passed, mesmas 2 falhas pré-existentes do HEAD em `test_access.py::test_texto_maior_cabe_a_1280[1.25|1.5]`.
+
+## Edifícios iguais ao jogo
+- Adicionados ao Codex os 6 edifícios ausentes de `data/buildings`: `Hypertube Entrance`, `Explorer Vehicle Path`, `Factory Cart Vehicle Path`, `Tractor Vehicle Path`, `Truck Vehicle Path`, `Universal Vehicle Path` (`_EXTRA_BUILDINGS` em `app/codex.py`, nomes em `data_loader._NAMES`). Nomes e descrições vêm do `Docs/en-US.json` do jogo; custo e desbloqueio vêm das receitas reais em `data/recipes`; os ícones 512×512 já existiam em `images/` com o `icon_texture` do jogo (nenhum PNG novo foi preciso). Cada um tem uma única variante nos dados.
+- Os 6 edifícios antigos/legacy (`Old Jump Pad`, `Old Tilted Jump Pad`, `Perpendicular Wall Conveyor` com 2 variantes, `Pillar Top`, `Stairs Left`, `Stairs Right`) ficam fora da lista e da pesquisa (`CodexIndex.hidden`, `_HIDDEN_BUILDINGS`), mas mantidos em `data/`, `entries` e `entry_of` para não partir referências/blueprints.
+- Totais visíveis: Edifícios 286, Veículos 8; nenhum cálculo do planeador foi alterado.
