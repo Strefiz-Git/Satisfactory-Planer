@@ -1,9 +1,11 @@
 """Separador Outputs: produtos alvo, um cartão por produto."""
+from PySide6.QtCore import Qt
 from PySide6.QtWidgets import QCheckBox, QHBoxLayout, QLineEdit, QPushButton, QVBoxLayout, QWidget
 
 from ..i18n import tr
 from ..settings import Target
 from ..validation import rate_problem
+from . import theme
 from .icons import pixmap
 from .item_picker import ItemPicker
 from .option_help import with_info
@@ -15,7 +17,8 @@ class OutputsTab(QWidget):
         super().__init__()
         self.data, self.targets = data, []
         self.inverse = QCheckBox(tr("Modo inverso (produzir o máximo com os nodes)"))
-        add = QPushButton(tr("Adicionar produto"))
+        add = self.add_button = QPushButton(tr("Adicionar produto"))
+        add.setAutoDefault(True)
         add.clicked.connect(self._add)
         area, self.cards = scroll()
         self.hint = label("", "muted")
@@ -40,10 +43,14 @@ class OutputsTab(QWidget):
         if picker.exec() and picker.selected:
             self.targets.append(Target(picker.selected))
             self.refresh()
+            self.rates[-1].setFocus(Qt.TabFocusReason)
 
     def _remove(self, target):
+        index = self.targets.index(target)
         self.targets.remove(target)
         self.refresh()
+        found = self.removers[min(index, len(self.removers) - 1)] if self.removers else self.add_button
+        found.setFocus(Qt.TabFocusReason)
 
     def set_targets(self, targets, inverse):
         self.targets = targets
@@ -52,17 +59,23 @@ class OutputsTab(QWidget):
 
     def refresh(self):
         clear(self.cards)
+        self.rates, self.removers = [], []
         for target in self.targets:
             box = card()
             row = QHBoxLayout(box)
             image = label("")
             image.setPixmap(pixmap(self.data, target.item, 48))
             rate = checked(QLineEdit(target.rate), rate_problem)
-            rate.setMaximumWidth(80)
-            rate.setAccessibleName(tr("Quantidade por minuto"))
+            rate.setMaximumWidth(theme.px(90))
+            product = self.data.item_name(target.item)
+            rate.setAccessibleName(tr("Quantidade por minuto de {name}", name=product))
             rate.textChanged.connect(lambda text, t=target: setattr(t, "rate", text))
             remove = QPushButton(tr("Remover"))
             remove.clicked.connect(lambda _=False, t=target: self._remove(t))
+            remove.setAccessibleName(tr("Remover {name}", name=product))
+            remove.setAutoDefault(True)
+            self.rates.append(rate)
+            self.removers.append(remove)
             row.addWidget(image)
             row.addWidget(label(self.data.item_name(target.item)), 1)
             for widget in (rate, label("/min"), remove):

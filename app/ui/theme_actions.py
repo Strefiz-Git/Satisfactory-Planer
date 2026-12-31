@@ -75,12 +75,20 @@ class ThemeActions:
             self, i18n.translate("Língua", code),
             i18n.translate("A língua muda quando voltares a abrir a aplicação.", code))
 
-    def change_theme(self, name: str):
-        use(QApplication.instance(), name)
-        if self.plan and not self.computing:     # o que está a calcular já sai com o tema novo
+    def _redraw_all(self):
+        """Depois de mudar o tema ou o tamanho do texto."""
+        if self.plan and not self.computing:     # o que está a calcular já sai como deve
+            self.summary.show_plan(self.plan, self.checklist)
             self.redraw_graph()
             self._floor(self.floors.currentIndex())
-        self.energy.results.redraw()
+        energy = self.energy
+        if energy.plan:
+            energy._summarise(energy.plan, energy.checklist)
+        energy.results.redraw()
+
+    def change_theme(self, name: str):
+        use(QApplication.instance(), name)
+        self._redraw_all()
         try:
             appearance.save(theme.current)
         except OSError as error:

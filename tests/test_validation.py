@@ -61,12 +61,12 @@ def test_janela_avisa_assinala_e_nao_calcula(data):
     window, shown = MainWindow(data), []
     window.warn = shown.append
     window.load_into_ui(_project("999", "abc"))
-    red = [e for e in window.findChildren(widgets.QLineEdit) if "#ff6b6b" in e.styleSheet()]
+    red = [e for e in window.findChildren(widgets.QLineEdit) if e.property("invalid")]
     assert {e.text() for e in red} == {"999", "abc"}
     window.calculate()
     assert window.plan is None and not window.computing and "abc" in shown[0]
     for edit in red:
         edit.setText("100")
-    assert not any(e.styleSheet() for e in red)
+    assert not any(e.property("invalid") for e in red)
     window._ask_unsaved = lambda: "discard"
     window.close()

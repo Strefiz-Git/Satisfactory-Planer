@@ -21,6 +21,7 @@ def main():
         "--icon", str(ROOT / "app" / "resources" / "icon.ico"),
         "--add-data", f"{ROOT / 'app' / 'resources' / 'icon.png'}{os.pathsep}app/resources",
         "--add-data", f"{ROOT / 'app' / 'resources' / 'arrow-*.png'}{os.pathsep}app/resources",
+        "--add-data", f"{ROOT / 'app' / 'resources' / 'check-*.png'}{os.pathsep}app/resources",
         "--add-data", f"{ROOT / 'app' / 'resources' / 'energy_data.json'}{os.pathsep}app/resources"])
     ignore = shutil.ignore_patterns(".cache", "__pycache__", "*.pyc")
     for folder in ("data", "images", "scripts"):

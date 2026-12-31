@@ -9,6 +9,7 @@ from ..formatting import number
 from ..i18n import tr
 from ..locales import help as texts
 from ..settings import Node
+from . import theme
 
 SECTIONS = ("O que faz", "Quando usar", "Valor por omissão", "Exemplo")
 # campos das Options: o valor de origem pode ser mudado nas Predefinições
@@ -156,7 +157,7 @@ class HelpPanel(QFrame):
     def place(self) -> None:
         """Dentro da janela e sem tapar o «i»: por baixo, por cima ou ao lado."""
         window = self.parentWidget()
-        width = min(WIDE if self.wide else NARROW, window.width() - 2 * GAP)
+        width = min(theme.px(WIDE if self.wide else NARROW), window.width() - 2 * GAP)
         self.ensurePolished()
         for child in self.findChildren(QWidget):
             child.ensurePolished()
@@ -221,6 +222,10 @@ class HelpPanel(QFrame):
     def _key(self, watched, event) -> bool:
         """True se a tecla fica aqui (e não chega à janela ou ao diálogo por baixo)."""
         key, pressed = event.key(), event.type() == QEvent.KeyPress
+        if event.modifiers() & Qt.ControlModifier:      # os atalhos da janela continuam
+            if key in (Qt.Key_Return, Qt.Key_Enter):
+                self.dismiss()
+            return False
         inside = self._inside(watched)
         if key == Qt.Key_Escape:
             if pressed:
@@ -267,13 +272,21 @@ class InfoButton(QToolButton):
         super().__init__(text="i")
         self.name, self.title, self.compare = name, title, compare
         self.setObjectName(f"info_{name}")
-        self.setFixedSize(20, 20)
+        self.resize_to_text()
         self.setCursor(Qt.PointingHandCursor)
         self.setFocusPolicy(Qt.StrongFocus)
         self.setToolTip(tr("O que é «{title}»?", title=title))
         self.setAccessibleName(tr("O que é «{title}»?", title=title))
         self.setProperty("info", True)             # o estilo vem do tema
         self.clicked.connect(self.toggle_help)
+
+    def resize_to_text(self) -> None:
+        self.setFixedSize(theme.px(24), theme.px(24))
+
+    def changeEvent(self, event):
+        if event.type() == QEvent.StyleChange:     # mudou o tamanho do texto
+            self.resize_to_text()
+        super().changeEvent(event)
 
     def toggle_help(self) -> None:
         current = _open

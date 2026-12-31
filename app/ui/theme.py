@@ -41,7 +41,46 @@ PALETTES = {
 BG = PANEL = CARD = BORDER = TEXT = MUTED = ACCENT = ACCENT_TEXT = ""
 BELT = PIPE = LOOP = FULL = PARTIAL = OUTPUT = GLOW = ""
 LIGHT = False
+FOCUS = ERROR = EDGE = ""         # calculadas em `apply`, com contraste garantido
 current = DEFAULT
+SCALES = (1.0, 1.25, 1.5)
+text_scale = 1.0
+
+
+def set_scale(value) -> float:
+    """Tamanho do texto escolhido na app (soma-se à escala do sistema)."""
+    global text_scale
+    text_scale = value if value in SCALES else 1.0
+    return text_scale
+
+
+def px(value: float) -> int:
+    return round(value * text_scale)
+
+
+def _luminance(colour: str) -> float:
+    parts = [int(colour[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+    linear = [c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4 for c in parts]
+    return sum(k * v for k, v in zip((0.2126, 0.7152, 0.0722), linear))
+
+
+def contrast(a: str, b: str) -> float:
+    low, high = sorted((_luminance(a), _luminance(b)))
+    return (high + 0.05) / (low + 0.05)
+
+
+def visible(colour: str, backgrounds, ratio: float) -> str:
+    """A cor, clareada ou escurecida só o necessário para ter `ratio` sobre todos os fundos."""
+    worst = lambda c: min(contrast(c, b) for b in backgrounds)
+    if worst(colour) >= ratio:
+        return colour
+    rgb = [int(colour[i:i + 2], 16) for i in (1, 3, 5)]
+    target = max((0, 255), key=lambda end: worst("#" + f"{end:02x}" * 3))
+    for step in range(1, 101):
+        mixed = "#" + "".join(f"{round(v + (target - v) * step / 100):02x}" for v in rgb)
+        if worst(mixed) >= ratio:
+            break
+    return mixed
 
 
 def apply(name: str) -> str:
@@ -49,6 +88,12 @@ def apply(name: str) -> str:
     global current
     current = name if name in PALETTES else DEFAULT
     globals().update(PALETTES[current])
+    backgrounds = (BG, PANEL, CARD)
+    globals().update(MUTED=visible(MUTED, backgrounds, 4.5),
+                     PARTIAL=visible(PARTIAL, backgrounds, 4.5),
+                     ERROR=visible("#ff6b6b", backgrounds, 4.5),
+                     FOCUS=visible(ACCENT, backgrounds, 3),
+                     EDGE=visible(BORDER, backgrounds, 3))
     return current
 
 
@@ -97,26 +142,39 @@ def item_colours(items) -> dict:
 RESOURCES = (Path(__file__).resolve().parent.parent / "resources").as_posix()
 
 def style() -> str:
-    """Folha de estilos do tema atual."""
+    """Folha de estilos do tema atual, no tamanho de texto escolhido."""
     tone = "-light" if LIGHT else ""
+    # a marca da caixa tem de se ler sobre a cor de destaque
+    check = "dark" if contrast("#1c1c1c", ACCENT) > contrast("#ffffff", ACCENT) else "light"
+    fields = "QLineEdit, QComboBox, QSpinBox, QDoubleSpinBox"
+    focused = "QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QDoubleSpinBox:focus"
+    boxes = "QCheckBox::indicator, QListView::indicator, QTreeView::indicator"
+    ticked = ("QCheckBox::indicator:checked, QListView::indicator:checked, "
+              "QTreeView::indicator:checked")
     return f"""
-QWidget {{ background: {PANEL}; color: {TEXT}; font-size: 13px; }}
-QMainWindow, QScrollArea, QGraphicsView {{ background: {BG}; border: none; }}
+QWidget {{ background: {PANEL}; color: {TEXT}; font-size: {px(13)}px; }}
+QMainWindow, QScrollArea {{ background: {BG}; border: none; }}
+QGraphicsView {{ background: {BG}; border: 2px solid transparent; }}
+QGraphicsView:focus {{ border-color: {FOCUS}; }}
 QFrame#card {{ background: {CARD}; border: 1px solid {BORDER}; border-radius: 4px; }}
 QFrame#card QWidget {{ background: transparent; }}
-QLabel#heading {{ font-size: 15px; font-weight: 600; padding: 6px 0; }}
+QLabel#heading {{ font-size: {px(15)}px; font-weight: 600; padding: 6px 0; }}
 QLabel#muted {{ color: {MUTED}; }}
-QPushButton {{ background: {CARD}; border: 1px solid {BORDER}; border-radius: 3px; padding: 6px 12px; }}
-QPushButton:hover, QPushButton:focus {{ border-color: {ACCENT}; }}
+QPushButton {{ background: {CARD}; border: 2px solid {EDGE}; border-radius: 4px;
+    padding: 4px 10px; min-height: {px(18)}px; }}
+QPushButton:hover, QPushButton:focus {{ border-color: {FOCUS}; }}
 QPushButton#primary {{ background: {ACCENT}; color: {ACCENT_TEXT}; font-weight: 600; }}
+QPushButton#primary:focus {{ border-color: {TEXT}; }}
 QPushButton:disabled {{ color: {MUTED}; }}
 QToolButton:disabled, QLineEdit:disabled {{ color: {MUTED}; }}
-QLineEdit, QComboBox, QSpinBox, QDoubleSpinBox, QListWidget, QTreeWidget, QPlainTextEdit {{
-    background: {BG}; border: 1px solid {BORDER}; border-radius: 3px; padding: 4px; }}
-QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QDoubleSpinBox:focus {{ border-color: {ACCENT}; }}
+{fields}, QListWidget, QTreeWidget, QPlainTextEdit {{
+    background: {BG}; border: 1px solid {EDGE}; border-radius: 3px; padding: 4px; }}
+{fields} {{ min-height: {px(16)}px; }}
+{focused}, QListWidget:focus, QTreeWidget:focus {{ border: 2px solid {FOCUS}; padding: 3px; }}
+QLineEdit[invalid="true"] {{ border: 2px solid {ERROR}; padding: 3px; }}
 QSpinBox, QDoubleSpinBox {{ padding-right: 24px; }}
 QSpinBox::up-button, QDoubleSpinBox::up-button, QSpinBox::down-button, QDoubleSpinBox::down-button {{
-    subcontrol-origin: border; width: 22px; background: {CARD}; border-left: 1px solid {BORDER}; }}
+    subcontrol-origin: border; width: 24px; background: {CARD}; border-left: 1px solid {BORDER}; }}
 QSpinBox::up-button, QDoubleSpinBox::up-button {{ subcontrol-position: top right; border-bottom: 1px solid {BORDER}; }}
 QSpinBox::down-button, QDoubleSpinBox::down-button {{ subcontrol-position: bottom right; }}
 QSpinBox::up-button:hover, QDoubleSpinBox::up-button:hover, QSpinBox::down-button:hover, QDoubleSpinBox::down-button:hover {{ background: {BORDER}; }}
@@ -124,23 +182,37 @@ QSpinBox::up-arrow, QDoubleSpinBox::up-arrow {{ image: url("{RESOURCES}/arrow-up
 QSpinBox::down-arrow, QDoubleSpinBox::down-arrow {{ image: url("{RESOURCES}/arrow-down{tone}.png"); width: 10px; height: 6px; }}
 QSpinBox::up-arrow:disabled, QDoubleSpinBox::up-arrow:disabled, QSpinBox::up-arrow:off, QDoubleSpinBox::up-arrow:off {{ image: url("{RESOURCES}/arrow-up{tone}-off.png"); }}
 QSpinBox::down-arrow:disabled, QDoubleSpinBox::down-arrow:disabled, QSpinBox::down-arrow:off, QDoubleSpinBox::down-arrow:off {{ image: url("{RESOURCES}/arrow-down{tone}-off.png"); }}
-QTabBar::tab {{ background: {BG}; padding: 8px 18px; border: 1px solid {BORDER}; }}
-QTabBar::tab:selected {{ background: {CARD}; border-bottom: 2px solid {ACCENT}; }}
+QCheckBox {{ border: 2px solid transparent; border-radius: 3px; min-height: {px(22)}px; spacing: 6px; }}
+QCheckBox:focus {{ border-color: {FOCUS}; }}
+{boxes} {{ width: {px(14)}px; height: {px(14)}px; border: 2px solid {EDGE}; border-radius: 3px;
+    background: {BG}; }}
+{ticked} {{ background: {ACCENT}; image: url("{RESOURCES}/check-{check}.png"); }}
+QListWidget::item, QTreeWidget::item {{ min-height: {px(24)}px; }}
+QListWidget::item:selected, QTreeWidget::item:selected {{ background: {ACCENT}; color: {ACCENT_TEXT}; }}
+QTabBar::tab {{ background: {BG}; padding: 6px 16px; border: 2px solid {BORDER};
+    min-height: {px(16)}px; }}
+QTabBar::tab:selected {{ background: {CARD}; border-bottom: 3px solid {FOCUS}; font-weight: 600; }}
+QTabBar::tab:selected:focus {{ border: 2px solid {FOCUS}; border-bottom-width: 3px; }}
 QToolBar {{ spacing: 6px; padding: 4px; }}
+QToolBar QToolButton {{ border: 2px solid transparent; border-radius: 4px; padding: 2px 4px;
+    min-height: {px(20)}px; min-width: {px(24)}px; }}
+QToolBar QToolButton:hover {{ border-color: {EDGE}; }}
+QToolBar QToolButton:focus {{ border-color: {FOCUS}; }}
 QLabel#warning {{ color: {PARTIAL}; }}
-QGroupBox {{ border: 1px solid {BORDER}; border-radius: 4px; margin-top: 18px; padding-top: 6px; }}
+QGroupBox {{ border: 1px solid {BORDER}; border-radius: 4px; margin-top: {px(18)}px; padding-top: 6px; }}
 QGroupBox::title {{ subcontrol-origin: margin; subcontrol-position: top left; left: 4px;
     padding: 0 4px; font-weight: 600; }}
-QToolButton[info="true"] {{ border: 1px solid {MUTED}; border-radius: 10px; padding: 0;
+QToolButton[info="true"] {{ border: 1px solid {MUTED}; border-radius: {px(24) // 2}px; padding: 0;
     font-weight: bold; }}
-QToolButton[info="true"]:hover {{ border-color: {ACCENT}; color: {ACCENT}; }}
-QToolButton[info="true"]:focus {{ border: 2px solid {ACCENT}; }}
-QFrame#help {{ background: {CARD}; border: 1px solid {ACCENT}; border-radius: 6px; }}
+QToolButton[info="true"]:hover {{ border-color: {FOCUS}; }}
+QToolButton[info="true"]:focus {{ border: 2px solid {FOCUS}; }}
+QFrame#help {{ background: {CARD}; border: 1px solid {FOCUS}; border-radius: 6px; }}
 QFrame#help QWidget {{ background: {CARD}; }}
 QFrame#help QScrollArea {{ border: 1px solid transparent; }}
-QFrame#help QScrollArea:focus {{ border: 1px solid {ACCENT}; }}
-QFrame#help QToolButton {{ border: 2px solid {BORDER}; border-radius: 3px; padding: 0 6px; }}
-QFrame#help QToolButton:focus {{ border-color: {ACCENT}; }}
+QFrame#help QScrollArea:focus {{ border: 1px solid {FOCUS}; }}
+QFrame#help QToolButton {{ border: 2px solid {EDGE}; border-radius: 3px; padding: 0;
+    min-width: {px(22)}px; min-height: {px(22)}px; }}
+QFrame#help QToolButton:focus {{ border-color: {FOCUS}; }}
 QFrame#help QFrame#choice {{ border: 1px solid {BORDER}; border-radius: 4px; }}
 QFrame#help QLabel[bold="true"] {{ font-weight: 600; }}
 """

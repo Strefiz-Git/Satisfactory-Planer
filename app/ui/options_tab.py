@@ -70,8 +70,10 @@ class OptionsTab(QWidget):
         for name, (title, choices) in COMBOS.items():
             self.widgets[name] = combo([(tr(text), value) for text, value in choices],
                                        getattr(defaults, name))
+            self.widgets[name].setAccessibleName(tr(title))
         for name, title in TEXTS.items():
             self.widgets[name] = checked(QLineEdit(), multiplier_problem)
+            self.widgets[name].setAccessibleName(tr(title))
         for name, title in CHECKS.items():
             self.widgets[name] = QCheckBox(tr(title))
         for name in (*SPINS, *COMBOS):

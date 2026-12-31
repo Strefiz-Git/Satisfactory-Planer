@@ -1,8 +1,8 @@
 """Peças comuns da interface."""
 from PySide6.QtCore import QEvent, QObject, Qt
 from PySide6.QtGui import QValidator
-from PySide6.QtWidgets import (QComboBox, QFrame, QLabel, QScrollArea, QSpinBox, QVBoxLayout,
-                               QWidget)
+from PySide6.QtWidgets import (QComboBox, QFrame, QLabel, QLineEdit, QScrollArea, QSpinBox, QStyle,
+                               QVBoxLayout, QWidget)
 
 from ..settings import AUTO_DEPTH, MIN_DEPTH
 
@@ -89,10 +89,23 @@ def clear(layout) -> None:
 
 def checked(edit, problem, hint: str = ""):
     """Contorna o campo a vermelho enquanto `problem(texto)` disser o que está mal."""
+    mark = None            # o erro não se vê só pela cor: há também um sinal de aviso
+
     def update(text):
+        nonlocal mark
         found = problem(text)
-        edit.setStyleSheet("border: 1px solid #ff6b6b;" if found else "")
-        edit.setToolTip(found[0].upper() + found[1:] if found else hint)
+        message = found[0].upper() + found[1:] if found else ""
+        if found and mark is None:
+            icon = edit.style().standardIcon(QStyle.SP_MessageBoxWarning)
+            mark = edit.addAction(icon, QLineEdit.TrailingPosition)
+        if mark is not None:
+            mark.setVisible(bool(found))
+            mark.setToolTip(message)
+        edit.setProperty("invalid", bool(found))
+        edit.style().unpolish(edit)
+        edit.style().polish(edit)
+        edit.setToolTip(message or hint)
+        edit.setAccessibleDescription(message or hint)
 
     edit.textChanged.connect(update)
     update(edit.text())
@@ -101,3 +114,4 @@ def checked(edit, problem, hint: str = ""):
 
 def append(layout, widget) -> None:
     layout.insertWidget(layout.count() - 1, widget)
+    widget.show()                # já visível, pode receber o foco

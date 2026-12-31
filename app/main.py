@@ -11,6 +11,7 @@ if __package__ in (None, ""):  # permite "python app/main.py" e o PyInstaller
 
 from app import appearance, custom_themes, i18n  # noqa: E402
 from app.data_loader import GameData  # noqa: E402
+from app.ui import theme  # noqa: E402
 from app.ui.main_window import MainWindow  # noqa: E402
 from app.ui.theme_actions import use  # noqa: E402
 
@@ -29,6 +30,7 @@ def main() -> int:
     i18n.set_language(appearance.load_language())
     _translate_qt(application)
     custom_themes.load_all()
+    theme.set_scale(appearance.load_scale())
     use(application, appearance.load())
     if getattr(sys, "frozen", False):
         icon_path = Path(sys._MEIPASS) / "app" / "resources" / "icon.png"

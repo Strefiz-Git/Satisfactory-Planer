@@ -1,10 +1,13 @@
 """Painéis de resumo: energia, recursos, máquinas, materiais e avisos."""
-from PySide6.QtWidgets import QGridLayout, QHBoxLayout, QVBoxLayout, QWidget
+from PySide6.QtWidgets import QGridLayout, QVBoxLayout, QWidget
 
 from .. import formatting
 from ..i18n import tr
+from . import theme
 from .icons import pixmap
 from .widgets import append, card, clear, label, scroll
+
+PER_ROW = {1.0: 8, 1.25: 6, 1.5: 4}     # cartões de números por linha
 
 
 class SummaryView(QWidget):
@@ -23,13 +26,14 @@ class SummaryView(QWidget):
     def _stats(self, values: list):
         """Fila de cartões com um número cada: [(título, valor)]."""
         top = QWidget()
-        row = QHBoxLayout(top)
-        for title, value in values:
+        row = QGridLayout(top)
+        per_row = PER_ROW[theme.text_scale]
+        for index, (title, value) in enumerate(values):
             box = card()
             inner = QVBoxLayout(box)
             inner.addWidget(label(title, "muted"))
             inner.addWidget(label(value, "heading"))
-            row.addWidget(box)
+            row.addWidget(box, index // per_row, index % per_row)
         append(self.body, top)
 
     def _panel(self, title: str, rows: list):

@@ -1,6 +1,6 @@
 ﻿# Melhorias UI (plano por fases)
 
-> Estado: **Fase 3 entregue** (31/12/2026), aguarda aprovação. Passo 0 e Fases 1 e 2 aprovados.
+> Estado: **Fase 4 entregue** (31/12/2026), aguarda aprovação. Passo 0 e Fases 1 a 3 aprovados.
 > Regras: seguir [AGENTS.md](../../AGENTS.md). Uma fase de cada vez, só com aprovação. Sem commit nem push: cada fase é entregue num `.zip` (ficheiros novos/alterados, `CHANGELOG-FASE-X.md` e capturas em `_capturas/` quando houver mudanças visuais). Testes a passar. Tudo novo em PT/EN/ES. Não alterar `data/` nem `images/`. Não inventar dados. Testar a 1280×680 e 1400×900, temas claro/escuro/personalizado.
 
 ## Contexto confirmado (código atual)
@@ -73,14 +73,41 @@ Confirmado na aprovação do plano:
 **Riscos:** acessibilidade/foco do popover; fechar ao clicar fora sem interferir com interações; conteúdo pode ficar longo demais.
 
 ## Fase 4 — Acessibilidade
-- [ ] Auditoria primeiro: listar o que falta (teclado, foco, atalhos, nomes acessíveis, tamanho texto, contraste, cor, alvos de clique, janelas pequenas/escala 125%/150%).
-- [ ] Implementar correções priorizadas; atalhos Ctrl+N, Ctrl+O, Ctrl+S, Ctrl+Enter, F1 (Ctrl+K fica ativo com o Codex, na Fase 5).
-- [ ] Ctrl+N/O/S seguem as ações atuais (inativas no modo Energia); Ctrl+Enter calcula o modo ativo.
-- [ ] Controlo de tamanho de texto (100/125/150%).
-- [ ] Verificar 1280×680/1400×900 e escala Windows 125%/150%.
+### Auditoria (31/12/2026, antes de corrigir)
+Medido com a app em ecrã offscreen (Linux) e por leitura do código.
+
+| # | Área | O que falta |
+|---|---|---|
+| A1 | Teclado | Os 6 botões de ação da barra (Novo … Predefinições) não recebem foco com Tab. |
+| A2 | Teclado | Sem atalhos. Grafo e Planta sem zoom por teclado. |
+| A3 | Teclado | Mudar o recurso de um node, ou remover um cartão, reconstrói a lista e perde o foco. |
+| A4 | Teclado | Escolher um item: Enter na pesquisa não faz nada. |
+| A5 | Foco | Sem marca própria em caixas de seleção, separadores, listas, Grafo/Planta; no botão «Calcular» o contorno é da cor do fundo. |
+| A6 | Nomes | Sem nome acessível: campo Nome, pesquisa e grelha da escolha de itens, nome do tema; combos sem rótulo ligado; «Remover» não diz o quê; botões de cor do tema só dizem o código. |
+| A7 | Contraste | Foco: claro 2,0:1 e rosa claro 2,1:1 (mín. 3). Erro: claro 2,3:1 e rosa claro 2,0:1. Texto secundário no escuro 4,35:1; aviso no claro 4,4:1 e rosa claro 3,7:1 (mín. 4,5). Contorno dos campos 1,3–1,8:1 em todos (mín. 3). |
+| A8 | Só por cor | Campo inválido (contorno vermelho). Planta: material dos belts (só cor fora da legenda); Entrada, Armazém e Excedente distinguem-se pelo contorno. O Grafo já tem texto. |
+| A9 | Alvos | «i» 20×20, botões da barra 23 px de altura, caixas de seleção 21 px (mín. 24). |
+| A10 | Texto | Sem controlo de tamanho; larguras fixas (painel Energia 430, «i», campo da quantidade, grelha de itens). |
+| A11 | Janela | Abre a 1400×860 mesmo em ecrãs menores (1920×1080 a 150% dá 1280×720). Com texto maior, a barra, o painel Energia, o editor de temas e a fila de cartões do Resumo deixam de caber. |
+
+Sem falhas encontradas: nada desliga a escala do Windows (o Qt 6 respeita 125%/150%); a checklist e a lista de receitas marcam-se com Espaço.
+
+- [x] Auditoria primeiro: listar o que falta (teclado, foco, atalhos, nomes acessíveis, tamanho texto, contraste, cor, alvos de clique, janelas pequenas/escala 125%/150%).
+- [x] Implementar correções priorizadas; atalhos Ctrl+N, Ctrl+O, Ctrl+S, Ctrl+Enter, F1 (Ctrl+K fica ativo com o Codex, na Fase 5).
+- [x] Ctrl+N/O/S seguem as ações atuais (inativas no modo Energia); Ctrl+Enter calcula o modo ativo.
+- [x] Controlo de tamanho de texto (100/125/150%).
+- [x] Verificar 1280×680/1400×900 e escala Windows 125%/150%.
 
 **Ficheiros afetados (previstos):** `app/ui/main_window.py`, `app/ui/theme.py`, `app/ui/widgets.py`, tabs/painéis (`options_tab.py`, `outputs_tab.py`, `inputs_tab.py`, `energy_panel.py`, views), `app/locales/ui.py`.
 **Riscos:** regressões visuais/tema; atalhos em conflito com widgets de texto; "tamanho de texto ajustável" pode exigir decisão (zoom UI vs respeitar OS/fonte).
+
+### Resultado (31/12/2026)
+A1–A11 corrigidos. Fica por fazer:
+- Ctrl+K: só com o Codex (Fase 5); não aparece no F1.
+- Setas das caixas numéricas abaixo de 24 px (há teclado e escrita direta).
+- O destaque da cadeia no Grafo/Planta continua a ser só com o rato.
+- Na Planta, belts sem espaço livre ficam sem ícone de material.
+- Confirmar no Windows: escala 125%/150%, leitor de ecrã e executável.
 
 ## Fase 5 — Codex
 - [ ] Antes de implementar: mostrar esboço do layout (categorias à esquerda, lista+ícones+pesquisa ao centro, detalhe à direita).

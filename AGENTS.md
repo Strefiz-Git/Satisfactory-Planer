@@ -22,7 +22,7 @@ Planeador de fábricas Satisfactory (Python 3.13 + PySide6/Qt): calcula máquina
 ```powershell
 pip install -r app/requirements.txt
 python -m app                                   # GUI
-python -m pytest tests -q                        # testes (290 passed)
+python -m pytest tests -q                        # testes (303 passed)
 python scripts/validate_data.py                  # valida dados (erros=0)
 python app/build.py                              # gera dist/SatisfactoryPlaner/
 ```

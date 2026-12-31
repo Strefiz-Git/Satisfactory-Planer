@@ -1,6 +1,6 @@
 """Janela principal: separadores de configuração à esquerda, resultados à direita."""
 from PySide6.QtCore import Qt
-from PySide6.QtGui import QAction
+from PySide6.QtGui import QAction, QKeySequence
 from PySide6.QtWidgets import (QComboBox, QHBoxLayout, QLineEdit, QMainWindow, QPushButton,
                                QSplitter, QStackedWidget, QTabWidget,
                                QVBoxLayout, QWidget)
@@ -9,6 +9,7 @@ from .. import appearance, checklist, defaults, planner, validation
 from ..data_loader import GameData
 from ..i18n import tr
 from ..settings import Project
+from .access import PROJECT_KEYS, AccessActions
 from .checklist_view import ChecklistView
 from .data_actions import DataActions
 from .energy_panel import EnergyPanel
@@ -25,7 +26,7 @@ from .unsaved import Unsaved
 from .widgets import label
 
 
-class MainWindow(RenderActions, FileActions, DataActions, ThemeActions, Unsaved, QMainWindow):
+class MainWindow(AccessActions, RenderActions, FileActions, DataActions, ThemeActions, Unsaved, QMainWindow):
     def __init__(self, data: GameData):
         super().__init__()
         self.data, self.project = data, Project(name=tr("Sem nome"), options=defaults.load())
@@ -33,23 +34,24 @@ class MainWindow(RenderActions, FileActions, DataActions, ThemeActions, Unsaved,
         self.saved_path = self.saved_state = None
         self.plan = self.checklist = self.worker = None
         self.setWindowTitle(tr("Planeador de fábricas de Satisfactory"))
-        self.resize(1400, 860)
+        screen = self.screen().availableGeometry()    # já conta com a escala do sistema
+        self.resize(min(1400, screen.width()), min(860, screen.height() - 40))
         self._toolbar()
-        split = QSplitter(Qt.Horizontal)
+        split = self.splitter = QSplitter(Qt.Horizontal)
         split.addWidget(self._config_panel())
         split.addWidget(self._results_panel())
-        split.setSizes([430, 970])
         self.pages = QStackedWidget()
         self.pages.addWidget(split)
         self.energy = EnergyPanel(data)
         self.pages.addWidget(self.energy)
         self.setCentralWidget(self.pages)
         self._setup_render()
+        self._setup_access()
         self.mark_saved()
         self._apply_mode()
 
     def _toolbar(self):
-        bar = self.addToolBar(tr("Projeto"))
+        bar = self.project_bar = self.addToolBar(tr("Projeto"))
         bar.setMovable(False)
         self.project_actions = []
         for title, slot in (("Novo", self.new_project), ("Abrir", self.open_project),
@@ -58,24 +60,36 @@ class MainWindow(RenderActions, FileActions, DataActions, ThemeActions, Unsaved,
                             ("Predefinições", self.edit_defaults)):
             action = QAction(tr(title), self)
             action.triggered.connect(slot)
+            if title in PROJECT_KEYS:
+                action.setShortcut(QKeySequence(PROJECT_KEYS[title]))
+                action.setToolTip(f"{tr(title)} ({PROJECT_KEYS[title]})")
             bar.addAction(action)
             self.project_actions.append(action)
         self.name = QLineEdit(self.project.name)
-        self.name.setMaximumWidth(280)
+        self.name.setAccessibleName(tr("Nome do projeto"))
         bar.addWidget(label(tr("  Nome ")))
         bar.addWidget(self.name)
+        bar = self.view_bar = self.addToolBar(tr("Vista"))
+        bar.setMovable(False)
         bar.addWidget(label(tr("  Tema ")))
         bar.addWidget(self._theme_box())
+        self.theme_box.setAccessibleName(tr("Tema"))
         bar.addWidget(self._theme_button())
         bar.addWidget(label(tr("  Língua ")))
-        bar.addWidget(self._language_box())
+        language = self._language_box()
+        language.setAccessibleName(tr("Língua"))
+        bar.addWidget(language)
         bar.addWidget(label(tr("  Modo ")))
         self.mode = QComboBox()
         for code, title in zip(appearance.MODES, (tr("Produtos"), tr("Energia"))):
             self.mode.addItem(title, code)
         self.mode.setCurrentIndex(self.mode.findData(appearance.load_mode()))
         self.mode.currentIndexChanged.connect(self._change_mode)
+        self.mode.setAccessibleName(tr("Modo"))
         bar.addWidget(self.mode)
+        bar.addWidget(label(tr("  Texto ")))
+        bar.addWidget(self._scale_box())
+        bar.addAction(self._help_action())
 
     def _change_mode(self, _):
         self._apply_mode()
@@ -114,11 +128,14 @@ class MainWindow(RenderActions, FileActions, DataActions, ThemeActions, Unsaved,
         self.plant, self.steps = PlantView(self.data), ChecklistView()
         direction = self.direction = QComboBox()
         direction.addItems([tr("Para a direita"), tr("Para baixo")])
+        direction.setAccessibleName(tr("Direção do grafo"))
         direction.currentIndexChanged.connect(self._direction)
         self.view = QComboBox()
         self.view.addItems([tr("Realista"), tr("Simples")])
         self.view.currentIndexChanged.connect(self._view_mode)
         self.floors = QComboBox()
+        self.view.setAccessibleName(tr("Tipo de vista"))
+        self.floors.setAccessibleName(tr("Andar da planta"))
         self.floors.currentIndexChanged.connect(self._floor)
         self.results = QTabWidget()
         self.results.addTab(self.summary, tr("Resumo"))

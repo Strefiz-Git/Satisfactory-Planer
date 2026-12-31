@@ -4,6 +4,7 @@ from . import paths
 KEY = "theme"
 LANGUAGE_KEY = "language"
 MODE_KEY = "mode"
+SCALE_KEY = "text_scale"
 MODES = ("products", "energy")
 
 
@@ -25,7 +26,16 @@ def save_language(code: str) -> None:
     _write(LANGUAGE_KEY, code)
 
 
-def _write(key: str, value: str) -> None:
+def load_scale() -> float:
+    saved = paths.load_config().get(SCALE_KEY)
+    return saved if isinstance(saved, (int, float)) else 1.0
+
+
+def save_scale(value: float) -> None:
+    _write(SCALE_KEY, value)
+
+
+def _write(key: str, value) -> None:
     config = paths.load_config()
     config[key] = value
     paths.save_config(config)

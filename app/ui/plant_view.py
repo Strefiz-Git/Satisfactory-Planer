@@ -17,6 +17,7 @@ SCALE = 9      # píxeis por metro
 LIFT = 5       # meio lado da marca de um lift
 HOP, PIPE_HOP = 4, 5    # raio do salto: as faixas estão a 1 m (9 px)
 ICON_MAX = 176
+TAG = 14       # ícone do material sobre o belt
 BATCH = 20     # troços ou peças desenhados entre cedências
 
 
@@ -24,6 +25,9 @@ class PlantView(Canvas):
     def __init__(self, data):
         super().__init__()
         self.data, self.plan, self.plant, self.floor = data, None, None, 0
+        self.setAccessibleName(tr("Planta"))
+        self.setAccessibleDescription(tr(
+            "+ e - para zoom, 0 ajusta, setas deslocam. O Resumo e a Checklist têm o mesmo em texto."))
 
     def show_plant(self, plan, plant, floor=0):
         self.cancel_build()
@@ -65,6 +69,8 @@ class PlantView(Canvas):
             if head:
                 self.hover.add("link", belt.edge,
                                draw.arrow(scene, head, colours[net.edges[belt.edge].item]))
+        self._materials(paths, [(belt.edge, item) for (belt, _, _), item in zip(shown, items_shown)],
+                        obstacles)
         for belt in plant.belts:  # lifts que só atravessam este andar
             low, high = sorted((belt.floor, belt.floor + belt.lift))
             if low < floor < high:
@@ -81,6 +87,27 @@ class PlantView(Canvas):
         items = {net.edges[belt.edge].item for belt, _, _ in shown}
         legend(scene, self.data, items, colours, 0, deep * side + 16)
         self.fit()
+
+    def _materials(self, paths, belts, obstacles):
+        """Ícone do material no troço mais longo de cada belt: não depender só da cor."""
+        taken = list(obstacles)
+        for path, (edge, item) in zip(paths, belts):
+            segments = sorted(zip(path, path[1:]), reverse=True,
+                              key=lambda s: abs(s[1][0] - s[0][0]) + abs(s[1][1] - s[0][1]))
+            for (ax, ay), (bx, by) in segments:
+                if abs(bx - ax) + abs(by - ay) < 2 * TAG:
+                    break
+                x, y = (ax + bx) / 2, (ay + by) / 2
+                box = (x - TAG / 2, y - TAG / 2, TAG, TAG)
+                if any(box[0] < ox + ow and ox < box[0] + TAG and box[1] < oy + oh
+                       and oy < box[1] + TAG for ox, oy, ow, oh in taken):
+                    continue
+                taken.append(box)
+                image = draw.icon(self.scene(), pixmap(self.data, item, TAG), x, y)
+                image.setData(0, "material")
+                image.setToolTip(self.data.item_name(item))
+                self.hover.add("link", edge, image)
+                break
 
     def _belt(self, belt, end, path, shape, hops, colour):
         """Um troço visível neste andar: do porto de saída, ou até ao de entrada."""
@@ -135,7 +162,10 @@ class PlantView(Canvas):
             name = f"{name}: {self.data.recipes[node.recipe].name}"
         shape.setToolTip(f"{name} [{formatting.percent(node.clock)}]" if node.building else name)
         cx, cy = x + w / 2, y + h / 2
-        label = 18 if node.building else 0
+        # sem edifício, o contorno não basta para distinguir entradas de saídas
+        kind = "" if node.building or node.kind in JUNCTIONS else str(
+            {"output": tr("Armazém"), "surplus": tr("Excedente")}.get(node.kind, tr("Entrada")))
+        label = 18 if node.building else 12 if kind else 0
         size = int(min(ICON_MAX, w - 6, h - label - 6))
         if node.building:
             name = node.building
@@ -151,3 +181,6 @@ class PlantView(Canvas):
         if node.building:
             self.hover.add("card", node.id, draw.text(
                 self.scene(), formatting.percent1(node.clock), cx, y + h - 10, 11))
+        elif kind:
+            self.hover.add("card", node.id, draw.text(
+                self.scene(), kind, cx, y + h - 8, 8, max_width=w - 3))

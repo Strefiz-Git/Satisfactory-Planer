@@ -9,6 +9,7 @@ class ChecklistView(QTreeWidget):
     def __init__(self):
         super().__init__()
         self.setHeaderHidden(True)
+        self.setAccessibleName(tr("Checklist"))
         self.checked: list = []
         self.itemChanged.connect(self._toggle)
 

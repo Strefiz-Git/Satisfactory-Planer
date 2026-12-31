@@ -98,13 +98,24 @@ class Canvas(QGraphicsView):
         if not self.building:
             self.hover.move(event.position().toPoint())
 
+    def keyPressEvent(self, event):
+        """+ e - aproximam, 0 ajusta; as setas deslocam (comportamento do Qt)."""
+        factor = {Qt.Key_Plus: 1.2, Qt.Key_Equal: 1.2, Qt.Key_Minus: 1 / 1.2}.get(event.key())
+        if factor:
+            self.scale(factor, factor)
+        elif event.key() == Qt.Key_0:
+            self.fit()
+        else:
+            super().keyPressEvent(event)
+
     def fit(self):
         bounds = self.scene().itemsBoundingRect().adjusted(-40, -40, 40, 40)
         self.scene().setSceneRect(bounds)
         self.resetTransform()
         self.fitInView(bounds, Qt.KeepAspectRatio)
-        if self.transform().m11() > 1:
+        if self.transform().m11() > theme.text_scale:  # com texto maior, pode ampliar mais
             self.resetTransform()
+            self.scale(theme.text_scale, theme.text_scale)
 
     def export_png(self, path: str) -> bool:
         if self.building:

@@ -1,4 +1,5 @@
 """Separador Inputs: nodes de recursos, um a um."""
+from PySide6.QtCore import Qt
 from PySide6.QtWidgets import QGridLayout, QLineEdit, QPushButton, QVBoxLayout, QWidget
 
 from .. import rules
@@ -14,8 +15,10 @@ class InputsTab(QWidget):
     def __init__(self, data):
         super().__init__()
         self.data, self.nodes = data, []
+        self.slots = {}          # (índice do node, campo) -> widget
         area, self.cards = scroll()
-        add = QPushButton(tr("Adicionar node"))
+        add = self.add_button = QPushButton(tr("Adicionar node"))
+        add.setAutoDefault(True)
         add.clicked.connect(self._add)
         layout = QVBoxLayout(self)
         layout.addWidget(label(tr("Sem nodes, o plano usa entradas genéricas de recursos."), "muted"))
@@ -38,13 +41,19 @@ class InputsTab(QWidget):
     def _remove(self, index):
         del self.nodes[index]
         self.refresh()
+        left = len(self.nodes)
+        found = self.slots[(min(index, left - 1), "remove")] if left else self.add_button
+        found.setFocus(Qt.TabFocusReason)
 
     def set_nodes(self, nodes):
         self.nodes = nodes
         self.refresh()
 
     def refresh(self):
+        focused = self.window().focusWidget()    # refazer os cartões não pode perder o foco
+        slot = next((key for key, widget in self.slots.items() if widget is focused), None)
         clear(self.cards)
+        self.slots = {}
         resources = [(self.data.item_name(r), r) for r in self.data.resources()]
         for index, node in enumerate(self.nodes):
             box = card()
@@ -62,11 +71,16 @@ class InputsTab(QWidget):
                     lambda _, w=box_widget, n=node, f=field: setattr(n, f, w.currentData()))
             resource.currentIndexChanged.connect(lambda _: self.refresh())
             clock.textChanged.connect(lambda text, n=node: setattr(n, "clock", text))
-            for field, title in ((resource, tr("Recurso")), (purity, tr("Pureza")),
-                                 (miner, tr("Miner")), (clock, tr("Clock"))):
-                field.setAccessibleName(title)
+            for key, field, title in (("resource", resource, tr("Recurso")),
+                                      ("purity", purity, tr("Pureza")),
+                                      ("miner", miner, tr("Miner")), ("clock", clock, tr("Clock"))):
+                field.setAccessibleName(tr("{field} do node {n}", field=title, n=index + 1))
+                self.slots[(index, key)] = field
             remove = QPushButton(tr("Remover"))
             remove.clicked.connect(lambda _=False, i=index: self._remove(i))
+            remove.setAccessibleName(tr("Remover o node {n}", n=index + 1))
+            remove.setAutoDefault(True)
+            self.slots[(index, "remove")] = remove
             miner.setVisible(node.resource not in rules.FLUID_EXTRACTORS)
             grid.addWidget(resource, 0, 1, 1, 2)
             grid.addWidget(remove, 0, 3)
@@ -74,3 +88,5 @@ class InputsTab(QWidget):
             grid.addWidget(miner, 1, 2)
             grid.addWidget(clock, 1, 3)
             append(self.cards, box)
+        if slot in self.slots:
+            self.slots[slot].setFocus(Qt.TabFocusReason)

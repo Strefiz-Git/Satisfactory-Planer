@@ -1,7 +1,8 @@
 """Painel do modo Energia: escolhas à esquerda; resumo, grafo, planta e checklist à direita."""
 from PySide6.QtCore import QLocale, Qt
 from PySide6.QtWidgets import (QComboBox, QDoubleSpinBox, QFormLayout, QHBoxLayout, QLabel,
-                               QPushButton, QSpinBox, QVBoxLayout, QWidget)
+                               QPushButton, QScrollArea, QSpinBox, QVBoxLayout,
+                               QWidget)
 
 from .. import checklist, defaults, energy, energy_plan, rules
 from ..i18n import tr
@@ -65,9 +66,13 @@ class EnergyPanel(QWidget):
                 ("pipe", tr("Pipe"), self.pipe, pipes)):
             widget.setAccessibleName(title)
             form.addRow(with_info(f"energy_{name}", title, compare=compare), widget)
-        side = QWidget()
-        side.setFixedWidth(430)          # a mesma largura do painel de Produtos
-        left = QVBoxLayout(side)
+        inner = QWidget()
+        left = QVBoxLayout(inner)
+        # com texto grande o painel não cabe em altura: desloca-se
+        side = self.side = QScrollArea(widgetResizable=True)
+        side.setHorizontalScrollBarPolicy(Qt.ScrollBarAlwaysOff)
+        side.setWidget(inner)
+        side.setFixedWidth(430)          # a janela ajusta-a ao tamanho do texto
         left.addLayout(form)
         self.button = QPushButton(tr("Calcular"))
         self.button.setObjectName("primary")

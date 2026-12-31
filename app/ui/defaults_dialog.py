@@ -4,15 +4,16 @@ from PySide6.QtWidgets import QDialog, QDialogButtonBox, QLabel, QMessageBox, QV
 from ..i18n import tr
 from ..settings import Options
 from ..validation import multiplier_problem
+from . import theme
 from .options_tab import OptionsTab
 
 NOTE = ("Valores de partida dos projetos novos. Cada projeto pode alterar as suas Options; "
         "os projetos já guardados mantêm as deles.")
 
 
-def dialog_size(width: int, height: int) -> tuple:
-    """480 × 760, ou menos se o ecrã não chegar (deixa espaço à barra de título)."""
-    return min(480, width - 32), min(760, height - 48)
+def dialog_size(width: int, height: int, scale: float = 1) -> tuple:
+    """480 × 760 (mais com texto maior), ou menos se o ecrã não chegar."""
+    return min(round(480 * scale), width - 32), min(round(760 * scale), height - 48)
 
 
 class DefaultsDialog(QDialog):
@@ -20,7 +21,7 @@ class DefaultsDialog(QDialog):
         super().__init__(parent)
         self.setWindowTitle(tr("Predefinições"))
         area = self.screen().availableGeometry()
-        self.resize(*dialog_size(area.width(), area.height()))
+        self.resize(*dialog_size(area.width(), area.height(), theme.text_scale))
         self.tab = OptionsTab(data)
         self.tab.import_button.parentWidget().hide()  # importar dados não é um default
         self.tab.set_options(current)

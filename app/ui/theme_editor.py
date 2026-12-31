@@ -1,9 +1,9 @@
 """Janela para criar, alterar e apagar temas, com pré-visualização."""
-from PySide6.QtCore import QUrl
+from PySide6.QtCore import Qt, QUrl
 from PySide6.QtGui import QColor, QDesktopServices
 from PySide6.QtWidgets import (QColorDialog, QComboBox, QDialog, QFormLayout, QFrame,
                                QHBoxLayout, QLabel, QLineEdit, QMessageBox, QPushButton,
-                               QVBoxLayout)
+                               QScrollArea, QVBoxLayout, QWidget)
 
 from .. import custom_themes, paths
 from ..i18n import tr
@@ -49,17 +49,27 @@ class ThemeEditor(QDialog):
         for button in (self.delete_button, folder, cancel, save):
             button.setAutoDefault(False)
             actions.addWidget(button)
+        body = QWidget()
+        content = QVBoxLayout(body)
+        content.addLayout(form)
+        content.addWidget(self._preview())
+        area = QScrollArea(widgetResizable=True)         # com texto grande, desloca-se
+        area.setHorizontalScrollBarPolicy(Qt.ScrollBarAlwaysOff)
+        area.setWidget(body)
         layout = QVBoxLayout(self)
-        layout.addLayout(form)
-        layout.addWidget(self._preview())
+        layout.addWidget(area)
         layout.addWidget(self.warning)
         layout.addLayout(actions)
+        screen = self.screen().availableGeometry()
+        self.resize(min(theme.px(560), screen.width() - 32),
+                    min(theme.px(620), screen.height() - 48))
         self.base.setCurrentIndex(self.base.findData(theme.current))
         self.base.currentIndexChanged.connect(self._start_from)
         self._start_from()
 
     def _preview(self) -> QFrame:
         self.preview = QFrame()
+        self.name.setAccessibleName(tr("Nome do teu tema"))
         layout = QVBoxLayout(self.preview)
         layout.addWidget(label(tr("Pré-visualização"), "heading"))
         layout.addWidget(QLabel(tr("Texto normal")))
@@ -88,6 +98,7 @@ class ThemeEditor(QDialog):
             colour = self.colours[key]
             ink = "#000000" if custom_themes.luminance(colour) > 0.18 else "#ffffff"
             button.setText(colour)
+            button.setAccessibleName(f"{tr(custom_themes.FIELDS[key])}: {colour}")
             button.setStyleSheet(f"background: {colour}; color: {ink};")
         # a folha de estilos do tema em edição, só dentro da pré-visualização
         previous = theme.current

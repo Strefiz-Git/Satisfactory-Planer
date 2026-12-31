@@ -18,6 +18,9 @@ class EnergyResults(QTabWidget):
         self.view.addItems([tr("Realista"), tr("Simples")])
         self.view.setCurrentIndex(1)          # o esquema geral é a primeira leitura
         self.graph.simple = True
+        self.direction.setAccessibleName(tr("Direção do grafo"))
+        self.view.setAccessibleName(tr("Tipo de vista"))
+        self.floors.setAccessibleName(tr("Andar da planta"))
         self.direction.currentIndexChanged.connect(self._direction)
         self.view.currentIndexChanged.connect(self._view_mode)
         self.floors.currentIndexChanged.connect(self._floor)

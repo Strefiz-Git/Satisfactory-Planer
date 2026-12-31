@@ -28,7 +28,8 @@ python -m app
 ## Como usar
 
 Cada campo tem um botão **i** com a explicação. Abre com clique, Espaço ou Enter e fecha
-com Esc ou clique fora.
+com Esc ou clique fora. **F1** mostra os atalhos de teclado; o tamanho do texto (100/125/150%)
+escolhe-se na barra.
 
 1. **Outputs**: escolhe os produtos e a taxa (/min). No modo inverso os valores
    são proporções a partir dos nodes de recursos.

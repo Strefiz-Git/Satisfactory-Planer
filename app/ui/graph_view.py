@@ -45,6 +45,9 @@ class GraphView(Canvas):
         super().__init__()
         self.data, self.plan = data, None
         self.downwards, self.simple = False, False
+        self.setAccessibleName(tr("Grafo"))
+        self.setAccessibleDescription(tr(
+            "+ e - para zoom, 0 ajusta, setas deslocam. O Resumo e a Checklist têm o mesmo em texto."))
 
     def show_plan(self, plan, prepared=None):
         self.cancel_build()
@@ -95,7 +98,7 @@ class GraphView(Canvas):
         self.fit()
         if self.transform().m11() < 0.55:  # redes grandes: legíveis, a começar nas entradas
             self.resetTransform()
-            self.scale(0.75, 0.75)
+            self.scale(0.75 * theme.text_scale, 0.75 * theme.text_scale)
             first = min(graph.cards.values(), key=lambda c: c.u)
             x, y = graph.card_box(first)[:2]
             self.centerOn(x + (0 if self.downwards else 400),
