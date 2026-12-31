@@ -16,6 +16,7 @@ T = {
     "a construir a rede": ("building the network", "construyendo la red"),
     "a verificar os caudais": ("checking flow rates", "comprobando los caudales"),
     "a gerar a planta": ("generating the floor plan", "generando el plano"),
+    "a comparar os dois layouts da planta": ("comparing the two floor plan layouts", "comparando las dos disposiciones del plano"),
     "a montar a checklist": ("assembling the checklist", "montando la lista"),
     "a calcular o layout do grafo": ("computing the graph layout", "calculando la disposición del grafo"),
     "a colocar as etiquetas do grafo": ("placing graph labels", "colocando las etiquetas del grafo"),

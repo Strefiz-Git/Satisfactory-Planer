@@ -137,7 +137,8 @@ def test_fases_e_cancelamento_param_o_trabalho(real_data):
         checklist.build(real_data, plan, project.options)
     phases = list(dict.fromkeys(phase for phase, _ in seen))
     assert phases == [progress.SOLVE, progress.NETWORK, progress.SIMULATE,
-                      progress.PLANT, progress.CHECKLIST]
+                      progress.PLANT, progress.COMPARE,
+                      progress.CHECKLIST]
     assert all(0 <= percent <= 100 for _, percent in seen if percent is not None)
 
     def stop(phase, percent):

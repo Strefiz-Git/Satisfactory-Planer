@@ -4,7 +4,7 @@ from PySide6.QtWidgets import (QComboBox, QDoubleSpinBox, QFormLayout, QHBoxLayo
                                QPushButton, QScrollArea, QSpinBox, QVBoxLayout,
                                QWidget)
 
-from .. import checklist, defaults, energy, energy_plan, rules
+from .. import checklist, defaults, energy, energy_plan, progress, rules
 from ..i18n import tr
 from .energy_results import EnergyResults
 from .energy_summary import EnergySummary
@@ -149,6 +149,8 @@ class EnergyPanel(QWidget):
                     prepare(data, plan, downwards, simple))
 
         worker = Worker(task, self)
+        worker.phase.connect(lambda phase, _: job == self.job and phase == progress.COMPARE
+                             and self.status.setText(tr(phase)))
         worker.done.connect(lambda found: job == self.job and self._show(found))
         worker.failed.connect(lambda message: job == self.job and self._failed(message))
         self.workers = [w for w in self.workers if w.isRunning()] + [worker]

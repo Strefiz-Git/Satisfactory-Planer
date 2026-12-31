@@ -72,7 +72,7 @@ def test_textos_vindos_de_constantes():
     keys = [t for t, _, _ in options_tab.SPINS.values()] + list(options_tab.ZERO.values())
     keys += list(options_tab.CHECKS.values()) + list(options_tab.TEXTS.values())
     keys += [title for title, _ in options_tab.COMBOS.values()]
-    keys += [text for name in ("optimise", "layout") for text, _ in options_tab.COMBOS[name][1]]
+    keys += [text for name in ("optimise", "layout", "plant_priority") for text, _ in options_tab.COMBOS[name][1]]
     keys += list(rules.PURITY_LABEL.values()) + list(custom_themes.FIELDS.values())
     keys += [name for key, name in theme.NAMES.items() if not key.startswith("custom:")]
     keys += [getattr(progress, name) for name in dir(progress) if name.isupper()]

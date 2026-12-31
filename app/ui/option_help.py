@@ -14,7 +14,7 @@ from . import theme
 SECTIONS = ("O que faz", "Quando usar", "Valor por omissão", "Exemplo")
 # campos das Options: o valor de origem pode ser mudado nas Predefinições
 OPTION_FIELDS = {"tier", "shards", "sloops", "floor_size", "max_floors", "belt", "pipe", "optimise",
-                 "layout", "cost_multiplier", "energy_multiplier", "mam", "smart_splitter",
+                 "layout", "cost_multiplier", "energy_multiplier", "mam", "smart_splitter", "plant_priority",
                  "no_overclock", "integer_outputs", "alternates"}
 NARROW, WIDE, GAP = 380, 540, 8
 _open = None        # só há um painel aberto

@@ -2,7 +2,8 @@
 from dataclasses import dataclass, field
 from math import ceil
 
-from .. import rules
+from .. import progress, rules
+from .compare import metrics, prefers_early, within
 from .fit import SQUARE, SQUARE_LARGE, fit, fit_square, square_widths, widths
 from .routing import count_crossings, route
 from .stages import COLLECT, DISTRIBUTE, MACHINE, pull_splitters, rows
@@ -11,9 +12,6 @@ F = rules.FOUNDATION_M
 GAP = 2                    # folga mínima entre peças da mesma fila
 ROW_GUESS = 5              # corredor presumido na primeira divisão por andares
 LARGE = 600                # ligações a partir das quais se experimentam menos larguras
-# Exceção pontual: (produtos pedidos) -> materiais cujo splitter sobe para junto do
-# primeiro consumidor. Ainda não é uma regra geral.
-EARLY_SPLITTERS = {(("Desc_ModularFrame_C", 2),): {"Desc_IronRod_C"}}
 
 
 @dataclass
@@ -44,6 +42,7 @@ class Plant:
     crossings: int = 0
     floor_height: int = 12
     warnings: list = field(default_factory=list)  # limites que não deu para cumprir
+    early: bool = False    # ficou o layout com os splitters mais cedo
 
 
 SHIFT = 2.5       # desvio lateral entre materiais, em metros
@@ -190,14 +189,36 @@ def _arrange(net, stages, width, limit, count=0):
         breaks.update(g[-1] for g in deep)
 
 
-def build_plant(data, plan, max_depth=12, max_floors=0, max_width=0) -> Plant:
-    """`max_floors` e `max_width` (foundations) a zero: sem limite.
+def build_plant(data, plan, max_depth=12, max_floors=0, max_width=0,
+                priority="keep") -> Plant:
+    """Gera o layout atual e o dos splitters mais cedo e fica com o melhor.
+
+    A segunda geração só acontece se algum splitter mudar de etapa.
+    """
+    net, where = plan.network, rows(data, plan)
+    limits = (max_depth, max_floors, max_width)
+    current = _generate(data, plan, where, *limits)
+    moved = pull_splitters(net, where, {n.item for n in net.nodes.values()})
+    if moved == where:
+        return current
+    progress.report(progress.COMPARE)
+    with progress.renamed(progress.PLANT, progress.COMPARE):
+        early = _generate(data, plan, moved, *limits)
+    if not prefers_early(metrics(current), metrics(early), priority,
+                         within(current, *limits), within(early, *limits)):
+        return current
+    early.early = True
+    return early
+
+
+def _generate(data, plan, where, max_depth, max_floors, max_width) -> Plant:
+    """Uma planta, com as etapas dadas em `where`.
+
+    `max_floors` e `max_width` (foundations) a zero: sem limite.
 
     `max_depth` a zero: comprimento automático (andares aproximadamente quadrados).
     """
-    net, where = plan.network, rows(data, plan)
-    early = EARLY_SPLITTERS.get(tuple(sorted(plan.production.targets.items())), ())
-    where = pull_splitters(net, where, early)
+    net = plan.network
     stages, width = _stages(data, net, where)
     plant = Plant()
     if max_depth <= 0 or max_floors > 0 or max_width > 0:

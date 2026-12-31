@@ -50,6 +50,7 @@ class Options:
     max_depth: int = 12              # comprimento por andar, em foundations; 0 = automático
     max_floors: int = 0              # andares da planta; 0 = sem limite
     max_width: int = 0               # foundations de largura; 0 = automática
+    plant_priority: str = "keep"     # keep | crossings | belts | depth | lifts
 
 
 @dataclass

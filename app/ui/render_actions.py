@@ -2,8 +2,9 @@
 
 `job` numera o pedido atual; o resultado de um pedido antigo ou cancelado é ignorado.
 """
-from PySide6.QtWidgets import QLabel, QPushButton
+from PySide6.QtWidgets import QLabel, QProgressBar, QPushButton
 
+from .. import progress
 from ..i18n import tr
 from .graph_view import prepare
 from .worker import Worker
@@ -17,6 +18,10 @@ class RenderActions:
         self.activity, self.drawing = "", {}     # texto à esquerda; vista -> % desenhada
         self.phase = QLabel()                    # fase em curso, à direita
         self.statusBar().addPermanentWidget(self.phase)
+        self.comparing = QProgressBar(minimum=0, maximum=0, textVisible=False)  # sempre a mexer
+        self.comparing.setFixedWidth(120)
+        self.comparing.hide()
+        self.statusBar().addPermanentWidget(self.comparing)
         self.cancel_button = QPushButton(tr("Cancelar"))
         self.cancel_button.clicked.connect(self.cancel)
         self.cancel_button.hide()
@@ -42,6 +47,7 @@ class RenderActions:
             worker.cancelled = True
 
     def _phase(self, phase: str, percent=None):
+        self.comparing.setVisible(phase == progress.COMPARE)
         phase = tr(phase)
         self.phase.setText(phase if percent is None else f"{phase} {percent}%")
 
@@ -50,6 +56,7 @@ class RenderActions:
         self.activity = message
         self.drawing = {}
         self.phase.clear()
+        self.comparing.hide()
         for control in (self.button, self.direction, self.view):
             control.setEnabled(not computing)
         self.cancel_button.setVisible(computing)

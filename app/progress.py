@@ -10,6 +10,7 @@ SOLVE = "a resolver a produção"
 NETWORK = "a construir a rede"
 SIMULATE = "a verificar os caudais"
 PLANT = "a gerar a planta"
+COMPARE = "a comparar os dois layouts da planta"
 CHECKLIST = "a montar a checklist"
 GRAPH = "a calcular o layout do grafo"
 LABELS = "a colocar as etiquetas do grafo"
@@ -28,6 +29,15 @@ def report(phase: str, done: int = None, total: int = None) -> None:
     hook = getattr(_local, "hook", None)
     if hook:
         hook(phase, None if total is None else 100 * done // max(1, total))
+
+
+@contextmanager
+def renamed(phase: str, new: str):
+    """Mostra `new` onde o cálculo anunciaria `phase`; o cancelamento mantém-se."""
+    outer = getattr(_local, "hook", None)
+    hook = outer and (lambda found, percent: outer(new if found == phase else found, percent))
+    with listener(hook):
+        yield
 
 
 @contextmanager

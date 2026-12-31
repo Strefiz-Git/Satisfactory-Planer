@@ -44,7 +44,8 @@ def _cost(data, result, building: str, times: int) -> None:
 def build(data, plan, options) -> Checklist:
     progress.report(progress.PLANT)
     result = Checklist(plant=build_plant(data, plan, options.max_depth,
-                                        options.max_floors, options.max_width))
+                                        options.max_floors, options.max_width,
+                                        options.plant_priority))
     net, plant = plan.network, result.plant
     ids = NodeIds(net)
     number = {key: i + 1 for i, key in enumerate(sorted(plant.pieces, key=lambda k: (

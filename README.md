@@ -38,6 +38,9 @@ escolhe-se na barra.
 3. **Options**: tier desbloqueado, belt/pipe máximos, power shards, somersloops,
    otimização (recursos, máquinas, energia, menos splitters), manifold ou
    balancer exato, receitas alternativas e importação do `en-US.json` do jogo.
+   A Planta compara dois layouts (o habitual e um com os splitters mais cedo) em
+   belts, cruzamentos, profundidade e lifts; a **Prioridade da planta** decide os
+   casos com ganhos e perdas.
 4. **Calcular**: consulta os separadores **Resumo**, **Grafo**, **Planta** e
    **Checklist**.
    - No **Grafo**: `Realista / Simples` e `Para a direita / Para baixo`,

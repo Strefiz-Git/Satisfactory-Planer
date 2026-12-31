@@ -26,13 +26,16 @@ COMBOS = {
     "optimise": ("Otimizar por", [("Recursos", "resources"), ("Máquinas", "machines"),
                                   ("Energia", "energy"), ("Menos splitters", "splitters")]),
     "layout": ("Distribuição", [("Manifold", "manifold"), ("Balancer exato", "balancer")]),
+    "plant_priority": ("Prioridade da planta", [
+        ("Manter atual", "keep"), ("Menos cruzamentos", "crossings"),
+        ("Belts mais curtos", "belts"), ("Mais compacta", "depth"), ("Menos lifts", "lifts")]),
 }
 TEXTS = {"cost_multiplier": "Multiplicador de custo", "energy_multiplier": "Multiplicador de energia"}
 # «floor_size» é a linha com max_width e max_depth
 GROUPS = (("Progresso", ("tier", "belt", "pipe", "mam", "smart_splitter")),
           ("Produção", ("optimise", "layout", "integer_outputs", "shards", "sloops",
                         "no_overclock")),
-          ("Planta", ("floor_size", "max_floors")),
+          ("Planta", ("floor_size", "max_floors", "plant_priority")),
           ("Jogo", ("cost_multiplier", "energy_multiplier")))
 
 
