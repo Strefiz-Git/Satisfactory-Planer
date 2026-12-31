@@ -1,4 +1,4 @@
-"""Regras do jogo que não vêm de data/ (fonte: PlaningFase/pesquisa.md)."""
+"""Regras do jogo que não vêm de data/ (fonte: docs/planeamento/pesquisa.md)."""
 from fractions import Fraction
 
 BELT_CAPACITY = {1: 60, 2: 120, 3: 270, 4: 480, 5: 780, 6: 1200}

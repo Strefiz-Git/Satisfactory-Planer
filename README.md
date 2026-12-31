@@ -97,5 +97,6 @@ Coffee Stain Studios e destinam-se a uso pessoal; o código do projeto é MIT
 | `scripts/` | extração de dados, mapa de imagens e validação |
 | `projects/` | projetos guardados pelo utilizador |
 | `dist/SatisfactoryPlaner/` | pacote distribuível gerado por `app/build.py` |
-| `PlaningFase/` | pesquisa, referências visuais e registo da refatoração do grafo |
+| `docs/` | roadmap, TODO, bugs, notas de pesquisa e planeamento |
+| `tools/blueprint/` | tool experimental de blueprints `.sbp/.sbpcfg` (não integrada na app) |
 | `tests/` | testes automatizados |

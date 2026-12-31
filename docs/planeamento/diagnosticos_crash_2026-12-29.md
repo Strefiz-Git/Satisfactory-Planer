@@ -1,6 +1,6 @@
 # Diagnóstico de crash/freeze (2026-12-29)
 
-Ambiente: Linux, 1 CPU, Python 3.12, `QT_QPA_PLATFORM=offscreen`, `data/` real e ícones de `imagesForAgentTests/` (sem `images/`). Os tempos não são comparáveis diretamente com os do Windows. Pedido: 10/min, Options de origem.
+Ambiente: Linux, 1 CPU, Python 3.12, `QT_QPA_PLATFORM=offscreen`, `data/` real e ícones de `tests/imagens/` (sem `images/`). Os tempos não são comparáveis diretamente com os do Windows. Pedido: 10/min, Options de origem.
 
 ## Conclusão
 

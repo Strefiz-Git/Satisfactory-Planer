@@ -1,6 +1,6 @@
 # Tarefa: construir a aplicação do planeador de fábricas de Satisfactory
 
-Trabalha de forma autónoma, pela checklist, sem pedir confirmação a cada passo. Lê primeiro `PlaningFase/pesquisa.md` e `data/README.md`.
+Trabalha de forma autónoma, pela checklist, sem pedir confirmação a cada passo. Lê primeiro `docs/planeamento/pesquisa.md` e `data/README.md`.
 
 ## Dados (prontos e validados)
 Recebes o projeto em zip. `data/` está pronto (jogo 1.2.6, 872 receitas), dividido em vários JSON.
@@ -38,7 +38,7 @@ Os planeadores atuais mostram divisões abstratas, como um splitter a dividir 15
 - [ ] Guardar e abrir projetos em `projects/`; exportar PNG e texto
 
 ## Aspeto
-- Referência: https://satisfactory-calculator.com/en/planners/production e as capturas em `PlaningFase/ImagesForReference/`
+- Referência: https://satisfactory-calculator.com/en/planners/production e as capturas em `docs/planeamento/ImagesForReference/`
 - Bastante parecido (separadores Outputs, Inputs, Options, cartões com imagem, painéis de resumo), com código próprio
 - Python 3 e PySide6, tema escuro, português europeu, sem emojis
 - Ficheiros pequenos: um módulo por responsabilidade, cerca de 300 linhas no máximo

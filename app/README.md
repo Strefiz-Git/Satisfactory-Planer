@@ -47,9 +47,9 @@ planta se estiveres nesse separador; caso contrário é o do grafo.
 
 ## Limites conhecidos
 
-Ver `BUGS.md`.
+Ver `../docs/BUGS.md`.
 
 ## Licença de terceiros
 
 Não foi copiado código de outros projetos. A ideia do loopback e da matriz vem da
-pesquisa em `PlaningFase/pesquisa.md`.
+pesquisa em `docs/planeamento/pesquisa.md`.

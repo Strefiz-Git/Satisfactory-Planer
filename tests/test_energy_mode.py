@@ -32,4 +32,4 @@ def test_default_persistencia_e_exclusividade(config):
 
 def test_json_igual_a_referencia():
     used = ROOT / "app" / "resources" / "energy_data.json"
-    assert used.read_bytes() == (ROOT / "PlaningFase" / "energy_data.json").read_bytes()
+    assert used.read_bytes() == (ROOT / "docs" / "planeamento" / "energy_data.json").read_bytes()

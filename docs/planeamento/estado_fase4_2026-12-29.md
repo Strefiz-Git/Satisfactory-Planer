@@ -112,5 +112,5 @@ Conclusão: o “crash” reportado no Heavy/Fused é, nos casos medidos, um **f
 - Não fazer commit.
 - Módulos Python ≤ ~300 linhas.
 - `python -m pytest tests` tem de passar.
-- Usar `imagesForAgentTests/` para renders/agente; `images/` real só local.
+- Usar `tests/imagens/` para renders/agente; `images/` real só local.
 - Gerar zip por `make_agent_zip.bat` (Windows) / comando equivalente em Linux com as mesmas exclusões.

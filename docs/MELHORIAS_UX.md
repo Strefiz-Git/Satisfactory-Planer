@@ -6,7 +6,7 @@ Análise de 30/12/2026. **Nada disto está implementado.** Fica para mais tarde,
 
 - App a correr em Linux, sem ecrã (`QT_QPA_PLATFORM=offscreen`), tema Escuro, PT-PT, a 1400×900 e 1280×680.
 - Plano de exemplo: 10 Modular Frame/min + 30 Cable/min; nodes de Iron Ore (puro, Mk2) e Copper Ore (normal, Mk1); 37 máquinas, 4 andares.
-- Ícones de `imagesForAgentTests/`, copiados para uma pasta temporária (nunca para `images/`).
+- Ícones de `tests/imagens/`, copiados para uma pasta temporária (nunca para `images/`).
   Os edifícios precisam de uma cópia `Desc_X.png` -> `Build_X.png`. Sem ícone aparecem iniciais (ex.: Cable).
 - Antes de capturar, processar os eventos várias vezes: uma captura imediata mostrou o Resumo
   esmagado, o que era **falso alarme** (com o layout assente faz scroll bem).

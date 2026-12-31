@@ -1,7 +1,7 @@
 # ROADMAP
 
 Levantamento de 30/12/2026. **[V]** = confirmado a correr ou a ler o código neste levantamento.
-**[R]** = reportado em `BUGS.md`, `TODO.md` ou `PlaningFase/`, não reconfirmado.
+**[R]** = reportado em `BUGS.md`, `TODO.md` ou `planeamento/`, não reconfirmado.
 
 ## Já feito
 
@@ -96,7 +96,7 @@ sobreposições e cruzamentos nas redes grandes. Só aplicar após decisão.
 
 **Zona Iron Ingot na Planta:** os Smelters e os Constructors de Iron Plate/Rod
 ficam em duas filas da mesma cor, com ligações horizontais longas (registo em
-`PlaningFase/estado_fase4_2026-12-29.md`). Ligar os mergers em cadeia entre
+`planeamento/estado_fase4_2026-12-29.md`). Ligar os mergers em cadeia entre
 vizinhos reduziria essas ligações, **mas muda a rede calculada** (que belt alimenta
 cada merger e, por isso, o fluxo simulado). Opções:
 
@@ -113,7 +113,7 @@ cada merger e, por isso, o fluxo simulado). Opções:
 > no mesmo plano, também para não pesar a app. Implementar primeiro o modo Energia
 > de forma isolada, reutilizando a infraestrutura de rede/Planta/Checklist.
 
-Valores validados para 1.2.x em `PlaningFase/energy_data.json` (MW, combustíveis,
+Valores validados para 1.2.x em `planeamento/energy_data.json` (MW, combustíveis,
 consumos, água, resíduos, overclock, Somersloops e Alien Power Augmenter; frações
 exatas `50/7` e `25/6` nas notas; todos os números, class names e fórmulas
 confirmados na Satisfactory Wiki, SCIM, satisfactorycalculator.net v1.2.3.1 e,

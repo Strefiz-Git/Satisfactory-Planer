@@ -466,4 +466,4 @@ Várias destas páginas foram consultadas por excertos de pesquisa e não na ín
 
 **Código e dados:** satisfactory-logistics `bbd951f` (`data/docs-en.json`); factorio-lab-to-satisfactory-blueprint `9c85ad6` (`sfy/data/registry.json`, `lab/vendored/sfy/data.json`); sf-balancer `d8d7bd7`; rebenitez1802/satisfactory-tools `ebc0b4b`; SFTools `2864fe6`; greeny `fb43f81`; satisfactory-file-parser `9574911`; ficsit-bottleneck `b963d62`.
 
-**Projeto:** `PlaningFase/Prompts/1_prompt_pesquisa.md`, `2_prompt_construcao.md` e as imagens em `PlaningFase/ImagesForReference/`.
+**Projeto:** `docs/planeamento/Prompts/1_prompt_pesquisa.md`, `2_prompt_construcao.md` e as imagens em `docs/planeamento/ImagesForReference/`.
