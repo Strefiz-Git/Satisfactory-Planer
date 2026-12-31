@@ -266,8 +266,8 @@ _ANTIGOS = {
 }
 
 
-def test_edificios_do_jogo_e_antigos_escondidos(real_data, window):
-    """Os 6 edifícios novos entram; os 6 antigos só saem da lista/pesquisa, sem apagar dados."""
+def test_edificios_do_jogo_e_antigos_no_indice(real_data):
+    """Os 6 edifícios novos entram; os 6 antigos mantêm-se nos dados e em entry_of."""
     index = CodexIndex.of(real_data)
     for name, key in _NOVOS.items():
         entry = index.entries[key]
@@ -276,32 +276,48 @@ def test_edificios_do_jogo_e_antigos_escondidos(real_data, window):
         assert index.builds[key].unlocked_by     # desbloqueio real de data/recipes
         assert description(real_data, key)
         assert real_data.image_path(key) is not None
+        assert real_data.item_name(key) == name
     assert index.builds["Desc_PipeHyperStart_C"].inputs   # custo real de data/recipes
     assert all(key in index.entries for key in _ANTIGOS.values())
     assert all(index.entries[key].variants for key in _ANTIGOS.values())
     assert index.entry_of["Build_Wall_Conveyor_8x4_04_Steel_C"] == "Build_Wall_Conveyor_8x4_04_C"
 
-    window.open_codex()
-    codex = window.codex
-    codex.categories.setCurrentRow(CATEGORIES.index("buildings"))
+
+def test_lista_de_edificios_igual_ao_jogo(real_data, tmp_path, monkeypatch):
+    """Lista/pesquisa mostram 286 edifícios do jogo; os 6 antigos ficam escondidos."""
+    monkeypatch.setattr(paths, "base_dir", lambda: tmp_path)
+    found = MainWindow(real_data)
+    found.resize(1280, 680)
+    found.show()
     app.processEvents()
-    names = [e.name for e in codex.model.rows]
-    assert len(names) == 286
-    assert names == sorted(names, key=str.casefold)
-    assert all(e is not None for e in codex.model.rows)
-    for name in _NOVOS:
-        assert name in names
-    for name in _ANTIGOS:
-        assert name not in names
-        codex.search.setText(name)
+    try:
+        found.open_codex()
+        codex = found.codex
+        codex.categories.setCurrentRow(CATEGORIES.index("buildings"))
         app.processEvents()
-        assert codex.model.rowCount() == 0
-    codex.search.clear()
-    app.processEvents()
-    # referência a um edifício antigo continua a abrir o detalhe
-    codex.show_entry("Build_Stairs_Left_01_C")
-    app.processEvents()
-    assert codex.detail.title.text() == "Stairs Left"
+        names = [e.name for e in codex.model.rows]
+        assert len(names) == 286
+        assert names == sorted(names, key=str.casefold)
+        assert all(e is not None for e in codex.model.rows)
+        for name in _NOVOS:
+            assert name in names
+        for name in _ANTIGOS:
+            assert name not in names
+            codex.search.setText(name)
+            app.processEvents()
+            assert codex.model.rowCount() == 0
+        codex.search.clear()
+        app.processEvents()
+        # referência a um edifício antigo continua a abrir o detalhe
+        codex.show_entry("Build_Stairs_Left_01_C")
+        app.processEvents()
+        assert codex.detail.title.text() == "Stairs Left"
+    finally:
+        theme.set_scale(1.0)
+        theme.apply(theme.DEFAULT)
+        app.setStyleSheet("")
+        found.mark_saved()
+        found.close()
 
 
 def test_todas_as_variantes_de_edificios_estao_presentes(real_data):
