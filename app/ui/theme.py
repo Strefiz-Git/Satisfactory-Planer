@@ -167,6 +167,12 @@ QPushButton:hover, QPushButton:focus {{ border-color: {FOCUS}; }}
 QPushButton#primary {{ background: {ACCENT}; color: {ACCENT_TEXT}; font-weight: 600; }}
 QPushButton#primary:focus {{ border-color: {TEXT}; }}
 QPushButton:disabled {{ color: {MUTED}; }}
+QComboBox#floorPicker {{ min-height: {px(18) + 2}px; }}
+QPushButton#plantFilter {{ padding-right: 24px; }}
+QPushButton#plantFilter::menu-indicator {{ image: url("{RESOURCES}/arrow-down{tone}.png"); width: 10px; height: 6px;
+    subcontrol-origin: padding; subcontrol-position: center right; right: 8px; }}
+QMenu#plantFilterMenu {{ background: {CARD}; border: 2px solid {EDGE}; border-radius: 4px; }}
+QMenu#plantFilterMenu QWidget, QMenu#plantFilterMenu QScrollArea {{ background: {CARD}; }}
 QToolButton:disabled, QLineEdit:disabled {{ color: {MUTED}; }}
 {fields}, QListView, QTreeWidget, QPlainTextEdit {{
     background: {BG}; border: 1px solid {EDGE}; border-radius: 3px; padding: 4px; }}

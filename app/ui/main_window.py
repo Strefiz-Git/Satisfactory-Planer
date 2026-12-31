@@ -136,6 +136,7 @@ class MainWindow(AccessActions, RenderActions, FileActions, DataActions, ThemeAc
         self.view.addItems([tr("Realista"), tr("Simples")])
         self.view.currentIndexChanged.connect(self._view_mode)
         self.floors = QComboBox()
+        self.floors.setObjectName("floorPicker")
         self.view.setAccessibleName(tr("Tipo de vista"))
         self.floors.setAccessibleName(tr("Andar da planta"))
         self.floors.currentIndexChanged.connect(self._floor)

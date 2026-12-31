@@ -21,6 +21,7 @@ class EnergyResults(QTabWidget):
         self.direction.setAccessibleName(tr("Direção do grafo"))
         self.view.setAccessibleName(tr("Tipo de vista"))
         self.floors.setAccessibleName(tr("Andar da planta"))
+        self.floors.setObjectName("floorPicker")
         self.direction.currentIndexChanged.connect(self._direction)
         self.view.currentIndexChanged.connect(self._view_mode)
         self.floors.currentIndexChanged.connect(self._floor)

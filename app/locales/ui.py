@@ -1,11 +1,13 @@
 """Janelas, botões e separadores: pt -> (en-US, es). Nomes do jogo ficam em inglês."""
 T = {
+    "Visível. Clica para esconder.": ("Visible. Click to hide.", "Visible. Haz clic para ocultar."),
+    "Escondido. Clica para mostrar.": ("Hidden. Click to show.", "Oculto. Haz clic para mostrar."),
+    "Escondido com todos os belts. Mostra os Belts primeiro.": ("Hidden with all belts. Show Belts first.", "Oculto con todas las cintas. Muestra primero Cintas."),
+    "Escondido com todos os pipes. Mostra os Pipes primeiro.": ("Hidden with all pipes. Show Pipes first.", "Oculto con todas las tuberías. Muestra primero Tuberías."),
     "Filtrar": ("Filter", "Filtrar"),
     "Filtrar ({n})": ("Filter ({n})", "Filtrar ({n})"),
     "Belts": ("Belts", "Cintas"),
     "Pipes": ("Pipes", "Tuberías"),
-    "Belts por material": ("Belts by material", "Cintas por material"),
-    "Pipes por material": ("Pipes by material", "Tuberías por material"),
     "Mostrar tudo": ("Show all", "Mostrar todo"),
     "Planeador de fábricas de Satisfactory": ("Satisfactory Factory Planner", "Planificador de fábricas de Satisfactory"),
     "Projeto": ("Project", "Proyecto"),
