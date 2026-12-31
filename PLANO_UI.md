@@ -1,84 +1,156 @@
-# Plano de melhorias da interface
+# Plano de melhorias da interface (Satisfactory-Planer)
 
-Estado: **à espera de confirmação**. Nenhuma fase começou.
+**Estado:** à espera de confirmação. Nenhuma fase começou.
 
-## Regras para todas as fases
+## 0. Regras para todas as fases
 
-- Uma fase de cada vez. No fim: testes, capturas, zip, e só avanço com o teu «ok».
-- Usar os estilos e as cores do tema que já existem. Verificar em todos os temas e num tema de utilizador.
-- Textos novos em PT, EN e ES.
-- Não mudar os IDs da checklist nem a semântica da rede (regra do `AGENTS.md`).
-- Testar a 1280×800 e 960×640, e com o texto a 100% e 150%.
+- Uma fase de cada vez. Só passo à seguinte com o teu «ok».
+- Usar estilos e cores do tema que já existem, sem cores fixas. Os temas de utilizador têm de funcionar.
+- Textos novos em PT, EN e ES (`app/locales/`).
+- Não mudar IDs da checklist nem a semântica da rede (`AGENTS.md`).
+- Não escrever em `data/` nem `images/`. Sem commits nem push sem pedires.
+- Atualizar `README.md` e os três `README_dist` quando o comportamento mudar.
 
-## Já feito
+**O que recebes no fim de cada fase:** resumo do que mudou, capturas antes/depois (tema escuro, claro e um de utilizador), resultado dos testes e um zip com os ficheiros alterados.
 
-- [x] Filtro da Planta.
-- [x] Bordas de 2 px para 1 px.
+**Verificações de cada fase:** `pytest tests`; janela a 1280×800 e 960×640; texto a 100% e 150%; uso só com teclado; modos Produtos e Energia.
 
-## Fase 1: Outputs cortados
+**Ponto de partida:** 332 testes passam e 2 falham em `tests/test_codex.py` por não existir `images/`.
 
-- [ ] Cada produto passa a ter duas linhas: ícone e nome; quantidade, «/min», Codex e Remover.
-- [ ] «/min» nunca parte.
+**Já feito:** filtro da Planta; bordas de 2 px para 1 px (o Qt não desenha 1,3 px).
 
-**Pronto quando:** não há corte nem scroll horizontal a 960 px, com texto a 150%.
+---
+
+## Fase 1: lista de Outputs cortada (bug)
+
+**Problema:** cada produto está numa só linha. A 1280 px o «Remover» fica cortado, a 960 px desaparece, «/ min» parte em duas linhas e surge scroll horizontal.
+
+**Mudanças** (`app/ui/outputs_tab.py`):
+- Cartão em duas linhas: (1) ícone e nome; (2) quantidade, «/min», Codex, Remover.
+- Nomes longos passam para a linha seguinte, sem alargar o cartão.
+- Os cabeçalhos «Produto» e «Quantidade por minuto» ficam alinhados com o cartão novo.
+- A ordem do Tab e o modo inverso mantêm-se.
+
+**Pronto quando:** a 960 px e texto a 150% os dois botões veem-se inteiros, sem scroll horizontal.
 
 ## Fase 2: barras de scroll
 
-- [ ] Barras finas, com as cores do tema, em todas as janelas (incluindo o menu do filtro e o Codex).
+**Problema:** não têm estilo no tema; aparecem com contornos claros e destoam.
 
-**Pronto quando:** se veem e se conseguem arrastar em todos os temas.
+**Mudanças** (`app/ui/theme.py`):
+- Regra única para barras verticais e horizontais: finas (cerca de 10 px), sem setas, pega arredondada com as cores de borda e de destaque do tema.
+- Aplica-se a painéis, Grafo, Planta, Codex, Checklist, diálogos e menu do filtro.
+
+**Pronto quando:** se veem e arrastam em todos os temas; a roda do rato e o teclado funcionam como antes.
 
 ## Fase 3: Checklist, estrutura nova
 
-- [ ] Barra de progresso geral e contador por grupo (ex.: `12/48`).
-- [ ] Organizar por **andar** e, dentro dele, pela ordem de construção: Foundations, Extratores e máquinas, Splitters/mergers/junctions, Belts e pipes.
-- [ ] Juntar passos iguais: `8× Constructor · Iron Rod · 93,75%`, que abre para ver cada um.
-- [ ] Belts e pipes agrupados por material.
-- [ ] Ícones de edifícios e materiais. Coordenadas em texto secundário.
-- [ ] Um belt entre andares aparece no andar de onde sai, com a indicação do destino.
+**Problema:** lista corrida com dezenas de linhas quase iguais, sem progresso, sem ícones, andares misturados dentro de cada tipo.
 
-**Pronto quando:** um projeto já guardado abre com as mesmas caixas marcadas.
+**Aspeto proposto:**
+
+    Progresso  ███████░░░░░░  48 / 212 (23%)
+    ▾ Andar 1                                        30 / 96
+      ▾ Foundations                                    1 / 1
+      ▾ Máquinas                                       8 / 13
+        ▸ [ícone] 8× Constructor · Iron Rod · 93,75%   4 / 8
+        ▸ [ícone] 4× Smelter · Iron Ingot · 93,75%     4 / 4
+      ▸ Splitters e mergers                           12 / 40
+      ▸ Belts e pipes (por material)                   9 / 42
+    ▸ Andar 2                                        18 / 116
+
+**Mudanças:**
+- Organização: andar → categoria (Foundations, Extratores, Máquinas, Splitters e mergers, Pipeline Junctions, Belts e pipes) → grupo → passo.
+- Grupo de máquinas: mesmo edifício, receita e clock. Belts e pipes: mesmo material.
+- Cada passo mostra o número (`#23`) e, em texto secundário, a posição (`x 6 m, y 63 m`).
+- Um belt entre andares aparece no andar de partida, com «sobe/desce para o andar N».
+- Grupos concluídos ficam recolhidos e esbatidos. Abre o primeiro grupo por fazer.
+- Ao recalcular ou mudar de tema, mantém-se o que estava aberto e a posição do scroll.
+
+**Ficheiros:** `app/checklist.py` (guarda andar, edifício e material de cada passo à parte), `app/ui/checklist_view.py`, `app/export_text.py`.
+
+**Cuidado:** os IDs e o texto em português de cada passo não mudam, porque os projetos antigos dependem deles.
+
+**Pronto quando:** um projeto guardado antes abre com exatamente as mesmas caixas marcadas; `tests/test_checklist_ids.py` passa; há testes novos para o agrupamento e a contagem.
 
 ## Fase 4: Checklist, uso
 
-- [ ] Marcar um grupo marca todos os passos (com estado parcial).
-- [ ] «Esconder concluídos» e pesquisa.
-- [ ] «Ver na Planta»: muda de andar e destaca a peça. Se o filtro a esconder, volta a mostrá-la.
-- [ ] Painel com o total de materiais de construção.
+**Mudanças:**
+- Marcar um grupo, categoria ou andar marca tudo o que está dentro; fica em estado parcial se só parte estiver feita.
+- Ao marcar vários de uma vez (mais de 10), há «Anular».
+- «Esconder concluídos».
+- Pesquisa por máquina, material ou número.
+- «Ver na Planta» (botão e tecla Enter): abre a Planta no andar certo, centra e destaca a peça. Se o filtro a esconder, volta a mostrar esse material.
+- Painel recolhível com os materiais de construção totais (já calculados pela app).
 
-**Pronto quando:** funciona nos modos Produtos e Energia, e por teclado.
+**Pronto quando:** funciona nos modos Produtos e Energia, com rato e teclado, e marcar uma categoria grande não bloqueia a janela.
 
 ## Fase 5: Grafo legível ao abrir
 
-- [ ] Abrir num zoom legível, no início da cadeia.
-- [ ] «Ajustar à janela» continua a mostrar tudo.
+**Problema:** um grafo largo abre ajustado à janela e não se lê nada.
+
+**Mudanças** (`app/ui/graph_view.py`, `canvas.py`):
+- Ao calcular, abrir com um zoom mínimo legível (a afinar nas capturas), no início da cadeia: à esquerda ou em cima, conforme a direção.
+- Grafos pequenos continuam a caber inteiros.
+- «Ajustar à janela» e a tecla 0 continuam a mostrar tudo.
+- Exportar PNG continua a exportar o grafo inteiro.
+
+**Pronto quando:** o exemplo Rotor + Plastic abre com os nomes legíveis.
 
 ## Fase 6: topo numa só linha
 
-- [ ] Menu «Definições» com tema, criar tema, língua e tamanho do texto.
-- [ ] «Modo», «Nome» e os botões de ficheiro continuam visíveis.
+**Problema:** duas barras, com opções que raramente se mudam a ocupar uma inteira.
 
-## Fase 7: Resumo
+**Mudanças** (`app/ui/main_window.py`, `theme_actions.py`):
+- Menu «Definições»: Tema, Criar tema…, Língua, Tamanho do texto.
+- Visíveis: Novo, Abrir, Guardar, Exportar PNG, Exportar texto, Predefinições, Nome, Modo, Atalhos, Definições.
+- A 960 px, o que não couber vai para o menu «»» da barra.
 
-- [ ] Esconder os cartões a zero (Pipeline Junctions, Power shards, Somersloops).
-- [ ] Clock com o mesmo formato no Resumo, na Planta e na Checklist (máximo 2 casas).
+**Pronto quando:** tudo continua acessível por teclado e os atalhos não mudam.
+
+## Fase 7: Resumo e números
+
+**Mudanças** (`app/ui/summary_view.py`, `app/formatting.py`):
+- Esconder os cartões Pipeline Junctions, Power shards e Somersloops quando são zero.
+- Clock com no máximo 2 casas no Resumo, Checklist e Exportar texto (89,29%); o valor exato fica na dica. A Planta e o Grafo já usam 1 casa nos cartões.
+- A formatação nova é só para mostrar, para não afetar os IDs antigos da checklist.
+
+**Pronto quando:** os cálculos não mudam, só a apresentação.
 
 ## Fase 8: modo Energia
 
-- [ ] Mesma moldura e disposição do painel esquerdo do modo Produtos.
-- [ ] A barra de estado deixa de mostrar o estado do outro modo.
+**Problema:** o painel esquerdo não tem a moldura nem a disposição do modo Produtos.
+
+**Mudanças** (`app/ui/energy_panel.py`):
+- Mesma moldura, margens e posição do «Calcular» (em baixo).
+- Aviso «Carrega em Calcular» junto do botão.
+- Ao mudar de modo, limpar a mensagem temporária da barra de estado.
+
+**Pronto quando:** alternar entre modos não faz saltar o botão «Calcular» nem a divisão dos painéis.
 
 ## Fase 9: botões «i»
 
-- [ ] Depois do nome do campo, mais pequenos e discretos, ainda acessíveis por teclado.
+**Problema:** um círculo grande antes de cada campo compete com os nomes.
+
+**Mudanças** (`app/ui/option_help.py`, `theme.py`):
+- «i» depois do nome, mais pequeno e discreto; realça com rato ou foco.
+- Área de clique de pelo menos 24 px; Espaço, Enter, Esc e F1 como agora.
+
+**Pronto quando:** os nomes ficam alinhados à esquerda em Outputs, Inputs, Options e Energia.
+
+---
 
 ## Fora do plano
 
 - Codex: fica como está.
-- Os 2 testes de ícones que falham sem `images/`: posso tratar disso à parte, se quiseres.
+- Os 2 testes de ícones que falham no CI: posso fazê-los saltar quando não há `images/`.
 
-## Para confirmares
+## Decisões tuas
 
-1. A ordem das fases serve? Proposta: a de cima.
-2. Na Checklist, organizar por andar (proposta) ou por tipo de peça, como agora?
-3. O «Exportar texto» deve seguir a organização nova? Proposta: sim, na fase 3.
+| # | Pergunta | Proposta (usada se disseres só «ok») |
+|---|----------|--------------------------------------|
+| 1 | Ordem das fases? | 1 a 9 |
+| 2 | Checklist por andar ou por tipo? | Por andar |
+| 3 | Exportar texto segue a organização nova? | Sim, na fase 3 |
+| 4 | Progresso da Checklist conta todos os passos por igual? | Sim |
+| 5 | Os 2 testes de ícones? | Ficam de fora |
