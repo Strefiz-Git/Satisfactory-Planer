@@ -124,6 +124,41 @@ A1–A11 corrigidos. Fica por fazer:
 **Dados (31/12/2026):** 1077 entradas em `data/items` (inclui descritores de edifícios) e 545 em `data/buildings`. Nos itens, `category` está vazio em todos, `site_category` existe em 520 e `description` em 715.
 **Por decidir no esboço:** como formar as categorias, dado que os campos de categoria estão incompletos.
 
+### Esbo?o aprovado (refer?ncia, 31/12/2026)
+Layout alvo (janela n?o modal, cabe em 1280?680):
+```text
+┌ Codex ───────────────────────────────────────────────────────────────────┐
+│ [←] [→]  [Procurar…                  ]       [ ] Só desbloqueadas        │
+├────────────┬────────────────────────┬────────────────────────────────────┤
+│▌Peças      │ ▣ Iron Rod             │ ┌────┐ Modular Frame               │
+│ Equipamento│ ▣ Leaves               │ │img │ descrição dos dados         │
+│ Edifícios  │ ▣ Limestone            │ └────┘ [Adicionar aos Outputs]     │
+│ Veículos   │▌▣ Modular Frame        │ ── Receitas ────────────────────── │
+│            │ ▣ Motor                │ ▸ Modular Frame                    │
+│            │ ▣ Mycelia              │   [▣3] [▣12] → [▣2]               │
+│            │ ▣ …                    │   Assembler, Craft Bench · 2/min   │
+│            │                        │ ▾ Alternate: Steeled Frame      🔒 │
+│            │                        │   2 Reinforced Iron Plate   2/min  │
+│            │                        │   10 Steel Pipe            10/min  │
+│            │                        │   → 3 Modular Frame         3/min  │
+│            │                        │   Assembler · 60 s · MW            │
+│            │                        │   Desbloqueio: (schematic real)    │
+│            │                        │ ── Usado em ────────────────────── │
+│            │                        │ ▸ Versatile Framework              │
+│            │                        │ ▸ Usado para construir (N)         │
+└────────────┴────────────────────────┴────────────────────────────────────┘
+Hover num ingrediente: nome, descrição e receita principal. Clique: abre o item.
+Edifício: energia, tamanho, custo de construção, [Variante ▾]
+```
+
+Decis?es do juiz (aprovadas):
+- 4 categorias por campo real: Pe?as (restantes n?o-edif?cio, inclui 2 `Virtual`), Equipamento (`FGEquipmentDescriptor`+`FGConsumableDescriptor`+`FGAmmoType*`, sec??o "Muni??es"), Ve?culos (`FGVehicleDescriptor`), Edif?cios (`data/buildings` agrupados por `name`, com seletor de variante). Sem "Outros" salvo dado real fora disto.
+- "Adicionar aos Outputs" s? para itens que o planeador aceita (produc?veis) e foca se j? existir. A partir de Energia muda para Produtos sem apagar nada.
+- Codex usa Options do projeto/modo Produtos. Geradores n?o entram em "Usado em" de combust?veis (sem cruzar `energy_data.json`).
+- Bloqueados: leg?veis, esbatidos, cadeado; estado neutro quando n?o h? info (vis?vel mesmo com "s? desbloqueadas"). N?o adivinhar.
+- `data_loader`: pode expor receitas manuais/build para o Codex, mas n?o mudar comportamento existente (`self.recipes`/`build_recipes` intactos).
+- `Ctrl+K` abre Codex; F1 lista. Sem commit/push; sem tocar em `data/`/`images/`.
+
 ## Achados extra (registar no ROADMAP)
 
 - [x] BUGS dist: PT, EN e ES copiados por `app/build.py` (Fase 1).
