@@ -8,7 +8,7 @@ from pathlib import Path
 import pytest
 
 from app import defaults, paths, planner, projects
-from app.layout.fit import square_widths
+from app.layout.fit import fit_square, square_widths
 from app.layout.plant import build_plant
 from app.settings import Options, Project, Target
 
@@ -45,13 +45,59 @@ def _no_overlaps(plant):
 
 
 @pytest.mark.parametrize("item", ["Desc_ModularFrame_C", "Desc_Computer_C"])
-def test_automatico_e_pelo_menos_tao_quadrado_como_o_manual(real_data, item):
+def test_automatico_da_andares_aproximadamente_quadrados(real_data, item):
     plan = _plan(real_data, item)
     plant = build_plant(real_data, plan, max_depth=0)
-    assert _ratio(plant) <= _ratio(build_plant(real_data, plan))
+    assert _ratio(plant) <= 1.5
     assert not plant.warnings and _no_overlaps(plant)
     assert len(plant.pieces) == len(plan.network.nodes)
     assert plant == build_plant(real_data, plan, max_depth=0)
+
+
+def test_automatico_nao_parte_uma_fabrica_pequena(real_data):
+    plan = _plan(real_data, "Desc_IronPlate_C", "40")
+    plant = build_plant(real_data, plan, max_depth=0)
+    assert len(plant.floors) == 1 and _ratio(plant) <= 1.5 and not plant.warnings
+
+
+class _Fake:
+    def __init__(self, width, depths):
+        self.width, self.depths = width * 8, [d * 8 for d in depths]
+
+
+@pytest.mark.parametrize("options, winner", [
+    ([(4, [4, 4, 4]), (10, [8])], 1),            # ambos até 1,5: menos andares
+    ([(30, [8]), (10, [10, 10])], 1),            # acima de 1,5 perde, mesmo com menos andares
+    ([(12, [10]), (10, [10])], 1),               # mesmos andares: menor área
+    ([(12, [10]), (10, [12])], 1),               # mesma área e proporção: menor largura
+    ([(30, [8, 8]), (40, [8])], 1),              # nenhum até 1,5: menos andares
+])
+def test_ordem_dos_candidatos(options, winner):
+    found = fit_square(lambda width, limit, count=0: _Fake(*options[width]),
+                       list(range(len(options))), 0, 0)[0]
+    assert (found.width / 8, [d / 8 for d in found.depths]) == options[winner]
+
+
+def test_modo_energia_usa_as_predefinicoes(app, real_data, config_folder):
+    from app import checklist, energy_plan
+    from app.ui.energy_panel import EnergyPanel
+
+    defaults.save(Options(max_depth=0))
+    panel = EnergyPanel(real_data)
+    panel.count.setValue(8)
+    panel.calculate()
+    for worker in panel.workers:
+        worker.wait()
+    app.processEvents()
+    assert panel.options.max_depth == 0 and panel.checklist is not None
+    expected = build_plant(real_data, panel.plan, max_depth=0)
+    assert panel.checklist.plant == expected and len(expected.pieces) == len(panel.plan.network.nodes)
+    panel.shutdown()
+
+    # com o comprimento de origem, o esquema de Energia é o mesmo de antes
+    request = energy_plan.Request(panel.generator.currentData(), panel.fuel.currentData(), 8)
+    plan = energy_plan.plan(real_data, request, Options())
+    assert checklist.build(real_data, plan, Options()).plant == build_plant(real_data, plan)
 
 
 def test_automatico_respeita_largura_e_andares(real_data):

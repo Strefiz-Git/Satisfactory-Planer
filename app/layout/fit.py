@@ -13,6 +13,7 @@ F = rules.FOUNDATION_M
 WIDER, NARROWER = (1.5, 2, 3), (0.85, 0.7, 0.55)
 # comprimento automático: larguras a experimentar, em múltiplos da largura normal
 SQUARE, SQUARE_LARGE = (1, *NARROWER, *WIDER), (1, 2, 0.7)
+MAX_RATIO = Fraction(3, 2)       # até aqui um andar conta como aproximadamente quadrado
 
 
 def widths(auto: float, widest: float, max_width: float, max_floors: int) -> list:
@@ -38,19 +39,20 @@ def square_widths(auto: float, widest: float, max_width: float, factors: tuple) 
 
 
 def fit_square(arrange, candidates: list, max_floors: int, max_width: int) -> tuple:
-    """(disposição, avisos) com os andares o mais quadrados possível.
+    """(disposição, avisos) com andares aproximadamente quadrados.
 
     Cada andar tem, no máximo, o comprimento igual à largura experimentada. Ganha, por
-    ordem: cumprir a largura, cumprir os andares, lados do andar mais comprido mais
-    parecidos, menor área total, menor largura.
+    ordem: cumprir a largura, cumprir os andares, proporção (lado maior / lado menor do
+    andar mais comprido) até MAX_RATIO, menos andares, menor área total, menor proporção,
+    menor largura.
     """
     def score(result):
         wide = ceil(result.width / F)
         deep = [max(1, ceil(d / F)) for d in result.depths]
+        ratio = Fraction(max(wide, *deep), min(wide, max(deep)))
         return (max(0, wide - max_width) if max_width else 0,
                 max(0, len(deep) - max_floors) if max_floors else 0,
-                Fraction(max(wide, *deep), min(wide, max(deep))),
-                wide * sum(deep), wide)
+                ratio > MAX_RATIO, len(deep), wide * sum(deep), ratio, wide)
 
     tried = []
     for width in candidates:

@@ -16,8 +16,8 @@ HELP = {
               "e a energia fica 4 vezes maior.",
     "floor_size": "Tamanho máximo de cada andar da Planta, em foundations (8 m cada).\n\n"
                   "Largura: «Automática» deixa a app escolher.\nComprimento: 12 por omissão, "
-                  "no mínimo 4. Menor dá mais andares. «Automática» (0) procura andares "
-                  "aproximadamente quadrados.\n\nSe não couber, a app mostra o mais pequeno "
+                  "no mínimo 4. Menor dá mais andares. «Automática» (0) prefere andares "
+                  "com lados até 1,5 para 1 e, entre esses, menos andares.\n\nSe não couber, a app mostra o mais pequeno "
                   "que conseguiu e avisa.",
     "max_floors": "Número máximo de andares da Planta; 1 põe tudo no mesmo andar. Se não "
                   "couber com o comprimento escolhido, os andares ficam mais compridos e "

@@ -53,11 +53,12 @@ Confirmado na aprovação do plano:
 - [x] A ajuda de «Distribuição» diz que muda a rede.
 - [x] Largura e comprimento numa só linha: "Tamanho máx. por andar (largura × comprimento)".
 - [x] Comprimento (`max_depth`) aceita `0` = «Automática»; default 12. Os valores 1 a 3 não são permitidos (mínimo manual continua 4). Rever `fit.py`, `plant.py`, `settings.py`, `validation.py`, `projects.py`.
-- [x] Regra aprovada para «Automática» (determinística): experimentar uma lista fixa de larguras e escolher o andar com os lados mais próximos (empate: menor área, depois menor largura). `max_floors` e `max_width` continuam a ter prioridade. Em redes com mais de 600 ligações há menos candidatos, por isso o quadrado é mais aproximado.
+- [x] Regra para «Automática» (determinística): larguras fixas; ordem indicada abaixo. Acima de 600 ligações testa 3 larguras.
 - [x] «Predefinições»: confirmar os grupos no diálogo e ajustar a altura para caber em 680.
 - [x] Manter textos novos em PT/EN/ES (`locales/ui.py`/`messages.py` conforme padrão).
 - [x] Testes manuais 1280×680 e 1400×900 (claro/escuro/personalizado).
-- [ ] **Por decidir:** em fábricas pequenas, «lados mais parecidos» pode preferir vários andares minúsculos (Iron Plate 40/min: 4 andares em vez de 1). Proposta: tratar proporções até 1,5 como equivalentes e preferir menos andares.
+- [x] Regra da «Automática» revista e aprovada: limites de largura/andares primeiro; depois (proporção > 1,5, andares, área, proporção, largura). Iron Plate 40/min fica num andar.
+- [x] Modo Energia: usa as predefinições globais na Planta, também com `max_depth=0`; sem controlos novos (teste em `tests/test_floor_size.py`).
 
 **Ficheiros afetados (previstos):** `app/ui/options_tab.py`, `app/ui/widgets.py` (se precisar helper de grupo), `app/layout/fit.py`, `app/layout/plant.py`, `app/settings.py` (defaults/semântica), `app/projects.py`/`app/validation.py` (compat/validação), `app/locales/ui.py` (+ help se labels mudarem), testes de layout/plant (`tests/test_layout_*.py`, `tests/test_fit.py`/existentes).
 **Riscos:** um projeto aberto numa versão anterior da app não entende `max_depth=0`; mudar semântica de `max_depth` pode quebrar projetos/plantas existentes; "Automática" no comprimento exige definir comportamento determinístico (quadrado aproximado) sem alterar rede/checklist; performance em redes grandes (fit já limita candidatos).
