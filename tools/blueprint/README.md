@@ -16,6 +16,10 @@ npm install
 
 O pacote usado é `@etothepii/satisfactory-file-parser` (v4.1.2 no `package.json`).
 
+> 
+ode_modules/ fica **na pasta do projeto** (	ools/blueprint/node_modules/) para a tool funcionar localmente, mas está **ignorado pelo git** (	ools/blueprint/.gitignore). Não apagar; se faltar, correr 
+pm install.
+
 ## Ficheiros
 
 | Ficheiro | Papel |
@@ -93,3 +97,4 @@ Isto confirma o round-trip técnico do parser; **a confirmação final é carreg
 4. Ligar um belt reto.
 
 Se um passo falhar: isolar a causa antes de avançar.
+
