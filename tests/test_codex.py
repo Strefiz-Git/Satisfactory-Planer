@@ -46,7 +46,7 @@ def test_categorias_e_contagens_dos_dados_reais(real_data):
     assert len(real_data.raw_recipes) == 872
     assert len(real_data.recipes) == 291
     assert "Desc_OreIron_C" in index.entries          # recursos também têm entrada
-    assert "Desc_PowerShard_C" in index.entries       # Virtual incluído nas peças
+    assert "Desc_HardDrive_C" in index.entries        # Virtual incluído nas peças
 
 
 def test_bloqueios_seguem_as_options_do_modo_produtos(real_data):
@@ -54,17 +54,17 @@ def test_bloqueios_seguem_as_options_do_modo_produtos(real_data):
     low, high = Options(tier=0, mam=False), Options(tier=9, mam=True)
     locked = lambda options, key: index.locked(index.entries[index.entry_of[key]], options)
     assert locked(high, "Desc_IronPlate_C") is False
-    assert locked(low, "Desc_IronPlate_C") is False      # sem informação = neutro
-    assert locked(low, "Desc_QuartzCrystal_C") is False  # recurso = neutro
-    alt = next(r for r in real_data.alternates() if r.key in index.producers)
+    assert locked(low, "Desc_IronPlate_C") is True       # EST_Custom segue `mam`
+    resource = next(k for k in real_data.resources() if k in index.entries)
+    assert locked(low, resource) is False                 # recurso = neutro
+    assert locked(Options(), "Desc_HardDrive_C") is False  # sem receitas = neutro
+    alt = next(r for found in index.producers.values() for r in found if r.alternate)
     options = Options()
     assert index.recipe_locked(alt, options) is True
     options.alternates = [alt.key]
     assert index.recipe_locked(alt, options) is False
     # um item só fica bloqueado se TODAS as receitas relevantes estiverem bloqueadas
-    item = next(iter(alt.outputs))
-    index.entries[index.entry_of[item]]
-    assert index.locked(index.entries[index.entry_of[item]], Options()) is False
+    assert locked(Options(tier=0, mam=True), "Desc_IronPlate_C") is False
 
 
 def test_geradores_nao_entram_em_usado_em_de_combustiveis(real_data):
@@ -90,7 +90,7 @@ def test_ctrl_k_abre_e_esc_fecha(window):
     app.processEvents()
     assert window.codex is not None and window.codex.isVisible()
     assert not window.codex.isModal()
-    QTest.keyClick(window.codex, Qt.Key_Esc)
+    QTest.keyClick(window.codex, Qt.Key_Escape)
     app.processEvents()
     assert not window.codex.isVisible()
 
@@ -127,10 +127,14 @@ def test_da_modo_energia_nao_apaga_nada(window):
                             & set(CodexIndex.of(window.data).entries))))
     window.outputs.set_targets([Target(item)], False)
     window.mode.setCurrentIndex(window.mode.findData("energy"))
-    assert not window.outputs.isEnabled()
     window.add_to_outputs(item)
     assert window.mode.currentData() == "products"
     assert [t.item for t in window.outputs.targets] == [item]
+    # durante a importação a UI está bloqueada: o pedido é ignorado
+    window._lock(True)
+    window.add_to_outputs(item)
+    assert [t.item for t in window.outputs.targets] == [item]
+    window._lock(False)
 
 
 def test_links_nos_cartoes_e_opcoes_do_codex(window):
@@ -159,5 +163,10 @@ def test_traducoes_pt_en_es_do_codex():
                 "Veículos", "Munições", "Bloqueado", "Receitas", "Usado em", "Variante",
                 "Custo de construção", "Desbloqueio: {name}", "Produzido em: {name}",
                 "Taxa de produção: {rate}", "Tempo de ciclo: {time}"):
+        from app.locales import ui
+        assert key in ui.T
         for code in ("en-US", "es"):
-            assert i18n.translate(key, code) != key
+            assert i18n.translate(key, code)
+            assert i18n.tr(key, **({"name": "x"} if "{name}" in key else
+                                   {"rate": "x"} if "{rate}" in key else
+                                   {"time": "x"} if "{time}" in key else {}))

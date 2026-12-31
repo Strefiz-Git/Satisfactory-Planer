@@ -1,7 +1,7 @@
 """Janela principal: separadores de configuração à esquerda, resultados à direita."""
 from PySide6.QtCore import Qt
 from PySide6.QtGui import QAction, QKeySequence
-from PySide6.QtWidgets import (QApplication, QComboBox, QHBoxLayout, QLineEdit, QMainWindow, QPushButton,
+from PySide6.QtWidgets import (QComboBox, QHBoxLayout, QLineEdit, QMainWindow, QPushButton,
                                QSplitter, QStackedWidget, QTabWidget,
                                QVBoxLayout, QWidget)
 
@@ -204,7 +204,6 @@ class MainWindow(AccessActions, RenderActions, FileActions, DataActions, ThemeAc
         if self.codex:
             self.codex.origin = None     # fechar o Codex já não rouba o foco
         self.activateWindow()
-        QApplication.setActiveWindow(self)
         self.outputs.rates[found].setFocus(Qt.TabFocusReason)
 
     def current_project(self) -> Project:
