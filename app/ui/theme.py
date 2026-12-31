@@ -155,14 +155,14 @@ def style() -> str:
     return f"""
 QWidget {{ background: {PANEL}; color: {TEXT}; font-size: {px(13)}px; }}
 QMainWindow, QScrollArea {{ background: {BG}; border: none; }}
-QGraphicsView {{ background: {BG}; border: 2px solid transparent; }}
+QGraphicsView {{ background: {BG}; border: 1px solid transparent; }}
 QGraphicsView:focus {{ border-color: {FOCUS}; }}
 QFrame#card {{ background: {CARD}; border: 1px solid {BORDER}; border-radius: 4px; }}
 QFrame#card QWidget {{ background: transparent; }}
 QLabel#heading {{ font-size: {px(15)}px; font-weight: 600; padding: 6px 0; }}
 QLabel#muted {{ color: {MUTED}; }}
-QPushButton {{ background: {CARD}; border: 2px solid {EDGE}; border-radius: 4px;
-    padding: 4px 10px; min-height: {px(18)}px; }}
+QPushButton {{ background: {CARD}; border: 1px solid {EDGE}; border-radius: 4px;
+    padding: 5px 11px; min-height: {px(18)}px; }}
 QPushButton:hover, QPushButton:focus {{ border-color: {FOCUS}; }}
 QPushButton#primary {{ background: {ACCENT}; color: {ACCENT_TEXT}; font-weight: 600; }}
 QPushButton#primary:focus {{ border-color: {TEXT}; }}
@@ -171,14 +171,14 @@ QComboBox#floorPicker {{ min-height: {px(18) + 2}px; }}
 QPushButton#plantFilter {{ padding-right: 24px; }}
 QPushButton#plantFilter::menu-indicator {{ image: url("{RESOURCES}/arrow-down{tone}.png"); width: 10px; height: 6px;
     subcontrol-origin: padding; subcontrol-position: center right; right: 8px; }}
-QMenu#plantFilterMenu {{ background: {CARD}; border: 2px solid {EDGE}; border-radius: 4px; }}
+QMenu#plantFilterMenu {{ background: {CARD}; border: 1px solid {EDGE}; border-radius: 4px; }}
 QMenu#plantFilterMenu QWidget, QMenu#plantFilterMenu QScrollArea {{ background: {CARD}; }}
 QToolButton:disabled, QLineEdit:disabled {{ color: {MUTED}; }}
 {fields}, QListView, QTreeWidget, QPlainTextEdit {{
     background: {BG}; border: 1px solid {EDGE}; border-radius: 3px; padding: 4px; }}
 {fields} {{ min-height: {px(16)}px; }}
-{focused}, QListView:focus, QTreeWidget:focus {{ border: 2px solid {FOCUS}; padding: 3px; }}
-QLineEdit[invalid="true"] {{ border: 2px solid {ERROR}; padding: 3px; }}
+{focused}, QListView:focus, QTreeWidget:focus {{ border: 1px solid {FOCUS}; padding: 4px; }}
+QLineEdit[invalid="true"] {{ border: 1px solid {ERROR}; padding: 4px; }}
 QSpinBox, QDoubleSpinBox {{ padding-right: 24px; }}
 QSpinBox::up-button, QDoubleSpinBox::up-button, QSpinBox::down-button, QDoubleSpinBox::down-button {{
     subcontrol-origin: border; width: 24px; background: {CARD}; border-left: 1px solid {BORDER}; }}
@@ -189,19 +189,19 @@ QSpinBox::up-arrow, QDoubleSpinBox::up-arrow {{ image: url("{RESOURCES}/arrow-up
 QSpinBox::down-arrow, QDoubleSpinBox::down-arrow {{ image: url("{RESOURCES}/arrow-down{tone}.png"); width: 10px; height: 6px; }}
 QSpinBox::up-arrow:disabled, QDoubleSpinBox::up-arrow:disabled, QSpinBox::up-arrow:off, QDoubleSpinBox::up-arrow:off {{ image: url("{RESOURCES}/arrow-up{tone}-off.png"); }}
 QSpinBox::down-arrow:disabled, QDoubleSpinBox::down-arrow:disabled, QSpinBox::down-arrow:off, QDoubleSpinBox::down-arrow:off {{ image: url("{RESOURCES}/arrow-down{tone}-off.png"); }}
-QCheckBox {{ border: 2px solid transparent; border-radius: 3px; min-height: {px(22)}px; spacing: 6px; }}
+QCheckBox {{ border: 1px solid transparent; border-radius: 3px; padding: 1px; min-height: {px(22)}px; spacing: 6px; }}
 QCheckBox:focus {{ border-color: {FOCUS}; }}
-{boxes} {{ width: {px(14)}px; height: {px(14)}px; border: 2px solid {EDGE}; border-radius: 3px;
+{boxes} {{ width: {px(14) + 2}px; height: {px(14) + 2}px; border: 1px solid {EDGE}; border-radius: 3px;
     background: {BG}; }}
 {ticked} {{ background: {ACCENT}; image: url("{RESOURCES}/check-{check}.png"); }}
 QListView::item, QTreeWidget::item {{ min-height: {px(24)}px; }}
 QListView::item:selected, QTreeWidget::item:selected {{ background: {ACCENT}; color: {ACCENT_TEXT}; }}
-QTabBar::tab {{ background: {BG}; padding: 6px 16px; border: 2px solid {BORDER};
+QTabBar::tab {{ background: {BG}; padding: 7px 17px; border: 1px solid {BORDER};
     min-height: {px(16)}px; }}
-QTabBar::tab:selected {{ background: {CARD}; border-bottom: 3px solid {FOCUS}; font-weight: 600; }}
-QTabBar::tab:selected:focus {{ border: 2px solid {FOCUS}; border-bottom-width: 3px; }}
+QTabBar::tab:selected {{ background: {CARD}; border-bottom: 2px solid {FOCUS}; font-weight: 600; }}
+QTabBar::tab:selected:focus {{ border: 1px solid {FOCUS}; border-bottom-width: 2px; }}
 QToolBar {{ spacing: 6px; padding: 4px; }}
-QToolBar QToolButton {{ border: 2px solid transparent; border-radius: 4px; padding: 2px 4px;
+QToolBar QToolButton {{ border: 1px solid transparent; border-radius: 4px; padding: 3px 5px;
     min-height: {px(20)}px; min-width: {px(24)}px; }}
 QToolBar QToolButton:hover {{ border-color: {EDGE}; }}
 QToolBar QToolButton:focus {{ border-color: {FOCUS}; }}
@@ -212,18 +212,18 @@ QGroupBox::title {{ subcontrol-origin: margin; subcontrol-position: top left; le
 QToolButton[info="true"] {{ border: 1px solid {MUTED}; border-radius: {px(24) // 2}px; padding: 0;
     font-weight: bold; }}
 QToolButton[info="true"]:hover {{ border-color: {FOCUS}; }}
-QToolButton[info="true"]:focus {{ border: 2px solid {FOCUS}; }}
+QToolButton[info="true"]:focus {{ border: 1px solid {FOCUS}; }}
 QFrame#help {{ background: {CARD}; border: 1px solid {FOCUS}; border-radius: 6px; }}
 QFrame#help QWidget {{ background: {CARD}; }}
 QFrame#help QScrollArea {{ border: 1px solid transparent; }}
 QFrame#help QScrollArea:focus {{ border: 1px solid {FOCUS}; }}
-QFrame#help QToolButton {{ border: 2px solid {EDGE}; border-radius: 3px; padding: 0;
+QFrame#help QToolButton {{ border: 1px solid {EDGE}; border-radius: 3px; padding: 0;
     min-width: {px(22)}px; min-height: {px(22)}px; }}
 QFrame#help QToolButton:focus {{ border-color: {FOCUS}; }}
 QFrame#help QFrame#choice {{ border: 1px solid {BORDER}; border-radius: 4px; }}
 QFrame#help QLabel[bold="true"] {{ font-weight: 600; }}
 QLabel:focus {{ border: 1px solid {FOCUS}; }}
-QScrollArea#codexDetail {{ border: 2px solid transparent; }}
+QScrollArea#codexDetail {{ border: 1px solid transparent; }}
 QScrollArea#codexDetail:focus {{ border-color: {FOCUS}; }}
 QPushButton#codexSection, QPushButton#codexRecipe {{ background: transparent; text-align: left;
     border-color: transparent; font-weight: 600; min-height: {px(20)}px; }}
