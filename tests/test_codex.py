@@ -39,10 +39,11 @@ def window(data, tmp_path, monkeypatch):
 def test_categorias_e_contagens_dos_dados_reais(real_data):
     index = CodexIndex.of(real_data)
     assert CodexIndex.of(real_data) is index
-    assert len(index.entries) == 491
+    assert len(index.entries) == 497
     assert Counter(e.category for e in index.entries.values()) == {
-        "parts": 175, "equipment": 22, "buildings": 286, "vehicles": 8}
-    assert len(index.builds) == 510
+        "parts": 175, "equipment": 22, "buildings": 292, "vehicles": 8}
+    assert len(index.hidden) == 6
+    assert len(index.builds) == 516
     assert len(real_data.raw_recipes) == 872
     assert len(real_data.recipes) == 291
     assert "Desc_OreIron_C" in index.entries          # recursos também têm entrada
@@ -245,3 +246,74 @@ def test_nome_ficsit_coupon_nao_parte_ids_nem_receitas(real_data):
             assert entry["item"] != "FICSIT Coupon"
     for schematic in real_data.schematics.values():
         assert "FICSIT Coupon" not in str(schematic)
+
+
+_NOVOS = {
+    "Hypertube Entrance": "Desc_PipeHyperStart_C",
+    "Explorer Vehicle Path": "Desc_VehiclePath_Explorer_C",
+    "Factory Cart Vehicle Path": "Desc_VehiclePath_FactoryCart_C",
+    "Tractor Vehicle Path": "Desc_VehiclePath_Tractor_C",
+    "Truck Vehicle Path": "Desc_VehiclePath_Truck_C",
+    "Universal Vehicle Path": "Desc_VehiclePath_Universal_C",
+}
+_ANTIGOS = {
+    "Old Jump Pad": "Build_JumpPad_C",
+    "Old Tilted Jump Pad": "Build_JumpPadTilted_C",
+    "Perpendicular Wall Conveyor": "Build_Wall_Conveyor_8x4_04_C",
+    "Pillar Top": "Build_PillarTop_C",
+    "Stairs Left": "Build_Stairs_Left_01_C",
+    "Stairs Right": "Build_Stairs_Right_01_C",
+}
+
+
+def test_edificios_do_jogo_e_antigos_escondidos(real_data, window):
+    """Os 6 edifícios novos entram; os 6 antigos só saem da lista/pesquisa, sem apagar dados."""
+    index = CodexIndex.of(real_data)
+    for name, key in _NOVOS.items():
+        entry = index.entries[key]
+        assert entry.name == name and entry.category == "buildings"
+        assert entry.variants == (key,)          # uma única variante nos dados
+        assert index.builds[key].unlocked_by     # desbloqueio real de data/recipes
+        assert description(real_data, key)
+        assert real_data.image_path(key) is not None
+    assert index.builds["Desc_PipeHyperStart_C"].inputs   # custo real de data/recipes
+    assert all(key in index.entries for key in _ANTIGOS.values())
+    assert all(index.entries[key].variants for key in _ANTIGOS.values())
+    assert index.entry_of["Build_Wall_Conveyor_8x4_04_Steel_C"] == "Build_Wall_Conveyor_8x4_04_C"
+
+    window.open_codex()
+    codex = window.codex
+    codex.categories.setCurrentRow(CATEGORIES.index("buildings"))
+    app.processEvents()
+    names = [e.name for e in codex.model.rows]
+    assert len(names) == 286
+    assert names == sorted(names, key=str.casefold)
+    assert all(e is not None for e in codex.model.rows)
+    for name in _NOVOS:
+        assert name in names
+    for name in _ANTIGOS:
+        assert name not in names
+        codex.search.setText(name)
+        app.processEvents()
+        assert codex.model.rowCount() == 0
+    codex.search.clear()
+    app.processEvents()
+    # referência a um edifício antigo continua a abrir o detalhe
+    codex.show_entry("Build_Stairs_Left_01_C")
+    app.processEvents()
+    assert codex.detail.title.text() == "Stairs Left"
+
+
+def test_todas_as_variantes_de_edificios_estao_presentes(real_data):
+    """Cada entrada agrupa todas as variantes com o mesmo nome em data/buildings."""
+    index = CodexIndex.of(real_data)
+    groups = {}
+    for key, building in real_data.buildings.items():
+        groups.setdefault(building.get("name") or key, []).append(key)
+    for entry in index.entries.values():
+        if entry.category != "buildings":
+            continue
+        expected = set(groups.get(entry.name, ())) or {entry.key}
+        assert set(entry.variants) == expected
+        for key in entry.variants:
+            assert index.entry_of[key] == entry.key

@@ -198,6 +198,8 @@ class CodexWindow(QWidget):
         locked = frozenset(k for k, e in self.index.entries.items() if self.locked_entry(e))
         found = {c: [] for c in CATEGORIES}
         for entry in self.index.entries.values():
+            if entry.key in self.index.hidden:
+                continue
             if text in entry.name.casefold() and not (self.only.isChecked() and entry.key in locked):
                 found[entry.category].append(entry)
         current = max(0, self.categories.currentRow())
