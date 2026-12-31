@@ -45,7 +45,6 @@ T = {
     "Adicionar node": ("Add node", "Añadir nodo"),
     "Remover": ("Remove", "Quitar"),
     "Clock do extrator, de 1 a 250 %": ("Extractor clock speed, 1 to 250 %", "Velocidad de reloj del extractor, de 1 a 250 %"),
-    "Modo inverso (produzir o máximo com os nodes)": ("Reverse mode (produce the maximum from the nodes)", "Modo inverso (producir el máximo con los nodos)"),
     "Adicionar produto": ("Add product", "Añadir producto"),
     "Os valores são proporções entre produtos.": ("Values are ratios between products.", "Los valores son proporciones entre productos."),
     "Quantidade pretendida de cada produto, por minuto.": ("Desired amount of each product, per minute.", "Cantidad deseada de cada producto, por minuto."),

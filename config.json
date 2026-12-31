@@ -3,5 +3,6 @@
   "images_dir": "images",
   "projects_dir": "projects",
   "themes_dir": "themes",
-  "mode": "products"
+  "mode": "products",
+  "text_scale": 1.5
 }

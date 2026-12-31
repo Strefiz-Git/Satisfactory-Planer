@@ -17,7 +17,9 @@ class OutputsTab(QWidget):
     def __init__(self, data):
         super().__init__()
         self.data, self.targets = data, []
-        self.inverse = QCheckBox(tr("Modo inverso (produzir o máximo com os nodes)"))
+        # Título curto: o texto longo não pode obrigar a janela a crescer além de 1280 px
+        # com texto grande; a explicação completa está no «i» e em self.hint.
+        self.inverse = QCheckBox(tr("Modo inverso"))
         add = self.add_button = QPushButton(tr("Adicionar produto"))
         add.setAutoDefault(True)
         add.clicked.connect(self._add)
