@@ -47,7 +47,7 @@ Levantamento de 30/12/2026. **[V]** = confirmado a correr ou a ler o código nes
       mas o plano só calcula o consumo. É a maior lacuna.
 - [ ] Resíduos nucleares, para fechar as cadeias de Plutonium e Ficsonium.
 - [ ] Rede elétrica: postes e cabos na checklist.
-- [ ] Atalhos (Ctrl+S, Ctrl+O, Ctrl+N) e lista de projetos recentes. Atalhos: ver `MELHORIAS_UX.md` (adiado).
+- [ ] Atalhos (Ctrl+S, Ctrl+O, Ctrl+N) e lista de projetos recentes. Atalhos: passam para a Fase 4 de UI (ver abaixo).
 - [ ] Checklist: mostrar progresso (ex.: 40/229) e realçar na Planta a peça do passo escolhido.
       Ver `MELHORIAS_UX.md` (adiado).
 - [x] Testes automáticos no GitHub Actions (`.github/workflows/tests.yml`). Falta confirmar a
@@ -64,6 +64,8 @@ Levantamento de 30/12/2026. **[V]** = confirmado a correr ou a ler o código nes
 - [x] `AGENTS.md` preenchido; `IDEAS.md` removido (vazio). Estrutura do repo reorganizada em `docs/`/`tests/imagens/`/`tools/blueprint/`.
 
 ## UI (planeado, aguarda aprovação)
+
+Revisto a 31/12/2026. Esta secção substitui o adiamento dos atalhos; o resto de `MELHORIAS_UX.md` continua adiado.
 
 Plano detalhado: `docs/planeamento/melhorias_ui.md` (checklist por fases, ficheiros, riscos, dúvidas).
 - [ ] Fase 1: BUGS em 3 línguas (PT/EN/ES) + cópia para dist.
@@ -168,4 +170,4 @@ Só consulta/ideias: não copiar código de licença incompatível nem descarreg
 2. Decidir o que fazer com os mergers (Heavy, Fused) e a zona Iron Ingot (P2).
 3. Depois escolher a produção de energia (P3), a maior lacuna.
 
-As melhorias de interface (`MELHORIAS_UX.md`) continuam adiadas.
+As restantes melhorias de `MELHORIAS_UX.md` continuam adiadas; o plano por fases está na secção «UI».
