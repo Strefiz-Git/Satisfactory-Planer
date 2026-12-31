@@ -192,7 +192,6 @@ T = {
     "Equipamento": ("Equipment", "Equipo"),
     "Edifícios": ("Buildings", "Edificios"),
     "Veículos": ("Vehicles", "Vehículos"),
-    "Munições": ("Ammunition", "Munición"),
     "{name} ({count})": ("{name} ({count})", "{name} ({count})"),
     "Escolhe uma entrada da lista.": ("Pick an entry from the list.", "Elige una entrada de la lista."),
     "Bloqueado": ("Locked", "Bloqueado"),

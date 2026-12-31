@@ -26,11 +26,36 @@ _DESCRIPTIONS = {
         "pelo Suporte de Pilar Grande.",
 }
 
+# Estes 6 edifícios do jogo não têm entrada em data/buildings (o extractor saltou-os),
+# mas têm descriptor em data/items, receita de construção em data/recipes, nome em
+# data/site_catalog e ícone em images/. Nomes e descrições abaixo vêm do
+# CommunityResources/Docs/en-US.json do próprio jogo (Build_*).
+_PATH_DESC = ("Vehicle Paths define roads that the vehicles can drive on to "
+              "automatically transfer resources across the vehicle stations.")
+_EXTRA_BUILDINGS = {
+    "Desc_PipeHyperStart_C": "Powers up a Hypertube system and allows it to be entered.",
+    "Desc_VehiclePath_Explorer_C": _PATH_DESC + "\n\nVehicle: Explorer",
+    "Desc_VehiclePath_FactoryCart_C": _PATH_DESC + "\n\nVehicle: Factory Cart",
+    "Desc_VehiclePath_Tractor_C": _PATH_DESC + "\n\nVehicle: Tractor",
+    "Desc_VehiclePath_Truck_C": _PATH_DESC + "\n\nVehicle: Truck/Fluid Truck",
+    "Desc_VehiclePath_Universal_C": _PATH_DESC + "\n\nVehicle: Universal (Tractor/Truck/Fluid Truck/Explorer)",
+}
+
+# Edifícios antigos/legacy que não constam da lista do jogo; mantêm-se em data/ e
+# em entry_of para não partir referências, mas ficam fora da lista e da pesquisa.
+_HIDDEN_BUILDINGS = frozenset({
+    "Build_JumpPad_C", "Build_JumpPadTilted_C", "Build_PillarTop_C",
+    "Build_Stairs_Left_01_C", "Build_Stairs_Right_01_C",
+    "Build_Wall_Conveyor_8x4_04_C", "Build_Wall_Conveyor_8x4_04_Steel_C",
+})
+
 
 def description(data, key: str) -> str:
     """Descrição da entrada no Codex; `tr` mantém PT/EN/ES nas chaves corrigidas."""
     if key in _DESCRIPTIONS:
         return tr(_DESCRIPTIONS[key])
+    if key in _EXTRA_BUILDINGS:
+        return _EXTRA_BUILDINGS[key]
     info = data.items.get(key) or data.buildings.get(key, {})
     return info.get("description", "")
 
@@ -40,7 +65,6 @@ class Entry:
     key: str
     name: str
     category: str
-    ammo: bool = False
     variants: tuple = ()          # só nos edifícios: chaves de data.buildings
 
 
@@ -67,7 +91,7 @@ class CodexRecipe:
 class CodexIndex:
     def __init__(self, data):
         self.data = data
-        self.entries, self.entry_of = {}, {}
+        self.entries, self.entry_of, self.hidden = {}, {}, frozenset()
         self.producers, self.consumers = {}, {}      # item -> [receitas de máquina e manuais]
         self.builds, self.built_with = {}, {}        # edifício -> receita; item -> {entradas}
         self.producible = frozenset(data.producible_items())
@@ -90,10 +114,10 @@ class CodexIndex:
             native = item.get("native_class") or ""
             if native == BUILDING_CLASS:
                 continue
-            ammo = native.startswith("FGAmmoType")
-            category = ("equipment" if ammo or native in EQUIPMENT else
+            # No jogo, munições/projectéis aparecem nas Peças, tal como os outros itens.
+            category = ("equipment" if native in EQUIPMENT else
                         "vehicles" if native == "FGVehicleDescriptor" else "parts")
-            self.entries[key] = Entry(key, item.get("name") or key, category, ammo)
+            self.entries[key] = Entry(key, self.data.item_name(key), category)
             self.entry_of[key] = key
 
     def _add_buildings(self):

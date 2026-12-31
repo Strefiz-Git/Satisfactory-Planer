@@ -38,8 +38,6 @@ class EntryModel(QAbstractListModel):
 
     def data(self, index, role=Qt.DisplayRole):
         entry = self.rows[index.row()]
-        if entry is None:                                   # cabeçalho das munições
-            return tr("Munições") if role in (Qt.DisplayRole, Qt.AccessibleTextRole) else None
         locked = entry.key in self.locked
         if role == Qt.DisplayRole:
             return entry.name
@@ -210,10 +208,7 @@ class CodexWindow(QWidget):
             self.categories.item(row).setText(tr(
                 "{name} ({count})", name=tr(TITLES[category]), count=len(found[category])))
         self.categories.setCurrentRow(current)
-        entries = sorted(found[CATEGORIES[current]], key=lambda e: (e.ammo, e.name.casefold(), e.key))
-        first = next((i for i, e in enumerate(entries) if e.ammo), None)
-        if first is not None:
-            entries.insert(first, None)
+        entries = sorted(found[CATEGORIES[current]], key=lambda e: (e.name.casefold(), e.key))
         self.model.show(self.data, entries, locked)
         self._syncing = False
         self._select()
@@ -223,7 +218,7 @@ class CodexWindow(QWidget):
             return
         key = self.history[self.position][0]
         for row, entry in enumerate(self.model.rows):
-            if entry is not None and entry.key == key:
+            if entry.key == key:
                 self._syncing = True
                 index = self.model.index(row)
                 self.list.setCurrentIndex(index)

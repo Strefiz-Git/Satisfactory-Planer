@@ -41,8 +41,7 @@ def test_categorias_e_contagens_dos_dados_reais(real_data):
     assert CodexIndex.of(real_data) is index
     assert len(index.entries) == 491
     assert Counter(e.category for e in index.entries.values()) == {
-        "parts": 159, "equipment": 38, "buildings": 286, "vehicles": 8}
-    assert sum(e.ammo for e in index.entries.values()) == 16
+        "parts": 175, "equipment": 22, "buildings": 286, "vehicles": 8}
     assert len(index.builds) == 510
     assert len(real_data.raw_recipes) == 872
     assert len(real_data.recipes) == 291
@@ -161,7 +160,7 @@ def test_links_nos_cartoes_e_opcoes_do_codex(window):
 def test_traducoes_pt_en_es_do_codex():
     for key in ("Abrir no Codex", "Adicionar aos Outputs", "Procurar…", "Só desbloqueadas",
                 "Categorias", "Entradas do Codex", "Peças", "Equipamento", "Edifícios",
-                "Veículos", "Munições", "Bloqueado", "Receitas", "Usado em", "Variante",
+                "Veículos", "Bloqueado", "Receitas", "Usado em", "Variante",
                 "Custo de construção", "Desbloqueio: {name}", "Produzido em: {name}",
                 "Taxa de produção: {rate}", "Tempo de ciclo: {time}"):
         from app.locales import ui
@@ -195,7 +194,7 @@ def test_todas_as_entradas_tem_icone_real(real_data):
 
 
 def test_descricoes_corrigidas_sem_alterar_dados(real_data):
-    """Hard Drive, AWESOME Coupon e Pillar Top têm descrições corretas em PT/EN/ES."""
+    """Hard Drive, FICSIT Coupon e Pillar Top têm descrições corretas em PT/EN/ES."""
     assert "nao e um item fisico" not in description(real_data, "Desc_HardDrive_C")
     assert "nao e um item fisico" not in description(real_data, "Desc_ResourceSinkCoupon_C")
     assert description(real_data, "Build_PillarTop_C") != "Pillar Top"
@@ -205,3 +204,44 @@ def test_descricoes_corrigidas_sem_alterar_dados(real_data):
         for code in ("en-US", "es"):
             translated = i18n.translate(text, code)
             assert translated and translated != text
+
+
+_MOVIDOS = (
+    "Cluster Nobelisk", "Explosive Rebar", "Fancy Fireworks", "Gas Nobelisk",
+    "Homing Rifle Ammo", "Iron Rebar", "Nobelisk", "Nuke Nobelisk", "Pulse Nobelisk",
+    "Rifle Ammo", "Shatter Rebar", "Snowball", "Sparkly Fireworks", "Stun Rebar",
+    "Sweet Fireworks", "Turbo Rifle Ammo",
+)
+
+
+def test_municoes_nas_pecas_e_ordem_alfabetica(real_data, window):
+    """As 16 munições passam para Peças; não há grupo «Munições» e tudo é A-Z sem acentos/caixa."""
+    index = CodexIndex.of(real_data)
+    by_name = {e.name: e for e in index.entries.values()}
+    assert len(_MOVIDOS) == 16
+    for name in _MOVIDOS:
+        assert by_name[name].category == "parts"
+    assert index.entries["Desc_ResourceSinkCoupon_C"].name == "FICSIT Coupon"
+    window.open_codex()
+    codex = window.codex
+    assert all(entry is not None for entry in codex.model.rows)
+    for category in ("parts", "equipment"):
+        codex.categories.setCurrentRow(CATEGORIES.index(category))
+        app.processEvents()
+        names = [e.name for e in codex.model.rows]
+        assert names == sorted(names, key=str.casefold)
+
+
+def test_nome_ficsit_coupon_nao_parte_ids_nem_receitas(real_data):
+    """Só o nome apresentado muda; chaves, receitas e desbloqueios mantêm-se."""
+    key = "Desc_ResourceSinkCoupon_C"
+    assert real_data.items[key]["name"] == "AWESOME Coupon"
+    assert real_data.item_name(key) == "FICSIT Coupon"
+    index = CodexIndex.of(real_data)
+    assert index.entries[key].name == "FICSIT Coupon"
+    assert index.entry_of[key] == key
+    for recipe in real_data.raw_recipes.values():
+        for entry in recipe.get("ingredients", ()) + recipe.get("products", ()):
+            assert entry["item"] != "FICSIT Coupon"
+    for schematic in real_data.schematics.values():
+        assert "FICSIT Coupon" not in str(schematic)

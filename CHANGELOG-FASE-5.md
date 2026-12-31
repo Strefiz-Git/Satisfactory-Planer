@@ -4,7 +4,7 @@ Janela não modal com o índice de 491 entradas (1072 itens e 540 edifícios agr
 
 ## O que mudou
 - `Ctrl+K` abre o Codex; `Esc` fecha. Três painéis: categorias / lista virtualizada / detalhe, com pesquisa, «Só desbloqueadas», voltar/avançar (`Alt+←` / `Alt+→`) e F1.
-- Categorias por `native_class`, sem «Outros»: Peças 159 (inclui 2 `Virtual`), Equipamento 38 (com secção «Munições»), Edifícios 286 (grupos com seletor de variante) e Veículos 8.
+- Categorias por `native_class`, sem «Outros»: Peças 175 (inclui 2 `Virtual` e as 16 munições/projectéis), Equipamento 22, Edifícios 286 (grupos com seletor de variante) e Veículos 8; listas A–Z sem distinção de maiúsculas.
 - Receitas expansíveis (closed: ícones com quantidade; open: entradas/saídas, /min, tempo de ciclo, energia e desbloqueio), «Usado em» e «Usado para construir (n)». Hover do ingrediente mostra nome, descrição e receita principal; clique abre a entrada.
 - Bloqueio segundo `core.recipes.unlocked` com as Options do modo Produtos: bloqueado só se todas as receitas relevantes estiverem bloqueadas; sem informação é neutro e visível com «Só desbloqueadas». Receitas bloqueadas legíveis, esbatidas e com cadeado desenhado.
 - «Adicionar aos Outputs» só para os 127 itens producíveis (`producible_items()`); não duplica e foca a taxa. A partir do modo Energia muda para Produtos sem apagar nada. Geradores não entram em «Usado em» de combustíveis.
@@ -35,3 +35,10 @@ Janela não modal com o índice de 491 entradas (1072 itens e 540 edifícios agr
 - `app/codex.py::description` + `app/locales/ui.py` corrigem em PT/EN/ES as descrições de Hard Drive, AWESOME Coupon (não são «Virtual currency / research item (nao e um item fisico)»; ambos são itens físicos) e Pillar Top (o Docs.json só traz o próprio nome), usadas no detalhe e no tooltip.
 - `tests/test_codex.py`: +2 testes (todas as entradas com ícone real; descrições corrigidas e traduzidas). `python -m pytest tests -q`: 313 passed, mesmas 2 falhas pré-existentes do HEAD em `test_access.py::test_texto_maior_cabe_a_1280[1.25|1.5]` (confirmadas num worktree limpo de `HEAD`).
 - Limitação: `python scripts/validate_data.py` reporta `images_missing.json diverge (30 vs 25)` porque `data/` não foi alterado; os 5 nomes acrescentados em `images/` continuam listados no `data/images_missing.json` gerado.
+
+## Categorias, nome e ícones segundo o jogo
+- As 16 entradas `FGAmmoType*` passaram de Equipamento > «Munições» para Peças (`app/codex.py`), deixando de existir a secção/cabeçalho «Munições» (`app/ui/codex_view.py`, `app/locales/ui.py`). Totais: Peças 175, Equipamento 22 (197 itens), Edifícios 286, Veículos 8.
+- Ordem alfabética por `name.casefold()` (com `key` como desempate) nas listas de Peças e Equipamento, com os itens movidos intercalados.
+- `Desc_ResourceSinkCoupon_C` passa a mostrar «FICSIT Coupon» (`_NAMES` + `GameData.item_name`, usado no Codex, detalhes e tooltips); `data.items` mantém «AWESOME Coupon» e todas as chaves, receitas, pesquisas e links são inalterados.
+- `images/Desc_SpikedRebar_C.png` (Iron Rebar) substituído pelo ícone oficial da wiki (`Iron_Rebar.png`): caixa laranja com varões, confirmado como `Desc_SpikedRebar_C`. `Desc_ResourceSinkCoupon_C.png` e `Desc_HardDrive_C.png` são os ícones oficiais laranjas já presentes (bilhete e disco rígido).
+- `python -m pytest tests -q`: 315 passed, mesmas 2 falhas pré-existentes do HEAD em `test_access.py::test_texto_maior_cabe_a_1280[1.25|1.5]`.

@@ -257,7 +257,7 @@ class Detail(QWidget):
         return box
 
     def _name(self, key: str) -> str:
-        return self.data.items.get(key, {}).get("name") or self.data.building_name(key)
+        return self.data.item_name(key) if key in self.data.items else self.data.building_name(key)
 
     def _open(self, widget, key: str) -> QPushButton:
         widget.setToolTip(self.tooltip(key))
@@ -285,7 +285,7 @@ class Detail(QWidget):
     def tooltip(self, key: str) -> str:
         """Nome, descrição e receita principal (sem a repetir se não houver)."""
         info = self.data.items.get(key) or self.data.buildings.get(key, {})
-        lines = [f"<b>{escape(info.get('name', key))}</b>"]
+        lines = [f"<b>{escape(self._name(key))}</b>"]
         wrapped = lambda text: escape(fill(text, 60)).replace("\n", "<br>")
         text = description(self.data, key)
         if text:

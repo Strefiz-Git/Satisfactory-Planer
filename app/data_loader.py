@@ -9,6 +9,19 @@ from . import paths
 
 FLUID_FORMS = {"RF_LIQUID", "RF_GAS"}
 
+# Nomes apresentados na interface que divergem do Docs.json; não altera chaves,
+# receitas nem desbloqueios (o FICSIT Coupon continua Desc_ResourceSinkCoupon_C).
+# Os 6 edifícios sem entrada em data/buildings têm o nome no Build_* do Docs.json.
+_NAMES = {
+    "Desc_ResourceSinkCoupon_C": "FICSIT Coupon",
+    "Desc_PipeHyperStart_C": "Hypertube Entrance",
+    "Desc_VehiclePath_Explorer_C": "Explorer Vehicle Path",
+    "Desc_VehiclePath_FactoryCart_C": "Factory Cart Vehicle Path",
+    "Desc_VehiclePath_Tractor_C": "Tractor Vehicle Path",
+    "Desc_VehiclePath_Truck_C": "Truck Vehicle Path",
+    "Desc_VehiclePath_Universal_C": "Universal Vehicle Path",
+}
+
 
 @dataclass
 class Recipe:
@@ -76,7 +89,7 @@ class GameData:
         return self.items.get(item, {}).get("native_class") == "FGResourceDescriptor"
 
     def item_name(self, item: str) -> str:
-        return self.items.get(item, {}).get("name", item)
+        return _NAMES.get(item) or self.items.get(item, {}).get("name", item)
 
     def building_name(self, key: str) -> str:
         return self.buildings.get(key, {}).get("name", key)
