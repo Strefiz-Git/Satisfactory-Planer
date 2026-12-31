@@ -14,14 +14,14 @@ HELP = {
     "sloops": "Somersloops por máquina (0 a 4, limitado aos espaços de cada máquina). Aumentam "
               "a produção sem gastar mais ingredientes; com todos os espaços cheios duplica, "
               "e a energia fica 4 vezes maior.",
-    "max_depth": "Tamanho máximo de cada andar da Planta, em foundations (8 m cada). Valores "
-                 "menores dão mais andares; valores maiores, menos andares e maiores.",
+    "floor_size": "Tamanho máximo de cada andar da Planta, em foundations (8 m cada).\n\n"
+                  "Largura: «Automática» deixa a app escolher.\nComprimento: 12 por omissão, "
+                  "no mínimo 4. Menor dá mais andares. «Automática» (0) procura andares "
+                  "aproximadamente quadrados.\n\nSe não couber, a app mostra o mais pequeno "
+                  "que conseguiu e avisa.",
     "max_floors": "Número máximo de andares da Planta; 1 põe tudo no mesmo andar. Se não "
-                  "couber com a profundidade escolhida, os andares ficam mais compridos e "
-                  "aparece um aviso. «Sem limite» deixa a profundidade mandar.",
-    "max_width": "Largura máxima de cada andar, em foundations. Com a profundidade, define a "
-                 "área. Se não couber, a app mostra o mais pequeno que conseguiu e avisa. "
-                 "«Automática» deixa a app escolher.",
+                  "couber com o comprimento escolhido, os andares ficam mais compridos e "
+                  "aparece um aviso. «Sem limite» deixa o comprimento mandar.",
     "belt": "O melhor conveyor belt que vais usar. Nenhuma ligação passa do seu caudal; se "
             "for preciso, há mais máquinas ou mais belts.",
     "pipe": "A melhor pipeline que vais usar: Mk1 leva 300 m³/min e Mk2 leva 600 m³/min.",
@@ -32,7 +32,8 @@ HELP = {
     "layout": "Manifold: splitters em linha. Ocupa pouco, mas demora a encher e a "
               "estabilizar.\n\nBalancer exato: divide por igual desde o início, com muito "
               "mais splitters. Os fluidos não têm balancer, e em casos demasiado grandes é "
-              "usado um manifold (aparece um aviso).",
+              "usado um manifold (aparece um aviso).\n\nMuda a rede calculada: peças, "
+              "ligações e checklist.",
     "cost_multiplier": "A definição do teu jogo que multiplica os ingredientes das receitas. "
                        "1 é o normal. Aceita decimais (1,5). Tem de ser maior que 0.",
     "energy_multiplier": "A definição do teu jogo que multiplica o consumo de energia. 1 é o "
@@ -70,5 +71,5 @@ def with_info(name: str, title: str, widget=None) -> QWidget:
     layout = QHBoxLayout(row)
     layout.setContentsMargins(0, 0, 0, 0)
     layout.addWidget(info(name, title))
-    layout.addWidget(widget or QLabel(title), 1)
+    layout.addWidget(widget or QLabel(title, wordWrap=True), 1)
     return row

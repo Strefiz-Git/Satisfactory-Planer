@@ -3,7 +3,7 @@ from dataclasses import dataclass, field
 from math import ceil
 
 from .. import rules
-from .fit import fit, widths
+from .fit import SQUARE, SQUARE_LARGE, fit, fit_square, square_widths, widths
 from .routing import count_crossings, route
 from .stages import COLLECT, DISTRIBUTE, MACHINE, rows
 
@@ -188,21 +188,31 @@ def _arrange(net, stages, width, limit, count=0):
 
 
 def build_plant(data, plan, max_depth=12, max_floors=0, max_width=0) -> Plant:
-    """`max_floors` e `max_width` (foundations) a zero: sem limite."""
+    """`max_floors` e `max_width` (foundations) a zero: sem limite.
+
+    `max_depth` a zero: comprimento automático (andares aproximadamente quadrados).
+    """
     net, where = plan.network, rows(data, plan)
     stages, width = _stages(data, net, where)
     plant = Plant()
-    if max_floors > 0 or max_width > 0:
+    if max_depth <= 0 or max_floors > 0 or max_width > 0:
         widest = max((_size(data, n)[0] for n in net.nodes.values()), default=F)
 
         def arrange(wide, limit, count=0):
             return _arrange(net, _stages(data, net, where, wide)[0], wide, limit, count)
 
-        candidates = widths(width, widest, max(0, max_width) * F, max_floors)
-        if len(net.edges) > LARGE:       # cada tentativa custa segundos
-            candidates = candidates[:2 if max_width > 0 else 1]
-        result, plant.warnings = fit(arrange, candidates, max_depth, max(0, max_floors),
-                                     max(0, max_width))
+        large = len(net.edges) > LARGE      # cada tentativa custa segundos
+        if max_depth <= 0:
+            candidates = square_widths(width, widest, max(0, max_width) * F,
+                                       SQUARE_LARGE if large else SQUARE)
+            result, plant.warnings = fit_square(arrange, candidates, max(0, max_floors),
+                                                max(0, max_width))
+        else:
+            candidates = widths(width, widest, max(0, max_width) * F, max_floors)
+            if large:
+                candidates = candidates[:2 if max_width > 0 else 1]
+            result, plant.warnings = fit(arrange, candidates, max_depth, max(0, max_floors),
+                                         max(0, max_width))
     else:
         result = _arrange(net, stages, width, max_depth * F)
 

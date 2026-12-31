@@ -3,6 +3,7 @@
 Experimenta primeiro a largura normal, depois outras. Se nenhuma couber, respeita o
 máximo de andares alongando-os e diz o que seria preciso.
 """
+from fractions import Fraction
 from math import ceil
 
 from .. import rules
@@ -10,6 +11,8 @@ from ..i18n import tr
 
 F = rules.FOUNDATION_M
 WIDER, NARROWER = (1.5, 2, 3), (0.85, 0.7, 0.55)
+# comprimento automático: larguras a experimentar, em múltiplos da largura normal
+SQUARE, SQUARE_LARGE = (1, *NARROWER, *WIDER), (1, 2, 0.7)
 
 
 def widths(auto: float, widest: float, max_width: float, max_floors: int) -> list:
@@ -21,6 +24,56 @@ def widths(auto: float, widest: float, max_width: float, max_floors: int) -> lis
     elif max_floors:                 # mais largo: menos filas partidas, menos fundo
         found += [auto * f for f in WIDER]
     return list(dict.fromkeys(max(w, widest) for w in found))
+
+
+def square_widths(auto: float, widest: float, max_width: float, factors: tuple) -> list:
+    """Larguras, em foundations inteiras (devolvidas em metros), sem repetições."""
+    found = []
+    for factor in factors:
+        width = min(auto * factor, max_width) if max_width else auto * factor
+        found.append(max(ceil(width / F) * F, widest))
+    if max_width:
+        found.append(max(max_width, widest))
+    return list(dict.fromkeys(found))
+
+
+def fit_square(arrange, candidates: list, max_floors: int, max_width: int) -> tuple:
+    """(disposição, avisos) com os andares o mais quadrados possível.
+
+    Cada andar tem, no máximo, o comprimento igual à largura experimentada. Ganha, por
+    ordem: cumprir a largura, cumprir os andares, lados do andar mais comprido mais
+    parecidos, menor área total, menor largura.
+    """
+    def score(result):
+        wide = ceil(result.width / F)
+        deep = [max(1, ceil(d / F)) for d in result.depths]
+        return (max(0, wide - max_width) if max_width else 0,
+                max(0, len(deep) - max_floors) if max_floors else 0,
+                Fraction(max(wide, *deep), min(wide, max(deep))),
+                wide * sum(deep), wide)
+
+    tried = []
+    for width in candidates:
+        result = arrange(width, width)
+        if max_floors and len(result.depths) > max_floors:
+            result = arrange(width, width, max_floors)
+        tried.append(result)
+    result = min(tried, key=score)
+    if not any(score(result)[:2]):
+        return result, []
+    asked = []
+    if max_floors:
+        asked.append(tr("{andares} andar(es)", andares=max_floors))
+    if max_width:
+        asked.append(tr("{wide} foundations de largura", wide=max_width))
+    return result, [_missed(asked, ceil(result.width / F),
+                            max(ceil(d / F) for d in result.depths), len(result.depths))]
+
+
+def _missed(asked: list, wide: int, deep: int, floors: int) -> str:
+    return tr(
+        "A planta não coube em {asked}. O mais pequeno que consegui foi {floors} andar(es) de {wide} × {deep} foundations (largura × comprimento). Aumenta os limites em Options ou reduz a produção.",
+        asked=", ".join(asked), floors=floors, wide=wide, deep=deep)
 
 
 def fit(arrange, candidates: list, max_depth: int, max_floors: int, max_width: int) -> tuple:
@@ -53,6 +106,4 @@ def fit(arrange, candidates: list, max_depth: int, max_floors: int, max_width: i
         asked.append(tr("{andares} andar(es)", andares=max_floors))
     asked.append(tr("{wide} × {deep} foundations", wide=max_width, deep=max_depth) if max_width
                  else tr("{deep} foundations de comprimento", deep=max_depth))
-    return result, [tr(
-        "A planta não coube em {asked}. O mais pequeno que consegui foi {floors} andar(es) de {wide} × {deep} foundations (largura × comprimento). Aumenta os limites em Options ou reduz a produção.",
-        asked=", ".join(asked), floors=floors, wide=wide, deep=deep)]
+    return result, [_missed(asked, wide, deep, floors)]

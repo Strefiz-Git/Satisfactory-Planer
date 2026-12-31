@@ -10,11 +10,17 @@ NOTE = ("Valores de partida dos projetos novos. Cada projeto pode alterar as sua
         "os projetos já guardados mantêm as deles.")
 
 
+def dialog_size(width: int, height: int) -> tuple:
+    """480 × 760, ou menos se o ecrã não chegar (deixa espaço à barra de título)."""
+    return min(480, width - 32), min(760, height - 48)
+
+
 class DefaultsDialog(QDialog):
     def __init__(self, data, current: Options, parent=None):
         super().__init__(parent)
         self.setWindowTitle(tr("Predefinições"))
-        self.resize(480, 760)
+        area = self.screen().availableGeometry()
+        self.resize(*dialog_size(area.width(), area.height()))
         self.tab = OptionsTab(data)
         self.tab.import_button.parentWidget().hide()  # importar dados não é um default
         self.tab.set_options(current)

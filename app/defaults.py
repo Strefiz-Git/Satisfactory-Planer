@@ -2,7 +2,7 @@
 from dataclasses import asdict
 
 from . import paths
-from .settings import Options
+from .settings import Options, depth_value
 
 KEY = "default_options"
 
@@ -15,6 +15,7 @@ def load() -> Options:
         for name, value in asdict(result).items():
             if type(saved.get(name)) is type(value):
                 setattr(result, name, saved[name])
+    result.max_depth = depth_value(result.max_depth)
     return result
 
 

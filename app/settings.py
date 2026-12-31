@@ -4,6 +4,13 @@ from .i18n import tr
 from fractions import Fraction
 
 SCHEMA_VERSION = 1
+AUTO_DEPTH = 0      # max_depth: andares aproximadamente quadrados
+MIN_DEPTH = 4       # menor comprimento manual, em foundations
+
+
+def depth_value(value):
+    """1 a 3 (e negativos) passam ao mínimo, para nunca virarem «Automática» por engano."""
+    return MIN_DEPTH if type(value) is int and value != AUTO_DEPTH and value < MIN_DEPTH else value
 
 
 def to_fraction(value) -> Fraction:
@@ -40,7 +47,7 @@ class Options:
     energy_multiplier: str = "1"
     optimise: str = "resources"      # resources | machines | energy | splitters
     layout: str = "manifold"         # manifold | balancer
-    max_depth: int = 12              # foundations de profundidade por andar
+    max_depth: int = 12              # comprimento por andar, em foundations; 0 = automático
     max_floors: int = 0              # andares da planta; 0 = sem limite
     max_width: int = 0               # foundations de largura; 0 = automática
 
@@ -69,9 +76,11 @@ class Project:
             target.rate = str(target.rate)
         for node in nodes:
             node.clock = str(node.clock)
+        options = Options(**{k: v for k, v in data.get("options", {}).items() if k in known})
+        options.max_depth = depth_value(options.max_depth)
         return cls(
             name=data.get("name", "Sem nome"),
             targets=targets, nodes=nodes,
-            options=Options(**{k: v for k, v in data.get("options", {}).items() if k in known}),
+            options=options,
             inverse=data.get("inverse", False),
             checked=data.get("checked", []))

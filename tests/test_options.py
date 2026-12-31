@@ -15,7 +15,8 @@ def test_cada_campo_tem_explicacao(real_data):
     tab = OptionsTab(real_data)
     names = {b.objectName()[5:] for b in tab.findChildren(QToolButton)
              if b.objectName().startswith("info_")}
-    assert names == set(HELP) == set(tab.widgets) | {"alternates", "import"}
+    fields = set(tab.widgets) - {"max_width", "max_depth"} | {"floor_size"}   # uma linha, um «i»
+    assert names == set(HELP) == fields | {"alternates", "import"}
 
 
 @pytest.mark.parametrize("field", ["cost_multiplier", "energy_multiplier"])

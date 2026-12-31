@@ -69,7 +69,7 @@ Revisto a 31/12/2026. Esta secção substitui o adiamento dos atalhos; o resto d
 
 Plano detalhado: `docs/planeamento/melhorias_ui.md` (checklist por fases, ficheiros, riscos, dúvidas).
 - [x] Fase 1: BUGS em 3 línguas (PT/EN/ES) + cópia para dist.
-- [ ] Fase 2: Options em grupos; largura×comprimento numa linha; comprimento "Automática".
+- [x] Fase 2: Options em grupos; largura×comprimento numa linha; comprimento "Automática".
 - [ ] Fase 3: painéis "i" (não modal) em Options/Outputs/Inputs/Energia.
 - [ ] Fase 4: auditoria/correções de acessibilidade + atalhos.
 - [ ] Fase 5: Codex (layout por aprovar antes de implementar).

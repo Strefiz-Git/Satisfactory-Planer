@@ -1,6 +1,6 @@
 ﻿# Melhorias UI (plano por fases)
 
-> Estado: **Fase 1 entregue** (31/12/2026), aguarda aprovação. Passo 0 aprovado.
+> Estado: **Fase 2 entregue** (31/12/2026), aguarda aprovação. Passo 0 e Fase 1 aprovados.
 > Regras: seguir [AGENTS.md](../../AGENTS.md). Uma fase de cada vez, só com aprovação. Sem commit nem push: cada fase é entregue num `.zip` (ficheiros novos/alterados, `CHANGELOG-FASE-X.md` e capturas em `_capturas/` quando houver mudanças visuais). Testes a passar. Tudo novo em PT/EN/ES. Não alterar `data/` nem `images/`. Não inventar dados. Testar a 1280×680 e 1400×900, temas claro/escuro/personalizado.
 
 ## Contexto confirmado (código atual)
@@ -49,14 +49,15 @@ Confirmado na aprovação do plano:
 **Riscos:** divergência futura entre línguas.
 
 ## Fase 2 — Separador Options
-- [ ] Reorganizar Options em grupos com título: Progresso (Tier, Belt, Pipe, MAM, Smart Splitter), Produção (Otimizar por, Distribuição, Outputs inteiros, Shards, Somersloops, Sem overclock), Planta (tamanho por andar, Máximo de andares), Jogo (multiplicadores) e Receitas alternativas.
-- [ ] A ajuda de «Distribuição» diz que muda a rede.
-- [ ] Largura e comprimento numa só linha: "Tamanho máx. por andar (largura × comprimento)".
-- [ ] Comprimento (`max_depth`) aceita `0` = «Automática»; default 12. Os valores 1 a 3 não são permitidos (mínimo manual continua 4). Rever `fit.py`, `plant.py`, `settings.py`, `validation.py`, `projects.py`.
-- [ ] Regra aprovada para «Automática» (determinística): experimentar uma lista fixa de larguras e escolher o andar com os lados mais próximos (empate: menor área, depois menor largura). `max_floors` e `max_width` continuam a ter prioridade. Em redes com mais de 600 ligações há menos candidatos, por isso o quadrado é mais aproximado.
-- [ ] «Predefinições»: confirmar os grupos no diálogo e ajustar a altura para caber em 680.
-- [ ] Manter textos novos em PT/EN/ES (`locales/ui.py`/`messages.py` conforme padrão).
-- [ ] Testes manuais 1280×680 e 1400×900 (claro/escuro/personalizado).
+- [x] Reorganizar Options em grupos com título: Progresso (Tier, Belt, Pipe, MAM, Smart Splitter), Produção (Otimizar por, Distribuição, Outputs inteiros, Shards, Somersloops, Sem overclock), Planta (tamanho por andar, Máximo de andares), Jogo (multiplicadores) e Receitas alternativas.
+- [x] A ajuda de «Distribuição» diz que muda a rede.
+- [x] Largura e comprimento numa só linha: "Tamanho máx. por andar (largura × comprimento)".
+- [x] Comprimento (`max_depth`) aceita `0` = «Automática»; default 12. Os valores 1 a 3 não são permitidos (mínimo manual continua 4). Rever `fit.py`, `plant.py`, `settings.py`, `validation.py`, `projects.py`.
+- [x] Regra aprovada para «Automática» (determinística): experimentar uma lista fixa de larguras e escolher o andar com os lados mais próximos (empate: menor área, depois menor largura). `max_floors` e `max_width` continuam a ter prioridade. Em redes com mais de 600 ligações há menos candidatos, por isso o quadrado é mais aproximado.
+- [x] «Predefinições»: confirmar os grupos no diálogo e ajustar a altura para caber em 680.
+- [x] Manter textos novos em PT/EN/ES (`locales/ui.py`/`messages.py` conforme padrão).
+- [x] Testes manuais 1280×680 e 1400×900 (claro/escuro/personalizado).
+- [ ] **Por decidir:** em fábricas pequenas, «lados mais parecidos» pode preferir vários andares minúsculos (Iron Plate 40/min: 4 andares em vez de 1). Proposta: tratar proporções até 1,5 como equivalentes e preferir menos andares.
 
 **Ficheiros afetados (previstos):** `app/ui/options_tab.py`, `app/ui/widgets.py` (se precisar helper de grupo), `app/layout/fit.py`, `app/layout/plant.py`, `app/settings.py` (defaults/semântica), `app/projects.py`/`app/validation.py` (compat/validação), `app/locales/ui.py` (+ help se labels mudarem), testes de layout/plant (`tests/test_layout_*.py`, `tests/test_fit.py`/existentes).
 **Riscos:** um projeto aberto numa versão anterior da app não entende `max_depth=0`; mudar semântica de `max_depth` pode quebrar projetos/plantas existentes; "Automática" no comprimento exige definir comportamento determinístico (quadrado aproximado) sem alterar rede/checklist; performance em redes grandes (fit já limita candidatos).

@@ -128,6 +128,9 @@ QTabBar::tab {{ background: {BG}; padding: 8px 18px; border: 1px solid {BORDER};
 QTabBar::tab:selected {{ background: {CARD}; border-bottom: 2px solid {ACCENT}; }}
 QToolBar {{ spacing: 6px; padding: 4px; }}
 QLabel#warning {{ color: {PARTIAL}; }}
+QGroupBox {{ border: 1px solid {BORDER}; border-radius: 4px; margin-top: 18px; padding-top: 6px; }}
+QGroupBox::title {{ subcontrol-origin: margin; subcontrol-position: top left; left: 4px;
+    padding: 0 4px; font-weight: 600; }}
 QToolButton[info="true"] {{ border: 1px solid {MUTED}; border-radius: 9px; padding: 0;
     font-weight: bold; }}
 QToolButton[info="true"]:hover {{ border-color: {ACCENT}; color: {ACCENT}; }}
