@@ -1,9 +1,11 @@
 """Painéis de resumo: energia, recursos, máquinas, materiais e avisos."""
+from PySide6.QtCore import Qt
 from PySide6.QtWidgets import QGridLayout, QVBoxLayout, QWidget
 
 from .. import formatting
 from ..i18n import tr
 from . import theme
+from .codex_link import link
 from .icons import pixmap
 from .widgets import append, card, clear, label, scroll
 
@@ -38,6 +40,7 @@ class SummaryView(QWidget):
 
     def _panel(self, title: str, rows: list):
         """rows: [(classe para a imagem ou None, texto, valor)]."""
+        producible = set(self.data.producible_items())
         box = card()
         grid = QGridLayout(box)
         grid.addWidget(label(title, "heading"), 0, 0, 1, 3)
@@ -47,7 +50,13 @@ class SummaryView(QWidget):
                 picture = label("")
                 picture.setPixmap(pixmap(self.data, image, 32))
                 grid.addWidget(picture, row, 0)
-            grid.addWidget(label(text), row, 1)
+            name = label(text)
+            if image:                    # item ou edifício: menu e Shift+F10 para o Codex
+                name.setFocusPolicy(Qt.StrongFocus)
+                name.setAccessibleName(text)
+                for widget in (picture, name):
+                    link(widget, image, image in producible)
+            grid.addWidget(name, row, 1)
             grid.addWidget(label(value), row, 2)
         append(self.body, box)
 

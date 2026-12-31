@@ -34,9 +34,10 @@ class GameData:
         self.items = self._collection("items")
         self.buildings = self._collection("buildings")
         self.schematics = self._collection("unlocks")
+        self.raw_recipes = self._collection("recipes")     # completas, para o Codex
         self.recipes: dict[str, Recipe] = {}
         self.build_recipes: dict[str, list] = {}
-        for key, raw in self._collection("recipes").items():
+        for key, raw in self.raw_recipes.items():
             self._add_recipe(key, raw)
 
     def _collection(self, name: str) -> dict:

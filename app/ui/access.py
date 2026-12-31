@@ -28,6 +28,7 @@ class AccessActions:
         """Depois de a janela estar construída."""
         for key in ("Ctrl+Return", "Ctrl+Enter"):
             QShortcut(QKeySequence(key), self).activated.connect(self.calculate_active)
+        QShortcut(QKeySequence("Ctrl+K"), self).activated.connect(lambda: self.open_codex())
         self._enter = _EnterClicks(self)
         for bar in (self.project_bar, self.view_bar):
             for action in bar.actions():

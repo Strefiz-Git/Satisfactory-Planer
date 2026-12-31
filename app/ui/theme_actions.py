@@ -85,6 +85,8 @@ class ThemeActions:
         if energy.plan:
             energy._summarise(energy.plan, energy.checklist)
         energy.results.redraw()
+        if self.codex:
+            self.codex.refresh()
 
     def change_theme(self, name: str):
         use(QApplication.instance(), name)

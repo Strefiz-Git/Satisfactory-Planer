@@ -8,7 +8,7 @@ from PySide6.QtWidgets import (QApplication, QCheckBox, QHBoxLayout, QLineEdit, 
 from ..codex import CATEGORIES, CodexIndex
 from ..i18n import tr
 from . import theme
-from .codex_detail import Detail, button
+from .codex_detail import Detail, button, with_lock
 from .icons import pixmap
 from .widgets import label
 
@@ -42,11 +42,12 @@ class EntryModel(QAbstractListModel):
             return tr("Munições") if role in (Qt.DisplayRole, Qt.AccessibleTextRole) else None
         locked = entry.key in self.locked
         if role == Qt.DisplayRole:
-            return f"{entry.name} 🔒" if locked else entry.name
+            return entry.name
         if role == Qt.AccessibleTextRole:
             return f"{entry.name} ({tr('Bloqueado')})" if locked else entry.name
         if role == Qt.DecorationRole:
-            return QIcon(pixmap(self.data_, entry.key, theme.px(ICON)))
+            picture = pixmap(self.data_, entry.key, theme.px(ICON))
+            return QIcon(with_lock(picture, theme.px(ICON)) if locked else picture)
         if role == Qt.ForegroundRole and locked:
             return QBrush(QColor(theme.MUTED))
         if role == Qt.UserRole:
@@ -129,7 +130,8 @@ class CodexWindow(QWidget):
     def _shortcuts(self):
         for keys, slot in (("Esc", self.close), ("Alt+Left", lambda: self._step(-1)),
                            ("Alt+Right", lambda: self._step(1)), ("Shift+F10", self._open_focused),
-                           ("Ctrl+K", self.focus_search)):
+                           ("Ctrl+K", self.focus_search),
+                           ("F1", self._help)):
             QShortcut(QKeySequence(keys), self).activated.connect(slot)
 
     @property
@@ -304,6 +306,10 @@ class CodexWindow(QWidget):
         key, variant = self.history[self.position]
         self.detail = Detail(self, self.index.entries[key], variant)
         self._replace(self.detail)
+
+    def _help(self):
+        if hasattr(self.parent(), "show_shortcuts"):
+            self.parent().show_shortcuts()
 
     def _open_focused(self):
         widget = self.focusWidget()

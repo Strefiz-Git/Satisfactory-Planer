@@ -40,6 +40,7 @@ class Hover:
         self.target, self.phase = None, 0.0
         self.overlay, self.balls, self.routes = [], [], []
         self.covers = None               # Grid de cartões e etiquetas, feito quando preciso
+        self.codex = {}                  # ("link"|"card", chave) -> classe a abrir no Codex
 
     def network(self, links, junctions) -> None:
         self.links, self.junctions = list(links), set(junctions)
@@ -61,12 +62,16 @@ class Hover:
     def label(self, key, rect) -> None:
         self.labels.append((rect, key))
 
-    def move(self, position) -> None:
-        """Rato em `position`, coordenadas do viewport."""
+    def at(self, position):
+        """O que está em `position` (viewport): ("link"|"card", chave) ou None."""
         point = self.view.mapToScene(position)
         scale = self.view.transform().m11() or 1
-        self.set(chain.hit(point.x(), point.y(), self.cards, self.labels,
-                           [(p, k) for p, k, _ in self.paths], TOLERANCE / scale))
+        return chain.hit(point.x(), point.y(), self.cards, self.labels,
+                         [(p, k) for p, k, _ in self.paths], TOLERANCE / scale)
+
+    def move(self, position) -> None:
+        """Rato em `position`, coordenadas do viewport."""
+        self.set(self.at(position))
 
     def set(self, target) -> None:
         if target == self.target:

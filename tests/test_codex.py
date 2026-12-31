@@ -1,0 +1,163 @@
+"""Fase 5: índice do Codex, bloqueios, janela, links e integração com a app."""
+import os
+from collections import Counter
+
+import pytest
+
+os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
+from PySide6.QtCore import Qt  # noqa: E402
+from PySide6.QtTest import QTest  # noqa: E402
+from PySide6.QtWidgets import QApplication, QMenu, QPushButton  # noqa: E402
+
+from app import i18n, paths  # noqa: E402
+from app.codex import CATEGORIES, CodexIndex  # noqa: E402
+from app.settings import Options, Target  # noqa: E402
+from app.ui import theme  # noqa: E402
+from app.ui.codex_link import menu  # noqa: E402
+from app.ui.main_window import MainWindow  # noqa: E402
+
+app = QApplication.instance() or QApplication([])
+
+
+@pytest.fixture
+def window(data, tmp_path, monkeypatch):
+    monkeypatch.setattr(paths, "base_dir", lambda: tmp_path)
+    found = MainWindow(data)
+    found.resize(1280, 680)
+    found.show()
+    found.activateWindow()
+    app.processEvents()
+    yield found
+    theme.set_scale(1.0)
+    theme.apply(theme.DEFAULT)
+    app.setStyleSheet("")
+    found.mark_saved()
+    found.close()
+
+
+def test_categorias_e_contagens_dos_dados_reais(real_data):
+    index = CodexIndex.of(real_data)
+    assert CodexIndex.of(real_data) is index
+    assert len(index.entries) == 491
+    assert Counter(e.category for e in index.entries.values()) == {
+        "parts": 159, "equipment": 38, "buildings": 286, "vehicles": 8}
+    assert sum(e.ammo for e in index.entries.values()) == 16
+    assert len(index.builds) == 510
+    assert len(real_data.raw_recipes) == 872
+    assert len(real_data.recipes) == 291
+    assert "Desc_OreIron_C" in index.entries          # recursos também têm entrada
+    assert "Desc_PowerShard_C" in index.entries       # Virtual incluído nas peças
+
+
+def test_bloqueios_seguem_as_options_do_modo_produtos(real_data):
+    index = CodexIndex.of(real_data)
+    low, high = Options(tier=0, mam=False), Options(tier=9, mam=True)
+    locked = lambda options, key: index.locked(index.entries[index.entry_of[key]], options)
+    assert locked(high, "Desc_IronPlate_C") is False
+    assert locked(low, "Desc_IronPlate_C") is False      # sem informação = neutro
+    assert locked(low, "Desc_QuartzCrystal_C") is False  # recurso = neutro
+    alt = next(r for r in real_data.alternates() if r.key in index.producers)
+    options = Options()
+    assert index.recipe_locked(alt, options) is True
+    options.alternates = [alt.key]
+    assert index.recipe_locked(alt, options) is False
+    # um item só fica bloqueado se TODAS as receitas relevantes estiverem bloqueadas
+    item = next(iter(alt.outputs))
+    index.entries[index.entry_of[item]]
+    assert index.locked(index.entries[index.entry_of[item]], Options()) is False
+
+
+def test_geradores_nao_entram_em_usado_em_de_combustiveis(real_data):
+    index = CodexIndex.of(real_data)
+    for recipes in index.consumers.values():
+        for recipe in recipes:
+            assert not recipe.key.startswith("Recipe_Generator")
+
+
+def test_receitas_sem_maquina_nao_tem_taxa_por_minuto(real_data):
+    index = CodexIndex.of(real_data)
+    for recipes in (*index.producers.values(), *index.consumers.values()):
+        for recipe in recipes:
+            if recipe.kind != "machine":
+                assert recipe.per_min(1) is None
+            else:
+                assert recipe.per_min(1) > 0
+
+
+def test_ctrl_k_abre_e_esc_fecha(window):
+    assert window.codex is None
+    QTest.keyClick(window, Qt.Key_K, Qt.ControlModifier)
+    app.processEvents()
+    assert window.codex is not None and window.codex.isVisible()
+    assert not window.codex.isModal()
+    QTest.keyClick(window.codex, Qt.Key_Esc)
+    app.processEvents()
+    assert not window.codex.isVisible()
+
+
+def test_pesquisa_categorias_e_filtro_desbloqueadas(window):
+    window.open_codex()
+    codex = window.codex
+    assert codex.categories.count() == len(CATEGORIES)
+    codex.search.setText("Iron Plate")
+    found = [e.name for e in codex.model.rows if e is not None]
+    assert any("Iron Plate" in name for name in found)
+    codex.only.setChecked(True)
+    assert all(e.key not in codex.model.locked for e in codex.model.rows if e is not None)
+    codex.only.setChecked(False)
+    assert codex.model.rowCount() >= len(found)
+
+
+def test_detalhe_adiciona_aos_outputs_e_nao_duplica(window):
+    items = set(window.data.producible_items()) & set(CodexIndex.of(window.data).entries)
+    item = next(iter(sorted(items)))
+    window.open_codex(item)
+    codex = window.codex
+    assert codex.detail is not None
+    assert codex.detail.add_button is not None
+    codex.detail.add_button.click()
+    assert [t.item for t in window.outputs.targets] == [item]
+    assert window.outputs.rates[-1].hasFocus()
+    codex.add_requested.emit(item)
+    assert [t.item for t in window.outputs.targets] == [item]
+
+
+def test_da_modo_energia_nao_apaga_nada(window):
+    item = next(iter(sorted(set(window.data.producible_items())
+                            & set(CodexIndex.of(window.data).entries))))
+    window.outputs.set_targets([Target(item)], False)
+    window.mode.setCurrentIndex(window.mode.findData("energy"))
+    assert not window.outputs.isEnabled()
+    window.add_to_outputs(item)
+    assert window.mode.currentData() == "products"
+    assert [t.item for t in window.outputs.targets] == [item]
+
+
+def test_links_nos_cartoes_e_opcoes_do_codex(window):
+    item = window.data.producible_items()[0]
+    window.outputs.set_targets([Target(item)], False)
+    card = window.outputs.cards.itemAt(0).widget()
+    button = next(w for w in card.findChildren(QPushButton) if w.text() == "Codex")
+    assert button.property("codex_key") == item
+    button.click()
+    assert window.codex is not None and window.codex.detail is not None
+    # os sinais das Options são ligados sem AttributeError
+    window.options.widgets["tier"].setValue(3)
+    window.options.widgets["mam"].setChecked(False)
+    app.processEvents()
+    window.codex.refresh()
+    assert window.codex.options == window.options.options()
+    assert isinstance(menu(button, button.mapToGlobal(button.rect().center()), item, True), QMenu)
+    menu_widget = app.activeWindow()
+    if isinstance(menu_widget, QMenu):
+        menu_widget.close()
+
+
+def test_traducoes_pt_en_es_do_codex():
+    for key in ("Abrir no Codex", "Adicionar aos Outputs", "Procurar…", "Só desbloqueadas",
+                "Categorias", "Entradas do Codex", "Peças", "Equipamento", "Edifícios",
+                "Veículos", "Munições", "Bloqueado", "Receitas", "Usado em", "Variante",
+                "Custo de construção", "Desbloqueio: {name}", "Produzido em: {name}",
+                "Taxa de produção: {rate}", "Tempo de ciclo: {time}"):
+        for code in ("en-US", "es"):
+            assert i18n.translate(key, code) != key

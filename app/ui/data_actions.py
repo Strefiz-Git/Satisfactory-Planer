@@ -74,6 +74,8 @@ class DataActions:
         self.outputs.set_targets(project.targets, project.inverse)
         self.inputs.set_nodes(project.nodes)
         self.options.reload(project.options)
+        if self.codex:
+            self.codex.data = data
         if clean and not removed:
             self.mark_saved()
         self.statusBar().showMessage(tr("Dados atualizados"), 4000)

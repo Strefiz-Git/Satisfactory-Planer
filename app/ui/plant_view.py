@@ -120,6 +120,7 @@ class PlantView(Canvas):
         lines = draw.link(scene, shape, hops, colour, fluid, bool(belt.lift))
         for line in lines:
             line.setToolTip(tip)
+        self.hover.codex["link", belt.edge] = edge.item
         self.hover.line(belt.edge, *lines)
         self.hover.route(belt.edge, shape, colour)
         if not belt.lift or end == "partida":
@@ -176,6 +177,7 @@ class PlantView(Canvas):
         else:
             name = node.item
         self.hover.card(node.id, (x, y, w, h))
+        self.hover.codex["card", node.id] = name
         self.hover.add("card", node.id, shape, draw.icon(
             self.scene(), pixmap(self.data, name, size), cx, cy - label / 2))
         if node.building:

@@ -6,6 +6,7 @@ from .. import rules
 from ..i18n import tr
 from ..settings import Node
 from ..validation import clock_problem
+from .codex_link import link, open_in_codex
 from .icons import pixmap
 from .option_help import miners, purities, with_info
 from .widgets import append, card, checked, clear, combo, label, scroll
@@ -60,7 +61,16 @@ class InputsTab(QWidget):
             grid = QGridLayout(box)
             image = label("")
             image.setPixmap(pixmap(self.data, node.resource, 40))
-            grid.addWidget(image, 0, 0, 2, 1)
+            codex = QPushButton("Codex")
+            codex.setAccessibleName(f"{tr('Abrir no Codex')}: {self.data.item_name(node.resource)}")
+            codex.setToolTip(tr("Abrir no Codex"))
+            codex.setAutoDefault(True)
+            codex.clicked.connect(
+                lambda _=False, b=codex, r=node.resource: open_in_codex(b, r))
+            link(image, node.resource)
+            link(codex, node.resource)
+            grid.addWidget(image, 0, 0, Qt.AlignHCenter)
+            grid.addWidget(codex, 1, 0)
             resource = combo(resources, node.resource)
             purity = combo([(tr(v), k) for k, v in rules.PURITY_LABEL.items()], node.purity)
             miner = combo([(tr("Miner Mk{m}", m=m), m) for m in (1, 2, 3)], node.miner)

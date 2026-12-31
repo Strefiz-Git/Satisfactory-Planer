@@ -5,10 +5,11 @@ Cenas grandes são construídas por blocos (`build`), para a janela continuar a 
 from time import monotonic
 
 from PySide6.QtCore import QRectF, Qt, QTimer, Signal
-from PySide6.QtGui import QColor, QImage, QPainter
+from PySide6.QtGui import QColor, QContextMenuEvent, QImage, QPainter
 from PySide6.QtWidgets import QApplication, QGraphicsScene, QGraphicsView
 
-from . import theme
+from ..codex import CodexIndex
+from . import codex_link, theme
 from .hover import Hover
 
 MAX_SIDE = 12000
@@ -92,6 +93,20 @@ class Canvas(QGraphicsView):
         self.hover.clear()
         super().hideEvent(event)
 
+    def codex_key(self, target):
+        """A classe desse alvo, se o Codex a tiver."""
+        key = None if self.building else self.hover.codex.get(target)
+        return key if key and key in CodexIndex.of(self.data).entry_of else None
+
+    def contextMenuEvent(self, event):
+        keyboard = event.reason() == QContextMenuEvent.Keyboard
+        target = self.hover.target if keyboard or self.building else self.hover.at(event.pos())
+        key = self.codex_key(target)
+        if not key:
+            return super().contextMenuEvent(event)
+        codex_link.menu(self, event.globalPos(), key, key in self.data.producible_items())
+        event.accept()
+
     def wheelEvent(self, event):
         factor = 1.2 if event.angleDelta().y() > 0 else 1 / 1.2
         self.scale(factor, factor)
@@ -101,7 +116,9 @@ class Canvas(QGraphicsView):
     def keyPressEvent(self, event):
         """+ e - aproximam, 0 ajusta; as setas deslocam (comportamento do Qt)."""
         factor = {Qt.Key_Plus: 1.2, Qt.Key_Equal: 1.2, Qt.Key_Minus: 1 / 1.2}.get(event.key())
-        if factor:
+        if event.key() == Qt.Key_F10 and event.modifiers() & Qt.ShiftModifier:
+            codex_link.open_in_codex(self, self.codex_key(self.hover.target))
+        elif factor:
             self.scale(factor, factor)
         elif event.key() == Qt.Key_0:
             self.fit()

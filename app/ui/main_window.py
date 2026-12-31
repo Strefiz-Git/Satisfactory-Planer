@@ -1,16 +1,17 @@
 """Janela principal: separadores de configuração à esquerda, resultados à direita."""
 from PySide6.QtCore import Qt
 from PySide6.QtGui import QAction, QKeySequence
-from PySide6.QtWidgets import (QComboBox, QHBoxLayout, QLineEdit, QMainWindow, QPushButton,
+from PySide6.QtWidgets import (QApplication, QComboBox, QHBoxLayout, QLineEdit, QMainWindow, QPushButton,
                                QSplitter, QStackedWidget, QTabWidget,
                                QVBoxLayout, QWidget)
 
 from .. import appearance, checklist, defaults, planner, validation
 from ..data_loader import GameData
 from ..i18n import tr
-from ..settings import Project
+from ..settings import Project, Target
 from .access import PROJECT_KEYS, AccessActions
 from .checklist_view import ChecklistView
+from .codex_view import CodexWindow
 from .data_actions import DataActions
 from .energy_panel import EnergyPanel
 from .file_actions import FileActions
@@ -33,6 +34,7 @@ class MainWindow(AccessActions, RenderActions, FileActions, DataActions, ThemeAc
         self.from_file = False          # projeto aberto ou guardado em disco
         self.saved_path = self.saved_state = None
         self.plan = self.checklist = self.worker = None
+        self.codex = None               # janela criada na primeira vez que se abre
         self.setWindowTitle(tr("Planeador de fábricas de Satisfactory"))
         screen = self.screen().availableGeometry()    # já conta com a escala do sistema
         self.resize(min(1400, screen.width()), min(860, screen.height() - 40))
@@ -108,7 +110,7 @@ class MainWindow(AccessActions, RenderActions, FileActions, DataActions, ThemeAc
     def _config_panel(self):
         panel = QWidget()
         layout = QVBoxLayout(panel)
-        tabs = QTabWidget()
+        tabs = self.config_tabs = QTabWidget()
         self.outputs, self.inputs = OutputsTab(self.data), InputsTab(self.data)
         self.options = OptionsTab(self.data)
         self.options.set_options(self.project.options)
@@ -172,8 +174,38 @@ class MainWindow(AccessActions, RenderActions, FileActions, DataActions, ThemeAc
     def closeEvent(self, event):
         if not self.confirm_discard():
             return event.ignore()
+        if self.codex:
+            self.codex.close()
         self.energy.shutdown()
         super().closeEvent(event)
+
+    def open_codex(self, key: str = None, origin=None):
+        """Janela não modal, criada só no primeiro pedido."""
+        if self.codex is None:
+            self.codex = CodexWindow(self.data, self.options.options, self)
+            self.codex.add_requested.connect(self.add_to_outputs)
+            for signal in (self.options.widgets["tier"].valueChanged,
+                           self.options.widgets["mam"].toggled,
+                           self.options.alternates.itemChanged):
+                signal.connect(self.codex.options_changed)
+        self.codex.open(key, origin)
+
+    def add_to_outputs(self, item: str):
+        """Junta o produto (uma só vez) e deixa o foco na quantidade."""
+        if item not in self.data.producible_items() or not self.outputs.isEnabled():
+            return
+        self.mode.setCurrentIndex(self.mode.findData("products"))   # nada se apaga
+        self.config_tabs.setCurrentWidget(self.outputs)
+        found = next((i for i, t in enumerate(self.outputs.targets) if t.item == item), None)
+        if found is None:
+            self.outputs.targets.append(Target(item))
+            self.outputs.refresh()
+            found = len(self.outputs.targets) - 1
+        if self.codex:
+            self.codex.origin = None     # fechar o Codex já não rouba o foco
+        self.activateWindow()
+        QApplication.setActiveWindow(self)
+        self.outputs.rates[found].setFocus(Qt.TabFocusReason)
 
     def current_project(self) -> Project:
         self.project.name = self.name.text().strip() or tr("Sem nome")

@@ -7,7 +7,7 @@ from .core.recipes import unlocked
 CATEGORIES = ("parts", "equipment", "buildings", "vehicles")
 EQUIPMENT = ("FGEquipmentDescriptor", "FGConsumableDescriptor")
 BUILDING_CLASS = "FGBuildingDescriptor"
-CRAFTERS = {"BP_WorkBenchComponent_C": "Craft Bench", "BP_WorkshopComponent_C": "Equipment Workshop",
+CRAFTERS = {"BP_WorkBenchComponent_C": "Crafting Bench", "BP_WorkshopComponent_C": "Equipment Workshop",
             "BP_BuildGun_C": "Build Gun", "FGBuildGun": "Build Gun"}
 
 

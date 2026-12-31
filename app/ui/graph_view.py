@@ -132,6 +132,7 @@ class GraphView(Canvas):
             frames[1].setToolTip(tip)
             frames[1].setData(0, "uneven")
         image = draw.icon(self.scene(), pixmap(self.data, link.item, 18), x + 11, y + h / 2)
+        self.hover.codex["link", index] = link.item
         self.hover.line(index, *lines)
         self.hover.add("link", index, *ports, *frames, image, *words)
         self.hover.route(index, shape, colour)
@@ -150,6 +151,9 @@ class GraphView(Canvas):
         shape = draw.box(scene, x, y, w, h, border)
         shape.setToolTip(tip)
         self.hover.card(card.id, (x, y, w, h))
+        self.hover.codex["card", card.id] = (
+            junction_icon(card.kind, self.degree[card.id], card.title == "Smart")
+            if card.kind in JUNCTIONS else card.icon)
         self.hover.add("card", card.id, shape)
         if card.kind in JUNCTIONS:
             count = self.degree[card.id]
