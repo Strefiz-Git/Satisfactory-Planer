@@ -1,6 +1,6 @@
 ﻿# Melhorias UI (plano por fases)
 
-> Estado: **Fase 4 entregue** (31/12/2026), aguarda aprovação. Passo 0 e Fases 1 a 3 aprovados.
+> Estado: **Fase 5 — layout aprovado, por implementar** (31/12/2026). Passo 0 e Fases 1 a 4 aprovados/entregues.
 > Regras: seguir [AGENTS.md](../../AGENTS.md). Uma fase de cada vez, só com aprovação. Sem commit nem push: cada fase é entregue num `.zip` (ficheiros novos/alterados, `CHANGELOG-FASE-X.md` e capturas em `_capturas/` quando houver mudanças visuais). Testes a passar. Tudo novo em PT/EN/ES. Não alterar `data/` nem `images/`. Não inventar dados. Testar a 1280×680 e 1400×900, temas claro/escuro/personalizado.
 
 ## Contexto confirmado (código atual)
@@ -124,8 +124,8 @@ A1–A11 corrigidos. Fica por fazer:
 **Dados (31/12/2026):** 1077 entradas em `data/items` (inclui descritores de edifícios) e 545 em `data/buildings`. Nos itens, `category` está vazio em todos, `site_category` existe em 520 e `description` em 715.
 **Por decidir no esboço:** como formar as categorias, dado que os campos de categoria estão incompletos.
 
-### Esbo?o aprovado (refer?ncia, 31/12/2026)
-Layout alvo (janela n?o modal, cabe em 1280?680):
+### Esboço aprovado (referência, 31/12/2026)
+Layout alvo (janela não modal, cabe em 1280×680):
 ```text
 ┌ Codex ───────────────────────────────────────────────────────────────────┐
 │ [←] [→]  [Procurar…                  ]       [ ] Só desbloqueadas        │
@@ -151,17 +151,18 @@ Hover num ingrediente: nome, descrição e receita principal. Clique: abre o ite
 Edifício: energia, tamanho, custo de construção, [Variante ▾]
 ```
 
-Decis?es do juiz (aprovadas):
-- 4 categorias por campo real: Pe?as (restantes n?o-edif?cio, inclui 2 `Virtual`), Equipamento (`FGEquipmentDescriptor`+`FGConsumableDescriptor`+`FGAmmoType*`, sec??o "Muni??es"), Ve?culos (`FGVehicleDescriptor`), Edif?cios (`data/buildings` agrupados por `name`, com seletor de variante). Sem "Outros" salvo dado real fora disto.
-- "Adicionar aos Outputs" s? para itens que o planeador aceita (produc?veis) e foca se j? existir. A partir de Energia muda para Produtos sem apagar nada.
-- Codex usa Options do projeto/modo Produtos. Geradores n?o entram em "Usado em" de combust?veis (sem cruzar `energy_data.json`).
-- Bloqueados: leg?veis, esbatidos, cadeado; estado neutro quando n?o h? info (vis?vel mesmo com "s? desbloqueadas"). N?o adivinhar.
-- `data_loader`: pode expor receitas manuais/build para o Codex, mas n?o mudar comportamento existente (`self.recipes`/`build_recipes` intactos).
+Decisões do juiz (aprovadas):
+- 4 categorias por campo real: Peças (restantes não-edifício, inclui 2 `Virtual`), Equipamento (`FGEquipmentDescriptor`+`FGConsumableDescriptor`+`FGAmmoType*`, secção "Munições"), Veículos (`FGVehicleDescriptor`), Edifícios (`data/buildings` agrupados por `name`, com seletor de variante). Sem "Outros" salvo dado real fora disto.
+- "Adicionar aos Outputs" só para itens que o planeador aceita (producíveis) e foca se já existir. A partir de Energia muda para Produtos sem apagar nada.
+- Codex usa Options do projeto/modo Produtos. Geradores não entram em "Usado em" de combustíveis (sem cruzar `energy_data.json`).
+- Bloqueados: legíveis, esbatidos, cadeado; estado neutro quando não há info (visível mesmo com "só desbloqueadas"). Não adivinhar.
+- `data_loader`: pode expor receitas manuais/build para o Codex, mas não mudar comportamento existente (`self.recipes`/`build_recipes` intactos).
 - `Ctrl+K` abre Codex; F1 lista. Sem commit/push; sem tocar em `data/`/`images/`.
 
 ## Achados extra (registar no ROADMAP)
 
 - [x] BUGS dist: PT, EN e ES copiados por `app/build.py` (Fase 1).
 - [x] Mojibake em README/README dist: não se confirma ao ler como UTF-8 (31/12/2026). Nada alterado.
-- [ ] Sem view Codex e sem atalhos/acessibilidade explícita (Fases 4/5).
+- [x] Atalhos e acessibilidade explícita (Fase 4).
+- [ ] Sem view Codex (Fase 5).
 - [ ] `tests/imagens/` é a pasta de imagens para agentes (confirmado); manter regra de não escrever em `images/`.

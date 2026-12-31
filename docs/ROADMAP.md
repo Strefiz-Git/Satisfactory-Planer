@@ -70,9 +70,9 @@ Revisto a 31/12/2026. Esta secção substitui o adiamento dos atalhos; o resto d
 Plano detalhado: `docs/planeamento/melhorias_ui.md` (checklist por fases, ficheiros, riscos, dúvidas).
 - [x] Fase 1: BUGS em 3 línguas (PT/EN/ES) + cópia para dist.
 - [x] Fase 2: Options em grupos; largura×comprimento numa linha; comprimento "Automática".
-- [ ] Fase 3: painéis "i" (não modal) em Options/Outputs/Inputs/Energia. Entregue, aguarda aprovação.
-- [ ] Fase 4: auditoria/correções de acessibilidade + atalhos.
-- [ ] Fase 5: Codex (layout por aprovar antes de implementar).
+- [x] Fase 3: painéis "i" (não modal) em Options/Outputs/Inputs/Energia. Entregue, aguarda aprovação.
+- [x] Fase 4: auditoria/correções de acessibilidade + atalhos. Entregue, aguarda aprovação.
+- [ ] Fase 5: Codex (layout aprovado em `docs/planeamento/melhorias_ui.md`).
 
 ## Mergers e zona Iron Ingot (diagnóstico de 30/12/2026)
 
