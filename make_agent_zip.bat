@@ -1,4 +1,4 @@
-@echo off
+﻿@echo off
 rem Cria Satisfactory-Planer.zip para enviar ao agente, sem pastas grandes nem caches.
 setlocal
 cd /d "%~dp0"
@@ -8,7 +8,7 @@ if exist "%ZIP%" del /f /q "%ZIP%"
 powershell -NoProfile -ExecutionPolicy Bypass -Command ^
   "$root = (Get-Location).Path;" ^
   "$zip = Join-Path $root '%ZIP%';" ^
-  "$skipDirs = @('.git', 'dist', 'images', 'build', '.pytest_cache', '__pycache__', '.cache');" ^
+  "$skipDirs = @('.git', 'dist', 'images', 'build', '.pytest_cache', '__pycache__', '.cache', 'node_modules');" ^
   "$skipFiles = @('%ZIP%', 't tests');" ^
   "$ErrorActionPreference = 'Stop';" ^
   "Add-Type -AssemblyName System.IO.Compression;" ^
@@ -29,3 +29,4 @@ powershell -NoProfile -ExecutionPolicy Bypass -Command ^
 if errorlevel 1 exit /b 1
 echo Zip criado: %~dp0%ZIP%
 endlocal
+

@@ -1,8 +1,10 @@
-# Ficheiros gerados / locais (nao versionar)
+﻿# Ficheiros gerados / locais (nao versionar)
 images/
 en-US.json
 scripts/.cache/
 __pycache__/
 *.pyc
+/build/
 /dist/SatisfactoryPlaner
 Satisfactory-Planer.zip
+node_modules/
