@@ -4,7 +4,6 @@
 português (`.pt`), de que dependem os ids antigos da checklist. Os nomes vindos
 dos dados do jogo não passam por aqui.
 """
-from .locales import help as help_texts
 from .locales import messages, ui
 
 DEFAULT = "pt"
@@ -51,7 +50,3 @@ def tr(template: str, **values) -> Text:
         return Text(found, template)
     return Text(found.format(**values),
                 template.format(**{k: source(v) for k, v in values.items()}))
-
-
-def help_text(name: str, portuguese: str) -> str:
-    return help_texts.T.get(current, {}).get(name, portuguese)

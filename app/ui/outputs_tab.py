@@ -6,6 +6,7 @@ from ..settings import Target
 from ..validation import rate_problem
 from .icons import pixmap
 from .item_picker import ItemPicker
+from .option_help import with_info
 from .widgets import append, card, checked, clear, label, scroll
 
 
@@ -19,8 +20,14 @@ class OutputsTab(QWidget):
         area, self.cards = scroll()
         self.hint = label("", "muted")
         layout = QVBoxLayout(self)
-        for widget in (self.inverse, self.hint, area, add):
-            layout.addWidget(widget)
+        layout.addWidget(with_info("output_inverse", tr("Modo inverso"), self.inverse))
+        layout.addWidget(self.hint)
+        fields = QHBoxLayout()                  # um «i» por campo, não um em cada cartão
+        fields.addWidget(with_info("output_product", tr("Produto")), 1)
+        fields.addWidget(with_info("output_rate", tr("Quantidade por minuto")), 1)
+        layout.addLayout(fields)
+        layout.addWidget(area)
+        layout.addWidget(add)
         self.inverse.toggled.connect(self._update_hint)
         self._update_hint()
 
@@ -52,6 +59,7 @@ class OutputsTab(QWidget):
             image.setPixmap(pixmap(self.data, target.item, 48))
             rate = checked(QLineEdit(target.rate), rate_problem)
             rate.setMaximumWidth(80)
+            rate.setAccessibleName(tr("Quantidade por minuto"))
             rate.textChanged.connect(lambda text, t=target: setattr(t, "rate", text))
             remove = QPushButton(tr("Remover"))
             remove.clicked.connect(lambda _=False, t=target: self._remove(t))

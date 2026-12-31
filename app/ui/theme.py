@@ -131,7 +131,16 @@ QLabel#warning {{ color: {PARTIAL}; }}
 QGroupBox {{ border: 1px solid {BORDER}; border-radius: 4px; margin-top: 18px; padding-top: 6px; }}
 QGroupBox::title {{ subcontrol-origin: margin; subcontrol-position: top left; left: 4px;
     padding: 0 4px; font-weight: 600; }}
-QToolButton[info="true"] {{ border: 1px solid {MUTED}; border-radius: 9px; padding: 0;
+QToolButton[info="true"] {{ border: 1px solid {MUTED}; border-radius: 10px; padding: 0;
     font-weight: bold; }}
 QToolButton[info="true"]:hover {{ border-color: {ACCENT}; color: {ACCENT}; }}
+QToolButton[info="true"]:focus {{ border: 2px solid {ACCENT}; }}
+QFrame#help {{ background: {CARD}; border: 1px solid {ACCENT}; border-radius: 6px; }}
+QFrame#help QWidget {{ background: {CARD}; }}
+QFrame#help QScrollArea {{ border: 1px solid transparent; }}
+QFrame#help QScrollArea:focus {{ border: 1px solid {ACCENT}; }}
+QFrame#help QToolButton {{ border: 2px solid {BORDER}; border-radius: 3px; padding: 0 6px; }}
+QFrame#help QToolButton:focus {{ border-color: {ACCENT}; }}
+QFrame#help QFrame#choice {{ border: 1px solid {BORDER}; border-radius: 4px; }}
+QFrame#help QLabel[bold="true"] {{ font-weight: 600; }}
 """

@@ -68,7 +68,6 @@ def test_todo_o_texto_do_codigo_esta_na_tabela():
 def test_textos_vindos_de_constantes():
     from app import custom_themes
     from app.ui import options_tab, theme
-    from app.ui.option_help import HELP
 
     keys = [t for t, _, _ in options_tab.SPINS.values()] + list(options_tab.ZERO.values())
     keys += list(options_tab.CHECKS.values()) + list(options_tab.TEXTS.values())
@@ -79,7 +78,9 @@ def test_textos_vindos_de_constantes():
     keys += [getattr(progress, name) for name in dir(progress) if name.isupper()]
     assert not [k for k in keys if k not in TABLE]
     for code in ("en-US", "es"):
-        assert set(help_texts.T[code]) == set(HELP)
+        assert set(help_texts.T[code]) == set(help_texts.T["pt"])
+        assert {k: len(v) for k, v in help_texts.COMPARE[code].items()} == {
+            k: len(v) for k, v in help_texts.COMPARE["pt"].items()}
 
 
 def test_escolha_persistida_na_config(tmp_path, monkeypatch):

@@ -8,7 +8,7 @@ from .. import rules
 from ..i18n import tr
 from ..settings import Options, depth_value
 from ..validation import multiplier_problem
-from .option_help import with_info
+from .option_help import belts, pipes, with_info
 from .locked import beside, watch
 from .widgets import DepthSpin, checked, combo, wheel_needs_focus
 
@@ -97,7 +97,8 @@ class OptionsTab(QWidget):
             form.addRow(with_info(name, tr(CHECKS[name]), field))
             return
         title = SPINS[name][0] if name in SPINS else COMBOS[name][0] if name in COMBOS else TEXTS[name]
-        form.addRow(with_info(name, tr(title)), field)
+        compare = {"belt": belts, "pipe": pipes}.get(name)
+        form.addRow(with_info(name, tr(title), compare=compare), field)
 
     def _recipes(self) -> QGroupBox:
         box = QGroupBox(tr("Receitas alternativas"))

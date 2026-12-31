@@ -27,6 +27,9 @@ python -m app
 
 ## Como usar
 
+Cada campo tem um botão **i** com a explicação. Abre com clique, Espaço ou Enter e fecha
+com Esc ou clique fora.
+
 1. **Outputs**: escolhe os produtos e a taxa (/min). No modo inverso os valores
    são proporções a partir dos nodes de recursos.
 2. **Inputs**: acrescenta nodes (recurso, pureza, miner, clock). Sem nodes, a

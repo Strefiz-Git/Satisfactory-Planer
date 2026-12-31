@@ -6,6 +6,7 @@ from ..i18n import tr
 from ..settings import Node
 from ..validation import clock_problem
 from .icons import pixmap
+from .option_help import miners, purities, with_info
 from .widgets import append, card, checked, clear, combo, label, scroll
 
 
@@ -18,6 +19,14 @@ class InputsTab(QWidget):
         add.clicked.connect(self._add)
         layout = QVBoxLayout(self)
         layout.addWidget(label(tr("Sem nodes, o plano usa entradas genéricas de recursos."), "muted"))
+        fields = QGridLayout()                  # um «i» por campo, não um em cada node
+        for index, (name, title, compare) in enumerate((
+                ("input_resource", tr("Recurso"), None),
+                ("input_purity", tr("Pureza"), purities),
+                ("input_miner", tr("Miner"), lambda: miners(self.data)),
+                ("input_clock", tr("Clock"), None))):
+            fields.addWidget(with_info(name, title, compare=compare), index // 2, index % 2)
+        layout.addLayout(fields)
         layout.addWidget(area)
         layout.addWidget(add)
 
@@ -53,6 +62,9 @@ class InputsTab(QWidget):
                     lambda _, w=box_widget, n=node, f=field: setattr(n, f, w.currentData()))
             resource.currentIndexChanged.connect(lambda _: self.refresh())
             clock.textChanged.connect(lambda text, n=node: setattr(n, "clock", text))
+            for field, title in ((resource, tr("Recurso")), (purity, tr("Pureza")),
+                                 (miner, tr("Miner")), (clock, tr("Clock"))):
+                field.setAccessibleName(title)
             remove = QPushButton(tr("Remover"))
             remove.clicked.connect(lambda _=False, i=index: self._remove(i))
             miner.setVisible(node.resource not in rules.FLUID_EXTRACTORS)

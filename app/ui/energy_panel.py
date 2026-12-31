@@ -8,6 +8,7 @@ from ..i18n import tr
 from .energy_results import EnergyResults
 from .energy_summary import EnergySummary
 from .graph_view import prepare
+from .option_help import belts, fuels, generators, geysers, pipes, with_info
 from .render_actions import PROGRESSIVE_FROM
 from .worker import Worker
 
@@ -51,13 +52,19 @@ class EnergyPanel(QWidget):
         self.summary = EnergySummary(data)
 
         self.form = form = QFormLayout()
-        for title, widget in ((tr("Gerador"), self.generator), (tr("Combustível"), self.fuel),
-                              (tr("Quantidade"), self.count), (tr("Clock"), self.clock),
-                              (tr("Pureza do géiser"), self.purity),
-                              (tr("Augmenters sem combustível"), self.unfueled),
-                              (tr("Augmenters com combustível"), self.fueled),
-                              (tr("Belt"), self.belt), (tr("Pipe"), self.pipe)):
-            form.addRow(title, widget)
+        for name, title, widget, compare in (
+                ("generator", tr("Gerador"), self.generator, lambda: generators(self.data)),
+                ("fuel", tr("Combustível"), self.fuel,
+                 lambda: fuels(self.data, self.generator.currentData())),
+                ("count", tr("Quantidade"), self.count, None),
+                ("clock", tr("Clock"), self.clock, None),
+                ("purity", tr("Pureza do géiser"), self.purity, geysers),
+                ("unfueled", tr("Augmenters sem combustível"), self.unfueled, None),
+                ("fueled", tr("Augmenters com combustível"), self.fueled, None),
+                ("belt", tr("Belt"), self.belt, belts),
+                ("pipe", tr("Pipe"), self.pipe, pipes)):
+            widget.setAccessibleName(title)
+            form.addRow(with_info(f"energy_{name}", title, compare=compare), widget)
         side = QWidget()
         side.setFixedWidth(430)          # a mesma largura do painel de Produtos
         left = QVBoxLayout(side)

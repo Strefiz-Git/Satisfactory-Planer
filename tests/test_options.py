@@ -9,14 +9,15 @@ app = QApplication.instance() or QApplication([])
 
 
 def test_cada_campo_tem_explicacao(real_data):
-    from app.ui.option_help import HELP
+    from app.locales import help as texts
     from app.ui.options_tab import OptionsTab
 
     tab = OptionsTab(real_data)
     names = {b.objectName()[5:] for b in tab.findChildren(QToolButton)
              if b.objectName().startswith("info_")}
     fields = set(tab.widgets) - {"max_width", "max_depth"} | {"floor_size"}   # uma linha, um «i»
-    assert names == set(HELP) == fields | {"alternates", "import"}
+    assert names == fields | {"alternates", "import"}
+    assert names <= set(texts.T["pt"])
 
 
 @pytest.mark.parametrize("field", ["cost_multiplier", "energy_multiplier"])

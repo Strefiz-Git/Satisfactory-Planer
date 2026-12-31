@@ -1,6 +1,6 @@
 ﻿# Melhorias UI (plano por fases)
 
-> Estado: **Fase 2 entregue** (31/12/2026), aguarda aprovação. Passo 0 e Fase 1 aprovados.
+> Estado: **Fase 3 entregue** (31/12/2026), aguarda aprovação. Passo 0 e Fases 1 e 2 aprovados.
 > Regras: seguir [AGENTS.md](../../AGENTS.md). Uma fase de cada vez, só com aprovação. Sem commit nem push: cada fase é entregue num `.zip` (ficheiros novos/alterados, `CHANGELOG-FASE-X.md` e capturas em `_capturas/` quando houver mudanças visuais). Testes a passar. Tudo novo em PT/EN/ES. Não alterar `data/` nem `images/`. Não inventar dados. Testar a 1280×680 e 1400×900, temas claro/escuro/personalizado.
 
 ## Contexto confirmado (código atual)
@@ -63,11 +63,11 @@ Confirmado na aprovação do plano:
 **Ficheiros afetados (previstos):** `app/ui/options_tab.py`, `app/ui/widgets.py` (se precisar helper de grupo), `app/layout/fit.py`, `app/layout/plant.py`, `app/settings.py` (defaults/semântica), `app/projects.py`/`app/validation.py` (compat/validação), `app/locales/ui.py` (+ help se labels mudarem), testes de layout/plant (`tests/test_layout_*.py`, `tests/test_fit.py`/existentes).
 **Riscos:** um projeto aberto numa versão anterior da app não entende `max_depth=0`; mudar semântica de `max_depth` pode quebrar projetos/plantas existentes; "Automática" no comprimento exige definir comportamento determinístico (quadrado aproximado) sem alterar rede/checklist; performance em redes grandes (fit já limita candidatos).
 ## Fase 3 — Informação (botões "i")
-- [ ] Trocar modal (`QMessageBox`) por painel não modal junto ao botão; abre por clique ou teclado, fecha com Esc ou clique fora e devolve o foco ao «i».
-- [ ] No diálogo «Predefinições», Esc fecha primeiro o painel e só depois o diálogo.
-- [ ] Estrutura do painel: título, o que faz, quando usar, valor por omissão e exemplo curto. Nas escolhas (ex.: Manifold/Balancer), comparação lado a lado.
-- [ ] Acrescentar "i" a todos os campos do modo Energia e aos separadores Outputs e Inputs.
-- [ ] Conteúdo novo em PT/EN/ES (`locales/help.py` ou estrutura nova).
+- [x] Trocar modal (`QMessageBox`) por painel não modal junto ao botão; abre por clique ou teclado, fecha com Esc ou clique fora e devolve o foco ao «i».
+- [x] No diálogo «Predefinições», Esc fecha primeiro o painel e só depois o diálogo.
+- [x] Estrutura do painel: título, o que faz, quando usar, valor por omissão e exemplo curto. Nas escolhas (ex.: Manifold/Balancer), comparação lado a lado.
+- [x] Acrescentar "i" a todos os campos do modo Energia e aos separadores Outputs e Inputs.
+- [x] Conteúdo em PT/EN/ES em `locales/help.py`; testes em `tests/test_help_panel.py`.
 
 **Ficheiros afetados (previstos):** `app/ui/option_help.py`, `app/ui/widgets.py`/novo widget de popover, `app/ui/options_tab.py`, `app/ui/energy_panel.py`, `app/ui/outputs_tab.py`, `app/ui/inputs_tab.py`, `app/ui/theme.py` (estilo foco/painel), `app/locales/help.py`, `app/locales/ui.py` (títulos/labels novos).
 **Riscos:** acessibilidade/foco do popover; fechar ao clicar fora sem interferir com interações; conteúdo pode ficar longo demais.
