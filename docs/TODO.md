@@ -16,6 +16,7 @@ Lista completa e prioridades em `ROADMAP.md`.
 
 - [x] (não prioritário) Permitir limitar também a área do andar (largura × comprimento / footprint) para tentar um layout mais compacto. Se, mesmo encolhendo ao máximo possível, a lógica não couber nessa área, a app deve avisar o utilizador com erro claro e sugerir/tentar aumentar até caber (comportamento final a ajustar conforme interpretação/UX pretendida).
 - [x] Quando dois cabos/belts (ou pipes) da mesma cor passam um pelo outro ou se tocam num ponto, acrescentar um indicador visual para os distinguir nesse ponto (ex.: jump/bridge num dos cabos). Ajustar a solução conforme o tipo de situação; o utilizador vai enviar foto de referência.
+- [ ] Adicionar modo de para a direita ao andar, não só para baixo.
 
 ## Temas e idiomas (futuro, não prioritário)
 
