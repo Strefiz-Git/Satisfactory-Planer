@@ -135,6 +135,13 @@ class CodexIndex:
         for key, item in self.data.items.items():
             if item.get("building") in self.data.buildings:
                 self.entry_of.setdefault(key, self.entry_of[item["building"]])
+        for key in _EXTRA_BUILDINGS:
+            if key not in self.data.items:
+                continue
+            self.entries[key] = Entry(key, self.data.item_name(key), "buildings", variants=(key,))
+            self.entry_of[key] = key
+            self.entry_of.setdefault(key.replace("Desc_", "Build_", 1), key)
+        self.hidden = frozenset(_HIDDEN_BUILDINGS & set(self.entries))
 
     def _building_of(self, product: str):
         building = self.data.items.get(product, {}).get("building")
@@ -147,6 +154,7 @@ class CodexIndex:
         self._descriptors = {k.replace("Build_", "Desc_", 1): k for k in self.data.buildings}
         self._descriptors.update({b["descriptor"]: k for k, b in self.data.buildings.items()
                                   if b.get("descriptor")})
+        self._descriptors.update({k: k for k in _EXTRA_BUILDINGS})
         for key, raw in self.data.raw_recipes.items():
             products = raw.get("products") or []
             if not products:
