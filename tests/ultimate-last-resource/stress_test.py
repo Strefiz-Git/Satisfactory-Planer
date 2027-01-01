@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Teste de stress do planeador (sem GUI/Qt).
+"""Teste de stress do cálculo completo da app (sem abrir janelas).
 
 Uso (na raiz do repo, com o script em tests/ultimate-last-resource/):
     python tests/ultimate-last-resource/stress_test.py --list        # só lista os casos, não calcula
@@ -15,6 +15,13 @@ results/<AAAA-MM-DD_HH-MM-SS>/ ao lado deste script; --out muda-a:
     casos.jsonl    uma linha por caso, gravada logo (sobrevive a interrupções)
     relatorio.json ambiente, heurísticas, casos, métricas e totais
     relatorio.md   resumo legível
+
+Fases medidas por caso, as mesmas do botão Calcular (nos modos Produtos e Energia):
+    plan             planner.plan ou energy_plan.plan: máquinas, rede e caudais
+    checklist_build  checklist.build: planta, andares e checklist
+    graph_prepare    graph_view.prepare: disposição do grafo, setas e saltos
+O tempo do caso é a soma das três. O desenho dos itens Qt na janela não é medido.
+Precisa de PySide6 (prepare está num módulo que o importa).
 
 Heurísticas (receitas standard, sem alternativas; tier 9, belt Mk6, pipe Mk2):
   Profundidade: recurso = 0; item = 1 + máximo dos ingredientes, pela receita que dá a
@@ -65,6 +72,7 @@ from app.data_loader import GameData  # noqa: E402
 from app.network.model import JUNCTIONS  # noqa: E402
 from app.settings import Options, Project, Target  # noqa: E402
 
+PHASES = ("plan", "checklist_build", "graph_prepare")
 CATEGORIES = ("simples", "energia", "mistos", "semelhantes", "complicados", "maximo")
 SIMPLE_MAX_DEPTH = 2
 
@@ -296,14 +304,6 @@ def megabytes(value):
 
 # ---------------------------------------------------------------- processo de cálculo
 
-def compute(data, case):
-    if case["kind"] == "energy":
-        return energy_plan.plan(data, energy_plan.Request(**case["request"]),
-                                Options(**case["options"]))
-    targets = [Target(item, str(rate)) for item, rate in case["targets"]]
-    return planner.plan(data, Project(targets=targets))
-
-
 def plan_size(result) -> dict:
     net = result.network
     return {
@@ -316,6 +316,46 @@ def plan_size(result) -> dict:
     }
 
 
+def compute(data, case, record, send):
+    """Corre as três fases como a app. Envia cada uma ao acabar, para um timeout não as perder."""
+    from app import checklist                      # já carregados pelo worker
+    from app.ui import graph_view
+
+    def timed(name, work):
+        record["failed_phase"] = name
+        send({"phase": name})
+        wall, cpu = time.perf_counter(), time.process_time()
+        try:
+            return work()
+        finally:
+            record["phases"][name] = time.perf_counter() - wall
+            record["cpu_seconds"] += time.process_time() - cpu
+
+    def done(metrics):
+        record.update(metrics)
+        send({"partial": {"phases": dict(record["phases"]), **metrics}})
+
+    if case["kind"] == "energy":
+        options = Options(**case["options"])
+        plan = timed("plan", lambda: energy_plan.plan(
+            data, energy_plan.Request(**case["request"]), options))
+    else:
+        project = Project(targets=[Target(item, str(rate)) for item, rate in case["targets"]])
+        options = project.options
+        plan = timed("plan", lambda: planner.plan(data, project))
+    done(plan_size(plan))
+
+    found = timed("checklist_build", lambda: checklist.build(data, plan, options))
+    done({"floors": len(found.plant.floors),
+          "foundations": sum(w * d for w, d in found.plant.floors),
+          "belt_runs": len(found.plant.belts), "steps": len(found.steps)})
+
+    graph = timed("graph_prepare", lambda: graph_view.prepare(data, plan))[0]
+    done({"graph_cards": len(graph.cards), "graph_links": len(graph.links),
+          "graph_forced_simple": graph_view.too_big(plan)})
+    del record["failed_phase"]
+
+
 def describe(error) -> dict:
     return {"status": "error", "error": f"{type(error).__name__}: {error}"[:2000],
             "traceback": traceback.format_exc()[-4000:]}
@@ -324,7 +364,13 @@ def describe(error) -> dict:
 def worker(pipe):
     """Processo separado: permite matar um caso que não acaba sem perder os outros."""
     try:
-        data = GameData()
+        try:                          # importar aqui: não conta para o tempo dos casos
+            from app import checklist  # noqa: F401
+            from app.ui import graph_view  # noqa: F401
+            data = GameData()
+        except Exception as error:
+            pipe.send({"ready": False, "error": f"{type(error).__name__}: {error}"})
+            return
         read, source = rss_reader()
         pipe.send({"ready": True, "rss_source": source})
         while True:
@@ -333,28 +379,28 @@ def worker(pipe):
                 return
             case, trace = message
             gc.collect()
-            record = {"status": "ok"}
+            record = {"status": "ok", "phases": {}, "cpu_seconds": 0.0}
+            last = [None]
+
+            def announce(phase, _):   # a app repete a fase em ciclos: só envia quando muda
+                if phase != last[0]:
+                    last[0] = phase
+                    pipe.send({"phase": phase})
             if trace:
                 tracemalloc.start()
             with PeakRss(read) as memory:
-                wall, cpu = time.perf_counter(), time.process_time()
-                result = None
                 try:
-                    # a app anuncia cada fase (resolver, rede, caudais): segue para o terminal
-                    with progress.listener(lambda phase, _: pipe.send({"phase": phase})):
-                        result = compute(data, case)
+                    # a app anuncia o que está a fazer: segue para o terminal
+                    with progress.listener(announce):
+                        compute(data, case, record, pipe.send)
                 except Exception as error:  # MemoryError incluído
-                    record = describe(error)
-                record["seconds"] = time.perf_counter() - wall
-                record["cpu_seconds"] = time.process_time() - cpu
+                    record.update(describe(error))
+            record["seconds"] = sum(record["phases"].values())
             if trace:
                 record["heap_peak_mb"] = megabytes(tracemalloc.get_traced_memory()[1])
                 tracemalloc.stop()
             record["rss_before_mb"] = megabytes(memory.before)
             record["rss_peak_mb"] = megabytes(memory.peak)
-            if result is not None:
-                record.update(plan_size(result))
-                result = None
             pipe.send(record)
     except (EOFError, KeyboardInterrupt):
         pass
@@ -372,14 +418,19 @@ class Runner:
         try:
             if not self.pipe.poll(120):
                 raise RuntimeError("O processo de cálculo não arrancou.")
-            self.rss_source = self.pipe.recv()["rss_source"]
+            ready = self.pipe.recv()
         except EOFError:
-            raise RuntimeError("O processo de cálculo falhou ao carregar data/.") from None
+            raise RuntimeError("O processo de cálculo morreu ao arrancar.") from None
+        if not ready["ready"]:
+            raise SystemExit(f"Não foi possível arrancar: {ready['error']}\n"
+                             "Instala as dependências: pip install -r app/requirements.txt")
+        self.rss_source = ready["rss_source"]
 
     def run(self, case, trace, tick=lambda phase: None) -> dict:
         if self.process is None or not self.process.is_alive():
             self.start()
         start = time.perf_counter()
+        partial, current = {}, "plan"
         try:
             self.pipe.send((case, trace))
             deadline = start + self.timeout if self.timeout else float("inf")
@@ -390,14 +441,20 @@ class Runner:
                     message = self.pipe.recv()
                     if "status" in message:
                         return message
+                    if "partial" in message:
+                        partial.update(message["partial"])
+                        continue
                     phase = message["phase"]
+                    if phase in PHASES:
+                        current = phase
                 if time.perf_counter() >= deadline:
                     break
                 tick(phase)
             failure = {"status": "timeout", "error": f"mais de {self.timeout} s"}
         except (EOFError, OSError):
             failure = {"status": "crash", "error": "o processo terminou (falta de memória?)"}
-        failure["seconds"] = time.perf_counter() - start
+        failure = {**partial, **failure, "failed_phase": current,
+                   "seconds": time.perf_counter() - start}
         self.stop(kill=True)
         return failure
 
@@ -476,6 +533,9 @@ def summarize(records) -> dict:
            for s in ("ok", "error", "timeout", "crash")},
         "seconds": round(sum(r.get("seconds", 0) for r in records), 3),
         "cpu_seconds": round(sum(r.get("cpu_seconds", 0) for r in records), 3),
+        "phase_seconds": {p: round(sum(r.get("phases", {}).get(p, 0) for r in records), 3)
+                          for p in PHASES},
+        "max_floors": top("floors"), "max_steps": top("steps"),
         "rss_peak_mb": top("rss_peak_mb"), "heap_peak_mb": top("heap_peak_mb"),
         "max_nodes": top("nodes"), "max_edges": top("edges"), "max_machines": top("machines"),
         "slowest": slowest and {"name": slowest["name"],
@@ -510,35 +570,40 @@ def markdown(report) -> str:
              f"{', '.join(report['heuristics']['sem_cadeia_excluidos']) or 'nenhum'}.", "",
              "## Totais", "",
              "Timeouts e crashes contam o tempo gasto até o processo ser morto.", "",
-             "| categoria | casos | ok | erro | timeout | crash | tempo s | CPU s | RSS pico MB "
-             "| heap pico MB | mais lento |",
-             "|---|---|---|---|---|---|---|---|---|---|---|"]
+             "| categoria | casos | ok | erro | timeout | crash | plan s | checklist s | grafo s "
+             "| total s | CPU s | RSS pico MB | heap pico MB | mais lento |",
+             "|" + "---|" * 14]
     rows = list(report["categories"].items()) + [("TOTAL", report["total"])]
     for name, s in rows:
         slowest = s["slowest"]
         lines.append("| " + " | ".join([
             name, *(str(s[k]) for k in ("cases", "ok", "error", "timeout", "crash")),
+            *(cell(s["phase_seconds"][p], 2) for p in PHASES),
             cell(s["seconds"], 2), cell(s["cpu_seconds"], 2), cell(s["rss_peak_mb"]),
             cell(s["heap_peak_mb"]),
             cell(slowest and f"{slowest['name']} ({slowest['seconds']} s)")]) + " |")
     for category in report["categories"]:
         lines += ["", f"## {category}", "",
-                  "| caso | estado | tempo s | CPU s | RSS pico MB | heap MB | máquinas | nós "
-                  "| ligações | junções | avisos | simulado |",
-                  "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+                  "| caso | estado | plan s | checklist s | grafo s | total s | CPU s "
+                  "| RSS antes MB | RSS pico MB | heap MB | máquinas | nós | ligações | junções "
+                  "| avisos | MW consumo | simulado | andares | foundations | passos | cartões grafo |",
+                  "|" + "---|" * 21]
         for r in report["cases"]:
             if r["category"] != category:
                 continue
             lines.append("| " + " | ".join([
-                cell(r["name"]), r["status"], cell(r.get("seconds"), 3),
-                cell(r.get("cpu_seconds"), 3), cell(r.get("rss_peak_mb")),
-                cell(r.get("heap_peak_mb")), cell(r.get("machines")), cell(r.get("nodes")),
-                cell(r.get("edges")), cell(r.get("junctions")), cell(r.get("warnings")),
-                cell(r.get("simulated"))]) + " |")
+                cell(r["name"]), r["status"],
+                *(cell(r.get("phases", {}).get(p), 3) for p in PHASES),
+                *(cell(r.get(k), 3) for k in ("seconds", "cpu_seconds")),
+                *(cell(r.get(k)) for k in (
+                    "rss_before_mb", "rss_peak_mb", "heap_peak_mb", "machines", "nodes", "edges",
+                    "junctions", "warnings", "power_mw", "simulated", "floors", "foundations",
+                    "steps", "graph_cards"))]) + " |")
     failed = [r for r in report["cases"] if r["status"] != "ok"]
     if failed:
         lines += ["", "## Falhas", ""]
-        lines += [f"- [{r['category']}] {r['name']}: {cell(r.get('error'))[:300]}" for r in failed]
+        lines += [f"- [{r['category']}] {r['name']} (fase {r.get('failed_phase', '-')}): "
+                  f"{cell(r.get('error'))[:300]}" for r in failed]
     return "\n".join(lines) + "\n"
 
 
@@ -648,6 +713,11 @@ def main(argv=None) -> int:
                     log.write(json.dumps(record, ensure_ascii=False) + "\n")
                     log.flush()
                     detail = f"{record.get('seconds', 0):.2f}s"
+                    if record.get("phases"):
+                        detail += " (" + ", ".join(
+                            f"{label} {record['phases'][p]:.2f}"
+                            for p, label in zip(PHASES, ("plan", "planta", "grafo"))
+                            if p in record["phases"]) + ")"
                     if record.get("nodes") is not None:
                         detail += (f", {record['machines']} máq, {record['nodes']} nós, "
                                    f"{record['edges']} lig, {record['warnings']} avisos")
@@ -656,7 +726,8 @@ def main(argv=None) -> int:
                     if record.get("heap_peak_mb") is not None:
                         detail += f", heap {record['heap_peak_mb']} MB"
                     if record["status"] != "ok":
-                        detail += f" -> {cell(record.get('error'))[:150]}"
+                        detail += (f" -> na fase {record.get('failed_phase', '-')}: "
+                                   f"{cell(record.get('error'))[:150]}")
                     screen.line(f"[{clock(time.perf_counter() - started)}] {title} "
                                 f"{index}/{total} {record['status'].upper():<7} "
                                 f"{case['name']} | {detail}")
@@ -664,7 +735,9 @@ def main(argv=None) -> int:
                 screen.line(f"--- {category.upper()} acabou em "
                             f"{clock(time.perf_counter() - category_start)}: ok {s['ok']}, "
                             f"erro {s['error']}, timeout {s['timeout']}, crash {s['crash']}; "
-                            f"soma dos cálculos {s['seconds']} s; RSS pico {s['rss_peak_mb']} MB")
+                            f"soma dos cálculos {s['seconds']} s (plan {s['phase_seconds']['plan']}, "
+                            f"planta {s['phase_seconds']['checklist_build']}, grafo "
+                            f"{s['phase_seconds']['graph_prepare']}); RSS pico {s['rss_peak_mb']} MB")
                 save(folder, report, records, started)
     except KeyboardInterrupt:
         report["interrupted"] = True
