@@ -8,7 +8,7 @@ if exist "%ZIP%" del /f /q "%ZIP%"
 powershell -NoProfile -ExecutionPolicy Bypass -Command ^
   "$root = (Get-Location).Path;" ^
   "$zip = Join-Path $root '%ZIP%';" ^
-  "$skipDirs = @('.git', 'dist', 'images', 'build', '.pytest_cache', '__pycache__', '.cache', 'node_modules', 'projects', 'out');" ^
+  "$skipDirs = @('.git', 'dist', 'images', 'build', '.pytest_cache', '__pycache__', '.cache', 'node_modules', 'projects', 'out', '_capturas');" ^
   "$skipFiles = @('%ZIP%', 'en-US.json');" ^
   "$ErrorActionPreference = 'Stop';" ^
   "Add-Type -AssemblyName System.IO.Compression;" ^
