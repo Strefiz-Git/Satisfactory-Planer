@@ -180,6 +180,12 @@ class PlantFilter(QPushButton):
                        else tr("Escondido. Clica para mostrar."))
             row.set_state(shown, enabled, tip)
 
+    def show_item(self, item: str) -> None:
+        """Volta a mostrar um material; quem chama redesenha a Planta."""
+        self.off.discard("pipe" if self.view.data.is_fluid(item) else "belt")
+        self.items.discard(item)
+        self._label()
+
     def reset(self) -> None:
         self.off.clear()
         self.items.clear()

@@ -106,7 +106,10 @@ escolhe-se na barra.
    - Na **Checklist**: passos por andar, categoria e grupo (máquinas iguais;
      belts e pipes por material), com contagens e barra de progresso. Um grupo
      concluído recolhe-se e abre o seguinte. Um belt entre andares aparece no
-     andar de partida.
+     andar de partida. Marcar um grupo, categoria ou andar marca tudo o que está
+     dentro (acima de 10 passos há `Anular`). Há `Esconder concluídos`, pesquisa
+     por máquina, material ou número, `Ver na Planta` (ou Enter) e os `Materiais`
+     de construção.
    - Barra superior: `Novo`, `Abrir`, `Guardar` (JSON em `projects/`),
      `Exportar PNG` (planta se estiveres nesse separador; caso contrário grafo)
      e `Exportar texto` (plano + checklist).

@@ -29,6 +29,15 @@ class EnergyResults(QTabWidget):
         self.addTab(self._with_bar(self.graph, [self.direction, self.view]), tr("Grafo"))
         self.addTab(self._with_bar(self.plant, [self.floors, self.plant.filter]), tr("Planta"))
         self.addTab(self.steps, tr("Checklist"))
+        self.steps.show_in_plant.connect(self._locate)
+
+    def _locate(self, info):
+        if self.plan:
+            self.setCurrentIndex(2)
+            self.floors.blockSignals(True)
+            self.floors.setCurrentIndex(info.floor)
+            self.floors.blockSignals(False)
+            self.plant.locate(info)
 
     def _with_bar(self, view, controls):
         page, bar = QWidget(), QHBoxLayout()

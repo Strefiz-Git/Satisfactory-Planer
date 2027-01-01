@@ -205,6 +205,9 @@ QToolBar QToolButton {{ border: 1px solid transparent; border-radius: 4px; paddi
     min-height: {px(20)}px; min-width: {px(24)}px; }}
 QToolBar QToolButton:hover {{ border-color: {EDGE}; }}
 QToolBar QToolButton:focus {{ border-color: {FOCUS}; }}
+QTreeView::indicator:indeterminate {{ border: 1px solid {EDGE}; border-radius: 3px;
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 {BG}, stop:0.34 {BG},
+        stop:0.35 {ACCENT}, stop:0.65 {ACCENT}, stop:0.66 {BG}, stop:1 {BG}); }}
 QProgressBar#checklistProgress {{ background: {BG}; border: 1px solid {EDGE}; border-radius: 4px; }}
 QProgressBar#checklistProgress::chunk {{ background: {ACCENT}; border-radius: 3px; }}
 QLabel#warning {{ color: {PARTIAL}; }}

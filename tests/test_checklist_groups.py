@@ -6,6 +6,7 @@ from PySide6.QtWidgets import QApplication
 from app import checklist, energy_plan, export_text, planner
 from app.settings import Project, Target
 from app.ui.checklist_view import KEY, ChecklistView
+from app.ui.plant_view import PlantView
 
 
 @pytest.fixture(scope="module")
@@ -108,3 +109,48 @@ def test_modo_energia_tambem_agrupa(app, real_data):
     view = ChecklistView(real_data)
     view.show_steps(found, [])
     assert len(_items(view)) == len(found.steps)
+
+
+def test_marcar_uma_categoria_marca_tudo_e_anula(app, real_data, built):
+    _, _, found = built
+    checked = []
+    view = ChecklistView(real_data)
+    view.show_steps(found, checked)
+    belts = view.nodes[(0, "Belts e pipes")]
+    inside = view.keys[(0, "Belts e pipes")]
+    belts.setCheckState(0, Qt.Checked)
+    assert sorted(checked) == sorted(inside) and len(inside) > 10
+    assert view.nodes[(0,)].checkState(0) == Qt.PartiallyChecked
+    assert not view.undo_bar.isHidden()
+    view.undo()
+    assert checked == [] and view.nodes[(0,)].checkState(0) == Qt.Unchecked
+
+
+def test_esconder_e_pesquisar_nao_mudam_as_marcas(app, real_data, built):
+    _, _, found = built
+    first = found.steps[0][0]
+    checked = [first]
+    view = ChecklistView(real_data)
+    view.show_steps(found, checked)
+    view.hide_done.setChecked(True)
+    assert view.items[first].isHidden()
+    view.hide_done.setChecked(False)
+    view.search.setText("#21")
+    shown = [view.info[k].label for k, item in view.items.items() if not item.isHidden()]
+    assert shown and all("#21" in label for label in shown)
+    view.search.setText("")
+    assert not any(item.isHidden() for item in view.items.values())
+    assert checked == [first]
+
+
+def test_ver_na_planta_mostra_o_material_escondido(app, real_data, built):
+    _, plan, found = built
+    plant = PlantView(real_data)
+    plant.resize(600, 400)
+    plant.show_plant(plan, found.plant, 0)
+    info = next(i for i in found.info.values() if i.target[0] == "link" and i.floor == 1)
+    plant.filter.off.add("belt")
+    plant.filter.items.add(info.material)
+    plant.locate(info)
+    assert plant.floor == 1 and not plant.filter.hides(info.material)
+    assert plant.hover.target == info.target

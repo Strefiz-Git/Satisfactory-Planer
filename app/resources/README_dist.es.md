@@ -23,6 +23,8 @@ aplica al volver a abrir la app.
      arrastrar mueve y pasar el ratón resalta la cadena de un material.
    - **Plano**: una planta cada vez, sobre la cuadrícula de cimientos. «Filtrar» oculta cintas y tuberías, todas o por material.
    - **Lista de construcción**: pasos para construir por planta y por grupo, con el progreso.
+     Puedes marcar un grupo entero (y deshacer), buscar, ocultar los completados, ver un paso en
+     el plano (Enter) y consultar los materiales.
 
 Barra superior: **Nuevo**, **Abrir**, **Guardar**, **Exportar PNG** (el plano si estás en esa
 pestaña; si no, el grafo), **Exportar texto** y **Predeterminados**.

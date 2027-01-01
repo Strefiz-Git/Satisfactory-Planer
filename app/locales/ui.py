@@ -236,4 +236,11 @@ T = {
     "desce para o andar {n}": ("goes down to floor {n}", "baja a la planta {n}"),
     "{wide} × {deep} foundations ({total} no total)":
         ("{wide} × {deep} foundations ({total} in total)", "{wide} × {deep} cimientos ({total} en total)"),
+    "Pesquisar máquina, material ou número": ("Search machine, material or number", "Buscar máquina, material o número"),
+    "Ver na Planta": ("Show on floor plan", "Ver en el plano"),
+    "Esconder concluídos": ("Hide completed", "Ocultar completados"),
+    "Materiais": ("Materials", "Materiales"),
+    "Anular": ("Undo", "Deshacer"),
+    "{n} passos marcados": ("{n} steps ticked", "{n} pasos marcados"),
+    "{n} passos desmarcados": ("{n} steps unticked", "{n} pasos desmarcados"),
 }

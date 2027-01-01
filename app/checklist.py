@@ -7,7 +7,7 @@ from math import ceil
 from . import formatting, progress, rules, shards
 from .i18n import fmt, source, tr
 from .layout.plant import build_plant
-from .network.model import PIPE_JUNCTION
+from .network.model import JUNCTIONS, PIPE_JUNCTION
 from .step_ids import NodeIds, digest
 
 
@@ -24,6 +24,9 @@ class StepInfo:
     icon: str                  # classe do jogo
     group: tuple = None        # None: o passo fica direto na categoria
     title: str = ""            # nome do grupo, sem a contagem
+    target: tuple = None       # na Planta: ("card", peça), ("link", ligação) ou ("floor", andar)
+    material: str = ""         # o que o filtro da Planta pode esconder
+    words: str = ""            # nomes que a pesquisa também encontra
 
 
 @dataclass
@@ -96,13 +99,15 @@ def build(data, plan, options) -> Checklist:
             floor=floor + 1, wide=wide, deep=deep, total=wide * deep), (floor, wide, deep),
                    StepInfo(floor, tr("{wide} × {deep} foundations ({total} no total)",
                                       wide=wide, deep=deep, total=wide * deep), "",
-                            "Build_Foundation_8x1_01_C"))
+                            "Build_Foundation_8x1_01_C", target=("floor", floor)))
         _cost(data, result, "Build_Foundation_8x1_01_C", wide * deep)
     for key in sorted(number, key=number.get):
         node, piece = net.nodes[key], plant.pieces[key]
         at = tr("andar {floor}, x {x} m, y {y} m", floor=piece.floor + 1,
                 x=f"{piece.x:.0f}", y=f"{piece.y:.0f}")
         spot = f"x {piece.x:.0f} m, y {piece.y:.0f} m"
+        carried = data.item_name(node.item) if node.item else ""
+        hidden = node.item if node.kind in JUNCTIONS else ""
         if node.building:
             what = (data.recipes[node.recipe].name if node.recipe else
                     data.item_name(node.item) if node.item else
@@ -114,18 +119,21 @@ def build(data, plan, options) -> Checklist:
                        StepInfo(piece.floor, name(key), spot, node.building,
                                 (node.building, str(what), node.clock),
                                 f"{data.building_name(node.building)} · {what} · "
-                                f"{formatting.percent(node.clock)}"))
+                                f"{formatting.percent(node.clock)}", target=("card", key),
+                                words=f"{data.building_name(node.building)} {carried}"))
             _cost(data, result, node.building, 1)
         elif node.kind == PIPE_JUNCTION:  # o manifold só usa 3 ligações: junção em T
             result.add("Pipeline Junctions", fmt("{name} ({at})", name=name(key), at=at), ids[key],
-                       StepInfo(piece.floor, name(key), spot, "Build_PipelineJunction_T_C"))
+                       StepInfo(piece.floor, name(key), spot, "Build_PipelineJunction_T_C",
+                                target=("card", key), material=hidden, words=carried))
             _cost(data, result, "Build_PipelineJunction_T_C", 1)
         elif node.kind in ("splitter", "merger"):
             suffix = "Smart" if node.smart else ""
             result.add("Splitters e mergers", fmt("{name} {suffix} ({at})", name=name(key),
                                                  suffix=suffix, at=at), ids[key],
                        StepInfo(piece.floor, f"{name(key)} {suffix}".strip(), spot,
-                                f"Build_ConveyorAttachment{node.kind.title()}{suffix}_C"))
+                                f"Build_ConveyorAttachment{node.kind.title()}{suffix}_C",
+                                target=("card", key), material=hidden, words=carried))
             _cost(data, result, f"Build_ConveyorAttachment{node.kind.title()}{suffix}_C", 1)
     for index, belt in enumerate(plant.belts):
         progress.report(progress.CHECKLIST, index, len(plant.belts))
@@ -144,7 +152,8 @@ def build(data, plan, options) -> Checklist:
                              n=belt.floor + belt.lift + 1) + f" (x {x:.0f} m, y {y:.0f} m)")
         detail.insert(1 if belt.lift else 0, f"{tr(kind)} Mk{mk}")
         info = StepInfo(belt.floor, f"{name(edge.src)} → {name(edge.dst)}",
-                        " · ".join(detail), edge.item, (edge.item,), data.item_name(edge.item))
+                        " · ".join(detail), edge.item, (edge.item,), data.item_name(edge.item),
+                        ("link", belt.edge), edge.item)
         result.add("Belts e pipes", tr(
             "{kind} Mk{mk} {src} para {dst}: {item} {rate}, cerca de {length} m{lift}",
             kind=tr(kind), mk=mk, src=name(edge.src), dst=name(edge.dst),

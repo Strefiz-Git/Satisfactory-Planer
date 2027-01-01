@@ -23,6 +23,8 @@ de cima e aplica-se ao reabrir.
      faz zoom, arrastar move e passar o rato destaca a cadeia de um material.
    - **Planta**: um andar de cada vez, sobre a grelha de foundations. «Filtrar» esconde belts e pipes, todos ou por material.
    - **Checklist**: passos de construção por andar e por grupo, com progresso.
+     Podes marcar um grupo inteiro (e anular), pesquisar, esconder os concluídos, ver um passo
+     na Planta (Enter) e consultar os materiais.
 
 Na barra de cima: **Novo**, **Abrir**, **Guardar**, **Exportar PNG** (a planta, se
 estiveres nesse separador; senão o grafo), **Exportar texto** e **Predefinições**.

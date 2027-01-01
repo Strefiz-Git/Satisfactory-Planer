@@ -145,6 +145,7 @@ class MainWindow(AccessActions, RenderActions, FileActions, DataActions, ThemeAc
         self.results.addTab(self._with_bar(self.graph, [direction, self.view]), tr("Grafo"))
         self.results.addTab(self._with_bar(self.plant, [self.floors, self.plant.filter]), tr("Planta"))
         self.results.addTab(self.steps, tr("Checklist"))
+        self.steps.show_in_plant.connect(self._locate)
         return self.results
 
     def _with_bar(self, view, controls):
@@ -167,6 +168,14 @@ class MainWindow(AccessActions, RenderActions, FileActions, DataActions, ThemeAc
     def _view_mode(self, index):
         self.graph.simple = bool(index)
         self.redraw_graph()
+
+    def _locate(self, info):
+        if self.plan and not self.computing:
+            self.results.setCurrentIndex(2)
+            self.floors.blockSignals(True)
+            self.floors.setCurrentIndex(info.floor)
+            self.floors.blockSignals(False)
+            self.plant.locate(info)
 
     def _floor(self, index):
         if self.plan and index >= 0:

@@ -23,6 +23,8 @@ applies when you reopen the app.
      zooms, dragging moves and hovering highlights a material's chain.
    - **Floor plan**: one floor at a time, on the foundation grid. “Filter” hides belts and pipes, all or by material.
    - **Checklist**: construction steps by floor and group, with progress.
+     You can tick a whole group (and undo), search, hide completed steps, show a step on the
+     floor plan (Enter) and check the materials.
 
 Top bar: **New**, **Open**, **Save**, **Export PNG** (the floor plan if you are on that tab,
 otherwise the graph), **Export text** and **Defaults**.

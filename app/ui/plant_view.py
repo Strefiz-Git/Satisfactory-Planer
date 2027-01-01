@@ -2,7 +2,7 @@
 from collections import Counter
 
 from .. import formatting, rules
-from ..layout import arrows
+from ..layout import arrows, chain
 from ..layout.bridges import bridge
 from ..layout.routing import floor_paths
 from ..network.model import JUNCTIONS
@@ -28,6 +28,8 @@ class PlantView(Canvas):
         self.data, self.plan, self.plant, self.floor = data, None, None, 0
         self.keep_view = False
         self.filter = PlantFilter(self)
+        self.wanted = None             # peça a mostrar quando o desenho acabar
+        self.built.connect(self._show_wanted)
         self.setAccessibleName(tr("Planta"))
         self.setAccessibleDescription(tr(
             "+ e - para zoom, 0 ajusta, setas deslocam. O Resumo e a Checklist têm o mesmo em texto."))
@@ -40,12 +42,44 @@ class PlantView(Canvas):
         self.show_plant(self.plan, self.plant, self.floor, centre)
 
     def show_plant(self, plan, plant, floor=0, centre=None):
-        self.keep_view = centre
+        self.keep_view, self.wanted = centre, None
         self.cancel_build()
         self.plan, self.plant, self.floor = plan, plant, floor
         self.hover.reset()
         self.scene().clear()
         self.build(self._draw(plan, plant, floor))
+
+    def locate(self, info):
+        """Mostra o andar do passo, centra e destaca a peça (volta a mostrar o seu material)."""
+        if info.material:
+            self.filter.show_item(info.material)
+        self.show_plant(self.plan, self.plant, info.floor)
+        self.wanted = info.target
+        if not self.building:
+            self._show_wanted()
+        self.setFocus()
+
+    def _show_wanted(self):
+        if not self.wanted:
+            return
+        (kind, key), self.wanted = self.wanted, None
+        if kind == "floor":
+            return                     # o andar inteiro já está ajustado
+        if kind == "card":
+            piece = self.plant.pieces[key]
+            x, y = piece.x + piece.w / 2, piece.y + piece.h / 2
+        else:
+            points = next(b for b in self.plant.belts if b.edge == key).points
+            length = sum(abs(c - a) + abs(d - b) for (a, b), (c, d) in zip(points, points[1:]))
+            x, y = chain.along(points, length / 2) or points[0]
+        self.resetTransform()
+        self.scale(theme.text_scale, theme.text_scale)
+        # folga à volta, para uma peça junto à margem também ficar ao centro («Ajustar» repõe)
+        across = self.viewport().width() / (2 * theme.text_scale)
+        down = self.viewport().height() / (2 * theme.text_scale)
+        self.setSceneRect(self.scene().itemsBoundingRect().adjusted(-across, -down, across, down))
+        self.centerOn(x * SCALE, y * SCALE)
+        self.hover.set((kind, key))
 
     def _draw(self, plan, plant, floor):
         scene, net = self.scene(), plan.network
