@@ -1,6 +1,8 @@
 """Grafo da rede: vista realista ou simples, com o /min em cada belt."""
 from collections import Counter
 
+from PySide6.QtCore import QTimer
+
 from .. import formatting
 from ..i18n import tr
 from ..layout import arrows
@@ -16,6 +18,9 @@ from .icons import junction_icon, pixmap
 HOP, PIPE_HOP = 6, 8   # raio do salto sobre outro traço
 ICON = 36      # ícone dos cartões de máquina, entrada e armazém
 BATCH = 20     # ligações ou cartões desenhados entre cedências
+# Ao abrir, com o texto a 100 %: um grafo que caiba a WHOLE ou mais fica inteiro;
+# os outros abrem a OPEN, porque abaixo disso os nomes mal se leem.
+WHOLE, OPEN = 0.8, 1.0
 # Acima destas ligações o desenho realista deixa de ser útil e demora demasiado.
 REALISTIC_LIMIT = 6000
 
@@ -45,6 +50,8 @@ class GraphView(Canvas):
         super().__init__()
         self.data, self.plan = data, None
         self.downwards, self.simple = False, False
+        self.start = None               # (x, y) do primeiro cartão da cadeia
+        self.opening = False            # falta escolher a vista inicial (ainda escondido)
         self.setAccessibleName(tr("Grafo"))
         self.setAccessibleDescription(tr(
             "+ e - para zoom, 0 ajusta, setas deslocam. O Resumo e a Checklist têm o mesmo em texto."))
@@ -95,14 +102,44 @@ class GraphView(Canvas):
             note = draw.text(scene, note_text, end.center().x(),
                              end.bottom() + 20, 11)
             note.setData(0, "legend")
+        self.start = None
+        if graph.cards:
+            first = min(graph.cards.values(), key=lambda c: (c.u, graph.card_box(c)[:2]))
+            self.start = graph.card_box(first)[:2]
+        self.opening = True
+        self.open_view()
+
+    def open_view(self):
+        """Cabe inteiro se os nomes se lerem; senão, amplia no início da cadeia.
+
+        Escondido, a vista ainda não tem o tamanho final: fica para quando for mostrada.
+        """
+        if not self.opening:
+            return
         self.fit()
-        if self.transform().m11() < 0.55:  # redes grandes: legíveis, a começar nas entradas
-            self.resetTransform()
-            self.scale(0.75 * theme.text_scale, 0.75 * theme.text_scale)
-            first = min(graph.cards.values(), key=lambda c: c.u)
-            x, y = graph.card_box(first)[:2]
-            self.centerOn(x + (0 if self.downwards else 400),
-                          y + (400 if self.downwards else 0))
+        if not self.isVisible():
+            return
+        self.opening = False
+        if self.start is None or self.transform().m11() >= WHOLE * theme.text_scale:
+            return
+        zoom = OPEN * theme.text_scale
+        self.resetTransform()
+        self.scale(zoom, zoom)
+        bounds = self.scene().sceneRect()
+        wide, tall = self.viewport().width() / zoom, self.viewport().height() / zoom
+        x, y = self.start
+        if self.downwards:               # em cima; ao meio se couber na largura
+            x = bounds.center().x() if bounds.width() <= wide else x
+            y = bounds.top() + tall / 2
+        else:                            # à esquerda; ao meio se couber na altura
+            x = bounds.left() + wide / 2
+            y = bounds.center().y() if bounds.height() <= tall else y
+        self.centerOn(x, y)
+
+    def showEvent(self, event):
+        super().showEvent(event)
+        if self.opening and not self.building:
+            QTimer.singleShot(0, self.open_view)   # depois de o separador ter o seu tamanho
 
     def _edge(self, graph, index, link, colour, shape, hops):
         name = self.data.item_name(link.item)

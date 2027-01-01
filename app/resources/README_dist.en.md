@@ -20,7 +20,8 @@ applies when you reopen the app.
 4. **Calculate**: the status bar shows the current phase. "Cancel" stops it.
    - **Summary**: machines, power, resources and warnings.
    - **Graph**: Realistic or Simple view, left to right or top to bottom. The mouse wheel
-     zooms, dragging moves and hovering highlights a material's chain.
+     zooms, dragging moves and hovering highlights a material's chain. A large graph opens at
+     the start of the chain; key 0 shows it all.
    - **Floor plan**: one floor at a time, on the foundation grid. “Filter” hides belts and pipes, all or by material.
    - **Checklist**: construction steps by floor and group, with progress.
      You can tick a whole group (and undo), search, hide completed steps, show a step on the

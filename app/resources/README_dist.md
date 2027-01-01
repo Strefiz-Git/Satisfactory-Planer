@@ -20,7 +20,8 @@ de cima e aplica-se ao reabrir.
 4. **Calcular**: a barra de estado mostra a fase em curso. «Cancelar» interrompe.
    - **Resumo**: máquinas, energia, recursos e avisos.
    - **Grafo**: vista Realista ou Simples, para a direita ou para baixo. A roda do rato
-     faz zoom, arrastar move e passar o rato destaca a cadeia de um material.
+     faz zoom, arrastar move e passar o rato destaca a cadeia de um material. Um grafo grande
+     abre no início da cadeia; a tecla 0 mostra tudo.
    - **Planta**: um andar de cada vez, sobre a grelha de foundations. «Filtrar» esconde belts e pipes, todos ou por material.
    - **Checklist**: passos de construção por andar e por grupo, com progresso.
      Podes marcar um grupo inteiro (e anular), pesquisar, esconder os concluídos, ver um passo

@@ -97,6 +97,8 @@ escolhe-se na barra.
    **Checklist**.
    - No **Grafo**: `Realista / Simples` e `Para a direita / Para baixo`,
      zoom com a roda do rato, arrastar para mover, `Ajustar à janela`.
+     Um grafo grande abre ampliado no início da cadeia; `Ajustar à janela` (ou 0)
+     mostra tudo.
    - No **Grafo** e na **Planta**, passa o rato sobre uma ligação ou um cartão:
      a cadeia do material fica destacada (até à máquina anterior e seguinte), o
      resto esbate e o tracejado e as bolinhas andam no sentido do fluxo.

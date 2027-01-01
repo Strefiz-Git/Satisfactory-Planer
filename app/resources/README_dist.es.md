@@ -20,7 +20,8 @@ aplica al volver a abrir la app.
 4. **Calcular**: la barra de estado muestra la fase en curso. «Cancelar» la interrumpe.
    - **Resumen**: máquinas, energía, recursos y avisos.
    - **Grafo**: vista Realista o Simple, hacia la derecha o hacia abajo. La rueda hace zoom,
-     arrastrar mueve y pasar el ratón resalta la cadena de un material.
+     arrastrar mueve y pasar el ratón resalta la cadena de un material. Un grafo grande se abre
+     al inicio de la cadena; la tecla 0 lo muestra entero.
    - **Plano**: una planta cada vez, sobre la cuadrícula de cimientos. «Filtrar» oculta cintas y tuberías, todas o por material.
    - **Lista de construcción**: pasos para construir por planta y por grupo, con el progreso.
      Puedes marcar un grupo entero (y deshacer), buscar, ocultar los completados, ver un paso en
