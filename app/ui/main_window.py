@@ -127,7 +127,7 @@ class MainWindow(AccessActions, RenderActions, FileActions, DataActions, ThemeAc
 
     def _results_panel(self):
         self.summary, self.graph = SummaryView(self.data), GraphView(self.data)
-        self.plant, self.steps = PlantView(self.data), ChecklistView()
+        self.plant, self.steps = PlantView(self.data), ChecklistView(self.data)
         direction = self.direction = QComboBox()
         direction.addItems([tr("Para a direita"), tr("Para baixo")])
         direction.setAccessibleName(tr("Direção do grafo"))

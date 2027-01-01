@@ -232,4 +232,8 @@ T = {
     "Topo decorativo de pilar, removido do jogo na Update 5 e substituído pelo Suporte de Pilar Grande.":
         ("Decorative pillar top, removed from the game in Update 5 and replaced by the Big Pillar Support.",
          "Parte superior decorativa de pilar, eliminada del juego en la Update 5 y sustituida por el Soporte de Pilar Grande."),
+    "sobe para o andar {n}": ("goes up to floor {n}", "sube a la planta {n}"),
+    "desce para o andar {n}": ("goes down to floor {n}", "baja a la planta {n}"),
+    "{wide} × {deep} foundations ({total} no total)":
+        ("{wide} × {deep} foundations ({total} in total)", "{wide} × {deep} cimientos ({total} en total)"),
 }

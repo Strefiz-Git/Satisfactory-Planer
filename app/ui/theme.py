@@ -205,6 +205,8 @@ QToolBar QToolButton {{ border: 1px solid transparent; border-radius: 4px; paddi
     min-height: {px(20)}px; min-width: {px(24)}px; }}
 QToolBar QToolButton:hover {{ border-color: {EDGE}; }}
 QToolBar QToolButton:focus {{ border-color: {FOCUS}; }}
+QProgressBar#checklistProgress {{ background: {BG}; border: 1px solid {EDGE}; border-radius: 4px; }}
+QProgressBar#checklistProgress::chunk {{ background: {ACCENT}; border-radius: 3px; }}
 QLabel#warning {{ color: {PARTIAL}; }}
 QGroupBox {{ border: 1px solid {BORDER}; border-radius: 4px; margin-top: {px(18)}px; padding-top: 6px; }}
 QGroupBox::title {{ subcontrol-origin: margin; subcontrol-position: top left; left: 4px;

@@ -22,7 +22,7 @@ de cima e aplica-se ao reabrir.
    - **Grafo**: vista Realista ou Simples, para a direita ou para baixo. A roda do rato
      faz zoom, arrastar move e passar o rato destaca a cadeia de um material.
    - **Planta**: um andar de cada vez, sobre a grelha de foundations. «Filtrar» esconde belts e pipes, todos ou por material.
-   - **Checklist**: passos de construção e materiais.
+   - **Checklist**: passos de construção por andar e por grupo, com progresso.
 
 Na barra de cima: **Novo**, **Abrir**, **Guardar**, **Exportar PNG** (a planta, se
 estiveres nesse separador; senão o grafo), **Exportar texto** e **Predefinições**.

@@ -103,6 +103,10 @@ escolhe-se na barra.
    - Na **Planta**: escolhe o andar no seletor; a escala é em metros sobre a
      grelha de foundations.
      **Filtrar** esconde belts e pipes, todos ou por material.
+   - Na **Checklist**: passos por andar, categoria e grupo (máquinas iguais;
+     belts e pipes por material), com contagens e barra de progresso. Um grupo
+     concluído recolhe-se e abre o seguinte. Um belt entre andares aparece no
+     andar de partida.
    - Barra superior: `Novo`, `Abrir`, `Guardar` (JSON em `projects/`),
      `Exportar PNG` (planta se estiveres nesse separador; caso contrário grafo)
      e `Exportar texto` (plano + checklist).

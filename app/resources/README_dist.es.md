@@ -22,7 +22,7 @@ aplica al volver a abrir la app.
    - **Grafo**: vista Realista o Simple, hacia la derecha o hacia abajo. La rueda hace zoom,
      arrastrar mueve y pasar el ratón resalta la cadena de un material.
    - **Plano**: una planta cada vez, sobre la cuadrícula de cimientos. «Filtrar» oculta cintas y tuberías, todas o por material.
-   - **Lista de construcción**: pasos para construir y materiales.
+   - **Lista de construcción**: pasos para construir por planta y por grupo, con el progreso.
 
 Barra superior: **Nuevo**, **Abrir**, **Guardar**, **Exportar PNG** (el plano si estás en esa
 pestaña; si no, el grafo), **Exportar texto** y **Predeterminados**.

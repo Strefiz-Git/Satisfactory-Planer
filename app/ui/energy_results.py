@@ -12,7 +12,7 @@ class EnergyResults(QTabWidget):
     def __init__(self, data, summary):
         super().__init__()
         self.plan = self.plant_data = None
-        self.graph, self.plant, self.steps = GraphView(data), PlantView(data), ChecklistView()
+        self.graph, self.plant, self.steps = GraphView(data), PlantView(data), ChecklistView(data)
         self.direction, self.view, self.floors = QComboBox(), QComboBox(), QComboBox()
         self.direction.addItems([tr("Para a direita"), tr("Para baixo")])
         self.view.addItems([tr("Realista"), tr("Simples")])

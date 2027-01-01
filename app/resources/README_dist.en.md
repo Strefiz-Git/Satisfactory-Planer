@@ -22,7 +22,7 @@ applies when you reopen the app.
    - **Graph**: Realistic or Simple view, left to right or top to bottom. The mouse wheel
      zooms, dragging moves and hovering highlights a material's chain.
    - **Floor plan**: one floor at a time, on the foundation grid. “Filter” hides belts and pipes, all or by material.
-   - **Checklist**: construction steps and materials.
+   - **Checklist**: construction steps by floor and group, with progress.
 
 Top bar: **New**, **Open**, **Save**, **Export PNG** (the floor plan if you are on that tab,
 otherwise the graph), **Export text** and **Defaults**.

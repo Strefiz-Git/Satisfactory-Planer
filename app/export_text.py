@@ -1,4 +1,5 @@
 """Exporta o plano e a checklist em texto simples."""
+from . import checklist as lists
 from . import formatting
 from .i18n import tr
 
@@ -30,10 +31,15 @@ def summary_lines(data, plan, checklist) -> list:
 
 def as_text(data, project, plan, checklist) -> str:
     lines = [project.name, "", *summary_lines(data, plan, checklist)]
-    section = None
-    for key, title, text in checklist.steps:
-        if title != section:
-            section = title
-            lines += ["", tr(title)]
-        lines.append(f"  [{'x' if key in project.checked else ' '}] {text}")
+    for floor, sections in lists.tree(checklist):
+        lines += ["", tr("Andar {n}", n=floor + 1)]
+        for section, groups in sections:
+            lines.append(f"  {tr(section)}")
+            for group, steps in groups:
+                indent = "    "
+                if group is not None:
+                    lines.append(indent + lists.group_title(checklist, section, steps))
+                    indent += "  "
+                lines += [f"{indent}[{'x' if key in project.checked else ' '}] {text}"
+                          for key, text in steps]
     return "\n".join(lines) + "\n"
