@@ -70,9 +70,9 @@ def combo(options: list, current) -> QComboBox:
     return box
 
 
-def scroll() -> tuple:
+def scroll(kind=QScrollArea) -> tuple:
     """Área com deslocamento e o layout vertical onde se põe o conteúdo."""
-    area, body = QScrollArea(widgetResizable=True), QWidget()
+    area, body = kind(widgetResizable=True), QWidget()
     layout = QVBoxLayout(body)
     layout.addStretch()
     area.setWidget(body)

@@ -1,6 +1,7 @@
 """Separador Outputs: produtos alvo, um cartão por produto."""
-from PySide6.QtCore import Qt
-from PySide6.QtWidgets import QCheckBox, QHBoxLayout, QLineEdit, QPushButton, QVBoxLayout, QWidget
+from PySide6.QtCore import QEvent, QSize, Qt, QTimer
+from PySide6.QtWidgets import (QCheckBox, QHBoxLayout, QLabel, QLineEdit, QPushButton, QVBoxLayout,
+                               QScrollArea, QWidget)
 
 from ..i18n import tr
 from ..settings import Target
@@ -13,29 +14,66 @@ from .option_help import with_info
 from .widgets import append, card, checked, clear, label, scroll
 
 
+CARD_MARGIN = 8
+
+
+class _CardArea(QScrollArea):
+    """Nunca fica mais estreita do que os cartões: o painel alarga em vez de cortar botões."""
+
+    def minimumSizeHint(self):
+        hint = super().minimumSizeHint()
+        if not self.widget():
+            return hint
+        needed = (self.widget().minimumSizeHint().width() + 2 * self.frameWidth()
+                  + self.verticalScrollBar().sizeHint().width())
+        return QSize(max(hint.width(), needed), hint.height())
+
+    def eventFilter(self, watched, event):
+        if watched is self.widget() and event.type() == QEvent.LayoutRequest:
+            # mudaram os cartões ou o texto; avisar depois de a lista se rearranjar,
+            # senão o divisor não alarga o painel
+            QTimer.singleShot(0, self.updateGeometry)
+        return super().eventFilter(watched, event)
+
+
+def _size_rate(rate) -> None:
+    rate.setMinimumWidth(theme.px(64))          # «123,75» tem de se ler inteiro
+    rate.setMaximumWidth(theme.px(90))
+
+
 class OutputsTab(QWidget):
     def __init__(self, data):
         super().__init__()
         self.data, self.targets = data, []
+        self.rates, self.removers = [], []
         # Título curto: o texto longo não pode obrigar a janela a crescer além de 1280 px
         # com texto grande; a explicação completa está no «i» e em self.hint.
         self.inverse = QCheckBox(tr("Modo inverso"))
         add = self.add_button = QPushButton(tr("Adicionar produto"))
         add.setAutoDefault(True)
         add.clicked.connect(self._add)
-        area, self.cards = scroll()
+        area, self.cards = scroll(_CardArea)
         self.hint = label("", "muted")
         layout = QVBoxLayout(self)
         layout.addWidget(with_info("output_inverse", tr("Modo inverso"), self.inverse))
         layout.addWidget(self.hint)
-        fields = QHBoxLayout()                  # um «i» por campo, não um em cada cartão
-        fields.addWidget(with_info("output_product", tr("Produto")), 1)
-        fields.addWidget(with_info("output_rate", tr("Quantidade por minuto")), 1)
+        fields = QVBoxLayout()                  # um «i» por campo, não um em cada cartão
+        fields.addWidget(with_info("output_product", tr("Produto")))
+        fields.addWidget(with_info("output_rate", tr("Quantidade por minuto")))
+        # alinhados com o conteúdo dos cartões (margem da lista + contorno + margem do cartão)
+        inset = area.frameWidth() + self.cards.contentsMargins().left() + 1 + CARD_MARGIN
+        fields.setContentsMargins(inset, 0, 0, 0)
         layout.addLayout(fields)
         layout.addWidget(area)
         layout.addWidget(add)
         self.inverse.toggled.connect(self._update_hint)
         self._update_hint()
+
+    def changeEvent(self, event):
+        if event.type() == QEvent.StyleChange:     # mudou o tamanho do texto
+            for rate in getattr(self, "rates", []):
+                _size_rate(rate)
+        super().changeEvent(event)
 
     def _update_hint(self):
         self.hint.setText(tr("Os valores são proporções entre produtos.") if self.inverse.isChecked()
@@ -65,11 +103,15 @@ class OutputsTab(QWidget):
         self.rates, self.removers = [], []
         for target in self.targets:
             box = card()
-            row = QHBoxLayout(box)
+            rows = QVBoxLayout(box)           # duas linhas, para caber num painel estreito
+            rows.setContentsMargins(CARD_MARGIN, CARD_MARGIN, CARD_MARGIN, CARD_MARGIN)
+            title, controls = QHBoxLayout(), QHBoxLayout()
+            rows.addLayout(title)
+            rows.addLayout(controls)
             image = label("")
             image.setPixmap(pixmap(self.data, target.item, 48))
             rate = checked(QLineEdit(target.rate), rate_problem)
-            rate.setMaximumWidth(theme.px(90))
+            _size_rate(rate)
             product = self.data.item_name(target.item)
             rate.setAccessibleName(tr("Quantidade por minuto de {name}", name=product))
             rate.textChanged.connect(lambda text, t=target: setattr(t, "rate", text))
@@ -86,8 +128,11 @@ class OutputsTab(QWidget):
             link(codex, target.item)
             self.rates.append(rate)
             self.removers.append(remove)
-            row.addWidget(image)
-            row.addWidget(label(self.data.item_name(target.item)), 1)
-            for widget in (rate, label("/min"), codex, remove):
-                row.addWidget(widget)
+            title.addWidget(image)
+            title.addWidget(label(product), 1)
+            controls.addWidget(rate, 1)
+            controls.addWidget(QLabel("/min"))       # sem quebra de linha
+            controls.addStretch()
+            controls.addWidget(codex)
+            controls.addWidget(remove)
             append(self.cards, box)
