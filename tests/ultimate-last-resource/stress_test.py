@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
 """Teste de stress do planeador (sem GUI/Qt).
 
-Uso (na raiz do repo):
-    python scripts/stress_test.py --list        # só lista os casos, não calcula
-    python scripts/stress_test.py --quick       # amostra pequena de cada categoria
-    python scripts/stress_test.py               # completo (pode demorar horas)
-    python scripts/stress_test.py --category mistos,energia --seed 7 --timeout 600
+Uso (na raiz do repo, com o script em tests/ultimate-last-resource/):
+    python tests/ultimate-last-resource/stress_test.py --list        # só lista os casos, não calcula
+    python tests/ultimate-last-resource/stress_test.py --quick       # amostra pequena de cada categoria
+    python tests/ultimate-last-resource/stress_test.py               # completo (pode demorar horas)
+    python tests/ultimate-last-resource/stress_test.py --category mistos,energia --seed 7 --timeout 600
 
 No terminal sai uma linha por caso acabado e uma linha viva com categoria, casos em
 falta, tempo total, tempo da categoria, tempo do caso e fase do cálculo.
 
-Só lê data/ e só escreve na pasta --out (omissão: stress_results/<data-hora>/):
+Só lê data/ e só escreve na pasta dos resultados. Por omissão é
+results/<AAAA-MM-DD_HH-MM-SS>/ ao lado deste script; --out muda-a:
     casos.jsonl    uma linha por caso, gravada logo (sobrevive a interrupções)
     relatorio.json ambiente, heurísticas, casos, métricas e totais
     relatorio.md   resumo legível
@@ -53,7 +54,9 @@ from datetime import datetime
 from pathlib import Path
 from random import Random
 
-ROOT = Path(__file__).resolve().parents[1]
+HERE = Path(__file__).resolve().parent
+# a raiz do repo é a primeira pasta acima que tem app/: o script pode mudar de sítio
+ROOT = next((p for p in HERE.parents if (p / "app" / "planner.py").is_file()), HERE.parent)
 sys.path.insert(0, str(ROOT))
 
 from app import energy, energy_plan, planner, progress  # noqa: E402
@@ -552,12 +555,24 @@ def save(folder, report, records, started):
 
 # ---------------------------------------------------------------- principal
 
+def new_results_folder(base) -> Path:
+    """Pasta nova com data e hora; nunca reutiliza a de outra execução."""
+    stamp = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
+    folder, number = base / stamp, 1
+    while True:
+        try:
+            folder.mkdir(parents=True)
+            return folder
+        except FileExistsError:
+            number += 1
+            folder = base / f"{stamp}_{number}"
+
 def main(argv=None) -> int:
     for stream in (sys.stdout, sys.stderr):
         if hasattr(stream, "reconfigure"):
             stream.reconfigure(encoding="utf-8", errors="replace")
     parser = argparse.ArgumentParser(description="Teste de stress do planeador.")
-    parser.add_argument("--out", type=Path, help="pasta do relatório")
+    parser.add_argument("--out", type=Path, help="pasta do relatório (omissão: results/<data_hora>/ ao lado do script)")
     parser.add_argument("--seed", type=int, default=12345)
     parser.add_argument("--timeout", type=float, default=300,
                         help="segundos por cálculo; 0 = sem limite (omissão: 300)")
@@ -584,9 +599,11 @@ def main(argv=None) -> int:
         print(f"\n{len(cases)} casos: {counts}")
         return 0
 
-    stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
-    folder = args.out or ROOT / "stress_results" / stamp
-    folder.mkdir(parents=True, exist_ok=True)
+    if args.out:
+        folder = args.out
+        folder.mkdir(parents=True, exist_ok=True)
+    else:
+        folder = new_results_folder(HERE / "results")
     runner = Runner(args.timeout)
     runner.start()                          # o carregamento dos dados não conta para os casos
     report = {
