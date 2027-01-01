@@ -243,4 +243,6 @@ T = {
     "Anular": ("Undo", "Deshacer"),
     "{n} passos marcados": ("{n} steps ticked", "{n} pasos marcados"),
     "{n} passos desmarcados": ("{n} steps unticked", "{n} pasos desmarcados"),
+    "Mudaste o pedido. Carrega em Calcular para atualizar.": ("You changed the request. Click Calculate to update.", "Has cambiado el pedido. Pulsa Calcular para actualizar."),
+    "Resultados desatualizados": ("Results are out of date", "Resultados desactualizados"),
 }

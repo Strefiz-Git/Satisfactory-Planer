@@ -20,6 +20,7 @@ from .inputs_tab import InputsTab
 from .options_tab import OptionsTab
 from .outputs_tab import OutputsTab
 from .plant_view import PlantView
+from .stale import StaleActions
 from .render_actions import PROGRESSIVE_FROM, RenderActions
 from .summary_view import SummaryView
 from .theme_actions import ThemeActions
@@ -27,7 +28,7 @@ from .unsaved import Unsaved
 from .widgets import label
 
 
-class MainWindow(AccessActions, RenderActions, FileActions, DataActions, ThemeActions, Unsaved, QMainWindow):
+class MainWindow(StaleActions, AccessActions, RenderActions, FileActions, DataActions, ThemeActions, Unsaved, QMainWindow):
     def __init__(self, data: GameData):
         super().__init__()
         self.data, self.project = data, Project(name=tr("Sem nome"), options=defaults.load())
@@ -48,6 +49,7 @@ class MainWindow(AccessActions, RenderActions, FileActions, DataActions, ThemeAc
         self.pages.addWidget(self.energy)
         self.setCentralWidget(self.pages)
         self._setup_render()
+        self._setup_stale()
         self._setup_access()
         self.mark_saved()
         self._apply_mode()
@@ -230,6 +232,7 @@ class MainWindow(AccessActions, RenderActions, FileActions, DataActions, ThemeAc
         if problems:                     # o plano anterior fica à vista
             self.statusBar().showMessage(tr("Corrige os valores assinalados a vermelho."), 8000)
             return self.warn(tr("Não dá para calcular:\n\n") + "\n".join(problems))
+        self.requested = self.request()
         self.graph.cancel_build()
         self.plant.cancel_build()
         self._busy(True, tr("A calcular..."))
@@ -244,6 +247,8 @@ class MainWindow(AccessActions, RenderActions, FileActions, DataActions, ThemeAc
 
     def _show(self, result):
         self.plan, self.checklist, *prepared = result
+        self.planned = self.requested
+        self.stale.setVisible(False)
         self._busy(False)
         self.activity = tr("A calcular...")      # até o desenho acabar
         large = len(self.plan.network.edges) > PROGRESSIVE_FROM

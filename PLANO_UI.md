@@ -1,6 +1,6 @@
 # Plano de melhorias da interface (Satisfactory-Planer)
 
-**Estado:** Fase 1 aprovada. Fase 2 anulada: o utilizador prefere as barras de scroll anteriores. Fase 3 aprovada. Fase 4 aprovada. Fase 5 feita (2027-01-01), à espera do «ok». Fases 6 a 9 por começar. Decisões: aceites as propostas da tabela «Decisões tuas».
+**Estado:** Fase 1 aprovada. Fase 2 anulada: o utilizador prefere as barras de scroll anteriores. Fase 3 aprovada. Fase 4 aprovada. Fase 5 aprovada. Fase 10 feita (2027-01-01), à espera do «ok». A seguir, por esta ordem: 6, 7, 8, 11, 9. Decisões: aceites as propostas da tabela «Decisões tuas».
 
 Notas da Fase 1: além de `app/ui/outputs_tab.py`, mudou `scroll()` em `app/ui/widgets.py`; a lista impõe a largura mínima dos cartões, por isso o painel esquerdo alarga a 960 px com texto a 100% (294 para 342 px em PT). Testes: 332 passam, 2 falham em `tests/test_codex.py` (sem `images/`).
 
@@ -153,6 +153,18 @@ Valem para qualquer agente que trabalhe neste plano.
 - Área de clique de pelo menos 24 px; Espaço, Enter, Esc e F1 como agora.
 
 **Pronto quando:** os nomes ficam alinhados à esquerda em Outputs, Inputs, Options e Energia.
+
+---
+
+## Decisões depois das maquetas (2027-01-01)
+
+Aprovado o que está nas imagens «agora / proposta», com estas notas:
+
+- **Fase 6:** cuidar o estilo dos menus e das janelas que abrem («Definições», «Exportar»): têm de ficar mais bonitos do que na maqueta. «Modo» no início, «Exportar» agrupado, «Predefinições» dentro de «Definições», «Nome» elástico.
+- **Fase 7:** não arredondar os clocks; ficam as 4 casas, como no jogo. Esconder os cartões a zero e acabar com o scroll horizontal do Resumo a 960 px.
+- **Fase 9:** os «i» ficam sempre o mais à direita possível, em todos os campos.
+- **Fase 10 (nova):** aviso de resultados desatualizados junto do «Calcular».
+- **Fase 11 (nova):** a Planta abre legível, como o Grafo.
 
 ---
 
