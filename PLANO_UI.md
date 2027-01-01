@@ -4,14 +4,28 @@
 
 ## 0. Regras para todas as fases
 
+Valem para qualquer agente que trabalhe neste plano.
+
 - Uma fase de cada vez. Só passo à seguinte com o teu «ok».
 - Usar estilos e cores do tema que já existem, sem cores fixas. Os temas de utilizador têm de funcionar.
 - Textos novos em PT, EN e ES (`app/locales/`).
 - Não mudar IDs da checklist nem a semântica da rede (`AGENTS.md`).
 - Não escrever em `data/` nem `images/`. Sem commits nem push sem pedires.
 - Atualizar `README.md` e os três `README_dist` quando o comportamento mudar.
+- Manter atualizado o **Estado** no topo deste ficheiro, para outro agente saber onde continuar.
 
-**O que recebes no fim de cada fase:** resumo do que mudou, capturas antes/depois (tema escuro, claro e um de utilizador), resultado dos testes e um zip com os ficheiros alterados.
+### Entrega obrigatória de cada fase
+
+**Antes de alterar:** tirar os PNGs do «antes».
+
+**No fim da fase, entregar sempre:**
+
+1. **Zip** `fase_N_nome.zip`, com os ficheiros alterados nessa fase e os caminhos do projeto, para extrair por cima. Indicar também ficheiros apagados ou renomeados.
+2. **PNGs** `fase_N_antes_*.png` e `fase_N_depois_*.png`, como ficheiros separados, com o mesmo projeto, tamanho de janela, zoom e tema, para serem comparáveis. Temas: escuro, claro e um de utilizador.
+3. **O que testar:** passos numerados e curtos, cada um com o que se deve ver se estiver certo. Incluir os comandos a correr.
+4. **Resumo** do que mudou, resultado dos testes e o que não foi possível verificar.
+
+**Depois parar** e esperar pelo «ok». Se for apontado um problema, corrigir e voltar a entregar tudo antes de avançar.
 
 **Verificações de cada fase:** `pytest tests`; janela a 1280×800 e 960×640; texto a 100% e 150%; uso só com teclado; modos Produtos e Energia.
 
