@@ -18,7 +18,7 @@ class _EnterClicks(QObject):
     def eventFilter(self, button, event):
         if event.type() == QEvent.KeyPress and event.key() in (Qt.Key_Return, Qt.Key_Enter) \
                 and not event.modifiers() & Qt.ControlModifier:
-            button.click()
+            button.showMenu() if button.menu() else button.click()
             return True
         return False
 
@@ -30,13 +30,13 @@ class AccessActions:
             QShortcut(QKeySequence(key), self).activated.connect(self.calculate_active)
         QShortcut(QKeySequence("Ctrl+K"), self).activated.connect(lambda: self.open_codex())
         self._enter = _EnterClicks(self)
-        for bar in (self.project_bar, self.view_bar):
-            for action in bar.actions():
-                widget = bar.widgetForAction(action)
-                if isinstance(widget, QToolButton):
-                    widget.setFocusPolicy(Qt.StrongFocus)
+        for action in self.top_bar.actions():
+            widget = self.top_bar.widgetForAction(action)
+            if isinstance(widget, QToolButton):
+                widget.setFocusPolicy(Qt.StrongFocus)
+                if action.text():               # os botões com menu já têm nome
                     widget.setAccessibleName(action.text())
-                    widget.installEventFilter(self._enter)
+                widget.installEventFilter(self._enter)
         for button in self.findChildren(QPushButton):
             button.setAutoDefault(True)          # o Enter também carrega
         self._fit_width()
@@ -83,19 +83,9 @@ class AccessActions:
         return min(theme.px(SIDE), int(self.width() * 0.48))
 
     def _fit_width(self):
-        """Larguras que dependem do texto e da janela; a barra passa a duas linhas se preciso."""
+        """Larguras que dependem do texto e da janela; o nome ocupa o que sobrar."""
         self.energy.side.setFixedWidth(self._side_width())
-        self.name.setMaximumWidth(theme.px(280))
-        self.name.setMinimumWidth(theme.px(110))
-        bars = (self.project_bar, self.view_bar)
-        for bar in bars:
-            bar.layout().invalidate()
-        needed = sum(bar.sizeHint().width() for bar in bars)
-        if needed > self.width():
-            if not self.toolBarBreak(self.view_bar):
-                self.insertToolBarBreak(self.view_bar)
-        elif self.toolBarBreak(self.view_bar):
-            self.removeToolBarBreak(self.view_bar)
+        self.name.setMinimumWidth(theme.px(70))
 
     def resizeEvent(self, event):
         super().resizeEvent(event)

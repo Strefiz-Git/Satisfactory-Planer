@@ -205,6 +205,19 @@ QToolBar QToolButton {{ border: 1px solid transparent; border-radius: 4px; paddi
     min-height: {px(20)}px; min-width: {px(24)}px; }}
 QToolBar QToolButton:hover {{ border-color: {EDGE}; }}
 QToolBar QToolButton:focus {{ border-color: {FOCUS}; }}
+QToolButton#topMenuButton {{ padding-right: {px(18)}px; }}
+QToolButton#topMenuButton::menu-indicator {{ image: url("{RESOURCES}/arrow-down{tone}.png"); width: 10px;
+    height: 6px; subcontrol-origin: padding; subcontrol-position: center right; right: 4px; }}
+QMenu#topMenu {{ background: {CARD}; border: 1px solid {EDGE}; padding: 4px; }}
+QMenu#topMenu::item {{ background: transparent; border-radius: 3px;
+    padding: {px(5)}px {px(24)}px {px(5)}px {px(28)}px; }}
+QMenu#topMenu::item:selected {{ background: {ACCENT}; color: {ACCENT_TEXT}; }}
+QMenu#topMenu::item:disabled {{ color: {MUTED}; }}
+QMenu#topMenu::separator {{ height: 1px; background: {BORDER}; margin: 4px 6px; }}
+QMenu#topMenu::indicator {{ width: {px(14)}px; height: {px(14)}px; left: 6px; border-radius: 3px; }}
+QMenu#topMenu::indicator:checked {{ background: {ACCENT}; border: 1px solid {EDGE};
+    image: url("{RESOURCES}/check-{check}.png"); }}
+QComboBox QAbstractItemView {{ min-width: {px(120)}px; outline: 0; }}
 QTreeView::indicator:indeterminate {{ border: 1px solid {EDGE}; border-radius: 3px;
     background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 {BG}, stop:0.34 {BG},
         stop:0.35 {ACCENT}, stop:0.65 {ACCENT}, stop:0.66 {BG}, stop:1 {BG}); }}

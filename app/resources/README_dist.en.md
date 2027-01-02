@@ -27,8 +27,9 @@ applies when you reopen the app.
      You can tick a whole group (and undo), search, hide completed steps, show a step on the
      floor plan (Enter) and check the materials.
 
-Top bar: **New**, **Open**, **Save**, **Export PNG** (the floor plan if you are on that tab,
-otherwise the graph), **Export text** and **Defaults**.
+Top bar: **New**, **Open**, **Save**, **Export** (**PNG image**: the floor plan if you are on
+that tab, otherwise the graph; or **Text**) and **Settings** (theme, language, text size and
+defaults).
 
 ## If a new game version is out
 

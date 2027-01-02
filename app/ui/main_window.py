@@ -21,6 +21,7 @@ from .options_tab import OptionsTab
 from .outputs_tab import OutputsTab
 from .plant_view import PlantView
 from .stale import StaleActions
+from .top_bar import TopBar
 from .render_actions import PROGRESSIVE_FROM, RenderActions
 from .summary_view import SummaryView
 from .theme_actions import ThemeActions
@@ -28,7 +29,7 @@ from .unsaved import Unsaved
 from .widgets import label
 
 
-class MainWindow(StaleActions, AccessActions, RenderActions, FileActions, DataActions, ThemeActions, Unsaved, QMainWindow):
+class MainWindow(TopBar, StaleActions, AccessActions, RenderActions, FileActions, DataActions, ThemeActions, Unsaved, QMainWindow):
     def __init__(self, data: GameData):
         super().__init__()
         self.data, self.project = data, Project(name=tr("Sem nome"), options=defaults.load())
@@ -54,47 +55,6 @@ class MainWindow(StaleActions, AccessActions, RenderActions, FileActions, DataAc
         self.mark_saved()
         self._apply_mode()
 
-    def _toolbar(self):
-        bar = self.project_bar = self.addToolBar(tr("Projeto"))
-        bar.setMovable(False)
-        self.project_actions = []
-        for title, slot in (("Novo", self.new_project), ("Abrir", self.open_project),
-                            ("Guardar", self.save_project), ("Exportar PNG", self.export_png),
-                            ("Exportar texto", self.export_text),
-                            ("Predefinições", self.edit_defaults)):
-            action = QAction(tr(title), self)
-            action.triggered.connect(slot)
-            if title in PROJECT_KEYS:
-                action.setShortcut(QKeySequence(PROJECT_KEYS[title]))
-                action.setToolTip(f"{tr(title)} ({PROJECT_KEYS[title]})")
-            bar.addAction(action)
-            self.project_actions.append(action)
-        self.name = QLineEdit(self.project.name)
-        self.name.setAccessibleName(tr("Nome do projeto"))
-        bar.addWidget(label(tr("  Nome ")))
-        bar.addWidget(self.name)
-        bar = self.view_bar = self.addToolBar(tr("Vista"))
-        bar.setMovable(False)
-        bar.addWidget(label(tr("  Tema ")))
-        bar.addWidget(self._theme_box())
-        self.theme_box.setAccessibleName(tr("Tema"))
-        bar.addWidget(self._theme_button())
-        bar.addWidget(label(tr("  Língua ")))
-        language = self._language_box()
-        language.setAccessibleName(tr("Língua"))
-        bar.addWidget(language)
-        bar.addWidget(label(tr("  Modo ")))
-        self.mode = QComboBox()
-        for code, title in zip(appearance.MODES, (tr("Produtos"), tr("Energia"))):
-            self.mode.addItem(title, code)
-        self.mode.setCurrentIndex(self.mode.findData(appearance.load_mode()))
-        self.mode.currentIndexChanged.connect(self._change_mode)
-        self.mode.setAccessibleName(tr("Modo"))
-        bar.addWidget(self.mode)
-        bar.addWidget(label(tr("  Texto ")))
-        bar.addWidget(self._scale_box())
-        bar.addAction(self._help_action())
-
     def _change_mode(self, _):
         self._apply_mode()
         try:
@@ -106,7 +66,7 @@ class MainWindow(StaleActions, AccessActions, RenderActions, FileActions, DataAc
         """Só uma página fica ativa; as ações de projeto são do modo Produtos."""
         products = self.mode.currentData() == "products"
         self.pages.setCurrentIndex(0 if products else 1)
-        for item in [*self.project_actions, self.name]:
+        for item in [*self.project_actions, self.export_button, self.name]:
             item.setEnabled(products)
 
     def _config_panel(self):

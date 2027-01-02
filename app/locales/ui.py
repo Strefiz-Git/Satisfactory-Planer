@@ -245,4 +245,7 @@ T = {
     "{n} passos desmarcados": ("{n} steps unticked", "{n} pasos desmarcados"),
     "Mudaste o pedido. Carrega em Calcular para atualizar.": ("You changed the request. Click Calculate to update.", "Has cambiado el pedido. Pulsa Calcular para actualizar."),
     "Resultados desatualizados": ("Results are out of date", "Resultados desactualizados"),
+    "Exportar": ("Export", "Exportar"),
+    "Imagem PNG": ("PNG image", "Imagen PNG"),
+    "Definições": ("Settings", "Ajustes"),
 }

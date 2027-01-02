@@ -55,9 +55,10 @@ def test_atalhos_e_modo_energia(window, monkeypatch):
 
 
 def test_barra_alcanca_se_por_teclado_e_tudo_tem_nome(window):
-    buttons = [b for bar in (window.project_bar, window.view_bar)
-               for b in bar.findChildren(QToolButton) if b.defaultAction()]
-    assert len(buttons) == 7
+    bar = window.top_bar
+    buttons = [bar.widgetForAction(a) for a in bar.actions()]
+    buttons = [b for b in buttons if isinstance(b, QToolButton)]
+    assert len(buttons) == 6                   # Novo, Abrir, Guardar, Exportar, Atalhos, Definições
     assert all(b.focusPolicy() & Qt.TabFocus and b.accessibleName() for b in buttons)
     for widget in (window.name, window.theme_box, window.mode, window.scale_box,
                    window.options.widgets["belt"], window.graph, window.plant):
@@ -86,9 +87,8 @@ def test_texto_maior_cabe_a_1280(window, scale):
     app.processEvents()
     assert window.minimumSizeHint().width() <= 1280 and window.minimumSizeHint().height() <= 680
     assert (window.width(), window.height()) == (1280, 680)
-    for bar in (window.project_bar, window.view_bar):
-        extension = bar.findChild(QToolButton, "qt_toolbar_ext_button")
-        assert extension is None or not extension.isVisible()
+    extension = window.top_bar.findChild(QToolButton, "qt_toolbar_ext_button")
+    assert extension is None or not extension.isVisible()
     info = window.options.findChild(QToolButton, "info_tier")
     assert info.width() == theme.px(24) >= 24
 
@@ -102,3 +102,25 @@ def test_contrastes_minimos(name):
         for colour in (theme.FOCUS, theme.EDGE):
             assert theme.contrast(colour, background) >= 3
     theme.apply(theme.DEFAULT)
+
+
+def test_definicoes_fica_a_esquerda_do_nome(window):
+    """Com espaço à direita, os submenus abrem para esse lado."""
+    assert window.settings_button.geometry().right() < window.name.geometry().left()
+    assert window.settings_button.geometry().left() < window.width() // 2
+
+
+def test_definicoes_mudam_tema_e_texto(window):
+    window._fill_settings()
+    assert window.theme_menu.title().endswith(": " + window.theme_box.currentText())
+    window.scale_menu.actions()[1].trigger()
+    assert theme.text_scale == theme.SCALES[1]
+    window.theme_menu.actions()[2].trigger()
+    assert theme.current == window.theme_box.itemData(2)
+
+
+def test_definicoes_ficam_a_esquerda_do_nome(window):
+    """Junto à margem direita, os submenus abriam para a esquerda."""
+    bar = window.top_bar
+    widgets = [bar.widgetForAction(a) for a in bar.actions()]
+    assert widgets.index(window.settings_button) < widgets.index(window.name)

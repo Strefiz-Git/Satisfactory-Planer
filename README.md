@@ -113,9 +113,10 @@ escolhe-se na barra.
      dentro (acima de 10 passos há `Anular`). Há `Esconder concluídos`, pesquisa
      por máquina, material ou número, `Ver na Planta` (ou Enter) e os `Materiais`
      de construção.
-   - Barra superior: `Novo`, `Abrir`, `Guardar` (JSON em `projects/`),
-     `Exportar PNG` (planta se estiveres nesse separador; caso contrário grafo)
-     e `Exportar texto` (plano + checklist).
+   - Barra superior: modo, `Novo`, `Abrir`, `Guardar` (JSON em `projects/`),
+     `Exportar` > `Imagem PNG` (planta se estiveres nesse separador; caso contrário
+     grafo) ou `Texto` (plano + checklist), `Definições` (tema, língua, tamanho do
+     texto e predefinições), nome do projeto e `Atalhos`.
 
 Mais detalhes em `app/README.md`. Limites conhecidos e avisos em
 `docs/BUGS.md` ([English](docs/BUGS.en.md), [Español](docs/BUGS.es.md)); na pasta do

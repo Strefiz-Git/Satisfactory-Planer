@@ -27,8 +27,9 @@ aplica al volver a abrir la app.
      Puedes marcar un grupo entero (y deshacer), buscar, ocultar los completados, ver un paso en
      el plano (Enter) y consultar los materiales.
 
-Barra superior: **Nuevo**, **Abrir**, **Guardar**, **Exportar PNG** (el plano si estás en esa
-pestaña; si no, el grafo), **Exportar texto** y **Predeterminados**.
+Barra superior: **Nuevo**, **Abrir**, **Guardar**, **Exportar** (**Imagen PNG**: el plano si
+estás en esa pestaña, si no, el grafo; o **Texto**) y **Ajustes** (tema, idioma, tamaño del
+texto y predeterminados).
 
 ## Si sale una versión nueva del juego
 

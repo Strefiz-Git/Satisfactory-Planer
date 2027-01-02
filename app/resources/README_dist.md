@@ -27,8 +27,9 @@ de cima e aplica-se ao reabrir.
      Podes marcar um grupo inteiro (e anular), pesquisar, esconder os concluídos, ver um passo
      na Planta (Enter) e consultar os materiais.
 
-Na barra de cima: **Novo**, **Abrir**, **Guardar**, **Exportar PNG** (a planta, se
-estiveres nesse separador; senão o grafo), **Exportar texto** e **Predefinições**.
+Na barra de cima: **Novo**, **Abrir**, **Guardar**, **Exportar** (**Imagem PNG**: a planta,
+se estiveres nesse separador, senão o grafo; ou **Texto**) e **Definições** (tema, língua,
+tamanho do texto e predefinições).
 
 ## Se saiu uma versão nova do jogo
 
