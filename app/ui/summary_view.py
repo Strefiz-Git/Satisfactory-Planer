@@ -1,5 +1,5 @@
 """Painéis de resumo: energia, recursos, máquinas, materiais e avisos."""
-from PySide6.QtCore import Qt
+from PySide6.QtCore import QSize, Qt
 from PySide6.QtWidgets import QGridLayout, QVBoxLayout, QWidget
 
 from .. import formatting
@@ -9,7 +9,46 @@ from .codex_link import link
 from .icons import pixmap
 from .widgets import append, card, clear, label, scroll
 
-PER_ROW = {1.0: 8, 1.25: 6, 1.5: 4}     # cartões de números por linha
+PER_ROW = {1.0: 8, 1.25: 6, 1.5: 4}     # máximo de cartões de números por linha
+HIDDEN_AT_ZERO = ("Pipeline Junctions", "Power shards", "Somersloops")
+
+
+class _Numbers(QWidget):
+    """Cartões que passam para a linha seguinte quando não cabem, em vez de alargar o painel."""
+
+    def __init__(self, boxes: list):
+        super().__init__()
+        self.boxes, self.columns = boxes, 0
+        self.grid = QGridLayout(self)
+        self._arrange(PER_ROW[theme.text_scale])
+
+    def _widest(self) -> int:
+        return max([theme.px(90), *(box.minimumSizeHint().width() for box in self.boxes)])
+
+    def _arrange(self, columns: int):
+        columns = min(columns, len(self.boxes))     # poucos cartões ocupam a largura toda
+        if columns == self.columns:
+            return
+        for column in range(self.columns):
+            self.grid.setColumnStretch(column, 0)
+        self.columns = columns
+        for index, box in enumerate(self.boxes):
+            self.grid.addWidget(box, index // columns, index % columns)
+        for column in range(columns):
+            self.grid.setColumnStretch(column, 1)
+        self.updateGeometry()
+
+    def resizeEvent(self, event):
+        super().resizeEvent(event)
+        margins, gap = self.grid.contentsMargins(), self.grid.horizontalSpacing()
+        room = self.width() - margins.left() - margins.right()
+        fit = (room + gap) // (self._widest() + gap)
+        self._arrange(max(1, min(PER_ROW[theme.text_scale], fit)))
+
+    def minimumSizeHint(self):
+        margins = self.grid.contentsMargins()
+        return QSize(self._widest() + margins.left() + margins.right(),
+                     self.grid.minimumSize().height())
 
 
 class SummaryView(QWidget):
@@ -26,17 +65,20 @@ class SummaryView(QWidget):
         append(self.body, label(tr("Adiciona um produto e carrega em Calcular."), "muted"))
 
     def _stats(self, values: list):
-        """Fila de cartões com um número cada: [(título, valor)]."""
-        top = QWidget()
-        row = QGridLayout(top)
-        per_row = PER_ROW[theme.text_scale]
-        for index, (title, value) in enumerate(values):
+        """Cartões com um número cada: [(título, valor)]."""
+        nothing = {tr(title) for title in HIDDEN_AT_ZERO}
+        boxes = []
+        for title, value in values:
+            if value == "0" and title in nothing:
+                continue
             box = card()
             inner = QVBoxLayout(box)
             inner.addWidget(label(title, "muted"))
-            inner.addWidget(label(value, "heading"))
-            row.addWidget(box, index // per_row, index % per_row)
-        append(self.body, top)
+            number = label(value, "heading")
+            number.setWordWrap(False)                # «115.5 MW» fica numa linha
+            inner.addWidget(number)
+            boxes.append(box)
+        append(self.body, _Numbers(boxes))
 
     def _panel(self, title: str, rows: list):
         """rows: [(classe para a imagem ou None, texto, valor)]."""

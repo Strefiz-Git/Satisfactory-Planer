@@ -1,6 +1,6 @@
 # Plano de melhorias da interface (Satisfactory-Planer)
 
-**Estado:** Fase 1 aprovada. Fase 2 anulada: o utilizador prefere as barras de scroll anteriores. Fase 3 aprovada. Fase 4 aprovada. Fase 5 aprovada. Fase 10 aprovada. Fase 6 feita (2027-01-01), à espera do «ok»; menus simples (pedido do utilizador) e listas pendentes já sem nomes cortados. A seguir: 7, 8, 11, 9. Decisões: aceites as propostas da tabela «Decisões tuas».
+**Estado:** Fase 1 aprovada. Fase 2 anulada: o utilizador prefere as barras de scroll anteriores. Fase 3 aprovada. Fase 4 aprovada. Fase 5 aprovada. Fase 10 aprovada. Fase 6 aprovada. Fase 7 feita (2027-01-02), à espera do «ok»; clocks mantidos com 4 casas. A seguir: 8, 11, 9. Decisões: aceites as propostas da tabela «Decisões tuas».
 
 Notas da Fase 1: além de `app/ui/outputs_tab.py`, mudou `scroll()` em `app/ui/widgets.py`; a lista impõe a largura mínima dos cartões, por isso o painel esquerdo alarga a 960 px com texto a 100% (294 para 342 px em PT). Testes: 332 passam, 2 falham em `tests/test_codex.py` (sem `images/`).
 
