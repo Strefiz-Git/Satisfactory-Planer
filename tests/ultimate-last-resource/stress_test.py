@@ -6,6 +6,8 @@ Uso (na raiz do repo, com o script em tests/ultimate-last-resource/):
     python tests/ultimate-last-resource/stress_test.py --quick       # amostra pequena de cada categoria
     python tests/ultimate-last-resource/stress_test.py               # completo (pode demorar horas)
     python tests/ultimate-last-resource/stress_test.py --category mistos,energia --seed 7 --timeout 600
+    python tests/ultimate-last-resource/stress_test.py --retry <relatorio.json> --timeout 3600
+                                                # só os casos que não ficaram ok
 
 No terminal sai uma linha por caso acabado e uma linha viva com categoria, casos em
 falta, tempo total, tempo da categoria, tempo do caso e fase do cálculo.
@@ -647,16 +649,27 @@ def main(argv=None) -> int:
                         help="lista separada por vírgulas: " + ",".join(CATEGORIES))
     parser.add_argument("--quick", action="store_true", help="até 5 casos por categoria")
     parser.add_argument("--list", action="store_true", help="só lista os casos")
+    parser.add_argument("--retry", type=Path, metavar="RELATORIO_JSON",
+                        help="repete só os casos que não ficaram ok nesse relatório")
     args = parser.parse_args(argv)
 
     wanted = {c.strip() for c in args.category.split(",") if c.strip()}
     if not wanted or wanted - set(CATEGORIES):
         parser.error("categorias válidas: " + ", ".join(CATEGORIES))
     cases, heuristics = build_cases(GameData(), args.seed)
+    if args.retry:                      # usa as definições gravadas: exatamente os mesmos casos
+        old = json.loads(args.retry.read_text(encoding="utf-8"))
+        failed = {(r["category"], r["name"]) for r in old["cases"] if r["status"] != "ok"}
+        cases = [c for c in old["case_definitions"] if (c["category"], c["name"]) in failed]
+        args.seed = old["config"]["seed"]
+        if not cases:
+            print("Nada para repetir: nesse relatório ficou tudo ok.")
+            return 0
     cases = [c for c in cases if c["category"] in wanted]
     if args.quick:
         cases = quick_subset(cases)
     counts = {c: sum(x["category"] == c for x in cases) for c in CATEGORIES if c in wanted}
+    counts = {c: n for c, n in counts.items() if n}
     if args.list:
         for case in cases:
             targets = ", ".join(f"{i}={r}" for i, r in case.get("targets", []))
@@ -675,7 +688,8 @@ def main(argv=None) -> int:
         "started": datetime.now().astimezone().isoformat(timespec="seconds"),
         "interrupted": False,
         "config": {"seed": args.seed, "timeout": args.timeout, "heap": args.heap,
-                   "quick": args.quick, "categories": sorted(wanted)},
+                   "quick": args.quick, "categories": sorted(wanted),
+                   "retry": str(args.retry) if args.retry else None},
         "environment": {"os": platform.platform(), "python": platform.python_version(),
                         "cpu": platform.processor() or platform.machine(),
                         "cpus": os.cpu_count(), "rss_source": runner.rss_source},
