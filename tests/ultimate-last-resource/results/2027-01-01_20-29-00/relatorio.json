@@ -1,0 +1,2085 @@
+{
+ "started": "2027-01-01T20:29:01+00:00",
+ "interrupted": false,
+ "config": {
+  "seed": 12345,
+  "timeout": 300,
+  "heap": "off",
+  "quick": true,
+  "categories": [
+   "complicados",
+   "energia",
+   "maximo",
+   "mistos",
+   "semelhantes",
+   "simples"
+  ]
+ },
+ "environment": {
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.7",
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "cpus": 16,
+  "rss_source": "Windows WorkingSetSize"
+ },
+ "heuristics": {
+  "simples": [
+   {
+    "item": "Alumina Solution",
+    "depth": 1,
+    "recipes": 1,
+    "raws": 2
+   },
+   {
+    "item": "Aluminum Scrap",
+    "depth": 2,
+    "recipes": 2,
+    "raws": 3
+   },
+   {
+    "item": "Concrete",
+    "depth": 1,
+    "recipes": 1,
+    "raws": 1
+   },
+   {
+    "item": "Compacted Coal",
+    "depth": 1,
+    "recipes": 1,
+    "raws": 2
+   },
+   {
+    "item": "Copper Powder",
+    "depth": 2,
+    "recipes": 2,
+    "raws": 1
+   },
+   {
+    "item": "Copper Ingot",
+    "depth": 1,
+    "recipes": 1,
+    "raws": 1
+   },
+   {
+    "item": "Copper Sheet",
+    "depth": 2,
+    "recipes": 2,
+    "raws": 1
+   },
+   {
+    "item": "Dark Matter Residue",
+    "depth": 2,
+    "recipes": 2,
+    "raws": 1
+   },
+   {
+    "item": "Diamonds",
+    "depth": 1,
+    "recipes": 1,
+    "raws": 1
+   },
+   {
+    "item": "Fabric",
+    "depth": 2,
+    "recipes": 2,
+    "raws": 2
+   },
+   {
+    "item": "Ficsite Ingot",
+    "depth": 2,
+    "recipes": 3,
+    "raws": 2
+   },
+   {
+    "item": "Empty Canister",
+    "depth": 2,
+    "recipes": 2,
+    "raws": 1
+   },
+   {
+    "item": "Caterium Ingot",
+    "depth": 1,
+    "recipes": 1,
+    "raws": 1
+   },
+   {
+    "item": "Smokeless Powder",
+    "depth": 2,
+    "recipes": 3,
+    "raws": 3
+   },
+   {
+    "item": "Black Powder",
+    "depth": 1,
+    "recipes": 1,
+    "raws": 2
+   },
+   {
+    "item": "Heavy Oil Residue",
+    "depth": 1,
+    "recipes": 1,
+    "raws": 1
+   },
+   {
+    "item": "Quickwire",
+    "depth": 2,
+    "recipes": 2,
+    "raws": 1
+   },
+   {
+    "item": "Iron Ingot",
+    "depth": 1,
+    "recipes": 1,
+    "raws": 1
+   },
+   {
+    "item": "Iron Plate",
+    "depth": 2,
+    "recipes": 2,
+    "raws": 1
+   },
+   {
+    "item": "Iron Rod",
+    "depth": 2,
+    "recipes": 2,
+    "raws": 1
+   },
+   {
+    "item": "Fuel",
+    "depth": 1,
+    "recipes": 1,
+    "raws": 1
+   },
+   {
+    "item": "Turbofuel",
+    "depth": 2,
+    "recipes": 3,
+    "raws": 3
+   },
+   {
+    "item": "Petroleum Coke",
+    "depth": 2,
+    "recipes": 2,
+    "raws": 1
+   },
+   {
+    "item": "Plastic",
+    "depth": 1,
+    "recipes": 1,
+    "raws": 1
+   },
+   {
+    "item": "Polymer Resin",
+    "depth": 1,
+    "recipes": 1,
+    "raws": 1
+   },
+   {
+    "item": "Excited Photonic Matter",
+    "depth": 1,
+    "recipes": 1,
+    "raws": 0
+   },
+   {
+    "item": "Quartz Crystal",
+    "depth": 1,
+    "recipes": 1,
+    "raws": 1
+   },
+   {
+    "item": "Rubber",
+    "depth": 1,
+    "recipes": 1,
+    "raws": 1
+   },
+   {
+    "item": "Reanimated SAM",
+    "depth": 1,
+    "recipes": 1,
+    "raws": 1
+   },
+   {
+    "item": "Silica",
+    "depth": 1,
+    "recipes": 1,
+    "raws": 2
+   },
+   {
+    "item": "Steel Ingot",
+    "depth": 1,
+    "recipes": 1,
+    "raws": 2
+   },
+   {
+    "item": "Steel Pipe",
+    "depth": 2,
+    "recipes": 2,
+    "raws": 2
+   },
+   {
+    "item": "Steel Beam",
+    "depth": 2,
+    "recipes": 2,
+    "raws": 2
+   },
+   {
+    "item": "Sulfuric Acid",
+    "depth": 1,
+    "recipes": 1,
+    "raws": 2
+   },
+   {
+    "item": "Time Crystal",
+    "depth": 2,
+    "recipes": 2,
+    "raws": 1
+   },
+   {
+    "item": "Encased Uranium Cell",
+    "depth": 2,
+    "recipes": 3,
+    "raws": 4
+   },
+   {
+    "item": "Wire",
+    "depth": 2,
+    "recipes": 2,
+    "raws": 1
+   }
+  ],
+  "complicados": [
+   {
+    "item": "Alien Power Matrix",
+    "depth": 7,
+    "recipes": 26,
+    "raws": 7
+   },
+   {
+    "item": "Aluminum Casing",
+    "depth": 4,
+    "recipes": 4,
+    "raws": 3
+   },
+   {
+    "item": "Aluminum Ingot",
+    "depth": 3,
+    "recipes": 3,
+    "raws": 3
+   },
+   {
+    "item": "Heat Sink",
+    "depth": 5,
+    "recipes": 7,
+    "raws": 4
+   },
+   {
+    "item": "Alclad Aluminum Sheet",
+    "depth": 4,
+    "recipes": 5,
+    "raws": 4
+   },
+   {
+    "item": "Battery",
+    "depth": 5,
+    "recipes": 6,
+    "raws": 4
+   },
+   {
+    "item": "Cable",
+    "depth": 3,
+    "recipes": 3,
+    "raws": 1
+   },
+   {
+    "item": "Turbo Rifle Ammo",
+    "depth": 5,
+    "recipes": 14,
+    "raws": 6
+   },
+   {
+    "item": "Homing Rifle Ammo",
+    "depth": 5,
+    "recipes": 13,
+    "raws": 5
+   },
+   {
+    "item": "Rifle Ammo",
+    "depth": 3,
+    "recipes": 6,
+    "raws": 4
+   },
+   {
+    "item": "AI Limiter",
+    "depth": 3,
+    "recipes": 5,
+    "raws": 2
+   },
+   {
+    "item": "Circuit Board",
+    "depth": 3,
+    "recipes": 4,
+    "raws": 2
+   },
+   {
+    "item": "Supercomputer",
+    "depth": 5,
+    "recipes": 12,
+    "raws": 3
+   },
+   {
+    "item": "Computer",
+    "depth": 4,
+    "recipes": 7,
+    "raws": 2
+   },
+   {
+    "item": "Cooling System",
+    "depth": 6,
+    "recipes": 9,
+    "raws": 6
+   },
+   {
+    "item": "Crystal Oscillator",
+    "depth": 5,
+    "recipes": 10,
+    "raws": 3
+   },
+   {
+    "item": "Power Shard",
+    "depth": 4,
+    "recipes": 8,
+    "raws": 3
+   },
+   {
+    "item": "Dark Matter Crystal",
+    "depth": 3,
+    "recipes": 4,
+    "raws": 2
+   },
+   {
+    "item": "Electromagnetic Control Rod",
+    "depth": 4,
+    "recipes": 10,
+    "raws": 4
+   },
+   {
+    "item": "Ficsite Trigon",
+    "depth": 3,
+    "recipes": 4,
+    "raws": 2
+   },
+   {
+    "item": "Gas Filter",
+    "depth": 3,
+    "recipes": 5,
+    "raws": 4
+   },
+   {
+    "item": "Packaged Fuel",
+    "depth": 3,
+    "recipes": 4,
+    "raws": 1
+   },
+   {
+    "item": "Empty Fluid Tank",
+    "depth": 4,
+    "recipes": 4,
+    "raws": 3
+   },
+   {
+    "item": "Iodine-Infused Filter",
+    "depth": 5,
+    "recipes": 12,
+    "raws": 6
+   },
+   {
+    "item": "High-Speed Connector",
+    "depth": 4,
+    "recipes": 9,
+    "raws": 3
+   },
+   {
+    "item": "Ionized Fuel",
+    "depth": 5,
+    "recipes": 16,
+    "raws": 8
+   },
+   {
+    "item": "Reinforced Iron Plate",
+    "depth": 4,
+    "recipes": 5,
+    "raws": 1
+   },
+   {
+    "item": "Screws",
+    "depth": 3,
+    "recipes": 3,
+    "raws": 1
+   },
+   {
+    "item": "Fused Modular Frame",
+    "depth": 7,
+    "recipes": 17,
+    "raws": 6
+   },
+   {
+    "item": "Heavy Modular Frame",
+    "depth": 6,
+    "recipes": 12,
+    "raws": 3
+   },
+   {
+    "item": "Radio Control Unit",
+    "depth": 6,
+    "recipes": 19,
+    "raws": 7
+   },
+   {
+    "item": "Modular Frame",
+    "depth": 5,
+    "recipes": 6,
+    "raws": 1
+   },
+   {
+    "item": "Turbo Motor",
+    "depth": 7,
+    "recipes": 29,
+    "raws": 8
+   },
+   {
+    "item": "Motor",
+    "depth": 5,
+    "recipes": 10,
+    "raws": 3
+   },
+   {
+    "item": "Nitric Acid",
+    "depth": 3,
+    "recipes": 3,
+    "raws": 3
+   },
+   {
+    "item": "Cluster Nobelisk",
+    "depth": 4,
+    "recipes": 7,
+    "raws": 4
+   },
+   {
+    "item": "Nobelisk",
+    "depth": 3,
+    "recipes": 4,
+    "raws": 3
+   },
+   {
+    "item": "Nuke Nobelisk",
+    "depth": 4,
+    "recipes": 15,
+    "raws": 9
+   },
+   {
+    "item": "Pulse Nobelisk",
+    "depth": 6,
+    "recipes": 15,
+    "raws": 5
+   },
+   {
+    "item": "Uranium Fuel Rod",
+    "depth": 5,
+    "recipes": 16,
+    "raws": 8
+   },
+   {
+    "item": "Packaged Alumina Solution",
+    "depth": 3,
+    "recipes": 4,
+    "raws": 3
+   },
+   {
+    "item": "Packaged Ionized Fuel",
+    "depth": 6,
+    "recipes": 21,
+    "raws": 9
+   },
+   {
+    "item": "Packaged Nitric Acid",
+    "depth": 5,
+    "recipes": 8,
+    "raws": 5
+   },
+   {
+    "item": "Packaged Nitrogen Gas",
+    "depth": 5,
+    "recipes": 5,
+    "raws": 4
+   },
+   {
+    "item": "Packaged Heavy Oil Residue",
+    "depth": 3,
+    "recipes": 3,
+    "raws": 1
+   },
+   {
+    "item": "Packaged Oil",
+    "depth": 3,
+    "recipes": 3,
+    "raws": 1
+   },
+   {
+    "item": "Packaged Rocket Fuel",
+    "depth": 5,
+    "recipes": 12,
+    "raws": 7
+   },
+   {
+    "item": "Packaged Sulfuric Acid",
+    "depth": 3,
+    "recipes": 4,
+    "raws": 3
+   },
+   {
+    "item": "Packaged Water",
+    "depth": 3,
+    "recipes": 3,
+    "raws": 2
+   },
+   {
+    "item": "Pressure Conversion Cube",
+    "depth": 8,
+    "recipes": 28,
+    "raws": 9
+   },
+   {
+    "item": "Superposition Oscillator",
+    "depth": 6,
+    "recipes": 20,
+    "raws": 7
+   },
+   {
+    "item": "Explosive Rebar",
+    "depth": 4,
+    "recipes": 9,
+    "raws": 4
+   },
+   {
+    "item": "Shatter Rebar",
+    "depth": 4,
+    "recipes": 5,
+    "raws": 2
+   },
+   {
+    "item": "Stun Rebar",
+    "depth": 4,
+    "recipes": 6,
+    "raws": 2
+   },
+   {
+    "item": "Rocket Fuel",
+    "depth": 4,
+    "recipes": 7,
+    "raws": 6
+   },
+   {
+    "item": "Rotor",
+    "depth": 4,
+    "recipes": 4,
+    "raws": 1
+   },
+   {
+    "item": "SAM Fluctuator",
+    "depth": 3,
+    "recipes": 6,
+    "raws": 4
+   },
+   {
+    "item": "Singularity Cell",
+    "depth": 10,
+    "recipes": 35,
+    "raws": 10
+   },
+   {
+    "item": "Biochemical Sculptor",
+    "depth": 9,
+    "recipes": 32,
+    "raws": 8
+   },
+   {
+    "item": "Ballistic Warp Drive",
+    "depth": 11,
+    "recipes": 49,
+    "raws": 10
+   },
+   {
+    "item": "AI Expansion Server",
+    "depth": 8,
+    "recipes": 42,
+    "raws": 9
+   },
+   {
+    "item": "Smart Plating",
+    "depth": 5,
+    "recipes": 7,
+    "raws": 1
+   },
+   {
+    "item": "Versatile Framework",
+    "depth": 6,
+    "recipes": 9,
+    "raws": 2
+   },
+   {
+    "item": "Automated Wiring",
+    "depth": 4,
+    "recipes": 7,
+    "raws": 3
+   },
+   {
+    "item": "Modular Engine",
+    "depth": 6,
+    "recipes": 15,
+    "raws": 4
+   },
+   {
+    "item": "Adaptive Control Unit",
+    "depth": 7,
+    "recipes": 22,
+    "raws": 5
+   },
+   {
+    "item": "Magnetic Field Generator",
+    "depth": 7,
+    "recipes": 19,
+    "raws": 4
+   },
+   {
+    "item": "Assembly Director System",
+    "depth": 8,
+    "recipes": 28,
+    "raws": 6
+   },
+   {
+    "item": "Thermal Propulsion Rocket",
+    "depth": 8,
+    "recipes": 38,
+    "raws": 9
+   },
+   {
+    "item": "Nuclear Pasta",
+    "depth": 9,
+    "recipes": 30,
+    "raws": 9
+   },
+   {
+    "item": "Iron Rebar",
+    "depth": 3,
+    "recipes": 3,
+    "raws": 1
+   },
+   {
+    "item": "Stator",
+    "depth": 3,
+    "recipes": 5,
+    "raws": 3
+   },
+   {
+    "item": "Encased Industrial Beam",
+    "depth": 3,
+    "recipes": 4,
+    "raws": 3
+   },
+   {
+    "item": "Neural-Quantum Processor",
+    "depth": 6,
+    "recipes": 19,
+    "raws": 5
+   },
+   {
+    "item": "Packaged Turbofuel",
+    "depth": 3,
+    "recipes": 6,
+    "raws": 3
+   }
+  ],
+  "mais_complicado": {
+   "item": "Ballistic Warp Drive",
+   "depth": 11,
+   "recipes": 49,
+   "raws": 10
+  },
+  "sem_cadeia_excluidos": [
+   "Alien DNA Capsule",
+   "Alien Protein",
+   "Biomass",
+   "Dissolved Silica",
+   "Encased Plutonium Cell",
+   "Ficsonium",
+   "Ficsonium Fuel Rod",
+   "Gas Nobelisk",
+   "Liquid Biofuel",
+   "Non-Fissile Uranium",
+   "Packaged Liquid Biofuel",
+   "Plutonium Fuel Rod",
+   "Plutonium Pellet",
+   "Portable Miner",
+   "Solid Biofuel"
+  ],
+  "familias_substituidas": {}
+ },
+ "case_definitions": [
+  {
+   "category": "simples",
+   "name": "Alumina Solution 10/min",
+   "kind": "products",
+   "targets": [
+    [
+     "Desc_AluminaSolution_C",
+     10
+    ]
+   ]
+  },
+  {
+   "category": "simples",
+   "name": "Fabric 130/min",
+   "kind": "products",
+   "targets": [
+    [
+     "Desc_Fabric_C",
+     130
+    ]
+   ]
+  },
+  {
+   "category": "simples",
+   "name": "Iron Plate 250/min",
+   "kind": "products",
+   "targets": [
+    [
+     "Desc_IronPlate_C",
+     250
+    ]
+   ]
+  },
+  {
+   "category": "simples",
+   "name": "Rubber 380/min",
+   "kind": "products",
+   "targets": [
+    [
+     "Desc_Rubber_C",
+     380
+    ]
+   ]
+  },
+  {
+   "category": "simples",
+   "name": "Wire 500/min",
+   "kind": "products",
+   "targets": [
+    [
+     "Desc_Wire_C",
+     500
+    ]
+   ]
+  },
+  {
+   "category": "energia",
+   "kind": "energy",
+   "name": "base: Biomass_Automated / Leaves x1 @ 50%",
+   "request": {
+    "generator": "Build_GeneratorBiomass_Automated_C",
+    "fuel": "Desc_Leaves_C",
+    "count": 1,
+    "clock": 50,
+    "purity": "normal"
+   },
+   "options": {}
+  },
+  {
+   "category": "energia",
+   "kind": "energy",
+   "name": "base: Biomass_Automated / Solid Biofuel x32 @ 100%",
+   "request": {
+    "generator": "Build_GeneratorBiomass_Automated_C",
+    "fuel": "Desc_Biofuel_C",
+    "count": 32,
+    "clock": 100,
+    "purity": "normal"
+   },
+   "options": {}
+  },
+  {
+   "category": "energia",
+   "kind": "energy",
+   "name": "menos splitters: Coal / Petroleum Coke x8 @ 100%",
+   "request": {
+    "generator": "Build_GeneratorCoal_C",
+    "fuel": "Desc_PetroleumCoke_C",
+    "count": 8,
+    "clock": 100,
+    "purity": "normal"
+   },
+   "options": {
+    "optimise": "splitters"
+   }
+  },
+  {
+   "category": "energia",
+   "kind": "energy",
+   "name": "base: Fuel / Ionized Fuel x8 @ 100%",
+   "request": {
+    "generator": "Build_GeneratorFuel_C",
+    "fuel": "Desc_IonizedFuel_C",
+    "count": 8,
+    "clock": 100,
+    "purity": "normal"
+   },
+   "options": {}
+  },
+  {
+   "category": "energia",
+   "kind": "energy",
+   "name": "base: GeoThermal / pure x200 @ 100%",
+   "request": {
+    "generator": "Build_GeneratorGeoThermal_C",
+    "fuel": null,
+    "count": 200,
+    "clock": 100,
+    "purity": "pure"
+   },
+   "options": {}
+  },
+  {
+   "category": "mistos",
+   "name": "misto 01",
+   "kind": "products",
+   "targets": [
+    [
+     "Desc_PackagedWater_C",
+     15
+    ],
+    [
+     "Desc_SpaceElevatorPart_9_C",
+     23
+    ],
+    [
+     "Desc_LiquidFuel_C",
+     86
+    ],
+    [
+     "Desc_SpaceElevatorPart_6_C",
+     93
+    ],
+    [
+     "Desc_CrystalShard_C",
+     25
+    ]
+   ]
+  },
+  {
+   "category": "mistos",
+   "name": "misto 06",
+   "kind": "products",
+   "targets": [
+    [
+     "Desc_AlienPowerFuel_C",
+     77
+    ],
+    [
+     "Desc_Cement_C",
+     31
+    ],
+    [
+     "Desc_QuartzCrystal_C",
+     16
+    ],
+    [
+     "Desc_CartridgeSmartProjectile_C",
+     39
+    ],
+    [
+     "Desc_GunpowderMK2_C",
+     67
+    ]
+   ]
+  },
+  {
+   "category": "mistos",
+   "name": "misto 11",
+   "kind": "products",
+   "targets": [
+    [
+     "Desc_SteelPlateReinforced_C",
+     41
+    ],
+    [
+     "Desc_LiquidFuel_C",
+     54
+    ],
+    [
+     "Desc_CopperDust_C",
+     56
+    ],
+    [
+     "Desc_IronPlate_C",
+     94
+    ],
+    [
+     "Desc_SpikedRebar_C",
+     60
+    ]
+   ]
+  },
+  {
+   "category": "mistos",
+   "name": "misto 15",
+   "kind": "products",
+   "targets": [
+    [
+     "Desc_HighSpeedConnector_C",
+     18
+    ],
+    [
+     "Desc_IronPlate_C",
+     94
+    ],
+    [
+     "Desc_CopperDust_C",
+     96
+    ],
+    [
+     "Desc_LiquidFuel_C",
+     87
+    ],
+    [
+     "Desc_IronRod_C",
+     34
+    ]
+   ]
+  },
+  {
+   "category": "mistos",
+   "name": "misto 20",
+   "kind": "products",
+   "targets": [
+    [
+     "Desc_IonizedFuel_C",
+     58
+    ],
+    [
+     "Desc_IronPlate_C",
+     38
+    ],
+    [
+     "Desc_SpaceElevatorPart_1_C",
+     93
+    ],
+    [
+     "Desc_CompactedCoal_C",
+     65
+    ],
+    [
+     "Desc_Stator_C",
+     43
+    ]
+   ]
+  },
+  {
+   "category": "semelhantes",
+   "name": "ferro",
+   "kind": "products",
+   "targets": [
+    [
+     "Desc_IronPlate_C",
+     68
+    ],
+    [
+     "Desc_IronRod_C",
+     15
+    ],
+    [
+     "Desc_IronScrew_C",
+     21
+    ],
+    [
+     "Desc_IronPlateReinforced_C",
+     82
+    ],
+    [
+     "Desc_Rotor_C",
+     150
+    ]
+   ]
+  },
+  {
+   "category": "semelhantes",
+   "name": "cobre",
+   "kind": "products",
+   "targets": [
+    [
+     "Desc_Wire_C",
+     91
+    ],
+    [
+     "Desc_Cable_C",
+     68
+    ],
+    [
+     "Desc_CopperSheet_C",
+     68
+    ],
+    [
+     "Desc_CopperDust_C",
+     46
+    ],
+    [
+     "Desc_CircuitBoard_C",
+     93
+    ]
+   ]
+  },
+  {
+   "category": "semelhantes",
+   "name": "petroleo",
+   "kind": "products",
+   "targets": [
+    [
+     "Desc_Plastic_C",
+     150
+    ],
+    [
+     "Desc_Rubber_C",
+     90
+    ],
+    [
+     "Desc_PolymerResin_C",
+     63
+    ],
+    [
+     "Desc_PetroleumCoke_C",
+     89
+    ],
+    [
+     "Desc_LiquidFuel_C",
+     12
+    ]
+   ]
+  },
+  {
+   "category": "semelhantes",
+   "name": "aluminio",
+   "kind": "products",
+   "targets": [
+    [
+     "Desc_AluminumPlate_C",
+     14
+    ],
+    [
+     "Desc_AluminumCasing_C",
+     21
+    ],
+    [
+     "Desc_AluminumIngot_C",
+     19
+    ],
+    [
+     "Desc_AluminumPlateReinforced_C",
+     33
+    ],
+    [
+     "Desc_AluminumScrap_C",
+     23
+    ]
+   ]
+  },
+  {
+   "category": "semelhantes",
+   "name": "eletronica",
+   "kind": "products",
+   "targets": [
+    [
+     "Desc_CircuitBoard_C",
+     89
+    ],
+    [
+     "Desc_Computer_C",
+     94
+    ],
+    [
+     "Desc_CircuitBoardHighSpeed_C",
+     31
+    ],
+    [
+     "Desc_HighSpeedConnector_C",
+     68
+    ],
+    [
+     "Desc_ComputerSuper_C",
+     60
+    ]
+   ]
+  },
+  {
+   "category": "complicados",
+   "name": "Alien Power Matrix 10/min",
+   "kind": "products",
+   "targets": [
+    [
+     "Desc_AlienPowerFuel_C",
+     10
+    ]
+   ]
+  },
+  {
+   "category": "complicados",
+   "name": "Electromagnetic Control Rod 80/min",
+   "kind": "products",
+   "targets": [
+    [
+     "Desc_ElectromagneticControlRod_C",
+     80
+    ]
+   ]
+  },
+  {
+   "category": "complicados",
+   "name": "Nuke Nobelisk 50/min",
+   "kind": "products",
+   "targets": [
+    [
+     "Desc_NobeliskNuke_C",
+     50
+    ]
+   ]
+  },
+  {
+   "category": "complicados",
+   "name": "SAM Fluctuator 30/min",
+   "kind": "products",
+   "targets": [
+    [
+     "Desc_SAMFluctuator_C",
+     30
+    ]
+   ]
+  },
+  {
+   "category": "complicados",
+   "name": "Packaged Turbofuel 100/min",
+   "kind": "products",
+   "targets": [
+    [
+     "Desc_TurboFuel_C",
+     100
+    ]
+   ]
+  },
+  {
+   "category": "maximo",
+   "name": "Ballistic Warp Drive 100/min",
+   "kind": "products",
+   "targets": [
+    [
+     "Desc_SpaceElevatorPart_11_C",
+     100
+    ]
+   ]
+  }
+ ],
+ "elapsed_seconds": 445.1827501,
+ "categories": {
+  "simples": {
+   "cases": 5,
+   "ok": 5,
+   "error": 0,
+   "timeout": 0,
+   "crash": 0,
+   "seconds": 0.1,
+   "cpu_seconds": 0.078,
+   "phase_seconds": {
+    "plan": 0.024,
+    "checklist_build": 0.024,
+    "graph_prepare": 0.051
+   },
+   "max_floors": 3,
+   "max_steps": 187,
+   "rss_peak_mb": 49.29,
+   "heap_peak_mb": null,
+   "max_nodes": 76,
+   "max_edges": 111,
+   "max_machines": 26,
+   "slowest": {
+    "name": "Rubber 380/min",
+    "seconds": 0.042
+   }
+  },
+  "energia": {
+   "cases": 5,
+   "ok": 5,
+   "error": 0,
+   "timeout": 0,
+   "crash": 0,
+   "seconds": 0.122,
+   "cpu_seconds": 0.156,
+   "phase_seconds": {
+    "plan": 0.02,
+    "checklist_build": 0.02,
+    "graph_prepare": 0.083
+   },
+   "max_floors": 4,
+   "max_steps": 201,
+   "rss_peak_mb": 50.86,
+   "heap_peak_mb": null,
+   "max_nodes": 200,
+   "max_edges": 63,
+   "max_machines": 200,
+   "slowest": {
+    "name": "menos splitters: Coal / Petroleum Coke x8 @ 100%",
+    "seconds": 0.051
+   }
+  },
+  "mistos": {
+   "cases": 5,
+   "ok": 5,
+   "error": 0,
+   "timeout": 0,
+   "crash": 0,
+   "seconds": 67.211,
+   "cpu_seconds": 65.844,
+   "phase_seconds": {
+    "plan": 0.537,
+    "checklist_build": 61.81,
+    "graph_prepare": 4.864
+   },
+   "max_floors": 11,
+   "max_steps": 28940,
+   "rss_peak_mb": 139.66,
+   "heap_peak_mb": null,
+   "max_nodes": 12062,
+   "max_edges": 16944,
+   "max_machines": 3435,
+   "slowest": {
+    "name": "misto 01",
+    "seconds": 49.284
+   }
+  },
+  "semelhantes": {
+   "cases": 5,
+   "ok": 5,
+   "error": 0,
+   "timeout": 0,
+   "crash": 0,
+   "seconds": 53.911,
+   "cpu_seconds": 53.234,
+   "phase_seconds": {
+    "plan": 0.432,
+    "checklist_build": 52.114,
+    "graph_prepare": 1.365
+   },
+   "max_floors": 7,
+   "max_steps": 27823,
+   "rss_peak_mb": 138.07,
+   "heap_peak_mb": null,
+   "max_nodes": 11425,
+   "max_edges": 16464,
+   "max_machines": 3055,
+   "slowest": {
+    "name": "eletronica",
+    "seconds": 51.832
+   }
+  },
+  "complicados": {
+   "cases": 5,
+   "ok": 5,
+   "error": 0,
+   "timeout": 0,
+   "crash": 0,
+   "seconds": 23.586,
+   "cpu_seconds": 23.109,
+   "phase_seconds": {
+    "plan": 0.135,
+    "checklist_build": 2.396,
+    "graph_prepare": 21.055
+   },
+   "max_floors": 11,
+   "max_steps": 7603,
+   "rss_peak_mb": 86.68,
+   "heap_peak_mb": null,
+   "max_nodes": 3086,
+   "max_edges": 4531,
+   "max_machines": 833,
+   "slowest": {
+    "name": "Nuke Nobelisk 50/min",
+    "seconds": 17.901
+   }
+  },
+  "maximo": {
+   "cases": 1,
+   "ok": 0,
+   "error": 0,
+   "timeout": 1,
+   "crash": 0,
+   "seconds": 300.006,
+   "cpu_seconds": 0,
+   "phase_seconds": {
+    "plan": 8.555,
+    "checklist_build": 0,
+    "graph_prepare": 0
+   },
+   "max_floors": null,
+   "max_steps": null,
+   "rss_peak_mb": null,
+   "heap_peak_mb": null,
+   "max_nodes": 86690,
+   "max_edges": 123180,
+   "max_machines": 24497,
+   "slowest": {
+    "name": "Ballistic Warp Drive 100/min",
+    "seconds": 300.006
+   }
+  }
+ },
+ "total": {
+  "cases": 26,
+  "ok": 25,
+  "error": 0,
+  "timeout": 1,
+  "crash": 0,
+  "seconds": 444.937,
+  "cpu_seconds": 142.422,
+  "phase_seconds": {
+   "plan": 9.703,
+   "checklist_build": 116.365,
+   "graph_prepare": 27.418
+  },
+  "max_floors": 11,
+  "max_steps": 28940,
+  "rss_peak_mb": 139.66,
+  "heap_peak_mb": null,
+  "max_nodes": 86690,
+  "max_edges": 123180,
+  "max_machines": 24497,
+  "slowest": {
+   "name": "Ballistic Warp Drive 100/min",
+   "seconds": 300.006
+  }
+ },
+ "cases": [
+  {
+   "category": "simples",
+   "name": "Alumina Solution 10/min",
+   "status": "ok",
+   "phases": {
+    "plan": 0.003964099999961945,
+    "checklist_build": 0.0007323999999471198,
+    "graph_prepare": 0.0008768999999801963
+   },
+   "cpu_seconds": 0.0,
+   "machines": 1,
+   "nodes": 5,
+   "edges": 4,
+   "junctions": 0,
+   "warnings": 0,
+   "power_mw": 1.12,
+   "simulated": true,
+   "floors": 1,
+   "foundations": 24,
+   "belt_runs": 4,
+   "steps": 6,
+   "graph_cards": 5,
+   "graph_links": 4,
+   "graph_forced_simple": false,
+   "seconds": 0.005573399999889261,
+   "rss_before_mb": 48.24,
+   "rss_peak_mb": 48.45
+  },
+  {
+   "category": "simples",
+   "name": "Fabric 130/min",
+   "status": "ok",
+   "phases": {
+    "plan": 0.004442199999971308,
+    "checklist_build": 0.003894899999977497,
+    "graph_prepare": 0.007333800000083102
+   },
+   "cpu_seconds": 0.0,
+   "machines": 10,
+   "nodes": 30,
+   "edges": 41,
+   "junctions": 16,
+   "warnings": 0,
+   "power_mw": 248.29,
+   "simulated": true,
+   "floors": 2,
+   "foundations": 140,
+   "belt_runs": 41,
+   "steps": 69,
+   "graph_cards": 30,
+   "graph_links": 41,
+   "graph_forced_simple": false,
+   "seconds": 0.015670900000031907,
+   "rss_before_mb": 48.45,
+   "rss_peak_mb": 48.73
+  },
+  {
+   "category": "simples",
+   "name": "Iron Plate 250/min",
+   "status": "ok",
+   "phases": {
+    "plan": 0.004353100000002996,
+    "checklist_build": 0.003821799999968789,
+    "graph_prepare": 0.005183699999975033
+   },
+   "cpu_seconds": 0.015625,
+   "machines": 26,
+   "nodes": 52,
+   "edges": 63,
+   "junctions": 24,
+   "warnings": 0,
+   "power_mw": 98.75,
+   "simulated": true,
+   "floors": 1,
+   "foundations": 152,
+   "belt_runs": 63,
+   "steps": 114,
+   "graph_cards": 52,
+   "graph_links": 63,
+   "graph_forced_simple": false,
+   "seconds": 0.013358599999946819,
+   "rss_before_mb": 48.73,
+   "rss_peak_mb": 48.91
+  },
+  {
+   "category": "simples",
+   "name": "Rubber 380/min",
+   "status": "ok",
+   "phases": {
+    "plan": 0.0061183999999911975,
+    "checklist_build": 0.010155600000075538,
+    "graph_prepare": 0.025964500000100088
+   },
+   "cpu_seconds": 0.03125,
+   "machines": 19,
+   "nodes": 76,
+   "edges": 111,
+   "junctions": 54,
+   "warnings": 0,
+   "power_mw": 570.0,
+   "simulated": true,
+   "floors": 3,
+   "foundations": 513,
+   "belt_runs": 111,
+   "steps": 187,
+   "graph_cards": 76,
+   "graph_links": 111,
+   "graph_forced_simple": false,
+   "seconds": 0.04223850000016682,
+   "rss_before_mb": 48.91,
+   "rss_peak_mb": 49.26
+  },
+  {
+   "category": "simples",
+   "name": "Wire 500/min",
+   "status": "ok",
+   "phases": {
+    "plan": 0.00523180000004686,
+    "checklist_build": 0.005822400000056405,
+    "graph_prepare": 0.01181300000007468
+   },
+   "cpu_seconds": 0.03125,
+   "machines": 26,
+   "nodes": 76,
+   "edges": 99,
+   "junctions": 48,
+   "warnings": 0,
+   "power_mw": 98.76,
+   "simulated": true,
+   "floors": 1,
+   "foundations": 264,
+   "belt_runs": 99,
+   "steps": 174,
+   "graph_cards": 76,
+   "graph_links": 99,
+   "graph_forced_simple": false,
+   "seconds": 0.022867200000177945,
+   "rss_before_mb": 49.26,
+   "rss_peak_mb": 49.29
+  },
+  {
+   "category": "energia",
+   "name": "base: Biomass_Automated / Leaves x1 @ 50%",
+   "status": "ok",
+   "phases": {
+    "plan": 0.004091799999969226,
+    "checklist_build": 0.0002727999999478925,
+    "graph_prepare": 0.000189900000009402
+   },
+   "cpu_seconds": 0.015625,
+   "machines": 1,
+   "nodes": 2,
+   "edges": 1,
+   "junctions": 0,
+   "warnings": 1,
+   "power_mw": 0.0,
+   "simulated": true,
+   "floors": 1,
+   "foundations": 12,
+   "belt_runs": 1,
+   "steps": 3,
+   "graph_cards": 2,
+   "graph_links": 1,
+   "graph_forced_simple": false,
+   "seconds": 0.00455449999992652,
+   "rss_before_mb": 49.27,
+   "rss_peak_mb": 49.27
+  },
+  {
+   "category": "energia",
+   "name": "base: Biomass_Automated / Solid Biofuel x32 @ 100%",
+   "status": "ok",
+   "phases": {
+    "plan": 0.004012600000010025,
+    "checklist_build": 0.005533199999945282,
+    "graph_prepare": 0.006311999999979889
+   },
+   "cpu_seconds": 0.015625,
+   "machines": 32,
+   "nodes": 64,
+   "edges": 63,
+   "junctions": 31,
+   "warnings": 1,
+   "power_mw": 0.0,
+   "simulated": true,
+   "floors": 2,
+   "foundations": 459,
+   "belt_runs": 63,
+   "steps": 128,
+   "graph_cards": 64,
+   "graph_links": 63,
+   "graph_forced_simple": false,
+   "seconds": 0.015857799999935196,
+   "rss_before_mb": 49.27,
+   "rss_peak_mb": 49.27
+  },
+  {
+   "category": "energia",
+   "name": "menos splitters: Coal / Petroleum Coke x8 @ 100%",
+   "status": "ok",
+   "phases": {
+    "plan": 0.0043889999999464635,
+    "checklist_build": 0.004211999999938598,
+    "graph_prepare": 0.04279450000001361
+   },
+   "cpu_seconds": 0.0625,
+   "machines": 14,
+   "nodes": 46,
+   "edges": 59,
+   "junctions": 27,
+   "warnings": 0,
+   "power_mw": 201.45,
+   "simulated": true,
+   "floors": 3,
+   "foundations": 390,
+   "belt_runs": 59,
+   "steps": 106,
+   "graph_cards": 46,
+   "graph_links": 59,
+   "graph_forced_simple": false,
+   "seconds": 0.051395499999898675,
+   "rss_before_mb": 49.27,
+   "rss_peak_mb": 50.86
+  },
+  {
+   "category": "energia",
+   "name": "base: Fuel / Ionized Fuel x8 @ 100%",
+   "status": "ok",
+   "phases": {
+    "plan": 0.006846999999993386,
+    "checklist_build": 0.0036755999999513733,
+    "graph_prepare": 0.03040120000002844
+   },
+   "cpu_seconds": 0.046875,
+   "machines": 22,
+   "nodes": 43,
+   "edges": 47,
+   "junctions": 12,
+   "warnings": 0,
+   "power_mw": 529.32,
+   "simulated": true,
+   "floors": 4,
+   "foundations": 925,
+   "belt_runs": 47,
+   "steps": 86,
+   "graph_cards": 43,
+   "graph_links": 47,
+   "graph_forced_simple": false,
+   "seconds": 0.0409237999999732,
+   "rss_before_mb": 50.84,
+   "rss_peak_mb": 50.86
+  },
+  {
+   "category": "energia",
+   "name": "base: GeoThermal / pure x200 @ 100%",
+   "status": "ok",
+   "phases": {
+    "plan": 0.0003221000000621643,
+    "checklist_build": 0.0062821000000212734,
+    "graph_prepare": 0.002958700000021963
+   },
+   "cpu_seconds": 0.015625,
+   "machines": 200,
+   "nodes": 200,
+   "edges": 0,
+   "junctions": 0,
+   "warnings": 0,
+   "power_mw": 0.0,
+   "simulated": true,
+   "floors": 1,
+   "foundations": 5050,
+   "belt_runs": 0,
+   "steps": 201,
+   "graph_cards": 200,
+   "graph_links": 0,
+   "graph_forced_simple": false,
+   "seconds": 0.009562900000105401,
+   "rss_before_mb": 50.84,
+   "rss_peak_mb": 50.84
+  },
+  {
+   "category": "mistos",
+   "name": "misto 01",
+   "status": "ok",
+   "phases": {
+    "plan": 0.2189480999999205,
+    "checklist_build": 46.58696039999995,
+    "graph_prepare": 2.478057299999932
+   },
+   "cpu_seconds": 48.359375,
+   "machines": 3435,
+   "nodes": 12062,
+   "edges": 16944,
+   "junctions": 8550,
+   "warnings": 11,
+   "power_mw": 86355.53,
+   "simulated": false,
+   "floors": 11,
+   "foundations": 2496552,
+   "belt_runs": 16944,
+   "steps": 28940,
+   "graph_cards": 63,
+   "graph_links": 85,
+   "graph_forced_simple": true,
+   "seconds": 49.283965799999805,
+   "rss_before_mb": 49.84,
+   "rss_peak_mb": 139.66
+  },
+  {
+   "category": "mistos",
+   "name": "misto 06",
+   "status": "ok",
+   "phases": {
+    "plan": 0.17643520000001445,
+    "checklist_build": 14.592075000000023,
+    "graph_prepare": 1.0621880999999576
+   },
+   "cpu_seconds": 15.5625,
+   "machines": 2741,
+   "nodes": 10226,
+   "edges": 14770,
+   "junctions": 7386,
+   "warnings": 8,
+   "power_mw": 289258.04,
+   "simulated": false,
+   "floors": 11,
+   "foundations": 2191840,
+   "belt_runs": 14770,
+   "steps": 24908,
+   "graph_cards": 56,
+   "graph_links": 76,
+   "graph_forced_simple": true,
+   "seconds": 15.830698299999995,
+   "rss_before_mb": 58.66,
+   "rss_peak_mb": 114.02
+  },
+  {
+   "category": "mistos",
+   "name": "misto 11",
+   "status": "ok",
+   "phases": {
+    "plan": 0.01026769999998578,
+    "checklist_build": 0.02793989999997848,
+    "graph_prepare": 0.20172950000005585
+   },
+   "cpu_seconds": 0.21875,
+   "machines": 80,
+   "nodes": 242,
+   "edges": 322,
+   "junctions": 151,
+   "warnings": 0,
+   "power_mw": 533.05,
+   "simulated": true,
+   "floors": 4,
+   "foundations": 2418,
+   "belt_runs": 322,
+   "steps": 557,
+   "graph_cards": 242,
+   "graph_links": 322,
+   "graph_forced_simple": false,
+   "seconds": 0.2399371000000201,
+   "rss_before_mb": 62.04,
+   "rss_peak_mb": 62.39
+  },
+  {
+   "category": "mistos",
+   "name": "misto 15",
+   "status": "ok",
+   "phases": {
+    "plan": 0.013125899999977264,
+    "checklist_build": 0.041225100000019665,
+    "graph_prepare": 0.11385659999996278
+   },
+   "cpu_seconds": 0.171875,
+   "machines": 112,
+   "nodes": 333,
+   "edges": 443,
+   "junctions": 211,
+   "warnings": 0,
+   "power_mw": 831.43,
+   "simulated": true,
+   "floors": 5,
+   "foundations": 4032,
+   "belt_runs": 443,
+   "steps": 771,
+   "graph_cards": 333,
+   "graph_links": 443,
+   "graph_forced_simple": false,
+   "seconds": 0.1682075999999597,
+   "rss_before_mb": 59.07,
+   "rss_peak_mb": 59.09
+  },
+  {
+   "category": "mistos",
+   "name": "misto 20",
+   "status": "ok",
+   "phases": {
+    "plan": 0.11828409999998257,
+    "checklist_build": 0.5621588000000202,
+    "graph_prepare": 1.0077090999999427
+   },
+   "cpu_seconds": 1.53125,
+   "machines": 430,
+   "nodes": 1418,
+   "edges": 1967,
+   "junctions": 971,
+   "warnings": 7,
+   "power_mw": 4352.83,
+   "simulated": true,
+   "floors": 7,
+   "foundations": 29400,
+   "belt_runs": 1967,
+   "steps": 3375,
+   "graph_cards": 1418,
+   "graph_links": 1967,
+   "graph_forced_simple": false,
+   "seconds": 1.6881519999999455,
+   "rss_before_mb": 55.07,
+   "rss_peak_mb": 65.22
+  },
+  {
+   "category": "semelhantes",
+   "name": "ferro",
+   "status": "ok",
+   "phases": {
+    "plan": 0.08726309999997284,
+    "checklist_build": 0.6043085999999676,
+    "graph_prepare": 0.7966743000000633
+   },
+   "cpu_seconds": 1.390625,
+   "machines": 427,
+   "nodes": 1384,
+   "edges": 1895,
+   "junctions": 949,
+   "warnings": 8,
+   "power_mw": 2282.03,
+   "simulated": true,
+   "floors": 6,
+   "foundations": 28273,
+   "belt_runs": 1895,
+   "steps": 3277,
+   "graph_cards": 1384,
+   "graph_links": 1895,
+   "graph_forced_simple": false,
+   "seconds": 1.4882460000000037,
+   "rss_before_mb": 60.23,
+   "rss_peak_mb": 65.25
+  },
+  {
+   "category": "semelhantes",
+   "name": "cobre",
+   "status": "ok",
+   "phases": {
+    "plan": 0.014940799999976662,
+    "checklist_build": 0.03924380000000838,
+    "graph_prepare": 0.0923917000000074
+   },
+   "cpu_seconds": 0.140625,
+   "machines": 100,
+   "nodes": 328,
+   "edges": 450,
+   "junctions": 220,
+   "warnings": 0,
+   "power_mw": 999.38,
+   "simulated": true,
+   "floors": 4,
+   "foundations": 2883,
+   "belt_runs": 450,
+   "steps": 774,
+   "graph_cards": 328,
+   "graph_links": 450,
+   "graph_forced_simple": false,
+   "seconds": 0.14657629999999244,
+   "rss_before_mb": 61.25,
+   "rss_peak_mb": 61.59
+  },
+  {
+   "category": "semelhantes",
+   "name": "petroleo",
+   "status": "ok",
+   "phases": {
+    "plan": 0.005832199999986187,
+    "checklist_build": 0.006736600000067483,
+    "graph_prepare": 0.11378270000000157
+   },
+   "cpu_seconds": 0.125,
+   "machines": 17,
+   "nodes": 69,
+   "edges": 95,
+   "junctions": 44,
+   "warnings": 0,
+   "power_mw": 427.25,
+   "simulated": true,
+   "floors": 2,
+   "foundations": 468,
+   "belt_runs": 95,
+   "steps": 158,
+   "graph_cards": 69,
+   "graph_links": 95,
+   "graph_forced_simple": false,
+   "seconds": 0.12635150000005524,
+   "rss_before_mb": 58.57,
+   "rss_peak_mb": 58.59
+  },
+  {
+   "category": "semelhantes",
+   "name": "aluminio",
+   "status": "ok",
+   "phases": {
+    "plan": 0.007476900000028763,
+    "checklist_build": 0.014008200000034776,
+    "graph_prepare": 0.2964478000000099
+   },
+   "cpu_seconds": 0.3125,
+   "machines": 45,
+   "nodes": 152,
+   "edges": 208,
+   "junctions": 97,
+   "warnings": 0,
+   "power_mw": 385.65,
+   "simulated": true,
+   "floors": 5,
+   "foundations": 1058,
+   "belt_runs": 208,
+   "steps": 355,
+   "graph_cards": 152,
+   "graph_links": 208,
+   "graph_forced_simple": false,
+   "seconds": 0.31793290000007346,
+   "rss_before_mb": 55.57,
+   "rss_peak_mb": 55.59
+  },
+  {
+   "category": "semelhantes",
+   "name": "eletronica",
+   "status": "ok",
+   "phases": {
+    "plan": 0.31670149999990826,
+    "checklist_build": 51.44957940000006,
+    "graph_prepare": 0.06605820000004314
+   },
+   "cpu_seconds": 51.265625,
+   "machines": 3055,
+   "nodes": 11425,
+   "edges": 16464,
+   "junctions": 8297,
+   "warnings": 8,
+   "power_mw": 44592.24,
+   "simulated": false,
+   "floors": 7,
+   "foundations": 3038382,
+   "belt_runs": 16464,
+   "steps": 27823,
+   "graph_cards": 21,
+   "graph_links": 27,
+   "graph_forced_simple": true,
+   "seconds": 51.83233910000001,
+   "rss_before_mb": 55.57,
+   "rss_peak_mb": 138.07
+  },
+  {
+   "category": "complicados",
+   "name": "Alien Power Matrix 10/min",
+   "status": "ok",
+   "phases": {
+    "plan": 0.05257979999998952,
+    "checklist_build": 0.4718867000000273,
+    "graph_prepare": 4.445083799999907
+   },
+   "cpu_seconds": 4.859375,
+   "machines": 355,
+   "nodes": 1266,
+   "edges": 1818,
+   "junctions": 895,
+   "warnings": 0,
+   "power_mw": 37588.25,
+   "simulated": true,
+   "floors": 11,
+   "foundations": 39236,
+   "belt_runs": 1818,
+   "steps": 3079,
+   "graph_cards": 1266,
+   "graph_links": 1818,
+   "graph_forced_simple": false,
+   "seconds": 4.9695502999999235,
+   "rss_before_mb": 61.84,
+   "rss_peak_mb": 65.88
+  },
+  {
+   "category": "complicados",
+   "name": "Electromagnetic Control Rod 80/min",
+   "status": "ok",
+   "phases": {
+    "plan": 0.03631489999997939,
+    "checklist_build": 0.1473678000000973,
+    "graph_prepare": 0.39641679999999724
+   },
+   "cpu_seconds": 0.578125,
+   "machines": 254,
+   "nodes": 846,
+   "edges": 1177,
+   "junctions": 586,
+   "warnings": 0,
+   "power_mw": 1812.97,
+   "simulated": true,
+   "floors": 6,
+   "foundations": 12936,
+   "belt_runs": 1177,
+   "steps": 2023,
+   "graph_cards": 846,
+   "graph_links": 1177,
+   "graph_forced_simple": false,
+   "seconds": 0.5800995000000739,
+   "rss_before_mb": 58.2,
+   "rss_peak_mb": 59.79
+  },
+  {
+   "category": "complicados",
+   "name": "Nuke Nobelisk 50/min",
+   "status": "ok",
+   "phases": {
+    "plan": 0.03289740000002439,
+    "checklist_build": 1.7616495000000896,
+    "graph_prepare": 16.106229299999995
+   },
+   "cpu_seconds": 17.546875,
+   "machines": 833,
+   "nodes": 3086,
+   "edges": 4531,
+   "junctions": 2233,
+   "warnings": 1,
+   "power_mw": 14357.09,
+   "simulated": false,
+   "floors": 6,
+   "foundations": 185496,
+   "belt_runs": 4531,
+   "steps": 7603,
+   "graph_cards": 3086,
+   "graph_links": 4531,
+   "graph_forced_simple": false,
+   "seconds": 17.90077620000011,
+   "rss_before_mb": 58.0,
+   "rss_peak_mb": 86.68
+  },
+  {
+   "category": "complicados",
+   "name": "SAM Fluctuator 30/min",
+   "status": "ok",
+   "phases": {
+    "plan": 0.005284800000026735,
+    "checklist_build": 0.006854500000031294,
+    "graph_prepare": 0.017189999999914107
+   },
+   "cpu_seconds": 0.03125,
+   "machines": 25,
+   "nodes": 74,
+   "edges": 98,
+   "junctions": 44,
+   "warnings": 0,
+   "power_mw": 283.83,
+   "simulated": true,
+   "floors": 3,
+   "foundations": 476,
+   "belt_runs": 98,
+   "steps": 170,
+   "graph_cards": 74,
+   "graph_links": 98,
+   "graph_forced_simple": false,
+   "seconds": 0.029329299999972136,
+   "rss_before_mb": 63.57,
+   "rss_peak_mb": 63.57
+  },
+  {
+   "category": "complicados",
+   "name": "Packaged Turbofuel 100/min",
+   "status": "ok",
+   "phases": {
+    "plan": 0.008380200000033255,
+    "checklist_build": 0.008207900000002155,
+    "graph_prepare": 0.09002049999992323
+   },
+   "cpu_seconds": 0.09375,
+   "machines": 25,
+   "nodes": 83,
+   "edges": 118,
+   "junctions": 53,
+   "warnings": 0,
+   "power_mw": 405.71,
+   "simulated": true,
+   "floors": 5,
+   "foundations": 640,
+   "belt_runs": 118,
+   "steps": 201,
+   "graph_cards": 83,
+   "graph_links": 118,
+   "graph_forced_simple": false,
+   "seconds": 0.10660859999995864,
+   "rss_before_mb": 57.57,
+   "rss_peak_mb": 57.57
+  },
+  {
+   "category": "maximo",
+   "name": "Ballistic Warp Drive 100/min",
+   "phases": {
+    "plan": 8.554921599999943
+   },
+   "machines": 24497,
+   "nodes": 86690,
+   "edges": 123180,
+   "junctions": 61627,
+   "warnings": 20,
+   "power_mw": 769117.13,
+   "simulated": false,
+   "status": "timeout",
+   "error": "mais de 300 s",
+   "failed_phase": "checklist_build",
+   "seconds": 300.00629230000004
+  }
+ ]
+}
